@@ -1,41 +1,83 @@
 {
  "zona": "ecuador",
  "nombre": "Ecuador",
- "actualizado": "2026-11-29T00:07:26+00:00",
+ "actualizado": "2026-11-29T08:01:45+00:00",
  "noticias": [
   {
-   "titulo": "Estas son las vías cerradas en Ecuador por deslizamientos este 28 de noviembre de 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPajV2d2VoTklkNjVlMzBqRlk3Ul9MZXBacmFQYk4tNndyU1N5QmtDOVcwb2JLaER0ZnFUbXdhZ19JNU1XU2dGQnVoaWlhc3RfMmFNc0dIcjUwNGdnN05xTmRkQ2xMeDA0Zm10Z2ZyeUJIZXEtQk9aS3gtZFFZODU5bVlGc0ZWTThyZ0EyMFJxQU9IMnVjaWx4R21wakI?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2026-11-29T00:03:51+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/11/vias-cerradas-Ecuador-EL-COMERCIO-EC.jpg"
+   "titulo": "Inundaciones en Ecuador obligan a reubicar 29 centros de votación antes de las elecciones locales: ríos desbordados mantienen en alerta al país",
+   "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPZlVocWs2bzdMNEhuVDhCSU9iWkxRTmdXUHF6UEQzM2E5am9fenJ1VUVEVFhFeGlhN3ZTbFFjZ3BxNE45RGZuREUyRC00dGFLb0JjS0RVZnZ6TFJuU1NFMXBFRFkzbDNUc1FKRTlxVmJ6RU9JaWFBVVRFUnhtUGlsVW9NQlpGSmZmZFE0M3hiUEtmSkR2U0lUWFhTdkhWOVU0amVrUG5PS2lTT1RDNk0wZE43X2k0LVZaWUhvX3JjSmh2QlZKZTB3VE5MMnlhbmw4V2tSa1RGLWJHSzlTRnp3akxiOTN2N2dFajdmZGtMeHM0emxUMUphSTNHa3ZfanpFWnNVRlRzZWdoYS0tY3NYdUp4SGlaM2ZOaUN2eXkxVDTSAaYCQVVfeXFMUGxHMzliS0hzVDRiUVRQd1YzR0RKUkVEQjFUWUlzQVFnVGo1LW9YVWpGTUx3TmU0Wk9hQ0VEVUhfRC0zMm1PRDh0VkRrZ2tFVlA1ZjNNS2RwbWdGNFhuX2tTN3l2YktlWTJSY3FWT2JrNVNaN3hkWHZMSDBlWlpUWE1tU1BZSFpJQUkzOFphb2toSGZOZlc2QUtxWTRxVjNaZ2Z5SHFLLUUtUWd4dTFZRktzTmxuT3hYWkRXazBCemY3dlg2ZWRTUzQyYzJrQUpDNXNPa014cnVKZDFNcS1vX3RtTFctVkdBX1R1aV9XaXE3NVU3NzNXaGhHdjktMFV6Mnlsb0Q5allVekw1T3BQT1pubnB1bTdIaVlLeUhmdjFtdmJaQUV3?oc=5",
+   "medio": "El Tiempo",
+   "fecha": "2026-11-29T07:24:37+00:00",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0bd1be7d266.r_d.1159-1186-0.jpeg"
+  },
+  {
+   "titulo": "Elecciones en Ecuador: ¿qué está en juego?",
+   "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kdUM3bmNrZHNGOVFJUERNOWdhQmswVjdzeVAtT0xxODVVQlJMcmZkMHUzSkkwRkt5OEdpcVloV1BJZnJPc21BWndJRjZTanZKQ2VSQjJxMU1Vd0h5ZFJyUzhNZkppVC1SWExCZXVhOUo?oc=5",
+   "medio": "Pie de Página",
+   "fecha": "2026-11-29T07:07:30+00:00",
+   "imagen": "https://piedepagina.mx/wp-content/uploads/2026/11/DSCF8267.jpg"
+  },
+  {
+   "titulo": "Ghana 2-1 Ecuador (28 de Nov., 2026) Estadísticas del equipo",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTdsWXJtZmlmRFB5M29QeWtibTFhWHRPT0RYNHY5ekRYS1dpUTJlSHE2MXhnamtEU1F0RGg5N3dLT1FZTkM2MDZPNWN2WjRQTXlqcDZBSXU3UzFqdjV5MUcwQXVTTzZTUkJ4R1J6d1FlUzNzdU1jS2plZFBmcm1MRFFzZWtMTTh0VE4xbU9aS2JIOGlH?oc=5",
+   "medio": "ESPN Argentina",
+   "fecha": "2026-11-29T07:06:38+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Elecciones locales ecuatorianas marcadas por fenómeno de El Niño",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY3FJU3oyQldyeWNmTGlzYXhuZ0dyOXFLQl95Y1dGX05YZ01oaDdlXy16Q2NvTnpXWldxNlUxZkU4Vjc4ZWZIVXRIMlNUSTBWYUI2d1ZTOWh4dXZ4cXpWcURFaFBtVlMtcjVLV01oU0daZjFLa0M3QTdQakljZGcweG1tQUZZOVlqdk5RNHVidjlOSHlh?oc=5",
+   "medio": "teleSUR",
+   "fecha": "2026-11-29T07:04:54+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ecuador celebra unas elecciones seccionales que pondrán a prueba el poder territorial de Noboa de cara al 2029",
+   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORmtDb2lQWklTLV9zdEVIbk9KM1VuQ2h3UU9sV2RYNG5QR1dkZUhCUXdkdzczSFRaQmJIWldSaU5rck9OU0pVUU9YdHpqYkRublJHcEZraDNKOVRIWDBWb2ppY2Y2cEFTUHQ5dHY2VFZEM19xVUVJWjRiSUZKc0p5dGMyUGFxMHg0NVNNRGh6WXdoeFM3Vk1ES0ZUaDQxbExmQ2V2dW9YU01iZFE2VDdQeGR2em1SdkRjTHM0SGFjRWJCTW9tU3FlRTZGOTBGWG1UeDRUUEFVWFVlcUVVSkhMMzVlSzQ4dzF4QzVhSGpKOU02SkV6ZlU0SzVQVFJPQdIBmAJBVV95cUxONjNlSGJBUmE0Z0pWTzNGaFVnNGxYaWlhLUhyazZvM1FqYnBDbm9pZnZQUEhlVURnWTM1VFNXdDVBb1E2c1AtajVXcXd5TVhQcHVDZ1JkTmJNOGg2ZjFxbHVobXg1bUdMN282V2xuSzdJTERvNzFlZGRoQ3JLclFNNV82QjlIcWRQbkZiVFprTUNDVFlvdnp2aFNHT0xaR2luZWRmN2pycVBselhWb2hScE5yenFsSTNIdzYycFdPdGJDdWZ4RUpOZHRYRGRZeDVWM2MzLWY5akNtcVNSdE9CUXlUVnlHcjFoMzhZUUNyazRwczcyNGMxYjFiNzFzZ2prY2NsU09CZUJoOHdodnltZUZ3X1pSMU5Y?oc=5",
+   "medio": "Infobae",
+   "fecha": "2026-11-29T07:00:00+00:00",
+   "imagen": "https://www.infobae.com/resizer/v2/TOC4BTAREZG3JBL5JLYRSIGYLQ.jpg?auth=c2218bceaf8678fa21fafde6c6f033c333390751cfe608f5971aee4e89b86677&smart=true&width=1024&height=512&quality=85"
+  },
+  {
+   "titulo": "Ecuador y California también sufren los embates del fenómeno El Niño en los últimos días",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUmg3a2tIRV9XMWxxUHJmb3ZtekE5YjBrRnJyQ1o5TnlqVVpweW03bUp1Mi10cDVJcFlfNTN6d3d6d05KTmkzQ0JhQXNBdXl6R2FLVDVtZVJZYW1YOXJFNVN3YUNuY2U5MWVCQnRNSG4zdjdfaGlEV1hnR2phclNNTE54MGI2UDAyVUs2SHVGeU0tNzFZdUVJU005U2FwSXJhVERiQzlmMjdtN2w1dlkwT2pFaHZpdjRPN1UyeW9razZSV0k5UGc?oc=5",
+   "medio": "Agencia Andina",
+   "fecha": "2026-11-29T03:46:45+00:00",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/28/001335608W.webp"
+  },
+  {
+   "titulo": "Las inundaciones en Ecuador obligaron a reubicar 29 recintos electorales antes de las votaciones locales",
+   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaktPWFRkcEpFYTUwVVZERmpHZ19nTkNSUU9lVmVoVWFSc1E0bGllYjdPZU9WSGV6emtlUFFiSkV2V2t1dGZlejM5V2o2d0wxSGo5WmNJMTVPZFdKTFhWQVFlOXNyMnpBZ1owYUxDa1ZsM2dBSXlrcFZvSExCUHJqQTFxVXhLanltNmZlOXcwS2FWMElVZFAyWHdtSXJ0NG1YaWNfSkV1dFdvMXhXODRHUnNpcldrcGtHSkRhSW9hWnBSWTh2QVlrRWs4TkdUSmtGMUQwZWR4ellTaEpoYUJ2cWJZMkVIa1FaRW1NdlAzemdadkM2bFHSAZACQVVfeXFMTnZLMUU4WFJTbE5Pd2hVZC1DLUtnNjc1TWh3eFVGbFZPQnNlY2NUZmY2N00tQVgtbGdSQ2taVGYwUVNDeW1haW5lb2lXNm05Sk1xcWpwY1RQZi1KRWNHcWhUQjFDNjRJSUNiZUNnNXpHS296RkJyUVNLYk5ydkpsczljcTZrdU1zaklGZlV4RDBQQ2JlSXE0MVlsVXNHNkhZNmQteGFpT2hPWUFNd3FMM2lGNS1BOHo3aTlyZnFoUld0Q2F2OGVzZFFENWQzQ2xZMHM2dDY1Ui1PaFIwbzIwaFpzbFdPY3k4Zy1pWHJndmswTEd1SEhiUHp3MUNRanpURktDWEdMNE9yOFBrNkxkMnE?oc=5",
+   "medio": "Infobae",
+   "fecha": "2026-11-29T03:38:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Inundaciones obligan a reubicar centros electorales en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBON19jWHNXUjd6aXZqSllhNE1BNjVGNmRkS3B0bXlXV2pwWjhibnRzNGlfY3d0M2pkQ3dQY25WbWt2Z3FvWEZCM0x3TnpWN0U?oc=5",
+   "medio": "El Comentario",
+   "fecha": "2026-11-29T02:40:02+00:00",
+   "imagen": null
   },
   {
    "titulo": "Inundaciones, lluvias y ríos desbordados golpean Ecuador en vísperas de elecciones locales",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWlXWFBQa1BqcE4tNnVVc0N4NlJYcDdoa3A3M2ZoakMwUW5RbDJNaVhpV3lLZXJyT2VkUGFocVQ0ZkY4QzdBSTluRFMtU1VYN01ydjR6bXpwRVlWWG9IMFIyVW80TEpwMDVwVXFpNEFZbVJ3alMzaEJ2a3hJVjZrVWVNTHJZVlo5MVJFUS12NVd1X3AwWUZsTEN3UENocHRfZGM0NXhOV1BfWHRZQldrdA?oc=5",
-   "medio": "HolaNews",
-   "fecha": "2026-11-28T23:45:45+00:00",
-   "imagen": "https://d3k76ktnld9l0g.cloudfront.net/wp-content/uploads/2026/11/28234552/rss-efe9891833cf924f66f5d9afc21f16d9b2ba01bfe6dw.jpg"
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV21hcjZaRHNkX1VvYW9YUm9udnVKTzRROVBtNTgwMk9BY25mWEczM1RSbVB0NTNMRjhLQXJKWjgzb2J3eFFzTk05RktneTBWYUhwdHExdTNTRTdVSEFzTzM3TkFoYjJlLXRMa3k1amlsbE9EV1UzS3BxS0lyVl8zMzhZQkpTSWZ6ajJST3BhaFlZUkJs?oc=5",
+   "medio": "EFE - Agencia de noticias",
+   "fecha": "2026-11-29T02:07:45+00:00",
+   "imagen": null
   },
   {
-   "titulo": "Lluvias continuarán en Ecuador durante la noche del 28 y madrugada del 29 de noviembre en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQTRFRlVDMnZuS25sZHozdDdJZmlwbGh6WmVleXc1QnFxbkg4dmV6eHdpUzdENEgxUS1kUlAyNW1EUzBjeWNxTTRwN0psRmtDbGJtT003MDRFVVhiUC1XTGVPWmlGZzJHRGJhT19MWF9ZcGRlODNJemdtR0tHc3NIZXk4VTd0dzZuSmJVb0FBczlzZVBiZm1iYUFocXpaZkJNaGp2VXh1QXNFa3AtZTl6ODVjVWdEUzByZ2h5dzhxZkhfSTRnXzRpOFg2RDQ?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-11-28T23:42:40+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/11/28/6b0b66b6294b7.jpeg"
+   "titulo": "Inundaciones en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQlZRek1JY2Fmc2tVZFFhQzBUTHQxbUl6ZlU2M2Q4LWEzOWowWDNKNUFYakJtbk11WUk5QW5vTTllWWRDWEp6NFJRaXZjMGszakV2RVJSQzgyd2NpdmRNYTBucEIyd1Z2Y042dWZESjEySUNBS2RSb1VIeUd5WV9SV01lQ2I?oc=5",
+   "medio": "Infobae",
+   "fecha": "2026-11-29T01:39:47+00:00",
+   "imagen": "https://cdn.jwplayer.com/v2/media/dRLEZMAF/poster.jpg?width=1280"
   },
   {
-   "titulo": "Ecuador deja escapar victoria ante Ghana",
-   "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU3F3UTVlTGtncF9qT1ZscUJ6MEVHTGZYMEl1eTlLZXBMem5ZaXBRYzdyS1o2RzdSdjJjcmpyVi1kS2RHaU5KUW1DTmhYeTZFczN5NlM0bDR1NTl3cEVuV3J4Nnh1ZF9hTzBXUmw4WDlzSUlHakJKdFpPOVFLNDZDS3lrWVBKY0E1Tk5kVHppSlQ?oc=5",
-   "medio": "El Mercurio",
-   "fecha": "2026-11-28T23:27:55+00:00",
-   "imagen": "https://elmercurio.com.ec/wp-content/uploads/2026/11/2-6b-3-coles.jpeg"
-  },
-  {
-   "titulo": "Elecciones Ecuador 2026-clima: lluvias fuertes en la Costa este domingo y se recomienda votar temprano",
-   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdFFWSGo2S0dSYW9xV29adGNKRG9iUVdXM2JrTFlwTFY2bGhqWktJM3Zya0t3ZlhEUnlZaXJDdm5pMTBaWi1oYTUzTFFfM2pEc2FRMWt6c20xSGx3Q2ZTc3ZhUE84Vy02WE1pSlEyTzNET3VjQk5kWVhNRTFXSkRSVWNjN0Znb0t4UWlPYlM0VjMxV1dsVno1Z1lQM2VVSE9hQVRsdnJrTG9Jeml5R3ExSjVPRDNPLTlqTV91M0FFamNqNDRkLVRORjg0b2RFRXJYRU94U1VrRjRjeEdxbW9LdHg2bElTN0FVQ3dZ?oc=5",
-   "medio": "Diario La Hora",
-   "fecha": "2026-11-28T23:22:53+00:00",
+   "titulo": "Noboa anuncia la reducción de cuatro centavos en el precio de los combustibles en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ3VtNnJPNmdJQkFrQWFnZEozTUR3Qm1NcF9xazExRWZKa3NXSzRidm1WbTd2Rl9kV2syaElsc1RZcU9OaGdaZ0ZfUWx5dGxfQXBicGhUMFRNQ3NFVlJwb2YweTV5VEZMaTl2ZGh0ZnRqaDZWUC1NZ01YV2NYdjFDN0hRT2x5b1EyYVNPZGdGV1h5OThOQTJsUkFsWVU2VTZHTUR3MVA0TU5HZ0RmUDRBQlRabXItb3ZheFY3Q05qdExWMklmY1VOQzNIeHNmUQ?oc=5",
+   "medio": "La República EC",
+   "fecha": "2026-11-29T00:27:29+00:00",
    "imagen": null
   },
   {
@@ -53,25 +95,18 @@
    "imagen": "https://www.aurora-israel.co.il/wp-content/uploads/2026/11/3-22.webp"
   },
   {
+   "titulo": "Ecuador. El país vota entre inundaciones, crisis eléctrica y restricciones fronterizas",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcXVIRjlMQ3JkNTJyUWhDZzFhZGxTV0hJUkFFbmFuX28tSEhyNm1IOUpEaDJWVVZSd3RBZlJVVUFmRVVHbTl3amVKWDRoUlJ6bG9RX2FsLV9sUmctN09tZ0JVMklnNFFfMGN2Mzd0TGVtNGh1aXR0bzNUNFd5SzE2VmVwdGphVy1UUE5oak5iZW5WbmM0M3VzYXFudTRGVFJlZV9EZEt4aFNOVlZIQ0NqRDUyZktoLW9qOVRMWmpJVlFOMkNDc0ZTdFBmMmRzXzRH?oc=5",
+   "medio": "Resumen Latinoamericano -",
+   "fecha": "2026-11-28T22:39:57+00:00",
+   "imagen": "https://www.resumenlatinoamericano.org/wp-content/uploads/2026/11/ecuador-vota-entre-inundaciones-crisis-electrica-y-restricciones-fronterizas_b883080a-cac1-4242-b204-49b87a5573c9_media.webp"
+  },
+  {
    "titulo": "Ecuador celebra elecciones locales; Noboa busca eliminar al correísmo inhabilitado tras acusación por lavado de dinero",
    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcFByR2dpbUZOSVRFQWF5ZUo2TWRnZU9wSHZXckk0NXE3ckR6V2xKZ1FCRGFOa1VBTHdlN3dyb0FuNG44QkNybTFPc1hxRjlzTG9Gdy14anhYdXRJcWdWZWRoSEVCN183QkRQUGpYZEJJeE1VSmdIMmlHd3FBZWZ2dTZkcWVwTl9PM1NERmFsVzd1UWZneS1SWGN4ajJ2TmZSdlZscDdFVlVIbXFocE5UM0FkR09Nc2hZNkdlbHhFenlxdVZubnJhMWRCRzFoaDhCdkk1T1NZa3l2NFZvcEVqelBCVklCNFAxWmtB?oc=5",
    "medio": "El Universal",
    "fecha": "2026-11-28T22:31:20+00:00",
    "imagen": "https://www.eluniversal.com.mx/resizer/v2/YG6EVS33RVBAJCB5RY2TEIUN34.jpg?auth=86e1ec9497e9abf11566c25f2a234806ca642fea99332f42a71327c95b211807"
-  },
-  {
-   "titulo": "Ecuador contabiliza 34 muertos por El Niño y 126.935 damnificados",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMDNkaHk5aDQtMk1VOUZXV3QtN3pqaDYxMXA3eGF2czVDRUpoeUZSWG5zTUM2RUFrODZFZWRuWkRVdUhVSTREbWdrUEFmUzk0TlN4c3hRS1lVeFJsWnl3U1dfVmNKUlRYTlhUODctZ1pKSGQ4c1ZDWE9RYkpBS0N5RUdRTTdRTnJEVTFhbmJRSk5XU2p4cWRpQWtISXFYWE1oWEpOdGtwRVRaeVFtOFFPZHhnNlpGZ9IBuwFBVV95cUxNendPVkdWX1RiY25BcnpjaExWWE5LcDNQbDItV3dwVVh3aVNaUV9PeUlnVklLdzBJR3htZzNZbHgzb0EtdGVxcWc4VVFuVk01bEVNLWNVMTBNNHRaZEJTYWI5WVE0Yk12c2c2SHAtMVlhbC1yRzhYWFV4Y1VuTDJJNGZUOEJoRngwZ2gwV0pDS1g3Sm1CSWxwbzdDcE5TTl9WNnVVR2lwanRyeEZmSHg0cDl0NGFPOXlqTHFz?oc=5",
-   "medio": "América Económica",
-   "fecha": "2026-11-28T22:29:17+00:00",
-   "imagen": "https://americaeconomica.com/wp-content/uploads/2026/11/personas-en-barca-calle-inundada-viviendas.jpg"
-  },
-  {
-   "titulo": "Elecciones en Ecuador: ¿qué se elige y cuántas papeletas recibirá cada ciudadano el 29 de noviembre?",
-   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWHdOdGNLbWU0M0Rac2hFc1l0X1dNU2VpbG5JWVhrLUw0UktJamlTTDdjbmxuTVI0cnBpQl9GWGlsemdBcnRQbEF3TVJlUy13dFRaN2JRc29XaXoxcExZbXZpclJXd3JQWWhYMHVUbU5iWHE2YVdSYnBNVWdoOTAtUzNXX3BvY1h4R2RhRi1fcjBnVHo5U0NIcGNfRm1HOXNKalk4bExNSHQ5dWs4RHVtQzNWQmlaMWw2MUtMbGpBUUNaZDVGYUVsUWdfLVd2U1ZUcU5WaUFqVlluTUk?oc=5",
-   "medio": "Primicias",
-   "fecha": "2026-11-28T22:26:17+00:00",
-   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2025/04/10/67f8455f95a08.jpeg"
   },
   {
    "titulo": "Gobierno de Ecuador reduce en cuatro centavos el galón de Extra, Ecopaís y diésel",
@@ -81,25 +116,18 @@
    "imagen": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/images-3625e9.jpg"
   },
   {
+   "titulo": "Estos son los candidatos a la Alcaldía de Guayaquil para las elecciones seccionales en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORjRydVJRUUhjc2xCR2R6OVQ5NnFIWlM3aVdobldqbHdOTU8zZGVFWVJnbmt2U2tHSGVrbFA3VU9hdGx4VUQzSkhQYk1QeHFkenh5OXM5QVVSeUhELW5RREQ4dzdiMEU2M0pvQ19zUnZRWUduS1hodzREdUNKRVplWGdqYk5mUjlBaDVfbW04ZGduMkduTVBqVlA1R1pYNlVEcHBvYjdKWHk0MURLTUFNZmVQR3Z5QmpNcTlDV1ZCeVFNY1hndF83bzBrbmk4ZC1aM25VT1l2blBuQ3BIRUtUbtIB9AFBVV95cUxQNjQzVDZ2d1dGb2ZyZ2p4RHRJMGxaS291MGwyeEdkem5FRlBBLTJqNVljdWhIZ2pzT2JyQWxNNXFkRURSWjJMWUZnWUt5QzFTLURNOG5Ca0RiTlV5Uk50cEhyTE1PZUVJR3VxbkFFTFAteS01c2kxOFQ4d3pVUUFoRGljV3lDSXE3VHg1WEsydTEzRkxIb2cxV1MxOFhVMWNQb1hMbHRtTWpnZVRXU0RPcGllMC1aYmNkMDdNNWxqcTFweExHak1xV3MwQ1UwZmQxTkdZNF93NFRTTjBRbi1iZVZ4aVVFYlUwOEFnYVR4c1NBb0VV?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-11-28T22:02:40+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/JX3AE6JJLRBU7OCOGGU4VBIZKI.jpeg?auth=c4a5f887b793ecc4ddc5441ccaa90d2daaa815c8e0a3c9bbf9386c807dfde563&width=1191&height=670&quality=75&smart=true"
+  },
+  {
    "titulo": "Estos son los candidatos a la Alcaldía de Quito para las elecciones seccionales en Ecuador",
    "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNkV6QkFmRlIyejctTUhsQmJSd2dsWmVNb2ZRemM4cGN6VXBMNV9BMkhGVlZnekF6MjZobE1aU3dWX1BPcXRlRmpZaDFadTdLU2xMU2d6VUdaeTd1UEd1SXpNSFhkSTktclJNWFA0YmVZeUQ0WFJNX2pselp4ckpBdVZsb2wtazNqc3lTX3pobWhmVzl2Z2oyN0pzdHJ3R1FGNm5KYURoNTY2MkNUY3MxTHNRclJMcGlTa3dsOFRRUnJ3V2prUnpjMU1kaVdCNnRZZHVVMXV6VmpPaVnSAe8BQVVfeXFMTmRDcmlPUGYtdl9UZ05RRUpHZ3dKNU9hSi1BT19vc1NlVl9HYjF4WTlWS1hwYnpBbVR3LWpnOFAtTGJRRGhTNE1RekRxT1I3Xzh3MnVEZ1ZzLWxreUZmTEhjc3h1Y1BjMTZNLUNvTlM0NFRDREJNcllaSWVpZkZ3b3dmSmhfTl9QTmUzb0RNU3Y5aDdiSFBPTzdjdHUweExyX2tETWhfM1Q4a3l6aUlMZm5xZ0hhaThhUE1FdXgxc3llYklqMEdTZjdqd2hVb1VaS2dPOXdMZS1HZGFGWDFlRlR1ZDZaU0ptNG41cUoyTFU?oc=5",
    "medio": "El Universo",
    "fecha": "2026-11-28T22:02:40+00:00",
    "imagen": "https://www.eluniverso.com/resizer/v2/QMBDCRYIAJHJVDTFAB7D5QKTU4.png?auth=c6c9d4ad770f7ecef8c50a381b0d9d11b3e5b6030f6b270a61fa997722d06e87&width=1191&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Ecuador raises to 34 the dead from El Niño after recording two new victims",
-   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQzFldVdiWW1ydmxGbVBUMzlSOGJxUGRsbHJRZC1NblhXTFU4bjZubGo0QTZxM3dxRDJTQUxoY0xRX29KUV9EbFhRV2JOV0RsbmZRck9oS0o4czhCX0dsdXNYU1psd2hIMFFuZVYxcUNNck5sbjU3WHp3VHZVVFZpUUN6SXp4WlNYUTRVbmJCN3RtTEpfajQ0ZEFoSUxHMWlZY3RCazVERDJUMTlGNHNiS0VhZzhzRWJ30gG-AUFVX3lxTE5nTUxxSWVSY3d3NTVUaFROM2dmVVdqbkVOSm1Lem9tbVNUOFJWWGhDLXo3My1Fcl9jMG9MbWFPM0V1Q0tjOEFXUVpiNk5CWG9TSWpqNVpPYjItalFvTVVIQUtVRExYdDVwMko0LUtFTGhRZVZOS3E1ZnlsbklxanlTS3JRbE15Y09EWGtNdWo0UjdTZmdMQktFaXN2a25vQUpCa0xJNkhkU2E4eS1VbEN5QzluWGEwajFkbzktaXc?oc=5",
-   "medio": "Demócrata",
-   "fecha": "2026-11-28T21:48:50+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Ecuador eleva a 34 los muertos por El Niño tras registrar dos nuevas víctimas",
-   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVXdpMFdJOFhESUJOYVJPNEVYQ3FvV0szUkNfdldhVTFRRXV6Z0J3LWIwX2FGQ29waHV5UTEtSl9MdFk0Z1hVb05fa0xJV0hYVzhsRmVHSHZ3Ulg4SE9WT0kwX3lqUVBfeWlBcWMzMVczTnFITXVfeXdEc2ZpTmtFLVVpOEJlQ0YzNHppQ0pxa0xJRmdWcnp1VElHSFRSRGIwRk5jaTlMOGc1cjFxVThOVGg1N2FGUGhV0gG-AUFVX3lxTE10NFVJY0kwZlltRUdLU0I3MHRLckpFc3NSRDFqNHZsZkJnNFJybEVNTnVuZG5KVlAxLVhRN05CcXZGdUt0YWJvTEhnYW5MX1dCRTd5Y2g2WFB0M1RPTTk2ZzA2SDFYbFZ5VXlrazZwb1R6WUNBbG5Gdl9Eb2xGaTZzeTNsS2xWX3FyNkRyUFdzUGU2MEtvalJQYjd4dW1zc2ZnQk43dzd5Z3NhaHd0VDY1UWxyMnhyb2ZXa2VlZWc?oc=5",
-   "medio": "Demócrata",
-   "fecha": "2026-11-28T21:48:50+00:00",
-   "imagen": null
   },
   {
    "titulo": "Ecuador registra 34 muertes a causa de El Niño tras dos fallecimientos recientes",
@@ -123,13 +151,6 @@
    "imagen": "https://www.eluniverso.com/resizer/v2/LZ2ENOG2PZCPHJUZCJQG3SFJME.jfif?auth=b14f981bcd9614725194ff6cb6275266688f25a5eda95c4d1c555ad8c52cac9a&width=408&height=306&quality=75&smart=true"
   },
   {
-   "titulo": "Ecuador debutó con derrota ante Ghana en el repechaje al Mundial femenino 2027",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWHpGUXptRnk1WXItUU5vUGhNZWtsOGdJcEgxOVRYTzg1Y3ItTjlUNUFhV3Z2RFpzaF9nRlpfcUdBUjZwQThMUjMxYUxLak5oanZ5VWZWQ0Fnd3pSMS1FUl9LNGx4UTZJT0Z0OVpTYzQyTFlnWC0xQW5tbHVFSjgyWTEyT1J5LUdaTXl1clhnRmNqVTR4akQtbkVHQ2xqdXk3SW1JcGctTW0yTGpnSXVJYkxGNWsyeWd6SmJ6STF2U1NtQlXSAcgBQVVfeXFMT293LVB3aUp5NWU5OFdldEhZUjRTeXV1c1ZzMjgyQ0Nob2tHR0NGTUstdmhRWlZTLUZ3c09oMDlTT20wQm9SM3FIVU5zbkxRc3BkZWliRGlLWmk2SDNkT0lrYy00WU8xdzZJajQzZEtUUUFwZXVYX0hxak9XeXA3aTdITElMWno1UERuOERXSTRUemt0dzZYRTNDOHpKTFNFYkRndmZLbndRcVpycWpUcE5uMDNpQjJkcXZMVUlFOVFNQkR4cjNRQ2w?oc=5",
-   "medio": "Ecuavisa",
-   "fecha": "2026-11-28T21:35:05+00:00",
-   "imagen": null
-  },
-  {
    "titulo": "Ex secretario de OEA reitera que la integridad de las elecciones en Ecuador está afectada",
    "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUkRSeW8yY1pCWjNXOWRha0taSVhlS29LYVFPc21NQXVBVEhMUlZxaWpfOVlnWl9IUm1NYW1lSWhGVE1rNEVIZzh6MmpqVHdHc0pMSGlOdW51TXhyMlVJUDdVck9NQTFjQ1pvRDl1VjAybXBvMm1hSDVWbVJnSnE0cNIBgAFBVV95cUxNNTB3aG5jS2ZBVnQwbmJLa3lleGxuREo2Q180clRtczZCSkpURk5PaFB6RW1fbzkyVFZtM2MtZUJMd1RrSmlxNWFWZGNSVVVtWXkxdGxTRG82Z0ZkTkI4OG1yQWM5VDlIcmc1d0tTeUlXSU56dFRNampsOWlDU0s4Xw?oc=5",
    "medio": "El Nuevo Herald",
@@ -137,32 +158,11 @@
    "imagen": null
   },
   {
-   "titulo": "Diez cantones de Ecuador tienen pronóstico de lluvias fuertes entre la noche de este sábado y la madrugada del domingo",
-   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNXFVTG9GdERKaWZGWEN1ZjM1SkNYZmNsNnREMnRoSUZPbkhmQnZ6aVZaVXpmTm5Lc0pON1NwU3RTY1RhdF9ncThPTHlQV3hoRXJ2VXhhOVl2RVlUWWlVQ01CWkFVY04ta2lwaHRYN0NpaGRYM0k0Ml8zM2ZFVEJOYzBxTkZsT1RFRExHTTRoUTVqcFlxSHpZS0pUUnRuUGF3c0NONEtPdmZDRDVDQjR5ZlFSd1pJcU85XzhiZ0preFdxTFdqaFBJZlBzZUFmN1UtY241YXQzT3dyMGk2cG5qX3U0OGlUVmFGYks0SGxRZzZScGdXTk9nVE1GZFMwUdIBkgJBVV95cUxPTUxRa1lCTXRTTV9kbmFGeGd3UzhYb1RGVkM5Vl9QNlJlTHp4RldjdTRzX2FDbHhMdTlkdThtdTBvY25XUWNWTUZ2N3VWNlRhQm9SXzU1ZGJJSU1nNzVZbFRCaUlUME1YbmdtUi1QdDM2RXpoeVVhZ3BvVEpsUnlYSUJUb0tlT19qcXBWNS1lakRjV2NUeENWNUl3d2NRRXdRTjF3TjE0a18tOERMQmRPaFFWMUt2azNnU3RlSjFwOEtSNDVDQUFRQ21xUHVIcXNnZGZHeDlySGNOT1o1ajRjWklvcXNfRnRsRnd0RVZuUW5zamttSUhQRjQwRkxPUHZqMlFuaHFfcDZkeGVBSjZRTzdn?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-11-28T21:30:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/PLKAPAT36NBCZAPOUS5254INBU.jpg?auth=9ae0d72d3433f6f6c44e673f352576a886d3fc7a37e96e737a64623c45515cf6&width=893&height=670&quality=75&smart=true"
-  },
-  {
    "titulo": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
    "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnFLYXBDUTdGS3k2UVNkSVBWTFdwMnczYWUwbXFxaGExQXVLZ2pkZnN5SlJOT3ViTy1paXA5V1lHN1dKRTgyd0RWcUZIdG96V0NfRVV2OGhZTXZjd2NrRmNPTE9IeVUxdV83WEk5Ql9aNHprNkl0WmNOSGR1TkJpSVZvOHFMcklfMzg3MW9R?oc=5",
    "medio": "Newsday",
    "fecha": "2026-11-28T21:17:58+00:00",
    "imagen": "https://cdn.newsday.com/ace/c:Yjk4YWY4NDItMGRhYy00:NzhmOGFlZjQtYmE4Ni00/landscape/1280"
-  },
-  {
-   "titulo": "Las elecciones locales en Ecuador enfrentan a Noboa con el correísmo bajo inhabilitación",
-   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWEtVVzhhOVFxMzZOeVJGRmJFVjZsRXhwd0dhQWdIRktxd184cV9iZWU0ZmlvZno4b3dSeTU1Ulp0VGNQZ3VWbXotSjZqZGN0YXNQcGRoekZDdlBJVHI3WTVvMFRPUjdUMmM2Vkx1VE8yUkpBMWRPUU1rRS0xcFN1cnZMZmpzUkJJcVRjczFkcTlYUmdaRWRNQUVwYzNqUFM3SmV2Sm9kakhWaHc?oc=5",
-   "medio": "El Deber",
-   "fecha": "2026-11-28T21:11:15+00:00",
-   "imagen": "https://pxcdn.eldeber.com.bo/eldeber/112026/1795899769547.jpg?&cw=1200&ch=630"
-  },
-  {
-   "titulo": "Gobierno de Noboa ordena cierre de las fronteras terrestres de Ecuador​ previo a elecciones",
-   "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6VEZmZDB3bVF6ZmZDQm9CMGdYRkR0VzhfOTFFYUw1TUxjZXhRM1J5RGNLeDJITlczQ3RjVWdLVnkzbG1pX01fLUlaSmhNSGRTT01tZWdSMWo2bWxwZk9CU1kzR05IR1pSa2RGdEo5d0xGUQ?oc=5",
-   "medio": "teleSUR",
-   "fecha": "2026-11-28T21:04:15+00:00",
-   "imagen": "https://ikona.telesurtv.net/content/uploads/2026/11/ecuador-2-1.webp"
   },
   {
    "titulo": "Ecuador perdió ante Ghana y se complica en el repechaje al Mundial Femenino",
@@ -193,88 +193,11 @@
    "imagen": "https://confirmado.com.ve/conf/conf-upload/uploads/2026/11/ecuador-2-1.webp"
   },
   {
-   "titulo": "¡Frontera con Colombia cerrada para extranjeros! Mira quiénes sí pueden pasar y hasta cuándo dura la medida",
-   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORHNHTjg0RXZMODRqeFNoOFVuQTJYR1ZLbFpxMDZYSDBvQVRVRmNaNGlZNUk2V0NXcUhDRE52cmx3MTc3bmgtWFA5SG9qYzlQb2VvVUc5T1JCZlVQaDRnUE9zS0ZLWVA4bWpPcFktemVaR1AwOUtFUTRkUm9uZ2lIYWFzbzNKRHFHdnR3MXZyRzMxNXYydnB6ZnNWbWl0bTFVUHVTY1k1Rk5wT05lQ1NrVDhSYjQ2TUdzeTVkTnhtYlRZa3FIU1VFcDgtUVpHMFQ5ZERRZFhvWndoam1pUHpDcA?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2026-11-28T20:56:49+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/11/17161D524C42456D171E0F55544941751F161C18524244731310-2000x1125.jpg"
-  },
-  {
-   "titulo": "Estado de las carreteras en Ecuador: 55 tramos presentan afectaciones y 12 están cerrados al paso vehicular",
-   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EZk9KbUlrZmppc1FBOE1pU1dZeHBPbS1hSFd5YVV6NkJlbFVsT2hORUVWNGZ4RGNibjY5MTN1RkVRblg3cXkzdkZpM25semdJcTFNZGE0NVJGUk1OU1FDVnd1UTFPaHpaTW85czZGaG16bC1NZGtGdk52b9IBjwFBVV95cUxNZnpKN1NBSjUtci1TYm0wcDZnUEtiQzNGb1ZmTTJ2U1NLYTRYYWU2aHFlOEgyZ3BWVUtsWHFwcFZvNERQM3V1UmN6N1dkM2t6eHZuU3d2UUp5VkVLdW5CdnVfRW41Qng3aGhZakhUVk5pT1ZKVEFLUXZrQWVjakViYnUwSF8yUGRrVm9NLTdRYw?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-11-28T20:56:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/APILHAQIPFAGRHT66DMJ5OLLXM.jpg?auth=e6703814b971b67bf2d329d838c745a69dacbdb0f9592fb714e1017ca44961a8&width=893&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Ecuador registra 34 fallecidos por las lluvias de El Niño tras deslizamiento en Manabí",
-   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLXZzWTBHbGU1WTYzTDhxZWloNGRlcXN0cFRVSHc2OVBITXJJTUtIOHg2alhlcmJRSEZQd3d1b0JQODdDemR0d2VnOWtjV01TYVJNTUNnazlUd2s5VnBkR3gwSl9IOV9mTE1NRlVtY0s2VU02d3NZLTVaX1lQVEI5WkVoMXRuZjBwYi15TVYyOWpnNWxHVllLVkVBQVhXamxubFhyUzMzSjA4SlgxNzBnQWxiY2JteTR2Z0NVSTlSYTZhenZqQW01dFVNWHdjRnNNdXZRRUItcFc?oc=5",
-   "medio": "El Telégrafo (por eliminar)",
-   "fecha": "2026-11-28T20:33:18+00:00",
-   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/fa9f85f10462109c7cf5940ecba3b49a_L.webp?t=fe234c1520e1"
-  },
-  {
-   "titulo": "Ecuador cierra fronteras terrestres ante elecciones municipales",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDhyTGRjVmhESXJ6TU94amVLMzdlOThoRE1QUmZYN2JBYXhrbnhzcEVKU29WSlJTamhySGg3cV9mMjB0QW9XbDlQM2RCc1c2QTR1X2RiQlJGdVQzcUFaWVdWZElhWFRjck1CcnVZR0lNdEtVZ0d4V1BaeDMxOXJ6SzREX1R4QlZZRnZTLVA5aE9GMFk0R0RLM1phci1nSzNGUjVZ?oc=5",
-   "medio": "Últimas Noticias",
-   "fecha": "2026-11-28T20:31:40+00:00",
-   "imagen": "https://ultimasnoticias.com.ve/wp-content/uploads/2025/04/Elecciones-Ecuador.jpg"
-  },
-  {
-   "titulo": "Ecuador avanza en la incorporación de generación eléctrica",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYS1VeWQ4SHZnVjAtcDlmZko5R1VPVkVKT2hMdjJ3VlRNTlBHRzJsMEpPVkNJMWNjT0dudks2Z3hram9SQmk2dmdfaVlRRFB6cXN3U0FHU0hKUlphRXk5THJpby10ejFra0lONnJLT0Z0R1l4S0FNcjVodUc0U0dwTGVKckhzRjBJOG5xX0x3ZUstMW5KWEVPUkY1X2lPRjJTT2VMbS15eV8yRFJaSGs0YtIBxAFBVV95cUxQdmJxandkRGRhYVNBTC1XSzFhLUdNancyTXZMRjc4am1uN0QwY1BzVkF5SUQ4N09WQjJMSnViQk1zbnNHaGNyNGJXME9pbm1uWjF0ZUc1UnM4N19wbnQ2X1FhZGRzM3UzRXJncTBtdHFZOTNpaUZkbDRjaVAwOFNFbTBWOHN3TTVrZW83YWQyT2Y5bS1tbUI5d0poUkdTenZzYWY1eFMxeERoLTdWblBZejBSYXdUbnlsenByTXpEUWxxQzVw?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-11-28T20:10:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/TAYD36BTHFCFPK6MHAS6PHJ3Z4.jpg?auth=ffe6f410e6aedda54aab4458de13402dd20b7291ef6368b481bb762e4edcd894&width=1191&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Las elecciones locales en Ecuador enfrentan a Daniel Noboa con el correísmo bajo inhabilitación",
-   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdjIzSzdrOWt1QWRsSHJzUC1wczBDZExpRmd5M294NWM1bzRFajZyM1BPbVJfN1NPSHZIY0FGNm5XOUhFTHdFN0N0YVplcWxzRXBjX3JsM2pQN3NFZXJaR21IeFUwdGt3VW1VbXcyZFdTUG5QTnJBblNCb285OHZ1VFItSEl2M2Q0VDg0eEJ6dERCa1poZmdocHFIdm12OFlPODJCY2hfTmk2RmdoMUxCWDVn0gG3AUFVX3lxTE1naDNWeVEwWE1nc3Qzck54TkNFM3ppTko4RDd2M3FUQ0U2X3lwV3Q1RGdOQ01SRE9tT093VHlxTGNEUWt2RGhXalJSQVY5TEpsTDZXenpDM0hheUtlZmhBMGFYM3hOZndVQVQwOU5GbjZZQ1hZb0c0czNXV1F6WW1ZT3pRNExNRWh3YlVWVmFqMlVGRl9XRzIwN0JJV0dMaUkxT0lQNW8zUzRfa2FpOXJrVFRHREZWcw?oc=5",
-   "medio": "ABC",
-   "fecha": "2026-11-28T20:03:36+00:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/elecciones/2026/11/28/VIDEO-elecciones-locales-ecuador-enfrentan.jpg"
-  },
-  {
-   "titulo": "Elecciones Ecuador 2026: CNE aclara sobre facultad para suspender votaciones por motivo de \"fuerza mayor\"",
-   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTi0zSDA2RmoyVDAycXRacTV5TkJVOEROdE5mbHRMcXc4ZXpNakJpcjJIb2psOXlZbVRqUVBxMXA4X0JqV3hxOTZqUXZrUWQxRF9BRGdsek1ZdTRDSTJId2JGRmJhTElNcDRPdzdlZGVsRkl4ZF80eTU3WnpVb0didmVhTkRRRVBfU1hxdlp6ZlNUMTFDNEFBUVFsVjJnRnpCTjh1T1JBcWQtLTVTcHA4VXdB0gG3AUFVX3lxTE5sTEZxVWdCNTVPSzJPZ3pSVW5Ock5MNWE5R0Y2WFFhb1dMVlRlaDF0bWZ0QXJfVUpESUgzS0JDQ1pkYU5YREVnZ1Q4Wk5kQU81bE5JZ1pRRk5lb1BkaUhUVjZMTlVqcm9kUE9DRlZGVXk0VWhZUEpYVHRLQXdYOFlaSDE5QjdPbUViNUxZSU9kbGVfS0h3V09aZGxOQXcxU0twY0dBcTBybWQyYnFBN1dGQzdDc1k1NA?oc=5",
-   "medio": "Vistazo",
-   "fecha": "2026-11-28T19:58:41+00:00",
-   "imagen": "https://www.vistazo.com/binrepository/845x600/79c0/600d600/none/12727/OUOX/imagen-6b04ceb5f2127-dsc07018_2779639_20261128154057.jpg"
-  },
-  {
-   "titulo": "Estos son los candidatos a la Alcaldía de Guayaquil para las elecciones seccionales en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORjRydVJRUUhjc2xCR2R6OVQ5NnFIWlM3aVdobldqbHdOTU8zZGVFWVJnbmt2U2tHSGVrbFA3VU9hdGx4VUQzSkhQYk1QeHFkenh5OXM5QVVSeUhELW5RREQ4dzdiMEU2M0pvQ19zUnZRWUduS1hodzREdUNKRVplWGdqYk5mUjlBaDVfbW04ZGduMkduTVBqVlA1R1pYNlVEcHBvYjdKWHk0MURLTUFNZmVQR3Z5QmpNcTlDV1ZCeVFNY1hndF83bzBrbmk4ZC1aM25VT1l2blBuQ3BIRUtUbtIB9AFBVV95cUxQNjQzVDZ2d1dGb2ZyZ2p4RHRJMGxaS291MGwyeEdkem5FRlBBLTJqNVljdWhIZ2pzT2JyQWxNNXFkRURSWjJMWUZnWUt5QzFTLURNOG5Ca0RiTlV5Uk50cEhyTE1PZUVJR3VxbkFFTFAteS01c2kxOFQ4d3pVUUFoRGljV3lDSXE3VHg1WEsydTEzRkxIb2cxV1MxOFhVMWNQb1hMbHRtTWpnZVRXU0RPcGllMC1aYmNkMDdNNWxqcTFweExHak1xV3MwQ1UwZmQxTkdZNF93NFRTTjBRbi1iZVZ4aVVFYlUwOEFnYVR4c1NBb0VV?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-11-28T19:52:36+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/JX3AE6JJLRBU7OCOGGU4VBIZKI.jpeg?auth=c4a5f887b793ecc4ddc5441ccaa90d2daaa815c8e0a3c9bbf9386c807dfde563&width=1191&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "El Niño provoca inundaciones de gran magnitud en Perú y Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3ppaDdFczdRV0ttcFBNN2EzaU91WXNxWnF5WTZwX2tXQ3d6ZEZnVkdrUUtacV9fTm5LNjE2MnZkVDNOWFpqLXRwckVNQURaMWMxZy12bjVxV3RKSXZ6VU9Hd0ZoZmhreE51WHdwTVZBQlBpeWoxR1RVcHFJbUdSd1pMSFcwMGhjQ0xiRjhNSm8yVTJaeThTX2R3SDl5enBMOEJJSGJka1pwdkRGeUVsX0pPMDgyVGs?oc=5",
-   "medio": "Canal 9 Bío Bío Televisión",
-   "fecha": "2026-11-28T19:36:03+00:00",
-   "imagen": "https://media.canal9.cl/__ipx/f_webp&w_768/2026/11/peru-y-ecuador-azotados-por-inundaciones-gigantescas-atribuidas-a-el-nino.jpg"
-  },
-  {
-   "titulo": "Alerta por lluvias en Ecuador: Inamhi prevé tormentas en estas ciudades para hoy",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMzQ1M05VMTU3di13YjRGT0lncWUzNVI0S1Q5WUhmVFJCdmNVSjRWMUwtVkM0OV9GRnY1UDlxdTBGbzR4RG91Y0NWSzQwblQ1UzdJdVVHNGZPU3NLeDYydW9uYXYySmdSeF9tUXZNcUxIMWNOZXoySmEzc2xtcVdJR2kwbkFkcnNqbGtZVVBrYS1BMXdsUy1zVUd1eVhZZjRTVjJLTVlGS2ROWkd5aTBaS1Jad3pjdVhIamR6NGVoRXBNMmxhVkdsbFVadWRJcmc?oc=5",
-   "medio": "El Telégrafo (por eliminar)",
-   "fecha": "2026-11-28T19:30:30+00:00",
-   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/8243eec17834c1d054ba2be9762723e8_L.webp?t=bce3a36382a6"
-  },
-  {
    "titulo": "Ecuador anuncia el cierre de sus fronteras con Colombia y Perú por “amenazas” al desarrollo de elecciones locales",
    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOVBFMkRoTzQzTm1Cby1wMHJBM1pxR1FZek9HOU9uMjRHaVluZWFQOWFmU19VOXBfWVJRdVBKRkFPU0l0QVYySWxMdmhLSEdUVUQ3ZldqSndXd2RzTGFQczBhR2JZcTFXMWVQeXVuWW1iY0JIeGdVUU9GTmhya0kwckNEY2FJSUlLMllOTURWR0o3VjEtRF8wQWN5dlZrZjNqdzVodmt4NzZWcTBUN2dJbHl6RmVjTlpacXF0OTFJc0RiQ0xKaVM0UzNJS0J3cGJ4ZlFtMVA0Z1pnbDFyS0x0ZFB0LUdMZlRnOTlOQ2RR0gHzAUFVX3lxTFBUMkpkcmxtQ3hsSC1uTEoyMVd5R3JPYzdKMlFyY19rN1k2SV9scGxkclAtZE0xbHIwMGowMUR6eEI3YUZDTDhzZ0gtc2xfeU9DLWlTbjR2WnNhN0k0NUZ3ZlRLVnc0MElLa1ZSVXZWTWk2dGU3NDR1blN2M1RWd25QUW9sNFQ5UWZsSjl5MGxIb09NZVFVcGxGVkh4Q0s3T1BoWmFqOFZJV1NfTjhRX25Qc05jYTNPLWxiUGpaaFFzcjZudC1NMzZ1VzgyR1ZzanZ3aG8yQWFHMHV1S3ctcEI3bFpQeE9uUmhtSUFkdEtWX1dsNA?oc=5",
    "medio": "Revista Semana",
    "fecha": "2026-11-28T19:30:00+00:00",
    "imagen": "https://www.semana.com/resizer/v2/XA4TALP7PVAV3NIETVKRRQFQ3Q.jpg?auth=a97ddb85c914cb1da022c6270170f72a02b9256b7b87b499baf775ad022a1aff&smart=true&quality=75&width=1280&height=720"
-  },
-  {
-   "titulo": "Elecciones locales en Ecuador: al menos 21 centros de votación reubicados por las lluvias por El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQdlB5UFRyQkFSaUlzaUU0YTVQUDh2LXlpMXRtVy0tSENaeTRMX0s0UEhRd1liMmNramUxZHlPejZMbW9oMVBfZkd1RzIxclo4TUNsYVBsWE4xZ09CNERiQ0xrbjNjcnFJVlNEbHZqZ0ZSRTJ3cFRIYTlUamZPZ2pCZF9fb1piTVVRS2ZYTDFmcjZJOXVsQmt3NHhKY0h6aUhkWWJnLWdYOXVjWUxfYTJIdDEwUkhjX3NFSkx1QjBKLUwyeXUxbWxnc3I2a21xU0NWMUNOUVA5RlZJZW5nRGVhb2VxT2JNaEpxMlFUTW9BcW9UQWZCOUEwSDhXNTZXa1VXZ0lfWjBpTUp1MTNwd205WHB6NFVlV0ZSTUczTENsYzHSAbQCQVVfeXFMTmdYZW5WWlRpTDE1bThXT2E4V1ZKNU15ZWhyMEdHMFFaN3h4c1Brb0VFMW9malBmbUgtT0FGOU00ak5ZTWNYTms1dkpSOVNBUjBJT3BpU0VOS2NEQmFnNUtFbGYzanBLcHNvd3ZrcFZvakZUcVByX3RFVTllT1RnSGgyXzNoME1qQWhGaHJ6VTV6N0pwM0NOVU8xQXBDazlLSXZRODJwT0ZmdWpjZUUwSHhnUFpOQnFWbUo4TjZtNk50MW1CRS1UMW1QNmRJVmh3YTNsVzY2dlVmVkhza0dieXljMlVJMHFUck5YY1VWcFZ3SDJ4SVgwbkdPaFJVY1BwQWwwR3VGSlROaks4Y0pGWDRKQmJMN1RMMEN6a1JuVjlmZ2ZGTmpGMG9rY0JpU0VTN1FoV2Y?oc=5",
-   "medio": "El Comercio Perú",
-   "fecha": "2026-11-28T19:21:22+00:00",
-   "imagen": "https://elcomercio.pe/resizer/v2/RCDBLNAZLJEQTCN755VNUXSYIQ.jpg?auth=b3b5a60220455353cb4cc971971a5583cd1ff7cf1f82d67593f9859f53cb58d7&width=980&height=528&quality=75&smart=true"
   },
   {
    "titulo": "Ghana vs. Ecuador (28 de Nov., 2026) Resultados en Vivo",
@@ -284,11 +207,11 @@
    "imagen": null
   },
   {
-   "titulo": "Ecuador cierra temporalmente sus fronteras terrestres con Colombia por elecciones",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTVVyUURCZXlWZDh6Y2MwNGFxX3dHZjVRVHkwTFd6VXVfNElKQlZpdHIxNk1sMjlERDJyTGpqSTVTbktBcXFFRFFENzl0NjNWUEtkVGVxZlp4UnlvV3VzSGVBaGRXYklwYUZUaVhzNFNtcWIxQ3ROcmF5YVo1TEpnUVhTU1IydHNBU0hDVmxiRjJwckZmY0Y0NXJhUFZmckhqZzVzUFpRbExYRklxZEZXSHZkZ9IBuAFBVV95cUxNLXhWVTVtcVpWWms0c3hKZUpEQ0hWdURYbkt3UnY1TDd3bFNFeE1BRmg5ZGVsUHQzS0hhY2pGblRuUVN5Ni1mVXo4ZngzVHg2Qkc2ZzRfZklLUWxBSjN4N3NoMEt3czFjZk9CY00xR3NaSGQxOWdqeGEyY2ZmZ0k3YzVHczZTanFuUXI3SllpcHpjMm8xbE8zYlNoLTN1SXJGVUFYQ3k3ZE9YQXdJZTRSaExQVlo3S1hR?oc=5",
-   "medio": "Valora Analitik",
-   "fecha": "2026-11-28T19:04:58+00:00",
-   "imagen": "https://www.valoraanalitik.com/wp-content/uploads/2026/03/Frontera-Colombia-Ecuador.jpg"
+   "titulo": "Las elecciones locales en Ecuador enfrentan a Noboa con el correísmo bajo inhabilitación",
+   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZWc3ZmdOZFppeFhSb01ONGhfb0xJVnBuNDQ0U19XY0RuS1U1d1lxTTBaQXA0d1lvT2k5TE5PMkgzUUxnSFJuWGlSTlRpaFgtd1YtSzdPSDZSS3dWd1NpWWVjd0lMNm5FdV9ES1ZyZzhzRnRjTjU0SlpmTS0wT3RZSXJZYzBJM201S0N5anEwLVlBSXpZNnVVZk4ybFVINDZKUTN6N2xLUWxTQ2czQTBlOV80eWpBeTY5YmJOdTU1LVFNMjM3eFoxaDZCSUx6UTN4eUdVMkd30gHbAUFVX3lxTE9uN2ZIUEx6UWkwd0RscTV5aHI2S3VzQUhORVRhN1NUZFNmQkFrWjBOajJhc1pXYXlMdTNPd2R5NDl2cWhUSmk1NGljaDR3cXFEV0k5VUREWWVwZFh4Z1dIOTVRdXhVeThFRExUZU1fOGM0V2V2MGNJM2c1Q01kbXdZeXh1M0Rqa3Q5SW5Vd3NNYW9aTU9JV2hsMkp1d1Nja1RpMXlzV1E5TmdKWVg5amZxc29jZGc0S3YyVlBfZXpERFo4LVFjYkFJUlpWeVlDMWt5NnJiOElFQ1VZVQ?oc=5",
+   "medio": "Visión 360",
+   "fecha": "2026-11-28T19:00:55+00:00",
+   "imagen": "https://vision360-s3.cdn.net.ar/s3i233/2026/11/vision360/images/02/88/08/2880824_a7f381a9a45958c65ff5fc07a76bd089234a1273487bf7b2e2061b9b56373a29/lg.webp?_v=v3-74"
   },
   {
    "titulo": "Ghana vs Ecuador femenino EN VIVO: sigue el resultado",
@@ -305,25 +228,11 @@
    "imagen": "https://www.eluniverso.com/resizer/v2/DWC67WCX5VCZJOSEVMTS6AGDIA.jpg?auth=a76fbd4c8a5f214709a0ade383e6f37e06a072ed6795d63b7e2179417b3bf8a5&width=893&height=670&quality=75&smart=true"
   },
   {
-   "titulo": "Atención, fans enamoradas: Servando y Florentino cantarán den Ecuador este 2027, conoce las fechas de sus conciertos y precios de entradas",
-   "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQeVBOWG4yUjdJYUlfYkRPMWtIV2g4cTNqMmZXNk5ZSGozLTFaUDBYTks0SkZpZjY5QUhZS3owU2l0amJYR2JrMEZZNFdSOU95UGhiZDJfdDVUb1hibEFVUFhvUkotNUtHekJfc3lMWFhoMFVka0JfX1RFZEdxMDBVYVVRTUh1c3RJQjN2WllRT0gxWklLcW5wLVBHUE5zVG5JdlQwQl85SzlYeDlYazJlOFVJV1d0UXprU0VqSkVSQUJPeUhsSVVHV0NzVklIQUd0MWZSaW12WjVrSzVIYnhUM2ttQXVDWEtadk9lcktOWnRoLXB4MlBtb3JGTzRva3c3UnFtX3lSSTAweF8zS3ptSmVaYlZLWnJYRG5v0gGvAkFVX3lxTE5EWjNtaXhYNHlHc3V2bm0xQ3p1Y19UejUySWF5eENwVHhPZlRYVC14R3hlcHMtVGFLNWMwR0RZVFhrdDM2QV9vcG9RTDJUT0h4RHNiazFnTngtODZPZnVFZUtwN1lyZUdIMHZzUGxfeFVQaXpySWhwelMxYnRZbXFwTktlRFMwVFcxMVRiYzliMjhxTUVONjhFaDVhSlBHV3RMU0dkR3J4amxlcjM4MFFJbk1kUzNSZlBQWW9fel9oNXM4NXNSN05rTkRLaV84cjJXdUh2YUp2R1puYlhjajF4SnpJX1R6cjZyNS1LcVpIa2tkRGdIaFRTS09nZjh6YURSdXdmclpKZTM3YXVqMDV6N25KTlNIZGIyNWRvNjhzbUlRS2JNTS1UUkpCVG85NA?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-11-28T18:46:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/NOP7PSE5RFGCJCXJNJZMZVIMNM.png?auth=694bfdceff02d9db60f0d51d049ab41199defe8c827d51b9bb1c3daa7451301c&width=908&height=670&quality=75&smart=true"
-  },
-  {
    "titulo": "Red de trata compraba bebés de migrantes venezolanas en Colombia para llevarlos a Ecuador",
    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOVpKUlB4UW1ZbjBWcE5hcTAxMDlfMVJ5UFdDdjhiTlF5eFlUWHNpdElCMm9DWWZNOXhMQVg3RVA2ODRaY2loOWs1clc5SDdTQnBfUUpKSkg4bXN3YnN2dEVGazAtSm11dWl4VWtzdEFzUE5iSzNSNHczV29wNzNJU05WUVV3LXdOOXlSbE5BQkNYem8tRUV3MHU4ckd1QWEzemtiel9LWnJ1Y3loUXJKTTZjd2lCcGYtLTdxYzlB?oc=5",
    "medio": "El Pitazo",
    "fecha": "2026-11-28T18:10:09+00:00",
    "imagen": "https://elpitazo.net/wp-content/uploads/2018/10/bebes-el-tiempo.jpg"
-  },
-  {
-   "titulo": "Bono de reparación de viviendas en Ecuador entrega hasta USD 964 a damnificados por lluvias: así se accede",
-   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ19iem9SYzJST3FkMExhNlB0QXpHcnFQbjVqUlBacTI0OWRXRS1STGhZdHRjNVhqZi1pX2kzUFgwUF9McXlpR29lb2oySzBBM1NIY09DVUFMLXppc1NFMzdRSWpjU3dFQzdUTzl4TjVEMUxDTEt4bWFXSmlUQ0VpaTNUeGtiUE1vZ2NCWg?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2026-11-28T18:08:50+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/11/17161D524C42456D171E0F55524944731F161B1852424473101F-2000x1125.jpg"
   },
   {
    "titulo": "Registro Civil amplía horarios de cedulación en Ecuador por las elecciones",
@@ -333,18 +242,11 @@
    "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/11/Diseno-sin-titulo-8.jpg"
   },
   {
-   "titulo": "Elecciones Ecuador 2026: CNE cambia 21 recintos electorales en seis provincias por afectaciones de El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVpadUZVTUdYa1Q4MnI0aE51UjV1MUxyM3BwVy1CMjRPUDdVbWoyMXVNMlQ5cG55TkZBaHRwZHllSDJ3UzdjZXJnNTF0Nmc4RWlCSWpEWEJRakU4SEdwZi1qTDRWazFMUGNiZFpLSERTd2dfY29LQ3FfdFFsZ2tXbm1FQ3J1NHdQeHNPTkRNYmUtMEtacndlNkdycmM2VVlRMGtEbE4xazlfYXFuTWRTVHNBWdIBuAFBVV95cUxPeVlPcjZpNE02Ymt6eVBNaUtlUzliLTlfckxzREYtdk56Y2M2S21zYTdDeXRZZ3NQUnhha0t4aS1WbmZrUjlYemVkM3ltS1FYLUZOYUhJZnF4VnVLaFlxVUZxTmtnaExBVG9kWVJpMy1HQnlSOFB1QUEwWmYzMFhBTXBtbkllS1BqZ1Azd3lGWGJCWEdpTmhRaURHUGwzQm5aSHBaX0szQnhkZlc1NG5kWmdkU2w4WWcx?oc=5",
-   "medio": "Vistazo",
-   "fecha": "2026-11-28T17:53:57+00:00",
-   "imagen": "https://www.vistazo.com/binrepository/965x600/116c0/600d600/none/12727/YGOS/6b09f4189e277-lr-canoas-inundaciones_2779556_20261128130318.jpg"
-  },
-  {
-   "titulo": "¡Hoy se juega la final de Libertadores! ¿A qué hora verla en Ecuador?",
-   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcDN0MGRMRE5UNjJVV2s0WHFjbXFGNUdSWG9sLTRIQzZ4amVTeXRfRi1qUDFBeFYwTzRrcThQOUh3dERQUjZnMnRHWlJ5VkVSVXNhRmVqZktRZXdxUU9Id0Q4czZtX0RNejNmRy1kLTlfdDZYbEZFa1VucVhTTGhOcjdqVmFFLVZocmY3WVlqbmxuTFFaZE5BMjNRdjRRVnNwT2c?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2026-11-28T17:41:00+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/11/HYOlScYWUAAzGvY-scaled.jpeg"
+   "titulo": "Elecciones locales en Ecuador enfrentan a Noboa con el correísmo bajo inhabilitación",
+   "enlace": "https://news.google.com/rss/articles/CBMingJBVV95cUxOSmxGS0tGa2tpd2EyVTBZTktjWW5jSE1QWmdLXzNadjZva1dFX2N4a2JDTkpQQXZpVmJPWTJRVXdodEJyN2FqcF82dGZXcVVzRmF2NFlJUF9VZlpidFlJX1ZWdTNwREd2UWtOaENrRlk4WkJXMEdtZmpaWmpNdGEyN3pSRVJGV1d3SFpGdWJkbGhuay16eVR5MjE3YWQzTklORUJ5Y0NzclBCLWxNa1JwSUp1a0FIUXVhczIzU1o0cTRvMzZVZi1QUnFYRzBOOTI0WUFCb0RxYU1Fc2stU0xERVlfZkNmalA5QVpmRVkwTG43YnVWZk01SDJKS2FmalFvRU9vOE51OEdGNlcya0tIQ0EzcEdibWlzSGluOXh30gGyAkFVX3lxTE9yaUZ6M1lncHkteFpBQjdhRmJoTnRfNnVtNkR2ZlZyOTdheTdGNEhiT0ZXWkFiNE5hT05fYnByMFpZbnJPYXBlVzM3SHY2QXJyOVVQYklaUGFzQVRyOTVSWTZxeFZaZnd6RktKcGdzajd2WDdQa3MxTVhyTnIxYzBSRWRLdG1tXzlaWUNkMVlGdnFoNjVwX1hZNXUtRl91a2V6RnNQSTlOS1NIeFB0MmJxOVVNbVB6YnUzd1VINUEzUmR0Yi0wdEVKRWtOV2FqU3oyT0h4WWdGb2wtUTgtNFB0SlhHeHZESzhPNERvMkNnVXRRUHUtVFdEQkxUc05QcGxtMHJlUEJmd29kNVNNcEVHRVNDd3NuMzFCNXBkUVNKdk1DejFkeHlPNU8tcElTVjJaZw?oc=5",
+   "medio": "El Comercio Perú",
+   "fecha": "2026-11-28T17:49:31+00:00",
+   "imagen": "https://elcomercio.pe/resizer/v2/32I4WSTFYVEF3A3HX5ZWKFHXGI.jpg?auth=9b79bb280d4ccbc9367d92ce505942f8dc0ece047cd5ee5858036dee950c6109&width=980&height=528&quality=75&smart=true"
   },
   {
    "titulo": "Noboa anuncia rebaja de combustibles antes de elecciones en Ecuador",
@@ -354,32 +256,18 @@
    "imagen": "https://www.prensa-latina.cu/wp-content/uploads/2026/11/noboa-combustibles-1.jpg"
   },
   {
-   "titulo": "Cerca de 218 kilos de marihuana fueron incautados en dos operativos en el norte de Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdV8ybWt3b2k4RHFGNlYyUUhramhYYTk1TDY1amZiUFAzWW9hYXBMcnY2RGxGeDNIZHB0dnc3M053RGl5RDVVQTFnNUVDV3A1d0xKX0h5V1RBb1pBT1ZQOGFud0xWYTJBS0M2b2pzdi1hek8xeFZ6VTRnNDVvV0xWcXplOUdKZ2k3NlR3R2RaSWxkNllZWWVUS3JpN3EwLXRNQ3lDbXNmVlY2dE5WcE90NHVqeDhlYXV5VXVHVnBvS0RIekpRZmhqOFpiNy1faXlqUUZEVENWSnVFZ9IB7gFBVV95cUxORnF1cWdNYUxRZUhlcW52TWVPNGJERHczVGE0LW1OS2VNTjJwMmJxdDZTZ1NtRU9kQ3NPbjNYR3hwamlOMkFIUmxCZEFHN0ZjZ0pnSlY5RFJOSlozQXFLd09PZkZ4NC1QYXpjTVBHVkRpNUo5X09XaFFNNTZxaE5ISDlONElCSy1QYUZjMlBCMGVpZVZabjhyVkZfTTloQXRYNGpfbmxFYWlDc1hwdTZwUGZrbktMSy1MeDFHX3dvY0xKbG1YVXZudVFWNTExZ1hiYnp4ZXlaVkU0c2RWVDdjX1UwRTBNb0ZibU00MExR?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-11-28T17:39:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/L2PA5DIHRFB65BYUXVYR5L3UAE.jpeg?auth=868c192317329f523561a6fa438b46118dd9d1896c467eb6cd213f56d8609ee7&width=696&height=516&quality=75&smart=true"
-  },
-  {
-   "titulo": "¿Qué vías están cerradas en Ecuador? Así puedes consultar el estado vial en el ECU 911",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQlZIY0s0bXM2empXR2FjTDAtR3J3ODg0WDBhSU1GMjVDOVg1TGJ0aU1FbUd0MnpCTkp0ZzFIN1ZNQVF4MU5DWnN0TmtsNWxfWXBCY2xIRlFnV0tpT1VZVHJqajMwS1RubGtBaEV5WXYxb010c2IwVV9IZUtmUzg2THZWM3podU56SE1FZ0c0ajRheUQ4bV84aHBvYzlZZmFBSklXbkVOYVk5VlBRQVhJcEZDSG5RSS1zUE1iR2x3MDBXdXFPQ2M1RmtLcw?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2026-11-28T17:28:39+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/11/CIERRE-VIAS-ECUADOR-EL-COMERCIO-EC.jpg"
-  },
-  {
-   "titulo": "CNE reubica 11 recintos electorales en Ecuador por las lluvias",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRW1zcDVFZEV6N09PamhURUVMbXNURE40Yy1paU9PNXJEWERLcFByWFh0OTdWdzR3Z0Q0aTN6TTFfblM3WHlrS04ybzZCVjF3bUVMYkl6SUZROEpaLVBZTVFzY1pBdW1zUDlYSDNWVHBLbzlrdWlBbXEtSHhNQzZVbExnc0ppVXlMbVB6M0RjVi1pVHFNWTZnWHlCVFdqc09yMVRZ?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2026-11-28T17:26:41+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/11/Diseno-sin-titulo-7.jpg"
-  },
-  {
    "titulo": "Elecciones seccionales en Ecuador, datos clave",
    "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTUteEZ0YVJHQmhmeXBVOUpWaVRoZTJoX0Y2MUEyVDYzbExzcktFa3JzS2pwa2pJMnUtZTlubFcwRnFrR2RQR0p4TTV5ZUY2NHhkblNtZ1lfdV9iaWQ0NF93LVdRQTJBbDhDV2p1VHBGbkJhdnZBXzNfZzR4TWs3TXo0ZDhzOURGeDgtbWM2QQ?oc=5",
    "medio": "Prensa Latina",
    "fecha": "2026-11-28T17:20:00+00:00",
    "imagen": "https://www.prensa-latina.cu/wp-content/uploads/2026/11/Ecuador-elecciones-1-1.jpg"
+  },
+  {
+   "titulo": "¿Qué necesita saber sobre las elecciones seccionales en Ecuador? Claves para entender la jornada del 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcE9Fbi1vaWliTnZrNU8zMHZldW5hNkt5RFlaNW40RjlQS3hkbFR6NUptbTE3SlJKZk1HZHhzTzRjV08tRE5ubFVwV2M5V0hLd0ZiNGhPQ2FYOXJIYXpmdlUxdnhGYlBIY3lZUkJWdGZOTDFTWk4tZ2pfZ3RjX09EZkpzRHZSd1U2dzlZeVJzMFNidGx1cFVVMjM2R0tsdTVNNHUzZ3BrU3A1V2JQMnVkOFRuWU0tWmV3d2ltV2g2ZXEwdnR5aDJGQWlKRzkzbWdC?oc=5",
+   "medio": "Primicias",
+   "fecha": "2026-11-28T17:10:37+00:00",
+   "imagen": null
   },
   {
    "titulo": "Ley seca y silencio electoral en Ecuador: horarios, prohibiciones y multas para las elecciones del 29 de noviembre",
@@ -389,25 +277,11 @@
    "imagen": "https://confirmado.net/wp-content/uploads/2026/11/ley_seca_EC.png"
   },
   {
-   "titulo": "Noboa anuncia la reducción de cuatro centavos en el precio de los combustibles en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN3JDWmZMM01JTWROa2lPU3AtWjVYYTJWV1AtY3k2dUVJVmZpX09jQS1vc0hkMUowNUdqeXNGTlI3MUtVUTZhZ3pHSXRlZDRudkxDeHhCby1hcHBIVXYwNG42TEg4WDVWOExKU3VCejVxUmJSeUp5c2JfMUpFaElfdWFKMGNBY0tPUVdVVEpFZkR6UFZLa3Fid0UxUExWQUxmbFFHb1Q0N1V1RGlOV1lsSzNDY0NQT0ZzRFBXQVpUUjNJazh4TUN4SVhXbS1DM3RZUVBWZ2Y4TXhTUdIB9AFBVV95cUxPazlZVDZGaFBqTWRZdHlzUmdHNm5RQUF1OHFuV2dhU0RPU2JrLW5XcUpJWnI0c3RSMENRMm1MUmJOZGtaUC1aN1pJRVpxMTk3Y0hxUHM3Y1JuazI4ZFduRWdjQXc4YmRLQXJCOHhDM3pBdTFmanJUbkU4dWJPbWYtUVdEWG4tcFBPVFllbVV4RVNuR3pqaWEwTFktcnZrVjlEY3VhR2NDNXRuTUdpREpCV0pad3B5WHU3RlRCb1ExbC1SQXFHOHQ4N3ZCalVyOWZ1YTlwVWN1b0NEZzVHby10YTFVMlh1b29PdGhwLVN4UnZKTWZT?oc=5",
-   "medio": "Infobae",
-   "fecha": "2026-11-28T17:01:00+00:00",
-   "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png"
-  },
-  {
    "titulo": "Ecuador cierra fronteras terrestres ante elecciones seccionales",
    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeDFYZXdHeWZNWmxtMXhTdExPWnpITmdHa3dmQ3o1VjNwYnRoOUlBOXIxNEItdjI0ZHVvOExjeUdsdzFwaU94eDFuMTVLbjI3NjFDVVg3OFJFX0JJTkNwalpXbmd6cGtVTnZXVTJ1bUphOW80X1BuWTREUGZLNmpQOF9BM0dweGZORGZualRtaHprSkY0TFFFMzZDNDNaTVpkQ0tQSDh1NA?oc=5",
    "medio": "Prensa Latina",
    "fecha": "2026-11-28T16:18:00+00:00",
    "imagen": "https://www.prensa-latina.cu/wp-content/uploads/2026/11/ecuador-fronteras-1.jpg"
-  },
-  {
-   "titulo": "Lluvias y desbordamientos de los ríos Teaone y Esmeraldas provocaron evacuaciones",
-   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMkJ1U1FCaFhJeDMwc1duS2M1elRyZVJCNVZtVWRSRzJxOFFxRE5hSWdiM2o5TGdGNGRadVowMFVJb3J1Vk9sQWk0bmd0YlBsNXNOUkpLekN1LUQ5NTNfdTVPdkxFaXgyZnoxQnVqVzFXV2ZIYm5fS1NkMzRQQmYzb1RfSVBxdUpTUDdEODMwVlZRUFd5cW1rZWQzX1RaMGJ4aFRNQk1FQ1VXZjBSc2ZublVhN3V4ZlhIMk5YbTFKZ28yTDRJZjllMG42NlDSAeABQVVfeXFMTklxZS1BRlFLcVVKaEd0ZkQzMHhfOGs2ZW5RR0V3OW9kdl9yczJYMzdDeURxd1NFZFEwSjkxdVYtc3pJZlh3TDNsNVVNZTRZcm5UZW5kd0RXMFBsMjlEd2RIT2dVb250UGcwbE9lOXlka29FRGcwWjZfalZqc25aZXUtY1A2RTBOeXRyUkVRakxOYkUxSTVLb0s2dnkwSk5aOTVhUTlwQ29vdUFMZHczZEZ4RV9Hd1pRcms4SVY5NFJrczF0Y0t1eVZ4VFROZDVNZ1dpOHNkSXRMWVFMMEdISDY?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-11-28T16:00:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/ZB6AP7QA4ZFR3BW2ME5NAZMY2Q.jpg?auth=350fcd742bb69d6999a78ec960d34f095c8ebcb11d2988a92ed52fd232b7cdd9&width=1005&height=670&quality=75&smart=true"
   },
   {
    "titulo": "Ecuador va a elecciones locales: ciudadanos elegirán a alcaldes en las principales ciudades",
@@ -417,11 +291,137 @@
    "imagen": null
   },
   {
-   "titulo": "El Superniño golpea con fuerza a Ecuador y Perú con cifras sin precedentes",
-   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX1J4V2pRbkw1bmU0SUE4T3BaVVJXSy0xakdFeHZOOXEyRVNkRTNFclphWC1McHByVm1iVmtCb0owemRKRlBGcVdvX2tWN1JVYzdmSE9FX2V5RFhZdzNYaGpNcXdBM0pRcWF0NDdNMG00dHdkb2xqclJfaVZhdXg4ZmpYUGhYWHg3blcwQ2VYTGp0QksycGRNM0pqY1lWeGpBVVFMU2lGc0tVSVY0YmY0bWFHalVreFV3YTJuSS1WZEdBVWE0NGc4ZkkzOWRjcmFUVFE?oc=5",
-   "medio": "elconurbano.com.ar",
-   "fecha": "2026-11-28T15:33:51+00:00",
-   "imagen": "https://elconurbano.com.ar/wp-content/uploads/2026/11/17958769264357.jpg"
+   "titulo": "Gobierno de Noboa ordena cierre de las fronteras terrestres de Ecuador​ previo a elecciones",
+   "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6VEZmZDB3bVF6ZmZDQm9CMGdYRkR0VzhfOTFFYUw1TUxjZXhRM1J5RGNLeDJITlczQ3RjVWdLVnkzbG1pX01fLUlaSmhNSGRTT01tZWdSMWo2bWxwZk9CU1kzR05IR1pSa2RGdEo5d0xGUQ?oc=5",
+   "medio": "teleSUR",
+   "fecha": "2026-11-28T15:19:19+00:00",
+   "imagen": "https://ikona.telesurtv.net/content/uploads/2026/11/ecuador-2-1.webp"
+  },
+  {
+   "titulo": "Agencia de EE.UU. destaca operativo en Ecuador tras incautación de 2,8 toneladas de ketamina en Quito",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZUp3MEVkYldLSHk2MkhTMkstOVJRamJNaEFuaFpUWWJwYzFhTTdEX2xoeldiWmM0RDBqMEQzLW1qMVV2NU50VjNYcERtZEtJSE82UkMwbzEwR2hKOVkwWlFuTEZxRWs1SktUSXNkYVJsQnJEUU1rcEkyTUU2eUtNSlpOVnBUdWNwWUpFZHV0ZW9oQU5QLWV4UDFXVjVGY0XSAaQBQVVfeXFMTklERUpQT2hhalJPQWUtd2FwcHhpakx4UVdhand4WmJXZzdOUm5VTHRSODVVZTdHYzFmYVJXQ0xCZnJnVDR0NjhxVFFlMDBXMDBpbWsydmRGZVNvbmhieDNwLWZrSDYwNC01ck1GM1VmeThhYnJBYUNPSWRXbjFrRW13bFE5RWs3WFpPLWoxUHd0NC1NQmFqVVZ4dExJTm5QQjJ4UjI?oc=5",
+   "medio": "Vistazo",
+   "fecha": "2026-11-28T15:19:10+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ecuador pone en marcha su camino hacia Brasil 2027 ante Ghana",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEdlUUZpN1dTdXNCTXB6VDU3SzA3RUVFNVkxTzVOTjRSdy0ybTAzRlBRak5rNEFwWHVLNTNzc2hoS2hkRXRNaWRlRWVCSDdrQm1ZQVRkZmhSdXZrekI0eGQxcjFneU82ZHh2WURQY1prOVE1VzBYNEdMOFRxcGsxUkpia19aQnUxUFB1bG5QX0dPRmNSRXp5TmlWVEw?oc=5",
+   "medio": "Conmebol",
+   "fecha": "2026-11-28T15:16:24+00:00",
+   "imagen": "https://cdn.conmebol.com/wp-content/uploads/2026/11/55458100358_b16c3e3d21_6k-scaled.jpg"
+  },
+  {
+   "titulo": "Steven Guerrero",
+   "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UaU53SU5jYzZJSElxa243MThyeDh3UTZtc0VDMEN3S1NhNE9xQTFjaTlpTTNhaDdfLTdzcTliREl5Y0I4TGZtcURkUE10cFVUOTlNT3JvbjJ1c0J3QlNqem42cC1PN3Vsa0w5YmlsMkhwXzgtVWpUUmpsZ091QQ?oc=5",
+   "medio": "ESPN Deportes",
+   "fecha": "2026-11-28T15:05:34+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Qué canal pasa Ghana vs Ecuador hoy: TV y streaming",
+   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13Y0hwNGZZaWdGOGVzcmpuWW1XajlwNVRXQ041S19YODdqRXRZRWFLaFJEX2lzbXRRN2dkWWpxNjBTOWVoNnZhWnJXNVVBN3NTWktwMGtyNUhTTmJWT0ZSV21WSXppMVlBc3cwWUJ1bHNGbUlqOUhWN1hMUQ?oc=5",
+   "medio": "365Scores",
+   "fecha": "2026-11-28T15:03:33+00:00",
+   "imagen": "https://www.365scores.com/es/news/wp-content/uploads/2026/11/Donde-ver-Ghana-vs-Ecuador.png"
+  },
+  {
+   "titulo": "Ecuador cierra sus fronteras terrestres con Perú y Colombia durante las elecciones El presidente de Ecuador, Daniel Noboa, ordenó este viernes el cierre de las fronteras terrestres con Perú y Colombia para impedir el ingreso de extranjeros y «precautelar la",
+   "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BR3pFbm9OamNDOTVLVTF3dnlqbm5vamlacnJFanAzaWpLUlQ2T2Y4amlJTDd5b3d0bVJ2eHZZb0k2OERtdWVEUndnU2hndlVSUFE?oc=5",
+   "medio": "Instagram",
+   "fecha": "2026-11-28T14:58:16+00:00",
+   "imagen": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/936025633_18216103474368930_3890551351371376085_n.webp?stp=c288.0.864.864a_dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=dIgzeH6SMxYQ7kNvwHnt0Gp&_nc_oc=AdqoHAv6O1dJmk5w6YpiCanJPW-jxm6fUTvteAbND-n-awgzene42NJdC1vsCVPLGOQ&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=toWBXtLeB1wxDZrLiV3S3Q&_nc_ss=7970f&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXsPP73NfBN4MV9nYIIqMzsddtdiaCGm9adwHjg4BD1_w&oe=6B11A492"
+  },
+  {
+   "titulo": "Contaminación por plásticos llega al fondo del mar: hallan residuos a miles de metros de profundidad en Argentina y Ecuador | Coyuntura ambiental",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQelV3MnIzYmNfbzltTVlDV2hxaEdqd3hqZF9tVUk3czYtZUhpd19lc196Vy1sNEJyU0R5VVk1UldyNTFKQ3BxbDU0SktzVWRFN295TUtjSWhWUHVNQ0NhcWZ3RW40b2RXeE5tZ1hxSzU4aTUwOW84bHNxMDFqM2ZhREF6QUFyRF9rWTRsV2JmOWJmTUNEYm1Vc09zVW1ET1F5QlU0ME9NbXdzM0hfRlc4TzFnVQ?oc=5",
+   "medio": "Mongabay Latam",
+   "fecha": "2026-11-28T14:52:17+00:00",
+   "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/10/26063248/Captura-de-pantalla-2026-10-25-a-las-11.32.08-p.m-1200x800.png"
+  },
+  {
+   "titulo": "Lluvias e inundaciones en Ecuador: qué hacer si el agua te sorprende en la calle o dentro del carro",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWmUxTmVYWkZDQmpiNUVLV3VOVkpwSl90b3E1eUpwVUQ1UTBtNWhmemVzVUUwNnZRd1RHU3hxaTJtQWsyUHpybTgtYmVnMVY1NWtFaXFucm1na1ZfTHNmSERQMWhoUlgyZ3hEcTFVRHl6RnRueG5qQ2xWUmxDY3hXNWF6ZkcwczVrRVpBOGZSaFg2Qi1BYk1WdGxDTFZ5NzhwTkRmekRZcUQwTjNXeTIzUGNweWsza0lNdHI1bDdzUk1JSDlOcTludFVoX3FmVUhjbXE4VVJPV2luTGVKTjZPYnk4Q2nSAfgBQVVfeXFMUEc2WmsxOG9OVUN1WGNtWHhQbWM2WHhUdU80a0lLWDYxOUJCcDA1Q1hvMExCZC1kd2l6dDZnNlhLckkxbDl5QmF5T1poZHFtM25wbHlkNF9uZnVLeV82ZE9Gd3N0dTJCaE5UWjlJNFVLTllQR3BKWXVrV1dINlNTTzZGR01oOFdaU25pS3Z6bVBFcVdmN3dQZEtueEM3U1BGZGx3YmdwUWhYUlRyX3RaWUJsd0ZDVm9hbTNIWnZYdjFjY2tJUkJseTFhY1hiMnJVNE1CeUtWRnMzSU5Henctc3N3THJ6ZGN4dnNuOVVVSVBnVUJ3SEpyd1E?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-11-28T14:36:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/HDPXADMRMRBRNLSAN4B3BQZDGQ.jpeg?auth=14d71e857338bc98ef7993a98b74debe5d44ae8743c78cf577a1bc4e31b3fefe&width=973&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Ecuador casi archiva el caso de su hija. Entonces aparecieron 32 testigos",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQWJrcVJRUzh3LWpxaTEtMkY4QmZzT2VFYmcyTjRET0JET0N6M0VJZ1ROa3MxbURMNXlFd1N3UFRld24yZi0yRTFWRTRNYnZTZzBtVk9haWljWHBjNmhQTkFMamNST21fT0JmdW85Zlp5a3M4UDQ2UC1Ra1lMd2UzYTMzSkRuSmJ1bHJkRDhPQVppNkRnOHk5ME1EQXhKRFl5UDB0Vk8xN1ktRkVVNFRxU3czS3RmUDhzcVE?oc=5",
+   "medio": "LatinAmerican Post",
+   "fecha": "2026-11-28T14:00:14+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Elecciones Ecuador 2026: este sábado inicia el voto en el exterior en medio del cierre de fronteras por \"amenazas\"",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa2dBZmU0M0NZUVp6al9nNHFaSnZGUm9wS3NWWTFqRlFjQWpGS1lnaDZraDMwMUpVbDkwZ1NTSGQxc29qemo2bTJVWTZVWVBXTXgybVluZnQ2V3ZsMXVvcXVva2l5Q1RDNjFWUTlXOGQ3MTFmdGpoN2pqTGRIQS0yZ2xxMndSaF9yTGQxUFVNdVJDa1BfNzU5eU1Bd0NMSHNtbEdtVkw1VndRVndUWVNzbS1OQdIBuAFBVV95cUxNd0dWWldWZWdtWDR6N2txeVV4WlRJOTQ4aTBfc0xkM2tHZDY1ZVUtSGp4X05ubnpQY1RBTWdNaGVVU0pFS3lxU1U4WFhNeEtEQWVyT3BXOGd2VHVrM2ZCLUQtSjdURkM1ZUlCSngtOG9UckJlTmhDMXY2aVNXZllJY2pFR0RQSzRsMDlnVkFhaVk3TzRjOThQYXowOVhWSUNmNXp0ZTVwVTI0eTBYOXhBdkpXNF8wcXBz?oc=5",
+   "medio": "Vistazo",
+   "fecha": "2026-11-28T14:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Una respuesta inadmisible y sin contenido de Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWkdBUEprSVBQVjVxQk5ONzFUei1wdjUxdVJFb2ZRNXhNcGZwOVpQY1I4dndvYUhCMkNXSF9RZXpHWWNBUzlqR29FZU5iWGNMVmNYb2YyNUF4RFBRN2hvWl8wM0FyNTk0d3RpMTI3Y0NtZmhacUVHaHdKVUlQNmxmS0NOWjFnTnhFS0xoS3ZoZXlRY2tzaFk2VTZ6M2t1OUk4VDJBVGdOQdIBwgFBVV95cUxONVpULVhJVF8zLTFZVkIyc3dBVzJSTXpsZnpmbG5IVk9zcjkyWm9fRkc3M05NNl9kczNhUjNJVUJVZWdpTEtoaTNCYkFsUmhlaFdPVklEeHJKdUFEOGR4OWNtY1JwWEJGYl9BVVpPV1BRUDVTbWZTWWQ4Y1M5cG9rNVNzMXVSZUgzV2piTl9vY0VMSnhXbHpVYUFQb05leVNXcXFia0RQeFdrVGY4MGpMY1JSaXlyUERndDBNNE9YaVRlQQ?oc=5",
+   "medio": "Infobae",
+   "fecha": "2026-11-28T13:54:00+00:00",
+   "imagen": "https://www.infobae.com/resizer/v2/YBYULJVX7JDWXGKGGWGNLNRI6M.JPG?auth=73d44bae9bc215f155f8d50e9ee95b349db767ee71737646d2586d7a368eba5b&smart=true&width=1024&height=512&quality=85"
+  },
+  {
+   "titulo": "Ecuador cerró la frontera con Colombia y Perú a extranjeros hasta el 1 de diciembre por elecciones",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUThQM2diNU5ZN2xjdm0yUHVFUU1kRjh3NTYxYm9zdUZ2S2tUWlJCMUNZTnJUT1EzSUl1MEYta1dBLTRoQkl5XzN2T1kwRzQtOHpLbmpRTkRZejJMRjhEZGdiV1Vnak5BV3FmMnVxTGhGVGo1S3VhWGNHWEFOYnFFRTd5cjFVSGUwSmlpaXVnZ2JBdTVmanZKc3NGQXo?oc=5",
+   "medio": "Minuto60",
+   "fecha": "2026-11-28T13:13:56+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "¿A qué hora y dónde ver en vivo el duelo Ecuador vs. Ghana por el repechaje al Mundial Femenino 2027?",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaV9BZ2pmRnk2TEl6NGU1Q25VV2xocTh6U2N6NXlCUGxIbG85UE8zWFI4SV9xRGllNDdpZkVzYVVDdWNZd3F0VHRKZlU2b2s5cmpFd1FDcUF4WS1MejZxaGNNLTJ5REJXdGE3N3BZLW5wWWpYREJ5RExZcC1BVUhUTE9ERHNnUl95VUdYRUhWSjBXcUdoV3MzTE1EeG1EU0I1YXB2Ri1TcEdBNkVHbDU5UzJISmIwcGJUd01kNGsyczZnR0pZX2UwenE4ZnlGLWluNENyaEtmRdIB6wFBVV95cUxNZmJpYXF2RGZ6WnpHZHBnQVJjNXNOdUg5eTNtbGtHVDFRb08wcFRqMjhPel84SEpuSjRLV3RQVTkwNEpWaW41V3N0TjgwdTRTWDZrUnNvWFh3YWxUdURSOXFQWTZRYnNZOHVTMHRzVkxyQklpaEl1OUNLSzFZWGhqZ3BUNk9FcmM2cUFpb3VzQklPdmVRdlM3R05NNHZ2bWNMbTdOcGczS2xIejVfWWNncHdDeEJKVGdTUEdRTkhCc3JReXNDeW9VY1pnRFdPRnotMl9vNjF5YXQtVmJOSVI2YTc1eFRfMHZ5bHJR?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-11-28T11:00:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/HZR4BNOF5VGP7MBPBMLBO4ZCKI.jpeg?auth=dd02e6202342cdf86960623973525fc64f5a92e4fb3297e41bd65648327b5c4f&width=1004&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Ecuador cierra sus fronteras ante las elecciones del domingo",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2tucWt0Vi1td2JkQ0dhZUxUSWRqRWJnOV9mNmpseVJrMlZjT2swS2JRakxYcGp5eXZxemhub3c1bzE3aEdQRXFZU2R1SW9nU2ppTlhFcWJtT0djOWt5bXNUTUdlNjRGcW9CSjczWmpKcmxUSjQ4VjJJdEZBV3JyeUtwT0xvNkl4UFBLbHVSSl9hdERLOC1Cc0FTUG9qd3ZHVXMxMlpB?oc=5",
+   "medio": "Euronews.com",
+   "fecha": "2026-11-28T10:29:27+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Los municipios de Ecuador votan bajo el asedio del crimen organizado",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2dDcExaMWNaVUNsZXdpMGFjaDBKTzlQdTNmRHozaEJUUVROSHFsM1ByMjdtQVR2ZzFpM3hIMkRpX0VHcnBhX2p3Q0N3T01WclJRNkZOTE9QMU9HYzdkbTRRSjdlSlZFR3hocjhBNzQtT3FoNGhWeGZMT01DVU1lRUFRVU54eU9oSUxoSXpyZGVVbExsZmpGeWpjblRoNi1hNm9MMDBpNWw0Wi1yMGlpadIBxAFBVV95cUxPWE95MWpsbmpYY2FXS1ZKbjJVM1llSXBSSkFYVDFDcG5FZEZBdTZNZkdGeF9qT3BEVng5aFg3dnlfMWpRZF9uSFEydTR4RmtMXzhJY0JwVFEyZXJoZDJxWldZWDZnWmpFTnNsSWJMSm1ZQjQ3bFo2ai0tQlY0LWtqMUpBQ081bHhwWmZzWEp1ZmZPc3hRVktlczl0ZlJYQTJtZEpybkQtb3RNVnl6TkNvY2JqVl9ldnBMZ29yaUZNLTRKZi1Z?oc=5",
+   "medio": "EL PAÍS",
+   "fecha": "2026-11-28T09:30:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Sube a 34 la cifra de muertos en Ecuador por lluvias provocadas por El Niño",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPczAxYjlaeTEyejcxN2lDbEhzTGZMQzhTYUlqZzVIemhQa0V1UEZocmVYX2RhLXhydVRhY29UT3VhTTVfanRiM2M4Wmp2djk2aXF3WVpPcW12TE9pWVRoSzUzWm9uN09oYmtFaHN3NkszS29vRVFTSG0xMGM2VEJjZWk5bDlibmdFSkxNbW4ySkV5Z3ZLVGF0c0VuQVFPSU42NEl5UnVjQmFHNG5ab2UwZnRmeUJqOFd2czYxUzlnekNtbmlpZUNlcXNyRWx0SW_SAc8BQVVfeXFMUDZIbVZ1TVdSelVvUUpjWG1KZVRjWE1xSVVNOWFUTUE0RldEWXVaclVFZWthQUhybzhibXFjdXM0YmtOc2tNcDdhOFVVRWlWMWp3VWhScXI5TzA0ZFhyNWZrR29QVVp4TnFuRXBfLUo0dWZMYzRXMzdNMDhsekZjVXJwVXgwWGZzaHVtcXBvaEZ1ZnI3aWI2cl9PTmYta2FNS2VwZk53bl83M1JlMHRVaVU3MDh0TXRpRlNxT3BFWnF3bjBNal9feW9TWlY0UVVF?oc=5",
+   "medio": "DW.com",
+   "fecha": "2026-11-28T01:32:45+00:00",
+   "imagen": "https://static.dw.com/image/80030502_6.jpg"
+  },
+  {
+   "titulo": "Más de 1.000 profesionales de la salud en Ecuador se beneficiarán con un Diplomado Internacional en Vacunología gracias a la articulación del Gobierno Nacional con la academia – Ministerio de Salud Pública",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPQzMtT3BsM1plRVlxdEJtMTA5ME9BSDhsaElFQmlwUmMzcnp0dzBIeFphbEdld3lMNFBXdDhKaVctYXdGRGpGRko3Z2hZRTNZS3R6RUNjUHdSZFVtNDlvUFBCNHZYMGczWHdKelhCYk9QandsWmRBMEtvZnZOV3hPMnk1dWhmUm1RcGhrb3FvN2dDUHpQY09vM051NEhaWlJ6SVdzOS1JTUtVS0FYM2tpYmZsOWo4NTJmbVVHUVVfdF96b2JLYkc4VGpydl82QUkzeHp6aTUwUmU5UGNRM2p0WEI2SjVRU3FfZGpPcnJxdEtwbDA5M1cxVFdIYzk4MGVjcURvekZtd1A0ZXgyNDI4MVF2RTRWakFKMl8zWWcxQlNLdmJxX1FMWA?oc=5",
+   "medio": "Ministerio de Salud Pública",
+   "fecha": "2026-11-27T15:13:35+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ecuador deja ver el “talón de Aquiles” del Ejército de EE. UU. en Sudamérica",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd0lpdmh3N095dDR2d2pmdUM5b1hqMDNFaGRTYllLR19ycmlpYnlmdXMtbzNMTUcwNHhNRnBQV1JRdzlWaHRrSnNGZncxLWVnZlNmenJtaDRWbjZwSmpMWk9CdVhwdndIcFFjSldsLXJHVjlSM2dkc0JnUER5eGd1b0R4OHdZZTBFVHppS0dyTdIBowFBVV95cUxOZXFpS2xYMXRDY1FEZ2l3MkxIZnZqSGZ1UU9QbkZ2TUUxZll5LWpZeUQ3c3hTNkRjWHVDOG5JcFQ5Y3NiS191WHJMRjV1eHBZcEg3bklmVXhFRFhqX1BONnBvRkNvT28tWkdCZnB4bTlWaGhxcWxuTE1oOXZFN0dTcVNiRmhEZ1lkTnBLdl9SNTNFRmdMQjAwU1h4cVJXbzRCU1Bj?oc=5",
+   "medio": "El Espectador",
+   "fecha": "2026-11-26T11:44:04+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "EE. UU. pausa las operaciones militares conjuntas con Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcEtHeVA2UFR5ODRQVm1YWXN0NXU1Z3BuWDlLWHNwVU9meDRTQlhObDJ2R1Bic2FEcG5Mb2xEb2NXX1pJVmR2SjQ5TUdWTDF6Vm51OVlzcVFXcHM4WEZpQ3J2X3pkTDVqSjdMREQwcGtVU3ZmdkJKZWlxQXpUOEVsTjlkaGdvaTh3elVWS2ZFZlQtZmY0UTQwcVhTNDBCX2F4YldqeEQzeHFuRHc?oc=5",
+   "medio": "The New York Times",
+   "fecha": "2026-11-25T02:54:39+00:00",
+   "imagen": null
   }
  ]
 }
