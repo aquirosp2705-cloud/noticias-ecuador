@@ -1,133 +1,420 @@
 {
  "zona": "guayaquil",
  "nombre": "Guayaquil",
- "actualizado": "2026-12-01T07:22:37+00:00",
+ "actualizado": "2026-12-02T05:04:57+00:00",
  "noticias": [
+  {
+   "titulo": "Resultados electorales en Ecuador: procesamiento de actas en Guayaquil supera el 98% y Viteri mantiene ventaja",
+   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeUxMalFXWHB1RWZrSHNUZjFGM2VNRDEzMnN0WmdBVUVoTlBuS2VuSHpZek9TYk1ORWxfeFRLUnY3Zi1id3c3eFB0S0JUbDlzMDVXd21PZEVWbW9pMVpORENsSllOdEpLZnlZYzdzZGhOelhDWjNYTC1BbU1wNExoWk92SzIwZ3pwdHJNWHYwSGVHY1VNeDlqS2swUnQ5SjRRc1RtZk5qQ3NYd2M5YmtuSTFfR3Y3dng5M29ZN0xJT0RHSnhQd2lXcUZvVHJIZ3hIUUtyZ1VMZ0VtU3U1d0EzM1Z4U1FIV2pCRkp2ODRNZkFUUQ?oc=5",
+   "medio": "Primicias",
+   "fecha": "2026-12-02T04:02:02+00:00",
+   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/12/01/6b0f63ab8cd1a.jpeg"
+  },
+  {
+   "titulo": "Uruguay participa en los XXX Juegos Sudamericanos Escolares Guayaquil 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPazZrcWxYM3pMRE91TWU0YkVvRmhBdzNtOFhjdlE1NnFwZk8wNzhXREFPaGFST2NHa2pKNFF3N3FHMnExdzVaZWdXLWtaeWE3azhUNmNUR2RxaWJsSWlwX1R6bWFxd3ZSZkZ3UjlwQ0VVbk9Jc1NaWHJ4SmMwSzNkS0ZtNFlpV1NBdXlSNkVqMExBNmRpSGZmb3NfZ3NXZE56emFFdE96Smwza3ZtUDNVN3h1RE4zdVg0a1FXTk02Ykl5a0ZfRDJoTzRvUjJVcENnY3c?oc=5",
+   "medio": "GUB.UY",
+   "fecha": "2026-12-02T03:53:58+00:00",
+   "imagen": "https://www.gub.uy/secretaria-nacional-deporte/sites/secretaria-nacional-deporte/files/imagenes/noticias/IMG_3680.jpeg"
+  },
+  {
+   "titulo": "Lluvias por la tarde y precaución ante el sol: el clima en Guayaquil este miércoles 2 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWFB1aEJmMG5sb0ptT1RkMEJsTmdvdnpYU0k1Z2NtRGFvUW9xb3MweFpCbXVvUUJYUERnTmkyR2lxYW5vdVc2RmxjNDJFTDIzbFV0V21PWFBpUW5JZXZwZG94SHVRUlZLX0NxQlFRSUM4MERzN0dvX0J3bW9YME9LTFVwRFU1dGk3UnBqaGFFOFNTNmJSSkNqclN5YmJ1SU9LR3B4V2YwVWJMY0hPWXJNOVpNMjZCQzYweHJfRTUxME82UjN2TWRteHhwNUVpUFBHY1Z2X3EyeDliSm8tQ05XMHByUl_SAfgBQVVfeXFMT0ptWUs2dHJ5NlpwRnJscFBOUWRFLXktWEJfczRaaE53WUM1cTQ0eEpXMWNQcDBqOVk0YUIxQk9sQ3NwS0hkSGdKZVV6U1FzWGpFX2EtT2huN0Z4SXp3b2l1eF91aG05TGwxaEl0dWUwX1JXRXRtYTgtemstVldkSHEwc09XaTY1QzYyQTJ3YkN6S3pFWE1GeS1YNzdBeW9LRG44RVRuXzBfS05MTE0xdWh5TjhGQzBUYXZjMU9rZjlYTnhLSkJadnlzcW9GMkdjbkpxWmU4ZEtxcXNUZEQ2Z1BZeTNLZXBDVmNxODlwQXpHY2ZQZXVFcWU?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-02T03:45:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/TGANSR22FND4PDV7AZEKJFWKCY.jpg?auth=9278a932a13be60abd21adecbdd14549bbf549ad9f4a58e3cd0feb24b07dd75d&width=1005&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Elecciones en Ecuador: Ycaza anticipa que no reconocerá una eventual derrota en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdEFVZU5SdmNDNXFNUUtHQW15MDRjb1N3WXRURUpCeWFZSm13dVB2dVdiT0pYdm1IZEJTdDdGVzhHT3dDSVBEdXNQX09NSGxxczBWSEVLMVZlTWxyU0pWMHFmT3FsWlEzaVBXWmN1VmZzdVBLNGwwNy02bkhHZWU3WXRiZ2s4N2JQMkhkcllxU0xkOUhuVGR3aFduajlmb180Vkt3a1A4UnhUR3BNRXdZbGdwTQ?oc=5",
+   "medio": "CNN en Español",
+   "fecha": "2026-12-02T03:02:37+00:00",
+   "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/still-23208644-53351-667-still.jpg?c=16x9&q=w_800,c_fill"
+  },
+  {
+   "titulo": "Fiorella Icaza anticipa que no aceptará el posible triunfo de Cynthia Viteri en la Alcaldía de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRjBPN0M5MGx1Z2JUVG5ZUUNQOV8zZXRGLUtiQW5NdU1MeEhPNERmQXp1M0lYX01iMmFQUlBqWU1QRDd5cF9vVUFuWTJMOGRRcElWUkxTczE2SjJiMFBETGEwRVF0bC1vYXNiR0VmZHZRa1h4Y0E3QWZXYmVzbG5JaUpaQ3JYajhRLWZqQWNSTUNuVEYzVjM4b0RsNXVlQzBybE9IcGlQONIBrAFBVV95cUxPWHhnaTFfc0FYWjVkaTROMjBROTNaSlZPZWVoMFJibDBWRzJmUHlKcUFidGpGcTVFdnZNem1yTUZzUm5CSklhMTJnRU9jR2ZOYm40eXN3SGptdWpnbFh4ay1GbGlUTWhHcXdpSVMxMzNlWHpNaTE0eUN3QWo5WG41bnpUVEh1ell6TXp2UEFFeHRsZkFOX2pFRkd6MlZBUndOai1MdUU3YWJiUUhy?oc=5",
+   "medio": "Ecuavisa",
+   "fecha": "2026-12-02T02:48:57+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Resultados elecciones Guayaquil 2026: Cynthia Viteri lidera con una ventaja de 3.973 votos sobre Fiorella Ycaza, Video",
+   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQkF0UXB0UERaeGowMXRaQTY3N1ZHdUhfZVR4OHJONjkzLTJXcHFMbWJqSUp6OEtNRGcySHdTN3V6U0FhUUs3Z0V6MTdHQ3J1cjNPbWNBVktTaUp1ZGxZakUxazlQOTZJUExZU2tZMzBKS09xVDZUSC1ULUJ3ZjRoZmIyS2VWWjNuY0ZvempjMDFTWllKb1pnZFotWmxzZlpDU3hTaU9YNEVZWjBLWVNnQzBmVzBOUDlQMm0wb1pJcEFlbUdLdmRQYUpNYWxIUlRId3g4R2JpQU9YSHpjeWxBdjZMd3JPY1V1dVhF?oc=5",
+   "medio": "Esmeraldas News",
+   "fecha": "2026-12-02T01:13:50+00:00",
+   "imagen": "https://esmeraldasnews.com/wp-content/uploads/2026/12/Cynthia.jpg"
+  },
+  {
+   "titulo": "Calle Panamá incorpora 114 árboles nativos como parte de su renovación urbana en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORlFweUlndDEzWEdlMDhaN2ZycXNLV2d6WVM5cU9zUGNTTXJCN2hKQ1ZKMUhoTnpiOEtUdkFKMXhFWTdYcm9mMWpGcUp1Mm1TYkhUcURENW8xVHJkWUh2VlJYb2pPQWF1eTY3UTZ6dE9NZWljMlljZ0dQRFRqTmdWcmR5SnVMNmdTRU94ZDhfUGVFbFc2N1BKYnhwekhUOVhKcGk3djlha1NXTmhCNU03aFptcWZYa1VwVE4tdXVXTG1WY1gxT29YS1NRakdiVkU?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2026-12-02T01:06:03+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D15170F56514944751F161918524244771212-2000x1125.jpg"
+  },
+  {
+   "titulo": "Mareas de hasta 4,32 metros se prevén en Guayaquil entre el 2 y el 4 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb1RseEFPLUwzSVBRdVZ2SDBnY2VIRTNpMUpqSnZ1cUZOX0tHY05rdTM2N2hRdFh0MTlVVDctRl92Um56NDdlNGxMZHRtd2ltbUViY19kVVVrS3BwalAwaGd4RGF1U1F4dmlna0g2Zm1PNU5hZko4Rmx4NXpfaHBOeW42REhTVnBYdkx6ZmRNUXRTVGxKZGgyRC16YmZFVEpTcXBvY19XZ2dFMGNzNzg1WGQ5cmw1YkwzYWxlT1V5NWhxVXJwV3VySHJFNNIB3wFBVV95cUxQZkh3eU02aml5UDE2dHVfdzJINmg4OVN1NnhhdUJXS2NQZWJwb1RncGlYazVFNV9ZYTkzT1ZmYkpKUXBESGExeFhKcVJQUU13NE8tazFWU1ZXdnB4eDF0YXRFLWV3ZDJ6T3VlY21ObHRJRGlMaHRTYjJsaUNoZzcyM0tkR0RZci15eWMzcFRmV0prelNfdTZHeFRBWDBkYVhKZW55NnVqMXQ5X0lUS19RUURUZ0RhV2pmRDM3RjZhZk9tVXZyazVLc3h0bGNhNFAzRzRMQ0daUDU5R0dZNlhv?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-02T01:05:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/UX3C2BFAA5BSLIYVVAFSJVRXHY.jpeg?auth=402ed596757cbfb2263ee997da5d595c4fdb3c509e9bef97c0d73e2bdc90b684&width=1191&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Interagua retira basura y sedimentos de canal pluvial junto a Villa España en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOGw1Yzd0TzJEZXA5RUlvZG5ranNYdmFRb2JCQl80T1d0b05jdmRxcWQxbzcyTk5abkp0MVdKNmZteDlhU1ZwN3pMb0hHbGo1a2p5R2doZ051QkM2alBTWWtuU1NnQVlHOEtES1M5dENwWUhZOUVoUHFCUjR6ZzE3OEZDUTN6XzFyVGFJcjRhQXpKOTRPT21CbmZaQ0d4dUFicDFqV2ZLc2NTV1VNVlJYc2Izb2NBdFF5bXljT1pQZ1g5Z0oxajZFRENiWQ?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2026-12-02T00:56:07+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D15170F55584941751F161A18524244771217-2000x1125.jpg"
+  },
+  {
+   "titulo": "Primera avanzada venezolana arribó a Guayaquil para los Juegos Suramericanos Escolares 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOckYzLTVYaXhicXBiRFVpVTlkbmFRa1FTODlPMWR0ek5MR3ZzNG1RMTVqMEdCbW05VHZfVlNmZV9ldHhhdTk3YjdjRHU3cmhLR1hCRXZqRVExdFdnY0pqWV84Qy1iazNUZHNKYjhkMDl4NU9Pbkc5UnJEbC1JSjdKOUtWUFl0T2F6a3lTRWhkdGxLODlUTFI5REYtMVBKOFpRY2ZnNFQxYXhQRUp6cmpvX3lGYjhWMmotaW9sTDdFeUZXQ2I0VG1uVUh5bm9fTVdFQXVZZGFkRQ?oc=5",
+   "medio": "Noticias Venevisión",
+   "fecha": "2026-12-02T00:52:00+00:00",
+   "imagen": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/5670504d-d32a-40fd-8fce-c6c4d69b7c8b-c8d7da.jpg"
+  },
+  {
+   "titulo": "Resultados de la Alcaldía de Guayaquil podrían conocerse esta noche: Junta Electoral prevé terminar revisión a las 21:00",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTGN4dlo4Q3B3UFNZYllZbHV3S01ZVkZVRVFRa01PLU96Vm9icmhTZ20xM0ctZXpJd2oxdHpFMVVPUWpYRXExbzF0cU5QWC1YUkltYXFqSlFnTEpXalQ5blhmYWkzb1ZiWW5UWXFaS0pOTXN0VXFyQS1KNE9XYXlUNXR6U1h5TVRiemdabkFrckRmcE9MRkdNTTc5alRQRnJyZUk4RHFxZW9nU2lvbVBLeTdtLW1kakZyUjl0UmxhMUI2QXJfWlIyU0ZmZVluX0VEaklxZGVYd1lBcmN5?oc=5",
+   "medio": "Machala Móvil",
+   "fecha": "2026-12-02T00:50:20+00:00",
+   "imagen": "https://i0.wp.com/machalamovil.com/wp-content/uploads/2026/12/108ddac2-c4b7-47c2-b483-d2376a886a33.png?fit=1672%2C941&#038;ssl=1"
+  },
+  {
+   "titulo": "Team Paraguay ya compite en los Juegos Sudamericanos Escolares de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOE1GR0lBNVJKUmlpTzd2WW1lMjRqMWJUZU1kVy1HM3ZSekFKOW96NTFDSUlMMFAtU1Q1aXlUZHZwaVB0VGN2aXVGRTZ1MEhCaFlwcDlxdTNWald6Uk5WWnZGYTdwZUM5WncySXhhNjNUbm5lZkp6ODVIdG1LUnNVaEtkVDlnSnJQdG1WQ1psS2pUbEoyR3JhUXlObTVfaDVRSWt6VmJUb1hLMkdYc21abE1jRzNUR0JGS1dMT2h0aXdyM2NOWVl5dGJXeUZ2QQ?oc=5",
+   "medio": "ABC Color",
+   "fecha": "2026-12-02T00:27:00+00:00",
+   "imagen": "https://www.abc.com.py/resizer/v2/TB27ONRAGVADFIWM4EAX5DJ6RQ.jpeg?auth=543b6d71c5eba605c634030571585a791560dabd0974e8db4b9883affbba6eec&width=770&focal=788,624"
+  },
+  {
+   "titulo": "CNE retomará el conteo esta mañana en la Alcaldía de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcDI1dXRlQlVMOFRyN3VwVmFuU0JCMmJkT1UwcGNwdERuMk1CbFlxZmZNRkhyLU9RbDlWNnR3YWtqTFRtREpHaWxJQ3VUU2Z2SmdnaDM1T1VBQm54VFRfMldJdnNpSWQ0OS1qSWE0VVhTMXFpQWRmR3V1Wk5rZWJheTlXVkFOUUEzTkNMU0pNZkx1ZDVqS3QxQjNTTm9SbElrSm9GSWxvdjJOdmxBcUEyVzBxaw?oc=5",
+   "medio": "Ecuavisa",
+   "fecha": "2026-12-02T00:18:25+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Lluvias en Guayaquil: Urdesa registra calles inundadas en la avenida Víctor Emilio Estrada",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZTB4V04tMGQwaXVwaG45bHktNFpNZzFOXzdJU1J3OFlfR3drRzNOdGZsYk9HU081OXFWTzQ1ZzZLcC01OUFvY0ZiMXZFRmRQY1MxV0c4cFk4U0UwWjgzRjFQT2E3M2NUczl6YTVEWVd0N3M2cmRWSkNpVGpCcEx5UXJsbHJZelVjZXFSa0ZXdkRTbldhczRVTDR4aHpHcnFSQnFfY3Q3Z09BMUluZlBPVmlaOV9aR1dPM3E0WWxKZE1ua2NXaW9iVHFlbGRTZWdYV1lwX2RuUHVVVjg1UGM5Tw?oc=5",
+   "medio": "Teleamazonas",
+   "fecha": "2026-12-01T23:56:10+00:00",
+   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/01/6b0f4a5cb85cd.png"
+  },
+  {
+   "titulo": "Cynthia Viteri y Fiorella Icaza se dividen las parroquias más grandes de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcUoxWGhjQ0s1dXQybXFMRG12elE1X05VZnVkMGJmRi04MUY1ZncwQVk0TWZIbXFTVUZrYTlMZVlSVzI0Nk04eTM3eXFmYmEyU1pITFdEa0M1aTNRa0RDeldWYVRpaHpKQnMzeWRZZGJuT1lCVV9HaTJheHpZSGJCWHpjMGtNUDJvS29YdG50cW4tRVhNdkF5UGpfVGVRTHZ0aW41My10QlZVdEpLSjR0Vm9tR3gyVWZO?oc=5",
+   "medio": "Primicias",
+   "fecha": "2026-12-01T23:30:51+00:00",
+   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/11/30/6b0deb77f315c.jpg"
+  },
+  {
+   "titulo": "Junta del Guayas empieza a revisar actas «con novedades»: diferencia entre Cynthia y Fiorella baja de 0.32 a 0.31%",
+   "enlace": "https://news.google.com/rss/articles/CBMirwJBVV95cUxORHlPYUhFRGNPUFJLYktQUzkwX29DeFJUbU0yRkduTExIYUxfcW9GbjBrVE9wRVE1Q3VHOTdBTHpqS3NWMmZQSVd1eXBNd2dHNm05ZUhfQ3l1c0IzRWMzTjFjbHFCR3hPel81RjdvbE1FMzdxZHBOZGdTU2hRTXhvT0ozVkpNRk1PdmNPRnJsVGVCV3J4OU1YMTgwclhkRmNRNDhQWURFVEFzM0IzcG9iSm02QzR6Y2QwUWpJZUZfemJuNkJCWC1MRVpzcFV0cnY3UFpvdXk0WU9RajYwaG9sUXlaNFpVSnc3ZEpMaFBZcVdZMUNSS3ctYjkxQnE0M2dwb3pMMzFtVFFLZ24zbVFoMDNrNkxEcTh1THpSTGxrTmpOSThsVjZISDR4UXBHNnc?oc=5",
+   "medio": "La República EC",
+   "fecha": "2026-12-01T23:14:17+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Guayaquil se prepara para nuevos aguajes en diciembre: estas son las fechas de mayor riesgo",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTWo5SDZ2N3dVeVlRQUNVRGJ0clJRQlZoNklFempiU0RfY0xPX3NmcEx6LUlFNzVYTFRsNzdLdmx1OE1rem5GeVZOMjlGdnNFSV8wM3BVU1VBcm5SUERHaTM5Y0U0Wkd3RC03akZ6aXJtam5zVEsxdjdlZkpkUEhVY1FiZFJudl9rclpJMlZSc2MyZGhOanFyNkRIcG9ZMnFxd2g4RDFKZjJDX0tBbVFUbFF2V2hJVXZRYVZ0VW5VdUdPOEVtT05lUWhiT2otWjg?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2026-12-01T22:54:27+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D15170F55564941741F171F1852424477111F-2000x1125.jpg"
+  },
+  {
+   "titulo": "El resultado de las elecciones regionales pone límites al poder de Daniel Noboa en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTlpRSjdVZVhzaV9ZV0F4SldnR0VyajV6cWhjdHBwYkJoenplUEN5N3p3MFVfSlVfQ3ZmTlBBSmZuRDlRaGJ4ai1wU01ZTDBjb2wwNEF2emRaWTJYQzFFdVdIR0l3UVZHMlgtNTN5a2w5eEVacHQwOUpqR29lMDFlWE9IbFp2XzBQYzhsd0hfc0g4TnJOZ2t6U2g2anZsS1d5d01qS0xsb2t5eGhVZnZVMVg3Z1hjR0hyTjNveWwwZWNCUlc5UjJqZVZxa011Z9IB4gFBVV95cUxPeWwwVmJjQnpWQmRiMWtjSnBRbzEtMnVlZ0swUUt1U3pMdk12WUZhTFZmYlZELW9xeHpvTVU0NmpSZUxKMzNvbmtPUExLRW5FRjh4NTA1WmRwdVloSHp3cGlmMktReUJhS0wtNk5XT0RkODRObXZXUGUzRjZib1BQU0R1N1NfdHFhejEwZi1YUlprN2xaOE1oMkh6MUNWTkE3ek0xOHBxOEp6NmZsMzVCMGZ3N0NtdG9FZ3VYU05PVXlCTTY1ak1TTVNreC0zMHdQRk1OanR6c2Zhd0tCTlRWSDl3?oc=5",
+   "medio": "EL PAÍS",
+   "fecha": "2026-12-01T22:35:39+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "CNE revisa 397 actas en medio de la estrecha disputa entre Cynthia Viteri y Fiorella Ycaza por Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa1BnMzVnT2NGMHoxT0x4ME9HZE1jSHVhRVNkVnBNV3JiMUktUVVQdExmUE04SW9qSDRPNkg2eVljMkdFVlVlcXZhQ21tQnY4NUFFXzE0WWJiaklYcEhfM2ZJVUNUUm96dDhUaWhhclR5dTB6NDNQNDRTTjE2VEJTV3o1Wl9Id2NWNjNlMUpwZkI4eE9lMDJnaXhXOHdRVEFhNmlNMWx2cTRwaTQ4SThNRHoycw?oc=5",
+   "medio": "El Comercio",
+   "fecha": "2026-12-01T22:14:38+00:00",
+   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/6b0f31d3dab4a_gye-revision-actas-candidatos-1-scaled.jpg"
+  },
+  {
+   "titulo": "Fiorella Ycaza, cerca del triunfo en Guayaquil, denuncia irregularidades en el proceso electoral",
+   "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBMcUJ0U1RmWHNHdm9CZEhlT0F0WnY5WTR4RnpDbXdpeTVXMV9yRmx1NkVxT21DN3hJdTJ3?oc=5",
+   "medio": "Howl.Link",
+   "fecha": "2026-12-01T21:53:34+00:00",
+   "imagen": "https://static.noticiasd.com/cdn-cgi/image/width=1200,quality=68,format=auto/img/2026/12/01/4359082997.jpeg"
+  },
+  {
+   "titulo": "Resultados elecciones Guayaquil 2026: Cynthia Viteri lidera con una ventaja de 3.973 votos sobre Fiorella Ycaza",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcmd4T1pLU3h2Y1JNNmVfd3plZmFmdnZWdGp4YzlMMkFEME0yTGhIR1dLbU80ZWJYb3JvRVhHbzFxclNxTzliNFVIVDlrQXF6aVV2eWtlTWpaZTNfQW1VZ3pmZmRGVmpJT2QtU0VDVGtkMlp6Qm8yZ0JiaV9uRVZHVTJMWWoxSVB0bEFBS2xTVHdfTmZJMWphZ3JCckpCWk00dmY4WE9UaVNkZ045VWpudFNMWjBnT0UyOWZYWFY3dVBmVzlPeHZhaTlFbUpwN2dQS0FxMw?oc=5",
+   "medio": "El Telégrafo (por eliminar)",
+   "fecha": "2026-12-01T21:38:13+00:00",
+   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/03c3cd337101b1f611f2df0d27e02c2e_L.webp?t=f7fe98895efb"
+  },
+  {
+   "titulo": "Así quedaría conformado el Concejo Municipal de Guayaquil, según proyección electoral",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQb0RYemZnRTNUc2pQaWFuOHpwZmRLVUlQN1JoX3BHSDYtVWZPOHRHR2xUWEZiQU13LV9LV0lGcW1ITmZtb2s4cVFjMWp5SWV5RTQtaFNsT0ZDbGd5dUFzV25vRXFzZ1dhalpQaUVLMVpEVFJaTFdvcTZmdDBieVluTGQ3NmdGQnZrN1p1blFrbWdvd0UwWjlwNkYtcC0xQklaVVN1alJUeDZBeDlaMTZZRFB5THJhdE8tV0ZFMjQ2NnY0djBqdE53M0RFNFJMdkxjXzJz0gHnAUFVX3lxTE9oRmRNc3pWWUpFZjNoVkU2NEo5aUxCZl96NEZkMmdDaTNtOW5kZXBvdE50VGsta3ZPT25mLXBnaHNkSUo2dVlGUmZtbGNkbFBwSkwzemhIZUFIcXAtU0pNSE92OGRLTHo3YTlPVU5Ub1dUbUZjNU5La1MyeDU1bVJkeXdRNWd2YnNoOXQ2MHd4c3JYWnhGZVR5d3hzLURsQ29GWWRxWnNnaDdBQ0dPNmZMWGdJYnRIMnVmU3pZLTl3OVN4Y2lBUWNFWE9WemJjRGZxV1NPcTdSZkRDWDhuNFJuM01MS01VWQ?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-01T21:30:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/ZNIF6RWQ6FD7JK5MSVOPMFEFJI.jpg?auth=c2fba4f110ba67ef51682c1e5182ea511544ba73888d4f05cc7b242d4ee27a92&width=1008&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Ejército decomisa 11 celulares, cocaína, marihuana en la cárcel Regional de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcWJpcVlmVTJCV2FUVlBaUXJHOWJBU0RFMmUxdVEtenB2WENaQ0xjeTlzYllUU3VrOVdIa3ZKRE5MdjU3T0pndW5QMlpOUTRDNVZ6ZzBIRlFCaVYya3BYMERsWVlZaGJFY21lNFh6TW5Kc2oyb2Z0T1hONWFXYnVVTGV3VlZqck8zNWhvc2V4cHl3NERRZ2lmREFNaGVCbGZUZmRMdFUyYWF0cHFMdV9oMkdwQ1BaYllsa3R4WmxKcnB6SGhqZnc?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2026-12-01T21:13:32+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D15170F55574945721F151818524244771715-2000x1125.jpg"
+  },
+  {
+   "titulo": "Guayaquil soporta una intensa lluvia que ya inunda varias zonas la tarde del 1 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY2lUeHdwX2NuTkxBbEZnZHFXNXdQTkh6a2pKYmxJangycnZlOGw4Z0JiSHNrWk9HcEI4dmtTSVZYSVJXaThTNmtycWpJM1NQUkRnSjJaODFkaFU4ZXpuMjNiX0VjUmlwMFFzRzJMMEY2aWxfVV9EMm9SaVFfTkE2M2ZnSWNJalNYMG5SRjFJWm9maEs2R1U1MnZPWTU2SVZZX1VIUUFSdWZwQzg0bTZOMXBBZjBtblE?oc=5",
+   "medio": "Primicias",
+   "fecha": "2026-12-01T21:13:19+00:00",
+   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/12/01/6b0f34978f6d9.jpeg"
+  },
+  {
+   "titulo": "“Se nos vienen días difíciles para Guayas”: Prefectura advierte sobre desbordamientos de ríos por lluvias, marea alta y descargas de la represa Daule-Peripa",
+   "enlace": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPYW5rSVllSlhiT3NMVzF4VUlnX2NpbkFBN1hJblR1aktvZ0stemVfaXkteXhtN0NaVWI1MS1NQ1JHeG5xRzU2VmwyT01oR0dsVzVYYXdHZHZtUWgtYWFXWHdwamNheWJEc3l1a1NDTEhPVTZQOXpVd20wQkVPMVZJMnd0dXlCTEo4N3AxeWlDTGpTZjhfZ29tMTc1eTVsZ2Nta0ZsdmU1R3haNW5haVJ0M3pfQTM0V0xmaGNQTTZJU3ZjYm4zSENOZmhyQWdZdWJ0UXRacFdZUVVGSTdZb0FGQVdqLTZTdm5PMEdwdDhVTVpOU0laUUs5VGxST1Q5Y2RfSWVUc05DQm1jS05qdWNZY1N3Z0s4MklhTEdHQWJvZ3lHV1oyZnhQSDlKdS1WQdIBwgJBVV95cUxQOHhTdEJqT0ZWMkJYT0txXzVUTDNGZ3AxOG41a25KQjNDMUExNmpYOVMtZWY4VjNDOGZJazg5dlhlTTBmeW51VFpJMnVuaVdFZTFtcG9vNExZQnUzT0VjVzFhT0JDb2NCU1VaMk9MZGNYdFJpX0RNNDFoVXZmQlZ4Q0JaM0ZXNUF2ZE4xU1BaZXBjdF9PbTh3Qlg1c1hPTHliN0c1dWlIVnAtaEVwRG5CSl9zU3RXeFJ4N2Q4RTlfZ1pGeURNQUpnUHpWV1hUUmg1aDVHcWtlUkIzOXBXV0ctd2lDSVRGbW5FbEljanZ0MUZIem1QTDhNcGo3SDJ2MU9xazVrNC1JSnRMYU9naHVpN1h6MFV6RGQ2QUdoTF9YQWMwQmhmREJMSFVjRmFBYThPQk1Cb0JvWjczT2NXQ0NMMGtR?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-01T21:13:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/ROF3TA4AWBEXLLBJHER4OL2624.jpg?auth=5e959705804ee659fdccb944e2cc2abd83f391e34b87c9d1ee592067700a4bdb&width=1190&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Clima en Ecuador hoy, 1 de diciembre: pronóstico de lluvias en Quito, Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXc3S1B1SHNVd1dDS0xLZE01NXJQQi1kNWZkZ3hlWTREVU82VEJkQXl6Nk5QOWdiZy15Z1dyb19PdVdadG8xTmVvb1dMeDZHSFM4dlYwSEdpaGJRWk80a25hLVYzMlRkMFM5WWRPV0IzYTM3aVN3ekxUazVpTXBGZ196VjFhS2lVN3BOOFRXdU4tQVJ0LTBkcDd1QXNFVmRUMmE0MTc4d2VFaXZzVjFZalN6YUVSdkt0OXRaN0VKN00xMG9DZm45LUViZw?oc=5",
+   "medio": "El Telégrafo (por eliminar)",
+   "fecha": "2026-12-01T20:58:02+00:00",
+   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/8548d801735acd9870137ddd37c8f042_L.webp?t=727587f00d63"
+  },
+  {
+   "titulo": "Cynthia Viteri y Fiorella Icaza siguen de cerca el escrutinio en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYW8xaDBIZlpTT092MjRoZ2xQbnNLS3NmT3NET0Y2VEhvdWMtLTV2TW5vUXdJQ3NqSGNzb2p4OGZsZ0hUUEowb0t5ZEl2dzJ2ZFJDZFlEM3Rqcml4dzBzcFRaalRTTDZLQXBDQnJoQWpxMEoyaVlXR21CVnZKYWdXcnN5Yll2dVZqMVpvNlNCenZfbzlNaS1KRUs1ZzZvNTdZ0gGmAUFVX3lxTFAwel9pUlNrelNZYjE4M0FRX0t3ek9SbG1YaEFaM1pELUhNemFmMl9xa1dnc0x2M3ZSaG9SRHM1X2k0cFBENHFTQzZ5NW8wbGtOc1lrNk9KMExILWVfYnBxanVuZ2F2enJkNTJmRVkxSWR4MWdxRGo1M1dvNldDdGhZQ3N1MmlseDFrWWF3Z003Umo5eEZJQnBUN2xBbzA2OGxzYU5QM2c?oc=5",
+   "medio": "Ecuavisa",
+   "fecha": "2026-12-01T20:24:34+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Elecciones Ecuador: el correísmo logra respaldo en 46 alcaldías y ADN en 23, disputan la alcaldía de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVl9nbjNJLWVfVU95WTJ0THdDcFpiZ3FrangyaXVZZEJzczVOWnZMTVh1UjVlbk1IQXFNZVktczVxN1JsbUZLVnB4bURPUm5vRW5EdUQ3ZXlGcXdPLTJRUzNqalhSWGxoTUxOU3pjc3k3WnNnbmdLUjFTanBya2lUZG5xS3VTZmxvUUhOdDhSX0hKQlo3cmd6OUF6d2w5OXdWQzg1VVUtanAxZm1SMWs5a0ZqUFdVQzBmQk5HMFNfYTNQbDlxVTRWRUR5dm1TOEVHWmVwQU9GeDZ4WHZ2TmZtdDRKaXpidnZ3RW0yTDBLcU9CVWZqYzNvUjlDQmtSR0k?oc=5",
+   "medio": "Diario La Hora",
+   "fecha": "2026-12-01T20:18:05+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Choque de tráileres dejó un vehículo incendiado y un conductor calcinado en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV3lKajRfeU01M3BDb3V6RjR1eXlMdHMxVEZoNmdiZ0dsdUY4YndGUHBxSTE4SVA0OWt5SmYwanpaSVpjNWNKV2haNmE5QzBzV1NydTU3czNIdFVnZ2xSdVU5WFJTcG1QdHBnUmJRczBwQzBoOE55T3F6MzJrejU0VWFoaVp0akFBamlwekg3YXI3TVFGTDNpMFpqMkN1Um5OMGh2U0dPVWJrUkp4Y0kwQWFXZTg3TFNmUHZaQmlVa0MySkpxTE05bFRhSVdzNUtVN1FoUA?oc=5",
+   "medio": "El Telégrafo (por eliminar)",
+   "fecha": "2026-12-01T20:13:02+00:00",
+   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/8f57e718ccc20055a4c11e6e4b896230_L.webp?t=0a8794a0ecac"
+  },
+  {
+   "titulo": "Lluvias provocan acumulación de agua en varias vías del norte y sur de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbDBEeTBYS2lKZ3E3emlQcGhwbGt0SFBsWENqY1ZVRm16YTVuR3JIVG1WWWdVTnJ6WEFFdExqTGpOenNrbjg2cEs0Nkp6b0dvU1p6M1FKYzN4QjdzTlVMb2tibk1Ga2RXQW1SUUpxdHFDWjdWQ1lBLTYzcXNheFU2YVA2Rng2SndvZlNEMGVlTWZjQ2FFenZqTEhaVTJCUF9kUkRsdHhfVG41RDk2Z3pmZ2xpeVBTc0c3RFRMQ1RVWXpPdzVyaVhHd1otVzVFQdIB4gFBVV95cUxOU3NKTzQzTHJWMElOdF9URG52aVhSV084T3NUOEQ4a1BmZTlJMVFHcXEyb0tqNWFVLURmWFpuWHV6YmwwYnF0eDJRVWJRREpyNGp2eC1jcEluTmg2dG41TTdlWi01OGdlNVQ4aG9YcW4wbVhaMmV4WXM3SkljWG1EUlNpZkJMcDJhNXBWc29IRnBMSVY0MFBlSWtHQWtTRFVMZ3FvRk0zdkowcmZlOGt5Q3JTdzAtT2YzM3NFQjhpRTFXUHFUY1VVek9VeTZ6dDdub2wwYTF6S09KaUM4RTZzQ1p3?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-01T20:12:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/P2Z5LYHKZFEU5ATNW5GXYVVOLI.jpg?auth=4c5346a0961a19c9350e09e9b94204035fc5d4f0c112c2ccd55e9410babb3923&width=1198&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "¿Tiene opciones legales Fiorella Ycaza para solicitar un recuento de votos en Guayaquil?",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOEYtV3NtNEUtTEwzZ0hyVDRUUU96elRJdkJON3F6NV9QdFpKYVhJbXdnS1ZpYUUtQUdXVDZTempCQ0tySnEtdDJCMzQ3WG1hUERrTGNoWHVJTVg3N21KQjNuX3JtSjNBdXRNeElyT2FaeFdva2VMc0l3eEhXREt3VU9EaHFXSUxmb0g1SGFHem1TN1RocndaOA?oc=5",
+   "medio": "El Comercio",
+   "fecha": "2026-12-01T19:47:31+00:00",
+   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/6b0e0e0a78b28_gye-fiorella-ycaza-cne-1-scaled.jpg"
+  },
+  {
+   "titulo": "Ecuador: Desembarcan equipos para proyecto minero El Domo en Puerto de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWWQ5M0txdDNMdDJueEZwRFVnTGlpbHRMbFFoY250d3lmM3E3Q3VpeXhWXy03Y2NFOFVPd2VBSklQdi0xRDVyUVFvZUhpdGdQVFNuTWJYSHljNTZXQjdwNko2a1JJRkxDQUtidW5KeFlJV3dxWEZOc05KaEd1Z1RXZzI3M1FEeDZZVC1tZzZ1RWdCTjRlc0pVTlBLdFJKZkRJa0Q1eHBSV1AteGM?oc=5",
+   "medio": "PortalPortuario",
+   "fecha": "2026-12-01T19:00:10+00:00",
+   "imagen": "https://portalportuario.cl/wp-content/uploads/2026/12/Desembarcan-equipos-para-proyecto-minero-El-Domo-en-Puerto-de-Guayaquil-e1796137024879.jpg"
+  },
+  {
+   "titulo": "Cynthia Viteri espera el cierre del escrutinio en Guayaquil y asegura que tiene planificada su futura gestión municipal",
+   "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMGd4ay1NakRWVHllVmVLSlR1bE1aU21PRkZ5dmIxTFNfbnA5bkpTRGdKbExNc0NqRThvYjlHTEIzSzBFQUZoSFVWVW1FS1pQY1g2dlRkYjMzeDRSRVF5Q1B3Z2UxMGZhNEZNbDM1ZjI2MEJ6NDdmYTNLUU5IdHlaX0RjNlRuRnZ0NlFtT0hLYWI5NUZ2aUtFck5DWXk1M0diYmU0OXd6Z0otVHAwNHZjSHJ3Nm1tOTZ4TlJjVXBPUmMxYWlXeU5WU2xQODE5aFpJVFdTRVpMT1E2MXVGVHZPS1hXc0I4UUNqYmM2MTRsVWtnbU9HYnhxNW9ROFFaOWVJSHdHUNIBmAJBVV95cUxNdy1TZlc2dXFTTEZXTHVCZklua3luUk5NV3phUkQxRUUzdGwzLWVsNjIySjc0YzBsS014Yy1TY0t4bnIyR0haOWJodjJRRmhfVHN2OFpSNlZMUlpLYXpZUjYwelV6eWMza1FMN0k3dGtGdXYyNXFwTmFWUVVXYW9KVHpfdE9fOThfYVUtNWNRZWJFaGViUWNUU1RBZlYtaWR4U3ZDMWtPWDBvVURWMXQ3UXcycC1GX0hPbmcyZEQtNnh0WGNpQjNBVU1XNnZZUGxoTjlLeEt0Zk5sdVFxaWJyVjNBalM4WkZnWFI3ZF9jVndGMUpZVWhkdTNaUUpKdVRWRGw1OUtpZEdqeWUySjFzSC03RGtCZW5n?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-01T17:59:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/OPH5PYU33BCINCJT7GADGKQTCE.JPG?auth=14c45933d3318c4e14b61a2c34c2fb508089e98a2d6c1e571f7c28e45e330340&width=1191&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Pool Gavilánez, DT de Guayaquil City, sobre la campaña 2026: “Ir a la Copa Sudamericana es como quedar campeón”",
+   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaW9EajNDOFZMT3I2dVNQS3FUYnRTaHJsVzJnNkVCbzFzblpNcXFzeGVqTzZiYVdYSzczYWpuZ1R1cUZZbEV1cGhvYmdFV1ozSXFOa1hZc1h0N3NfLU5iLTlMY1FOZzlCc3l4dU80VnV4bVQ4UFVkalU4WFBTOXNQU1ctR0RrcjNaSGlpemxmQUlEUWRZakxOUmdyX1dUTWNZaUc5NlptU2JWVlROR1BmT2VTRXk0WWVNalB6cG5yTmg5SzNDdTNNU1hLUHhiQ29qQ2RxUlJmaFJsNTVySmtHRkkzZi1mYWRrRDZledIBgAJBVV95cUxOVk95b0tQenAyOTk1TnIwV1VmVGR3UXlaekNHdXRSZlFEai1zajVEU2pmZm5hRTNOLTNwc1pfNTJDQzFIRWx5aHhoY0R4OGdNamRfXzJjc29tVkNUS3NpOVpwaDlPMVQ3WVUzaWphVjl1VzZDY1NiM2FpbXJJWGUwaDFoUUZabXhCa2tZQUVKemFiSlFsZDAtM0Z1MTZxU0tRbVM5N3pCNXQ4bkp1a1lodEFOTTFFMWxTTkxBZEVNd3RiS1JzOUs1Qm5UTXJCeWx6QTV2QUkyUFBOamhOOHlBZFdIUHR4VGQwUFVTMFdQUHg1YmNPM1ZzWDZneURuSGZk?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-01T17:12:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/F5OLN6GLTFEMBJ72F7KVZF67KA.jpeg?auth=3921e81f0ec87d6b764f74be5c04a3bbdd4464ca0d37306b81704fcf4e747cb2&width=893&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Venezuela buscará tercera corona en Juegos Suramericanos Escolares 2026 en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzRteldrQmhkUGRqa0FXa0RoRzBsSUFpRWxkV1h2TVBPSTdma1MzTThEQ1lLMG1kUkZYeHM3VHl2R2dLMWJaaHhBaVJkWkZBNG9IcmNKM3hybXJIdDJ2NmxnRE1LS1JocWVRRG13MWZIWVZEUmRqUm9GZ3RUbkotdi1uWlFwdWhLSU92N3g1V0staUVtRWhScll3NmtjX2ZqNUFjdG1kWlJUSm4xTTdOTFZBODMtVzkyRkE?oc=5",
+   "medio": "La Radio del Sur",
+   "fecha": "2026-12-01T16:59:18+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Cynthia Viteri dice que mantiene ‘tendencia’ de ventaja en Guayaquil con actas pendientes",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcVNSQWFUcl80cnZhclhQeXlibG9fUV9tWU5fS09YdVFqWXA2U0kzako4R1ZxLXZqMTV4NXJmVG9XSjBVNnhmcVNjUXpadlNKM2pyNWpUN3VUbWlLX0JLUk5zXzJUaVowTnNHMUtzVzBmc3FMUFpkcVVyR0ZPdmNreVE2bV82QnhJNTZTNTZKXzVQWVFhRnl3NUoyMzV2bDV6WnhIbHdlWDNodGJfQldPZUFEd09ZMGEwVWxZR2pFSGJGRTZ3?oc=5",
+   "medio": "El Comercio",
+   "fecha": "2026-12-01T16:46:06+00:00",
+   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/cynthia_viteri.jpg"
+  },
+  {
+   "titulo": "Guayaquil, Durán y Daule mantienen resultados ajustados con más del 98 % de actas procesadas",
+   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORlZJVDM0RGlWUjhLMU1XZlNMUWlEUm9vY0k2d0ZuQ0hQQUZsdVczY3ZZQVNUM0hZbm9oNHB0SUJ3TXRGT0tXckRsNWZmbGoxbVlybmdycDlDRmxINkY0ZjZjU1J1a1JqX3A0U04tY0dmNUdmZ3BRcVJqaVR3RjZsNXk2cVRmQ19VRUN4bA?oc=5",
+   "medio": "El Comercio",
+   "fecha": "2026-12-01T16:00:46+00:00",
+   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/11/Alcaldes-elecciones-seccionales.jpg"
+  },
+  {
+   "titulo": "Pruebas gratuitas de VIH se realizan en Guayaquil por el Día Mundial de la Lucha contra este virus",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeWdhcDdFcEozVkxvWlA0T1FJT3BvNEwtUnk2VTZDTmdvbDBXOGgxOHRtWHViQThZZmYtOXNNc29TTml5N1hoeFJvUkkxcEwyejN6cHV1ZEhNQmpudWZ6a0s2Qko1VTZ4ZVkxUmlFbk1qMlQydS1CMWk3b1lhQjBScXdCUy0yVEpzR21ic1gxY0J4XzM1d3QyZEt2SjVxNDEzRjdTRHpSbENSc3NCMDB5RVBkb2p6OFFVdXBXTC16b21SYzliM2tHenpfSHVrMjMwcW1XQW50bFQ1azZMcHdZNVFHN0Nzd9IB-gFBVV95cUxOdnF0ZFRMNjU1RV8xdzItVDhLQ004Q1VOczl2OGV3UGE2c0V1dmdKaXR0WkhEdFBHc0FRVkxhZ0RIQXlDN1ZxNkE3OEpyajFmUlRvUnNXeWR2amRpX25TcjJ2Rnk4RXZxZjFGQ0RfTDhZc005eC1IM2lJUWFWdkVlVEFOaFRpclFZRjl2ZGp2alBBQnJFald0TG1MMW5EN1pQUWZNNGlIZ1dVbGdDR3NRN3dkX1hQWXpodEdfRDBOVjVoaHI5TjdfcEMwQmp2ZGJSV1lIQ0lralp0RWtlTml2YnpkM0Qwbl9rd2tZYVlVb0xuTjRJUEk1VG53?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-01T16:00:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/GKXMOWJK7JFNDL43KATR2BRNJY.jpg?auth=6867982e143a9c247260c50dcb564acf0d22bcb41aa2197cd3606ed0446ae2df&width=1005&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Diagnóstico precoz del VIH en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQlc4N05GeGFrNDV4UXhzRzRabFFDUlRzQTlBWjNreUdkT2xQZy12dEpmeHlfM3ZqV3B6WHJZdV9KM28tTDZCWXVKZ09pMmh1Z2dpNXdVN3YxWlliVVRZMkFzR0cwRTM2b19MTnVLZkR4YzlFVU9vYUxnVHBLSHNRcWJ4VjVaUGM0N044VFlqdEVaZXJuanNRRm1KOEltOHhkak5Yb25vcE5MaDJ2aEJaaXRGZFZiUnhlR3duZk5PXzJENllZY05OaU9MZUZXanc?oc=5",
+   "medio": "Edición Médica",
+   "fecha": "2026-12-01T15:44:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "¿Quién gana la alcaldía de Guayaquil? Así va el mano a mano entre Fiorella Ycaza y Cynthia Viteri",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdWctdGt2ZXIzZDhrdmpKQTRjVHd3ZmJCMFFFUTBQcWhoZklnS010QUg3OTlheEZtZjViVlk1UVFNUkFoaTFySnNWb09EeFVTNEZEeHo2eDlpM29hWWZqYWp1TGpYZC1udE5OcUY4aTUtY1BJMGRmVWpNSDJuVkxaamtKUjVnMnpMNG4zbVA2QkZQZlM4aWVsenVwOVhxYzdRNjlnNDFCRXdwR1F0ZDhsNHhXVE1PNVpHMmNIT2hwS09yYWpVMC0yOVNxVFJYQ1R1UURZeUNlS2J3MXFRQU9ETk9RWdIB9wFBVV95cUxOYndKX2pvWDNfSWhZTWNUQnRET0xxVElOeWJoVndXS2gwSVMtMWxxa1lOdlRZNFhJQUFOM1IzcDF1a3VVRWVwTThVOXJteTBta200cVNTOXBsSG9vVHVZVnlQVzZaRDNYem1zTzBpbkR5UHpzMVRac25zS29zYzQza25sRUdBQWp0NUQxby1oRFh5Q080MjN3NVFpWUNtSENBSlVOV0hZX2VtSXNkQ2dySGV5QjVSUWEzV0IzSk5JNTliMlNyVTlFdU93clNBLVM2VnB6LVVpdXhKSFUtakxFMV9jVzdWQnl2Y2pRVmtBOUNkbU1aazJv?oc=5",
+   "medio": "Bloomberg Línea",
+   "fecha": "2026-12-01T15:43:47+00:00",
+   "imagen": "https://www.bloomberglinea.com/resizer/v2/F76GXZ7POZHZZMWPC6WRGSLAPY.jpg?auth=38b3d6440d91e5e4db4e219083d345020aabf66bec4b0080c4034a08de6c2397&width=1200&height=675&quality=80&smart=true"
+  },
+  {
+   "titulo": "Abanderada la delegación que representará a Colombia en los trigésimos Juegos Sudamericanos Escolares, Guayaquil 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSDlMUXYwTlpwZHF4TlgwdHpkSEwyaERmYWtWTDVuQWtQTGdNZmFNZ2NNeTl6MWx3UndzTXBmdFZVNjlXeXg3WlNGMTJMSE4tdER5allXaG9WT01MVzFQckIzc2xOZFoyU2NrbkM2Y0tfam4wRHpqdEZUdTZKampRc2ExRmFKRFp1bzJjcENkd1k3UlpHUk5iZlBUVWdBZUZibGJsTDFrdkt6SlI3SHl3UVlNVVhwRThJYXRxZkdXQ2xaOUlHYVJ6Q3hYMEtSdzgtTnk2T1BLMkZNZGxSR2ZhTTlxMW4tY1pYNGc?oc=5",
+   "medio": "Ministerio del Deporte",
+   "fecha": "2026-12-01T14:52:38+00:00",
+   "imagen": "https://www.mindeporte.gov.co/files/01a23217-50dd-7341-9e32-c8debf46a333/01a23219-6c9f-70f5-8a58-6419fb6b8d2f/Delegacion-colombiana-Sudamericanos-Escolares-2026.jpeg"
+  },
+  {
+   "titulo": "Conductor muere calcinado tras choque de dos tráileres en la vía Perimetral de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRUotcUJOZXB6RkdxQnkwaXgzMDZOLXI5bnpFdUNPdGJTSjdRVUhNNEloeloyWkhDV2FKemtGVl9ITWFzTFhqajNMVzg5eWRtWnpaZ29WMVVLaEtzV2ZnbFFfZjVDMFpEWjNIQW14dk5weVExM1Y0NHVHMkxQNVJVWmtOU3M5cjZQRXFuRmFUbzFWd08zUjIxNC1RWXJDY3ZqQURNb2JFdVZmZU9ObzVaUzFtYTRoZDNnR3NBTVZTUXMweUJBTTA5OXNQOGY?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2026-12-01T14:32:15+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D15170F54584946781F161818524244761113-2000x1125.jpg"
+  },
+  {
+   "titulo": "Talento zuliano dice presente en los Juegos Sudamericanos Escolares Guayaquil 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOU1VWlkxT3JyZ21hbUNuc2pJczd2NlhrMW1kdElXTThCY2RaRlNsVVdYNC0tTFd3d2VsSzNKVHNFZ1FndjVMQmlhSUlQNnl5aEdZa1kxTS1FRS1ncy1haF9BaDlrMm0zbjhZX1IwOTZfLU9nWHVCR013UUlQYmFwSmVkeHRrNFhINE13TUktNXNadG16U1I0YWcxdEN6MlNEdmlXM1BibHVYV2hOSjZQXy1aZ3ZTb19uYS1Gd3p3?oc=5",
+   "medio": "Deportes Digital",
+   "fecha": "2026-12-01T14:28:04+00:00",
+   "imagen": "https://deportesdigital.com.ve/public/wp-content/uploads/2026/12/Gemini_Generated_Image_kodfuekodfuekodf.jpg"
+  },
+  {
+   "titulo": "Tragedia en Guayaquil: conductor muere atrapado entre las llamas tras choque de dos tráileres",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMlN0a3RUZEFyTm1OcWJ1WG9aMEljWGpKTzJteDlYOXdoNVV0cXJwRE1TQm9OaklMNmdaUmlKUFBWMU1fVzRCbERqZHczaU9Ocnc4TkctbGVpVlp0LTJ4cVpwZ3ZEX3JlNlhSTmVUX2xWRzAtRzZ4Z0M4VTBueEt6U2ZSYVVsUDFqeFltMDhYQVZKWkkxejdkd2J3Z0JvMElHTTZkcnpTM3hNejJGQmQzZ3B3OWVERVM4U0E?oc=5",
+   "medio": "Machala Móvil",
+   "fecha": "2026-12-01T13:58:53+00:00",
+   "imagen": "https://i0.wp.com/machalamovil.com/wp-content/uploads/2026/12/WEB-DESING-1.png?fit=1920%2C1080&#038;ssl=1"
+  },
+  {
+   "titulo": "Conductor murió calcinado tras choque entre dos tráileres en la Vía Perimetral",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZE1ZUEFDN1hTY1VkcWprNXAyMnY4UnhyNEx2dDVuaHRTU1h6Z2JyTlA5dVV5clQ4UnZpMlplQ0pnbmQ5RGFqSG1KNVpfVzJmMkpRT3R5dEtrOUsxVVZUTGYydVROZFFlNnZMcU9DMUdQTjdZeVZXb0xPVHdfbGxXVDVWSHZSODNOamxFR3pGQk4yZlUycDlCSlJPRHJ3dmlGckNSdDhrQUpEU19RWDRz?oc=5",
+   "medio": "El Comercio",
+   "fecha": "2026-12-01T13:46:46+00:00",
+   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/image.png"
+  },
+  {
+   "titulo": "Diferencia de 4.027 votos entre oficialismo y correísmo con 98,3 % escrutado en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbmtoMEJSSmxIdENONzd0azYta1FwQkFERVpqdGRWN1ZRc1FXUkFfbDdTeUF3aUsxUkxQSGw3eDZONE0xWXVwWldoZ0M5a2pWWWs4UUpLSUtQWnFYak85c3hKcGdISHl5ai1jQ0JtZDdHdFZaVVUxbTd0ZWdhRFZXeXhpSnpVUnZSUGtoX25xWDNxV0h5WUR5clBUbmZ2TzBHVld2SHBrNDIwdXdHY3pLU3RCUWJMdFFiNktWT0hRWFpUQ2tJZmQ1S0pFM1lhUnZNRFRsQdIB7wFBVV95cUxPNzlqbXFmV3BqRDgyRFk3NFQ3aUVlRkVKb3VPQVVIUXBVQ0F4MFRaUWZleHJ4RXEzdWFVcEhyOW5ST0Y0cWRmVjdQUmgwNVVNa1FrWTdsMXRCX0I1MDJGRVNZYUVBXy16bUY5UFRYa0JESGxGS0hmSS1xemdZb2xjeFlMUTVWVF9JNFRHX0NVSzQ3S2JLRFVDVnJ1bkZLdzZiZVFuRGdqV1cxdGV1Y3Y2NHNYQWxTQjZ6clpyY0RrUzR6OWJ2NEFYSE90ZzFYSEZqNmlUb29DSnhDN3FBeHo0X2laWXg2M1kzWkYxbVZhNA?oc=5",
+   "medio": "Infobae",
+   "fecha": "2026-12-01T13:17:00+00:00",
+   "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png"
+  },
+  {
+   "titulo": "Conductor de tráiler muere calcinado tras choque entre dos vehículos pesados en la Perimetral: cierre vial provoca congestión vehicular",
+   "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPZW1HRnZqNzRiMk0wMjdDNmRmU0VuNDlGTVFhVGUwZUhySGN1SVYwVy1nQTFKbHhDZjJ0Z2JraUM3Zl9JZXliV1BLcFM3b0x3cG90bjk1dmRESnpEOHRuTDZMWmZld0E1bWNKWmd6U0M4bUUycGpSV0JFenVBZ1BXRVlZaW8yS0k4VFpwVVFlV216ekhkQjZRcmRoa0NmM1lPVjZuZmxhNWotUFFHdHB3MFUySlFOTC04eTBFQ0FISHVMenNDa0NwdXo1Ykx6Y0ZDak1jYlp4RS1IeEVBclJUWHlBLVRuZXAwYTNSTHFMak1Ha2p0SmgtWWpXQ0g4TkdOM2FscEpqTTI5TFhjQnFhYW9Oa2VnUdIBqgJBVV95cUxNSzVfdFVfSzZ5MzFyeGtXbWNxaDU3X2dXRUVuZkZuOTNjZ2h0M3U2ZU50eU5sTnljeEgtUWg0SFp6Vml6YUQxUkVyTTlhWWE4OUlCSnhwRk4xa2k5bFllVUdNOG81OUIybjRMNUxxeHE0V1V0N2tZUnZ6emJzY3J5Umw1b1Z5cFI1SjBFNV80YTI3TXpXSDlNaEMtS3pGaldxdDdJbVh4R2RjWUpwN1JpS3p3VUhCMkQ1b0lEQnpXUEo4SFZZMG1ZUHRhOUNMWUJiR0hWb3J6NjMwTlA1SU4tcWZiY2RJZmxRaDlXbGZjQ1lYUmJzUVBOM3FYVkUyNlVqenNyU1BuMW45REFlSU9xMGxodGczVU9Hb2RMX090UnhMakVpTVlmU0d3?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-01T12:44:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/GAKCDJCACJBGLHUPMIMLN57CCA.jpeg?auth=ca5e97f66f4b14f24942c9228e2da612deec397c7eb913f979f6883e6779842d&width=893&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Trágico choque entre dos tráileres en la vía Perimetral de Guayaquil: un conductor murió calcinado",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaVk2aFBQMFZSdktCSFdYRi12RHlXbWxXdzEydFNINnNaRm5BR3lKc001TjVnWWNMZnZJT0lfRmlxZHlDSzM5b2RsNzB5d1hsVEs1TWNoTkJUeUNpdTFKRGE0cVBqc2pjZTJZWEZZeDRreDhfRm1SRVFoMXhjempLdVlmbFY1TC00ajBEUXdwNjJZTG5rSlVQcmpSZDlFejZVMWR0dFItUllleTdrMFQ2NElMNnlHeWtUYkRpWFJUd9IBxAFBVV95cUxNbXNuWTVNdnY1NnY2MU1GME9Za2xPTjBvS3VhRF9lX0ZhMmw5dlU1SFZMM2JNZll4MDRyRk90dG95emprMmF6VGlVVXJHS3E3WUJ4S1V2Z0k2WDNwUzExT0xkaktvNzlWTlZkTHBNU2pNN0Y0S3M2S2R2aUJNZGpxVm1xV0ZOclpKdy13SlpMTkhzcEo1b2s0VjB3QXA0MU5HOEwyQzBuSGVtSVFJalQ3YlVYRnFVM2RodGlkaGJEY1BPYi0y?oc=5",
+   "medio": "Vistazo",
+   "fecha": "2026-12-01T12:00:00+00:00",
+   "imagen": "https://www.vistazo.com/binrepository/800x600/201c1/600d600/none/12727/XMUW/hyc66w9wmaaprwh_2781448_20261201075445.jpg"
+  },
+  {
+   "titulo": "Conductor muere tras choque de tráileres en la vía Perimetral",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORmtxaTFsTFNiRVp3NkhjQkZYY3hYc29kOXZqbWJFWWdPM2Iyc2U4R1g4YU84OGYtU3RZRG1XdmE4ZTQ1WlAzNWxwYjlERkg2SHhpS2VWTHpwc19lZzlwUUlvZVRLaTEtMGRFUGtmMFFiUWo3RGJLaVYxQ1BJNWhwTW5pVGppTm1fV0N3Z0FWSUE3MHZFenhSb3czXzVPVWZ2QWdMc2Q2OWxGT1E50gGyAUFVX3lxTE1sZjJzVngydExTcm80UHRmUWtFT2hHaWt4ZlNhRFZBT21HWkQ3TURTT0wzWXFCY0tWN083NjRDcWVRMlVHQVc3YjFQSWFnM0pBN2gtbU5weUVKN1BKek5qekFBUUtXTjRiTXN6d0cwVDFySE0ySUhNX1IwUXR6bUZwd2tHRzNUbG8tR3hDcXhGeTg1Q1RfalRBdVd6ampTN2pXTU9jYmNEMnd4YXlLdGktOEE?oc=5",
+   "medio": "Ecuavisa",
+   "fecha": "2026-12-01T11:52:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Mortal accidente de tránsito en vía Perimetral provoca caos vehicular en el norte de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT0hmWjVEd01nVlRXSFZxVmxtbnNfWTI5dUU2ZnE1TjR5WUs3bjB3UjlBOUlpajRyelU4bkswYTE3M3M4eXdfdE10aWZFR1pvLUNkNFVBUlhtWnEzMVZ5OXptYkNDamt2YTd6bGJPUi1ldkpYNklmZnh1Q183Vm1JcGNId1VxaFlCZXNnYXpKOWM0UG5jS25pSlpESXhaODliWEE?oc=5",
+   "medio": "Primicias",
+   "fecha": "2026-12-01T11:25:52+00:00",
+   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/12/01/6b0ec2e43be30.jpeg"
+  },
+  {
+   "titulo": "Sancarlina Yael Nazal va por su revancha en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdW10Um1kYkdhQ2lwYkU4RDNhaFlCUEZpdFJTMkpRQjY3eUJOZ1puaXdYVjV5UUgxTzliRFRMYWNYN1ZNUWpzeUdhY05yUFBKYTE5LWlSS0xjeHlJLVNiYWNCVUlpRmJuNy1aS2lncWFEV09tS2NPT3FWRkVHTkxySg?oc=5",
+   "medio": "SanCarlosOnline",
+   "fecha": "2026-12-01T11:08:00+00:00",
+   "imagen": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdE0HZR8afOS8JF6dzvtHaMJfTd0qfkbe7uB9UAwP2gHiW-RVmHI3IsW9QZCcMzKoRIKpfXQDcdAtsfNgyr2XNqbnDQUFIgPwfDG9iuQT3Mdt6GfcrxD7cb3ZdzbFAGxDq0a9FEi0_5OERf6-e6N7m5PmhdTUQrH4C0EuYgcZ8zFTY1HzYMFy7NIV_bAk/w1600/Sancarlina%20Yael%20Nazal%20va%20por%20su%20revancha%20en%20Guayaquil%20%20%20%201200x800.png"
+  },
+  {
+   "titulo": "Municipio de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZVBHNUdzS2Fld25oMTBSM2NWOVEwZVd5bnR2RXBWUnJtT0tuYWl3TDhQMzhIeVlfTmRoQVpuOUpmSF9rRHRPTjhQYzRpUGJjN3FWRVZVMmxoOVRLNjlBTXpWZWNtckxBNGQzMGhFZXRjZUZ0cDhnZEwtZlJOa2h3SdIBlAFBVV95cUxQdms3WkktbF93OUc2b05TZjlMVGh2MXkxb0wzSzVwa19TamRSckVQakd5eUtCRkZsWTdiaEFBZDFWRjNaXzJYZlRCUFpkcGFlN3A5TFN1RmRheHlaNU9STEtLWmJVZi1LenJaQ200bTNqWlZJenAwSDl2T3RKRzUtVnREajV2TDZVOGwtd3k4QjdRZzV3?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-01T11:00:00+00:00",
+   "imagen": "https://author-service-images-prod-us-east-1.publishing.aws.arc.pub/eluniverso/befec7d6-09f6-4046-8889-1daf6cf5c7d0.png"
+  },
+  {
+   "titulo": "El oficialismo y el correísmo se disputan Guayaquil voto a voto",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR3NDSmRQaXl6VjJ5T3FFX2dHdDEwa1VqbGZOZFB4ZjFPSG93M1NwcHNGU3gzRXN6Wm9GZmtKd2loMVNwaXlud0JrdmlNZkg4c3hXVlJfcXFSZWVYT2VsdGlQd2M3YXdXTGg3am9uQ3E2M19NNE85UlI3OGNNd2hLNUF1dGlHVi1XTS1DdXFqcnN0MzltVEpWYUhTWkozemlzSWxF?oc=5",
+   "medio": "Radio 3 Cadena Patagonia",
+   "fecha": "2026-12-01T09:41:06+00:00",
+   "imagen": "https://radio3cadenapatagonia.com.ar/wp-content/uploads/2026/12/vota.webp"
+  },
   {
    "titulo": "El oficialismo y el correísmo mantienen disputa voto a voto por Guayaquil",
    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYWRhX1o5QjhfU0FmbWhidEZhWDRHdTgyYWlGbGVITUVVd0UzNW5rTDNQSm9qUEFLaUNlbE5BOFZ3SFlMaW4wYzJIamk5cVBvc0c3azFONnlNdkpkOEdhOEQyRHFLRjNrWXphR3pRbkZVOVNUUHItTTVCT1pnTHNYMWY3d1JYZVBMcUg0cmVMaHM4RVUxTGdpUEI0bk4tUlhTU19lZjVpZ3pkS3VwMXM0NWtOQUpwWVl1eFRFakdBRm5KYWl6a2daNzF5QdIBywFBVV95cUxOTFAzU3hfeVVhdG1lbFBXbm9jbTY1eWJtcGl5dks5bzkteEh4bDMwVkRBM0swczg5WlpUT09zZGhzejdjSEFha2I5ZFBoOVJQZWd3dnhLWk5wNmNfMmRMdm9sb3d0enVLUHJteHp4V3JadG5sZUNJNDRMajh3RzlyX2JKNUgtTFpSRmZjX2hkejk1QkVONnpUYV81bVNqYldySWhrdjlacy1mTXM0T0xPcUt4M2h5RVcxVnlOU2lDckNxTUZ5MGtZRGdQWQ?oc=5",
    "medio": "DW.com",
-   "fecha": "2026-12-01T06:33:45+00:00",
+   "fecha": "2026-12-01T06:33:50+00:00",
    "imagen": "https://static.dw.com/image/74770597_6.jpg"
-  },
-  {
-   "titulo": "El oficialismo y el correísmo mantienen disputa voto a voto por la alcaldía de Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQTg0OW9WMVg4TnNWeDZmaFdoMXluWlJYRVQzR2pYbUZDOXhEaUpidTVfRWcwWW1raUhCWXN1U05LZm5wMUNwbmRTaFZPVWF5MGs2a2psUlItSVkyR0JPZDRTMlR2dE1rckgwcEZYQTJwaEZUeEliRmZhZFRqd0R1YnE3MTFTODRnSEtpSkh4VjFDdGJGOXVjd2JqQ2xRQQ?oc=5",
-   "medio": "Yahoo",
-   "fecha": "2026-12-01T06:28:00+00:00",
-   "imagen": "https://s.yimg.com/lo/mysterio/api/3f39580525f68323f1d43ad4d67dc8cf7243dfed7776b3076d928bc041278a56/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fdeutsche_welle_articles_es_448%2F7137520683a59a4d4b06485ed3d42a8e.jpg"
-  },
-  {
-   "titulo": "El partido de Noboa y el correísmo mantienen la disputa voto a voto por ganar Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNUEdPN2FTY2kzTk9ucjhZbUdfY0drMm5aUDI4dVBwR2hfMGdTTmZIRU5GcWZsRThkaG1fMVBWTlltQzNoekVTeWl6Wk9mNVVXc3V6ZWlKVlVRczJSTDVnMS1PWmhoZk52dlp1cno5UDNMcDFNbVI1ZXYtTUtIN0RJeDE0Yy01RDhPT0llNWhRaS1yd2dGMGI2ZzJKb3VQRUNwX3hZaFBZc2Y4eXNJVURvMWtMOE1MRC1zQ21jbTJNSGVZR29wdWhWcE81VGhpemtOUUdfcFdMVk9scG52RmI2NEJvYUU2bDNnT0paekkzQnhXY01tZWh2UW5SRzdMM19SZGhrY2pGSG9OUTBiamljX3kwOGw1OHNIdWVVQzd0TzZZb21ZRWFTdFhjRGc3YW40ZXlR0gHHAkFVX3lxTE9jMHdzajhXU0pYV1BudXZ6eW5lZDA4UVpzbzRGX2RiX3JuaURWejZ1amNCa05vb09kS0tSemZYUm9mYTVYMVNvMlhRR0tENTR0VVlXVVRSMlBlYzJVTDFIcEhYZjltVGFBTVotWkZFTjM3RkxTWkZsd2VFbmFEcTlaREljbENFY21raU5vbUpTcHMydk4xbTBxMzhhakRLSGdzQ3lKWVBVUWw1Q1kxbDVvY1ppZnVaY3NiOUJDLWxtN3JpN280enRZenAwT2ZIS2dDUzRuWm9sUUdxM0Q0dXM4VW54a1JTSmd6UkZIUnVGYUZWdDZlZUJUSXB6cm1hVXltNXZQRXJRWnp6cnRxNThzQ1F0b1BlcWtKQ3V4elM1al9YZ2NxcEtxcTBObXhMaHpSajhSVnYwMW9pZldnYkdHZmUtY19uNA?oc=5",
-   "medio": "El Comercio Perú",
-   "fecha": "2026-12-01T04:00:24+00:00",
-   "imagen": "https://elcomercio.pe/resizer/v2/Q7JPHKOTERAAROHYPBJ5OJC5PQ.jpg?auth=96728feb1fbfa1327c4322d05dceff291a474f3b2666005625da3ae0c9297c5c&width=980&height=528&quality=75&smart=true"
   },
   {
    "titulo": "Resultados de elecciones en Guayaquil: Cynthia Viteri y Fiorella Icaza disputan voto a voto la Alcaldía",
    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOS2RuUXJhbVB2bFBUNmF0dTJGc2JJQmlnS1EzQTVmdDY5emE4b3RTb2lJS2YxMkd6OHR3MThDcXFaZEZ1WGlrN1VvRFNKSWMyOVR5RGhiNW13RTF4bWs0X0dqMWRvOFBtdS1HMGQtWDNVMnVveXY4RjVhVUFTbUpIZFQydG53a05hN3lFZFlZa1E5TWJlMTNZTVF6OHlBMU0zdzJYekJDcDVKbVFXZ1NmaDg0VEtPUVg5ZEdZa3ZjU0JlS2w3U01MeFpZQzNYNEdJQ1o4UjJsRnkxWjZSTXFB?oc=5",
    "medio": "Primicias",
-   "fecha": "2026-12-01T03:29:43+00:00",
+   "fecha": "2026-12-01T03:30:00+00:00",
    "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/11/27/6b0a04eca732b.jpg"
   },
   {
-   "titulo": "Abanderan a delegación venezolana rumbo a Juegos Suramericanos Escolares de Guayaquil 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOHBqS2ZaZ2wxVDE3TlVBcUtHeFEtajZPVUt4OS14T1MyUXZBNHg5VjM2c1hrdHVTNlJ1Y3ZSOTJ2SzlfakR1dVdBb0VwS0hqbnY5Sy1sbHpTMi1fWUxmUWJIZWJsLVhlZFk3QWcxRkFqdjBFb2JHR3JESGRLaG1kcUJyTVBHbjdoclAtb0lPa0I3U3BZT0dBZHQyclZ5ZEY0RUIzdTVIdWtkNXUwMkhWWVdQbFZyVTQ1OTRHelBmdkRlTXc2TVE?oc=5",
-   "medio": "Correo del Orinoco",
-   "fecha": "2026-12-01T03:29:05+00:00",
-   "imagen": null
-  },
-  {
    "titulo": "Informe desde Guayaquil: Noboa celebra resultados de elecciones locales",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTUNfdU0tMndRTU9PV3Q4ZUwxMmlhLVpIeThZTTRsNTl4TnU5UjN1ZmZ2TGVZVkxBc1JhLXREQ1RkM3pjNFFZRWVHVkxNMjdpNTg3aERfbzNwQ0kxVFhRMGVyZHBPME1PQmJIRTdrZnpCSmFSU0pzX2ZxUWJVTVR5NjlXRTAybEJxaFczYlFtOWxkQ3hDTUV6MTJlTXhyd25YcVJ5WW1iZllwWmFVZl9FUGlGMA?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFRFYkxrSmpCR2ZHNWk5N1VaSEpSUnplaEVLTHZWX3R4Mm5faVlWQWtlZVc3VmN5bWxkQmR4MHJObHdqYS1xS1FVak9FYjlLUk83azliMEVIcVVfYm5Gc2U4NTZFT3JYUnRhaU5oay1lQ1JaZjU5aUdxZDJQQzlVQmt6QlZ2bnlLNHM0SjRoeTB2NzB2T0hLV3RYUGdTSDJ4cDBjb2MzSWxPaXdySm5xWGcxY2ktdw?oc=5",
    "medio": "France 24",
-   "fecha": "2026-12-01T02:36:46+00:00",
+   "fecha": "2026-12-01T03:29:49+00:00",
    "imagen": null
   },
   {
-   "titulo": "Guayaquil capacita a artistas y gestores culturales en la tercera edición de Puentes",
-   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNXzlFbmJwWTlSUTJNZWR1aXMxaE5reDdKaDY5dWs3MDNfU2Rnd2NTOHRXWDFRMmZ6Tjd6WmlTblZlOTVfZW1KYS1Bbkp2OWk5NVU4azNFYkYwRmNLaEVaSG5wUVByOXZMTjlpOW1QOVVKbVc1SklnMXhSNG94dUcyb0l6a2gxZWhhODF2VDcyTExrUG5jMDRMVDVkUkdud1FSNzNIMFd5aWVtUVZVaFBSdXBzRnQxWjRnZjFZV3ptSDZxdFBFTFotQ0Z2R1IzS2JXU3BPZWZhVVhEOVMySVZsdlg0TGVYZ0dweS1yS3RYRQ?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2026-12-01T02:14:00+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/11/17161D524C42456D16160F56504945781F141E18524244761711-2000x1125.jpg"
+   "titulo": "El partido de Noboa y el correísmo mantienen la disputa voto a voto por ganar Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVGtGeC02WF9Cc19EbURFN0E0bUV1QUdmcndWOHg2OE1ENDFJa1ZtRWJPeU9HSTd3Q0FiSk1MZXVaVW0ycTYzMURXX3VTc0kxdlF5dEJGLXhhZnpRMENpaUt2Z1NzRUFBZzVkRkxSVk9EVUM4TnlWQ21DY2ctQnBjbHZxb0ZmRnVHVHdhaEVsanhVckxlSkUzQnZ0b0lCREozWWdnZkFZeWVRYVhMWm9mMWE4cFIzWGdr?oc=5",
+   "medio": "El Nuevo Diario",
+   "fecha": "2026-12-01T03:09:36+00:00",
+   "imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/11/El-partido-de-Noboa-y-el-correismo-mantienen-la-disputa-voto-a-voto-por-ganar-Guayaquil.jpg-1.jpeg?resize=1000%2C850&ssl=1"
   },
   {
-   "titulo": "Guayas y Guayaquil: Antonio Orbe, en los últimos puestos por tercera elección seguida",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTXhPalBhTVdnVkdwZ3hHN0txZUozSjNkWlFKclI2ZkxvSTQydWJnU3dFZmJXTXZDVWJfc1ZRUkdnTHB4QWdielB1OU5maVFxNzdscXhqWEduYzVyTHdHYlBsWmRFQnhGTkhPRFlncTJOM0FjTjFsX1FkSlpHcjJ5MTNDcGs5S2R6WV9NM2RZN0NZcTUtSWpZNkh3bXlXZnN6LTlCZF90amhOQdIBrwFBVV95cUxNXzhQTzViTS1vZEM0UmdjRWE5RllMaF9BbnExVkVmQ1hUTmpGbERZQ011VDhCQk9iM0xVYXR4VEFqQ2p0N1pKOEtEM0NPNFB1MHVrRFg3Y0RjOHV2aE9OUGJIazUwcXkxbVZUbFZDUDU1emFKUk8xb2RVcS1sdUhIcjgzYy1ORlZZdWtaUXpOTi1RX1FQR0cwaEZtN0VUcEdoLWJyTXZTMUQ5NmhjSzRv?oc=5",
-   "medio": "Ecuavisa",
-   "fecha": "2026-12-01T00:51:02+00:00",
+   "titulo": "Candidata correísta a Alcaldía de Guayaquil denuncia inconsistencias",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDdERjBOa0lLZWFPMFUxNGhsVUtqTDdvQ1Y2RTVfTVQ5NV9HV3EtYmRCZUhMeHFFUVotQzRBWWc4TjRRbURfRlZ0M1FEV2ZZN2Y0VF9HRndsUTlwWGJtWHZVVTVWNW5QWDVhSkFRQTI4YlV2NFZiaUJ3bklsNW9vZmk0NVh3VDNSVTQ1S1RDM21wSlIwM1ExMXlvWmFVVnJRQ1FORQ?oc=5",
+   "medio": "La Radio del Sur",
+   "fecha": "2026-12-01T01:51:37+00:00",
    "imagen": null
   },
   {
-   "titulo": "La empresa Andipuerto operará por 18 meses más la terminal granelera de Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPel84MTB6YlpLNExGX0x2WXRKajl2Qk9DRTZyUGZHckFya2lFVUxuT2RQQkgzN2E0bmNlSml3NVNqek9odFFlb0dYM2lCVGxHdm1mRGJ1UTdfYVU0TnFQekR3VEo4OEsxanhSSmFHZDE5aHVUZ2dURzB5SHk5cHpmMC1mYnFzTEF2elR2VGw2aGpjSTdtX053M05CNHYtcG1fTXFEMW1FOU9kR3VGWTd5WUJuV3DSAboBQVVfeXFMT1VQMXh3SW1xbnY4MmFNMTdkaE9PNUdRdHRVTm1PSFNEZDVmdTQwRGlEQV9sTWpjOThPblBzeFhpWWpfY09iQldnWGFwUTJOR0JjSGY2WENvYnBMQl9yNy1TSTBEd1pLc1IzbFhPRHRHS19OZ1dKWmtmREFFcEdJemJPVl9BeE45bUR3VlFQZHk3eDlVWjNDcDk1R2VjUkNqeGNGc2hRY3pnZzVUcGZITUVBYXRadWJpYk1R?oc=5",
-   "medio": "Forbes Ecuador",
-   "fecha": "2026-12-01T00:45:00+00:00",
-   "imagen": "https://statics.forbes.com.ec/2026/08/6a8c7350163cb.jpg"
-  },
-  {
-   "titulo": "Guayaquil y la mayoría de ciudades de la Costa de Ecuador tendrán clases presenciales el 1 de diciembre",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMEp4a3dsb09hT1VESE01ZXdwU0h6ODlNVkVZM3N2Z2RnRTRHME41NEwxblRHUktqWlVMRm1ScnQtN28tN3B1enU3QUNOUVhSUFZLUUI0QjMzLWlVRy13R3M4ZGJNaVMtTk1WNXp3OXduUEFiM3p3VkFTUF8tX1oweWk4QWFoZVBlOTIxRm4zNTg4ZHRWU09hekRDYnZzUGdNNmFF?oc=5",
-   "medio": "Primicias",
-   "fecha": "2026-12-01T00:42:40+00:00",
-   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/11/30/6b0de8c8f3ea7.jpeg"
-  },
-  {
-   "titulo": "Elecciones en Ecuador | ¿Cómo están los resultados por la Alcaldía de Guayaquil?",
-   "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUE9fTm81Z2VnbVJ6dmtqU3pwTU80STJocDRDTUtGR3VyTkFwb29EYWxLc0hobW1YbHBsTGUxWXA1aEJfOVh5bmhTa1JwN3dteGhTQVhTOUp5VS02VjV0X2kxNkJnNTA5Q1ZuZGV3S1pPZ2pFMzdxS2hWcjBFU1k0MEpMRGJtaDF6dGpVVzdRMmhOMlNBaFFOMjFfUXdHX3RpSVdsSS1VQjZPQy1yUkpDU0hiWHpibHBSRWNhM2JMUXZhMEhLS3Yza0V5c2s0S1JaSFpsLVEwLXdEUXBxU1A5a08tQlBlOHExeVdKZkpaTnR0bXB4UWVKLUYzQ0JOYXNydnJ3?oc=5",
-   "medio": "Primicias",
-   "fecha": "2026-12-01T00:33:13+00:00",
-   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/11/30/6b0def5021d52.jpeg"
-  },
-  {
-   "titulo": "Terminal Terrestre de Guayaquil reabre sus rampas de buses tras concluir reparaciones por las lluvias",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaVFiQUlwU0trRGNBU21yalVFTmhjXzBXSDF3ZmxYVTU2ZlJxdEdvWWxObU1NTFA2a0ZtNjZYaGdhWnJ4VmNkVGRwZkhtSlJLS1ZRczNiNURiTnU4eXlJQ0lrZkhFdVVBcTM4cHBZcDNwZ3hmbXZJRXA3NXZ6VWxrbVhUcVNrM3E1ZHA2alpjZFI0eXQ5OVJrY3JiVmN5WmxkcFphWGo3SEJvMEktdmpmY3p2UDVtMVZZWGRJY01iRWxsVU0xR0lOZnNhYm9OeEZVbHNCS3hBNnE5RV9leFE?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2026-12-01T00:01:20+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/11/17161D524C42456D16160F55584944711F161B18524244761417-2000x1125.jpg"
-  },
-  {
-   "titulo": "Simpatizantes de Viteri e Ycaza se concentran afuera del CNE en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ2ZmWFoycmlRaGNrNlZ6SkYzRHFJQTUxOUU4YmxtYzFDVEIwNGNfRjhTZUtJclZEbzZ4VW5ZQ1Rfd1dBVVJrd3U1MG50NWpGbGNpMGx4Ykc4VXZOa28zSW11OWhibHRiYmI1enJ6d1FoMTR4MEIwSE0yM3U0cmJLV1JHUU5kYmZjeDZOYmo2UnlmMEYxQmVaWVh2aDJQX2FOZFc1bkIybm9md0FvNzNLUEY1MGRHbzJGOGtseEN1STE5RVFO?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-01T00:00:47+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/11/30/6b0e0d63a4bb5.jpeg"
-  },
-  {
-   "titulo": "Obra vial en Guayaquil: instalan las últimas vigas del paso elevado de la Juan Tanca Marengo",
-   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZjlySWpXdmlLcEdQTHl3aUpoejlDZE9kXy1hYWEwQUtUa0s0ZHlRTEdCc1ZNSEg5X3RDbU5TTjl6RkNibi1hMHk1cU9TaVFaak0xQnN0aDVvc05lX1o0cjhCWVFQSkhVazM0aXRGQk1fZDQ1TkNfRUJESkJaaHM5amh6MDBwdEZfQ0dRSklyQmZObWVNWUdrOXRsRElvd25zTmRnZXFhWjU4aDBHSHZUUHcxOW15UFNIbDZxalVVWXVZZXZyZDg0d3hvclA1UzVy?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2026-11-30T23:46:00+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/11/17161D524C42456D16160F55594940751F121A1852424476151F-2000x1125.jpg"
-  },
-  {
-   "titulo": "Polarización nacional, pulso en Guayaquil y urgencia climática: las claves de las seccionales",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMXN6WGt2MEUwNDFxZUxkZ0M3azNTeXBvR1A0UWVwM2hKT1RIamJHWm4ybUh6OXEtcHlVazdZa0F2UThoajFIc2RGd29mMTVBajRIUHZIaE5WYmhmQkRyLUNGR0ViQWtNdlJWWnhwX2JLWEsyTnVpTDVJTl8zODBPakhPOGYtbDV0T2xDc0F3WXJVekU2aUVwRU9wZnQyVDBUN21PRzc1ZzVicDRIZ09GTzk0YzM0OXVJUTJCNVF0S1pCN2ZDLW4yV2RLLWpqaUZGdVQtSTk1WjNHZw?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-11-30T23:42:51+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/11/30/6b0db8d2866d3.jpg"
-  },
-  {
-   "titulo": "Team Chile Escolar ya está en Guayaquil para disputar el Sudamericano Escolar 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUzJtdGV4Y21uQkJWcTJJZnU3Z1FBLU1oYm1uVktHR3BJNXJKWXFCYWdRSWhMQl9DbnZFcWt6LW5YQndWc2xINUV3XzFtMkFGS20waVRQenhSZ2Z3SXotTXVSVGZxbFJQeHc4Ymo1NUw2SWdqRGZncXh0c2o0WFN0a1l4Vm9uV0lucl9BQ3FlNTF4N0lpS2V1SFozbVBqQlRoYTdsaEM5aTVjdmlmSnZKM2U2YWR5ZnVRcWc?oc=5",
-   "medio": "Instituto Nacional de Deportes | IND",
-   "fecha": "2026-11-30T23:20:32+00:00",
-   "imagen": "http://ind.cl/wp-content/uploads/2026/11/IMG_0760-1-scaled-e1796080529355.jpg"
-  },
-  {
-   "titulo": "Tras receso, la Junta Electoral del Guayas reinicia escrutinio en medio del empate codo a codo entre Cynthia y Fiorella",
-   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTlhVYWZaaHVIZ0E5MDZsZ19KLWt0UGR1QU1rUzJyYW5lbEZzT0x4NEhaUWplZWNFZHFTNmpUSHo1d0F6RlYydzVrdWU3Zi16MHdEOWJyWFplOHQzVXVqanh5aV84R1V3cGpCNjhGX0hfWkFYWXNGcmxaWUh2YVRhSFZ1emFGckdsLUJoRGNnVFZSb0JkSEdKWmVPaC15cXpxaFBEdWtlVnJkZ1VSMnhWQU5raFJSek1zYzN4Y3JwMERuQmdRa05ZRUpwUDM2ZFZGX1dxTVNsMWtua1NpY0oyeXhGZThTUlVfTWlDNVE5YWU?oc=5",
-   "medio": "La República EC",
-   "fecha": "2026-11-30T22:36:25+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Resultados del CNE para las 25 alcaldías de Guayas",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZnZkal9sTDczckJ1R3JnQlh3R3pOS1dfUFhiOTh0cHVVZ0dDVjRGOElqWWNwTGwzSHlNNTZGcHJQNGFyam1SS3RXbGsycEhhYnZYenl5TXNEenR6Q0ZUTXY3WTZ0OE9hcFVaQm9HRkU2MXJmOFAxTTYwOEdtckNSaXJ4TEgyYkxEd3JKS0Z6cEtQU25FWjZYOFhGUUZaSlZ4THVWUldn0gG6AUFVX3lxTFBZRzFPZ2VWOEtjSHg2UUM1NUxlYjF0QkRXemxFSkhtSE5hbG45SW9jZXRhU0JDd0tJN0xlR0lVa0tmckowenhyc29XV2J3aFI4Qm9FaXZtbkRkQnM1TDYyLTBpRnNxNUZoN2lsMGg2S0x5Z1lCUUhPeXIxdmdpNmUyU3d3cU9ib1VkdjR4RzQtUW9WaUFCRkRRLXFOdV96SDhGOWxBc2J5dUMweEVjMHZWMW9MUzFVRldpdw?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-11-30T22:34:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/FP2Z6KNBNZCLXHHIAKB3TZKVPE.jpg?auth=ec3ffb1d844f360188611316fb9c42d7946a18b7024ee3828c937ab8decee3ed&width=958&height=670&quality=75&smart=true"
+   "titulo": "Elecciones 2026: estrecha diferencia entre Cynthia Viteri y Fiorella Ycaza por la Alcaldía de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPY1JHVTl6MnRzMkJDS2Z0azE5WjhFNnZNOE1LQ2JpbTlPLTU4QU95RE42cEltbmpwUkFhWDRWLVN5Qjh6NXVTeDUweHBFZzBTVE5ESVJfU2FZbi1WLXJwNzc0MHdseHg4M1g5cGZacEZVTG1kLUJ6bG5sMEc0SmlMd2x4NW5xNzZ2RHp4bU9zc3B2Nl9JQndnSjhJNzVaUGJReGZrdHNsOXBJampfdi1rN3lwZ0lESGFIMzc0ajQxMXdQQV9Od1FHNnJ1RThPZ1A2MnBtQUN4SVBHYTgtMjlWdWhEMDBNLVNuWWxtZ0FGS1BxbUpKSmJYczJMbUdrS0FsMTZyYw?oc=5",
+   "medio": "El Telégrafo (por eliminar)",
+   "fecha": "2026-11-30T22:40:26+00:00",
+   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/8d969d45e143c5cc2af869f829151e9a_L.webp?t=34b4c57ab0b9"
   },
   {
    "titulo": "ADN y el correísmo se reparten los concejales de Guayaquil, y el PSC entra con las justas",
@@ -135,293 +422,6 @@
    "medio": "Primicias",
    "fecha": "2026-11-30T22:33:13+00:00",
    "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/11/30/6b0df59246526.jpeg"
-  },
-  {
-   "titulo": "Guayaquil recogió más de 3.100 toneladas de basura durante las elecciones seccionales",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUnhTc3hxWEsxWWhFZ3ZrellHRW5Eai00RFprWnZjSVpLZFBCZkxFWk14alM5U0l6NGR0c2hOVTZ4bWRVdUp6cjczSGpDVnNPV1h2Qk8tV2lqMlNyT3AwSlZvSzNTdktYb0NyQUZQWEcxREJGM1o3eFU3czA4ZDhIZTNnVWdSV3FCWGI1Znh1dzhKX2cwLXJHUUU1WGxNdXdZVm9NU3F6eVpaUmphbUN6QUotMXJlM3I1MUZiQTFNblZfUUJYV3VNRWZHZmZmWi0teldB?oc=5",
-   "medio": "El Telégrafo (por eliminar)",
-   "fecha": "2026-11-30T22:24:19+00:00",
-   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/e2babcb1d71d0acb9e7d5a6b2bff2517_L.webp?t=06837ffd8153"
-  },
-  {
-   "titulo": "Mapa político de Guayas: ADN ganó la Prefectura y ocho alcaldías, entre ellas Guayaquil, Samborondón y Durán",
-   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ3lEMllZX3NsMDY4V2VObGhuV2FpdmVWWXpaZmh1b1hXSnZkSmw5T2xuYTY0VXo4OF9ya3JPVzBfVEx1QWpYN0YxcldoNmpmYUZfYl9MMU94YXlDY2RORlRGQVlFOW9PYzhtTjd6ZmtISlFpemxGZnRKdW85anN0clZCNFhvWU5ad2xReFEzcnlYYnVkMFdsRzlsNkpFaEsxVENsdm82Y0VKN0xELWZaTmZ1TGZwT3hZaHpNdHFrclluczNYeWU1TU9ZVUNUU2lIR0pWeEhoaFN3OVU2T2VFVnMyUUZLVHd6ek0tRWt0VdIBgwJBVV95cUxNbTlBZzMxenlpanAwYnRZYUVhRGl2LTlWRVJtNGxLQ2lveDBwOTdwTVBWSHVzSFV4RFdMUm5lcldRdUpoRE9RbGlNWjZidDJVRW5XU2wwWEhFWlpJUlBhVlY1ZVp6UlZwWXFwU1lWTkUtcGg0TWxQVklSbWk5RUxSdzVHZW1uakl1QTJadFc0ajQ3TTN0QWdsaDQ2Tm51U2JXLVdfYVZ0SkhZZEJpRy1hRXBUSjBzRm5PS2NVZnEwNHY0R29MakcwcllncVczeFVhc1pUT2IzNFRDeE13Y0VkNFFPSk56TDQwb1pLc090VnVmOXBnRVl6RlUyXzR3YXIxZ1ZV?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-11-30T22:18:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/RQ5AUA6YABBNNI4RCXEOIQISHQ.jpeg?auth=559417ab11dd08ee1f4b31990223d7b66960a8b9cac093af3a9048fdb08842cb&width=961&height=606&quality=75&smart=true"
-  },
-  {
-   "titulo": "Así queda el Concejo de Guayaquil en 2027: sin mayoría propia para ADN o el correísmo",
-   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcVNLa1Exc1hmbTZGTFU5WmlRME9QdkdpUGNhc3VvUFJxSnlMWnhhZlUwR1lsSnhfWHUxcDRXQ3NpWVo0T2tzdzdFX0tZdS1qY29RSEpuZFE1a3lzTU94N1N4Q25VYUdZVHVDYWI0Q2pOblNFRjNha2RzbnZBcFM0bXZCRmNwclNKZUVqa1ZoTlM2ZWh5Qk5pS0JOakduaEY5OVFUSG94YThLQU1MR2E1UWphV3JQYVnSAbwBQVVfeXFMTXM1bFVhMzBldEFsU1Ezd1ljNkEtZk9rTjVvTEFHaVRhb2RMWGE3WkJmVjZteG00YV9BRDZQTlgtOTctc21ITnk2MjRDYmlvSkM3Y0g3b29VVGxUaTlKNHRta2VwZ1ZxbWMwTWRuaFItMFFzdEJ3ZE9Cd1E4WEpoRWwxTm1FNHJrck5pOWE1bHA3eVFOQ3VFNDh0S3o1V05DVVk4RjlzQXJmOW5wS1gtYVktT0dEcUVVLUFJNEM?oc=5",
-   "medio": "Ecuavisa",
-   "fecha": "2026-11-30T21:56:49+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Lista la delegación nacional que participará en los XXX Juegos Sudamericanos Escolares Guayaquil - 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUnNMNEE0OVVDNkxvb2x6VjJGTGVlQktET3BfcC1zVks4ZGVxbHZTU1h0V19DdVpOMURJdzFTMEtZZFYwRDZwbDNJVzN0UjRTekFDVzVuUkJSeWlCNVFnc0tEY1I3T2dLTGhWcXdzVUhQaXVlRFFaTGxkSFZfeUJTNTVZNjFYYWdHdGdoZWRYeHg1TWI2ODZDM1lBdXhCSXhYN1pST3JqZGlUTmRpWVh5eVhhcnRHb1pUeUxvMTQ5YnZpSkI0ZGtVSG9qcWk1Zk5OaVVHZ1VZLUQ?oc=5",
-   "medio": "Ministerio del Deporte",
-   "fecha": "2026-11-30T21:55:49+00:00",
-   "imagen": "https://www.mindeporte.gov.co/files/01a22e72-bc9d-7246-9e8c-53688f0db90c/01a22e76-d5d5-7041-a16a-16e1e7d67111/20261117-174520000-iOS-2.jpg"
-  },
-  {
-   "titulo": "Venezuela asiste con 176 atletas a Juegos Suramericanos Escolares",
-   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcXJsVUxOSVprRXVhbkk3VzZMUVNGNi1OQVVZazlfSXRkYUVxZkRVYnFNZFVZMk5QdGZ2M29yU3hFR0Jaam9YS0FLUzI1T2dVVFp2WUZrVU9aekZuRDJ6akJnRzQ0bTJZMS1ZUnlSVTRQSXZnMER4elgtV3B0NEVIMzdXTEtyYXhxc1hjWg?oc=5",
-   "medio": "Yvke Mundial",
-   "fecha": "2026-11-30T21:45:33+00:00",
-   "imagen": "https://radiomundial.com.ve/wp-content/uploads/2026/11/Venezuela-4-1024x768-1.jpg"
-  },
-  {
-   "titulo": "Noticia Banco Guayaquil // Ecuador será sede del torneo Preolímpico de la CONMEBOL en 2027",
-   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMXl3SmlUampVcW9FRXdqTld3WUtJNDFJZDJjX2hIVFZsanUzLVNIUXhyUmtjcm5vdHZSMXkxNTRVSTBsaXZFcnlCTVBNZU9LaG51LVBxZjBSeHZqcjNtMUd2WXZLTHdIaVBjOGZnMjByR2FrXzJad0hQaWdFSGhpemx0NWxwY1NKOWxtWXlOcVU2NzJ1MmQ5SDR2RUVlTTZLOU1TN0g5X3VKcjRwVU5GX1NKZzkxenRoOEQ4S0k1cnp4Wlp1YlE?oc=5",
-   "medio": "Studiofutbol",
-   "fecha": "2026-11-30T21:13:33+00:00",
-   "imagen": "https://studiofutbol.com.ec/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-30-161117.png"
-  },
-  {
-   "titulo": "Guayaquil y Guayas definen sus próximas autoridades con más del 90 % de actas escrutadas",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS3pjYjVzQzQ0YUUzUTF1VTJEdkJvZUpPRnc1YjYyOGR5OVBwcUlGV0dRTy01V0c2eGlhdnlrbzBGTXM5QTRYaEdhaVAtd1RMc2VkX1VKWTdyM2xzUjdSSEltSjFXN3RBamExSEk4VEtYRV8yUHRxTjRUc05HNXJZX3g1YXR5V0RJSXVpVWVTbXludDFxc2loQllSM19sbG5xRW5qdVlR?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-11-30T21:07:42+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/11/30/6b0de563ee761.jpeg"
-  },
-  {
-   "titulo": "En estos cantones de la Costa se esperan lluvias fuertes entre la noche de este lunes y madrugada del martes",
-   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRlhBTnQ4QWJ6Z0ZKUGIzeHItaEJ4MktReUEzaUJUQkx5eEJ0WHU5VmZZMmdfR0VTeFlxSTFyaUstTEY5VC1OSGg4TzlGVU43Wjk5ZmlLdjBmNlY1VmVXMnp3TExTOFZ4NGwzUVJnaFN1eDdFSXltb2FoWndpb0xheVE5NTFFbWNUbllUUW1vbS1ReFVrOHBfN2RuenZVNjlqRTg2SE5vcTdQdEJ1QktIMmxuZHVPTmJubFZHeGFoaEVjQUVvcmpoSk1EcTc3Q25tZy0wTEJOdW02RVNUcmVTamlFTTZ4cUswVHBoSEpCX0XSAYQCQVVfeXFMUHZPekFzel9kT1k5clM1X0lsalRBS0ZtZ09tcFdWRU5TRmVqX19CbVViSC1kRTRmVkZ2LWwxSFVTZzRyRGpVdVl1TERFSGNNRXkzSVl2YkFwUXFYZlZmSUtyUzI4cFJadEdDajhFeExxXzRzT2V6YncxbnYyTjZySkpWZV9JSVp3WDhER2hBaExkai1RRjhPRFNfblVwYlU5WlB6MlFuUXZ2R1lpQlNMbU1OUjVWYkxZTjZsdVQ1TldoUUIyeVpNaG9JZm5fTk5lWURoaEpYQWNoUUM0VmhhOVdEeHlsbzNoWkxDR0dfaG5PSzgzOXpCQjh3SUdueC1raUMzR0E?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-11-30T20:46:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/ULROJOGWBJCMVB7ANL3GMHIQFM.jpg?auth=c35d0710f7ee42ca47423375a967b1791af67ed8f940f550ddd19ec1b4596bc8&width=893&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "¿Puede cambiar el resultado electoral en Guayaquil? Apenas 0,32 puntos separan a Cynthia Viteri y Fiorella Ycaza",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVFFKeEZPZmJYNDE2SDV2OGpMbzZyS3F0ZlBqVzlQU0ltcFFkdnBxelFPRWVJOTIxS2M2TjF1VzB2dDVEZDVVU1JmRzdmdmJiZEZsQnhwRE1faXotblBnNVM1UFN2bGV6Ry1Gdi1meUpJYlRpVjZydU1BNk42R0RONGFQTVdEMEszMDJZa1duTFZNQ2hpajkyN3E1ZmZFQ2lyaUpj?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2026-11-30T20:27:06+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/11/Puno-en-alto-y-microfono-1024x683.png"
-  },
-  {
-   "titulo": "Estos son los 25 alcaldes electos en la provincia del Guayas",
-   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUFM5eVM4UTg2c1pBQ2plU2tad3ptRGp6OU5nX2VUcEFMV0JuS1pLUDhuSlJWVnVsYlNhVS1jQldIQmprOVJJdWFZNnZIVUdyazVlUGlzWk83SjdmQWNlaXFaOGh6bUhMQWpJTjhkY1ZYVEMwdUljMTRLUHU5THNDcHpzMlByQnFVeHNrbDVRU3JJU0RobVNvcFVsaTdUbXJ2QkpyZWh3TkV2OUJJeWtNNzd30gG3AUFVX3lxTE1aMUdudGdDTmVPNU1CUV9ZTFFYM3dBb3o3Sm9aaHljcnFJeEZURVBRXzRCYUFrNGFZRTlYTXFUOEpnOGRsbXNwNjFLTmZ4TC1QWmxxc3BZVmFJbnpGMDFSY2dyQjhlQ0tmdGZ5TEtnZXBXX2w0Q1JISWJ4NGx0MkxJX291Mks3dDZhLVhKS2xWUUJ4b1IzMGR0T2tsV0NzUGlxLXFhU1pWZVdWSUk0VmtJSm13VEtjYw?oc=5",
-   "medio": "Ecuavisa",
-   "fecha": "2026-11-30T20:15:04+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Noticias, lunes 30 de noviembre del 2026| 24 Horas | Guayaquil | Central",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQam9SdGwyNzhLS1JVSl9oazZzdEl3WkIzcmVxVVQ4dVNuQUhUUWZRSnJjWEpndFVkNFhwOWJqNWQzNlB3UHU2UUMyNXMtclYyYTFtdUl6NHE5Z3lHVFNTTklrSkk4ZVV1eGs1Y3NKWWlMM1ljSThVeWJpbWVIVG1tNGJFb3VxX1VzMFBuMC1JNzF0R1R2dTZ2WG1BbEk3Mm1EUVctYnU2N1U4T2VBSFVaZVB2VTJMbnpDQnotVndqVk14aWc?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-11-30T20:07:39+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/11/30/6b0dd766dda05.png"
-  },
-  {
-   "titulo": "Fiorella Ycaza anuncia que pedirá revisar actas electorales en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3NZZGc5OUFjUVcyMW54WTZ6TW1ScGtMajhYdUlGSVhBbERfOVc4MS1xZE5VUUtNNzYzVnVMZm1adFNaX3JNU3hEWTdVWUZpaFoyNWh0cFQ3YWI0SXYwbFA3ZTdsWnBxdHNzalZqV0k1MnE1Rnc0QzY2aTlMNkxrd0NHYkw5anZ3NjBlamY3aWdWSkRGTE13M0pPOVR3bkZPMGRPb2VZUmNoc0h3TnJRUQ?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2026-11-30T19:41:15+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/11/Fiorella-Ycaza.jpg"
-  },
-  {
-   "titulo": "Elecciones 2026: ADN y correísmo se disputan Guayaquil, Daule y Durán",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXk2eDFHd21CVDFlaldxY2c4VFRrUENTZWtXTW0zai04MW50cWZQYUtfTmJWZHBLRFY0cGVNbmF1cXV2a1h1UEhKbjZKMThobTZVcmgyTDVJdF9seWkyLWEwMTJubjZpX2ZBaG9RQm5iQ0xYV1pyNldlbWRBcHZ0UkUxNV9CM19qWF8yMGxITGhIYUt1OU5falZYTjJtUDFkZHY1eGlHeVB4bThiTUVwWG9heHZWZGp1SGc?oc=5",
-   "medio": "Ecuavisa",
-   "fecha": "2026-11-30T19:19:00+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Guayaquil, Daule y Durán: ADN y correísmo, separados por pocos votos en las alcaldías",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMjhNQU1CdHFWTGNOTU0wN0hyVTh4UEI3UHpFNHR4S2o0bElkazBCNk4ydXpubW5kclVnRWIwZ1NvMGNlNTIxTmREaFh0U2tzc0lWWDF0WmsyU2NMZHpYaHAwT2RLMHh2RTNSUnQwTkZOanM5SUs0ZEd1VnRNNDZxSkUxOS1UdUdRajVOVEZ4YzdYZERnU0hTUklxT3FQVXFzeWZFdXVJVnl0OE9S0gGyAUFVX3lxTE1QZjNRVU9uaS00REh4ZHJ1aktlTk1ZcGRfMWkyRUNPZnRDYlZEdm1GLVdYXy1zX0NWcXFjUDJQc05fb0Jkb0x0eTgyUVB3b2FKYU1ocVV3ZGV1V29jWUx1aXRWdlpDcnF5NWZDWVBTM2pVSUFvSEdGbnMzWlpNeW1pZUZSbVVqNjhYZ3VkTzlrU1RUQnU3VWVXWFZHdkNyZHBobnlYYVZzQy1FSE9tTGFHbHc?oc=5",
-   "medio": "Ecuavisa",
-   "fecha": "2026-11-30T19:02:08+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Venezuela irá por su tercer campeonato en los Juegos Suramericanos Escolares Guayaquil 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT0pQcmRoaUhRUklUM1FlNDNSTUJ1TU5NY25Vd3pReFlzeVlmSXVsR0pQWXYxcC1GRk5TclhKMWk3bzh4S1dQTEZYTXFkTlkxV052RlJzM1lsc0FfOXpMd1Zua2FQS0lkR1FhRW9XQWVkQ0l6WG44RG9KRjAxN2l2WGc1T0dxVVAyM2hEcW02UUxiU0pPM2ZNUjFxSlpZakNoRERJRTU5MEd1b0xnelc0M3hpQzB6RDhXRTBrM3k5cXk4Mnc?oc=5",
-   "medio": "Noticia al Dia",
-   "fecha": "2026-11-30T18:49:16+00:00",
-   "imagen": "https://camnd-ma.com/wp-content/firewall/uploads/2026/11/Diseno-sin-titulo_20261130_140543_0000.webp"
-  },
-  {
-   "titulo": "Noboa gana siete prefecturas en las 23 provincias del país",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTzQtZEVfOWxDbWhocUVUMVh6T0ZiN0xsUTVZeTc2UDZPdmpGamxNODJ0MUg3bVluekJHNFR5ZGFRNEFmNGtHc1MyTEx4aUdydW9qUDQtNFY4aldUTklHMkxNRmhfc3NpVnZuWElzWDF5MWRWSFJ6Q0gwbVBscDlZUXN5WnRuMl9fQUo3ZGdWcUtUWVVKSlI5bXJ6TGctTm9DcVR4dVF3MFRaUnBWZUpPNEh0amdEdHVHOGVqSThmallyMGxNaWxtZGdGdk9XamxTQnBaY1I3bkNsTkFRdFE?oc=5",
-   "medio": "La República EC",
-   "fecha": "2026-11-30T18:48:46+00:00",
-   "imagen": "https://www.larepublica.ec/wp-content/uploads/2026/11/5dd9f3533e8a233a8b956b6cf15175dc595c2242w.jpg"
-  },
-  {
-   "titulo": "Candidata correísta a Alcaldía de Guayaquil pide revisar actas y denuncia inconsistencias",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRlNXY042WmcwSEJZTHJRcFdkTEpLelRSUXhEeWUwRjNRQjdEczBGaWI0TzF6aUVpaHFSYTJFVGFjY3dETzRZVWFlRGlDeldVYUt6RFBzUU81LWtkTEZfTFJ2enpVdkpNM25QcGpZRmswcnpldjBkdlVCZ0F5UUlRaFZZOXhqMEJMd0tQaHNQd3NGWEFXaUhCanVwTU5iMEtDR01pQWFoeDFaV3RsNnd2cnlic1llS1ZTY1V5dE9jVmJKbEZscmlKRC10TWVjUFZ5aHdsNnBCaVo5Z9IB9AFBVV95cUxNbVNIVktJRjVJSF84TklFczRueFB4MEQ3OUNPS2ZrSWdyUFFLRXNFQW8ySS1tZWNtUVk4UEJ3Tl9wT0U1YW5FMndDMEIzX1JXXzJVbGhYeE84eG9UWkhDM1BtOC1vSThMenJvNVo0d1ZhLWJtT1IzWnpCZ1YzUzhOVWVRdjJoejg1V1V5UEVtRXZCOTdfa1VlZW92ZnlnU2lPVmU2N0pnQnNTekwxSlJaU3VaUjB6OEQ0Tzk3RFNrMHVYelNCVTF5LVcyWS1YNzRUcVZCakoxZnBtWUtYQ19iUTFJY0tqNUR0eU5QNk9XOXZvZ1hR?oc=5",
-   "medio": "Infobae",
-   "fecha": "2026-11-30T18:31:00+00:00",
-   "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png"
-  },
-  {
-   "titulo": "El Niño: Guayaquil registra casi 24 veces la cantidad habitual de lluvia de noviembre, con seis fallecidos y 1.898 personas afectadas",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVzFEc1lZT3lFOGdPZWF4eFpuMi1leTNWOW1reUEyNlNNYndRRFJheEdWTjJSYjRMYkFZM3RjSFNtWVVWc0hNOGd1UWFVQmxoeXBiM0lGVWNDLTZIY2JmQ29iTGI2QVN2QnJ1bmxUeW93OXNvT281aXYtSUNib2dnQ3hwSi11WTJobWVRNXlaNHdxaGtxSy1Hd2hWU1dQLXY2U1pFaHpB?oc=5",
-   "medio": "Primicias",
-   "fecha": "2026-11-30T18:00:13+00:00",
-   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/files/fp/uploads/2026/11/02/6ae8e458b8d09.r_d.813-510-7425.jpeg"
-  },
-  {
-   "titulo": "Cynthia Viteri lidera la votación por la Alcaldía de Guayaquil y Fiorella Ycaza pide la revisión de actas",
-   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRlVuLTcxV3haa3E2Yk12T2RWTTFmZUl1RUJ1SmZ2U3h5OUJuQkphT0c4UURndUNhNE91eWhFNlBWVHFJRW1pdGN1T3VtSTUtci1FR1BReUxwc2NIZllpQzdTZzNQS2NCLXdZdWdXZ0s2aWt6Y19ob1pyX18wNUdlbkpJRWJObHZqYmpWT2VrOVMyeVBSWlNieXotR0pWb255cVM3YXBiZVM1UEI2X05XX2pfN0U2dzJrVWE4OVFoWDBnaDFsUl9jY25lVXVNcS12UTlNWnp6ZTRKeUZkUjIzcw?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2026-11-30T17:10:00+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/11/17161D524C42456D16160F55534945711F141618524244751114-2000x1125.jpg"
-  },
-  {
-   "titulo": "Resultados elecciones Ecuador: ¿Daniel Noboa, perdedor o el ganador de las votaciones?",
-   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHo1aGZuczBLXzBBSnE1QmZkVkNkRnFjNk9aTy1KSjVQWEdPSy1sYkU2MDdGRW1teElnWWxyWm9EMzRkakdMdnhWbjdlUmJXTS0zMXhYcVBTQWVwRjZVS3BlVDU4dmdMRnBLcTBOcXVmZnFNaDdZb25vZXJKbzVZc3psWU9yZ2Z5WFh0T0xLVzFKODNmaWwtQmRfMlA?oc=5",
-   "medio": "Minuto60",
-   "fecha": "2026-11-30T16:58:53+00:00",
-   "imagen": "https://d33tk5b80rpokn.cloudfront.net/images/daniel-noboa-20261130-113707_20261130_113707_twitter.jpg"
-  },
-  {
-   "titulo": "Elecciones 2026: estrecha diferencia entre Cynthia Viteri y Fiorella Ycaza por la Alcaldía de Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPY1JHVTl6MnRzMkJDS2Z0azE5WjhFNnZNOE1LQ2JpbTlPLTU4QU95RE42cEltbmpwUkFhWDRWLVN5Qjh6NXVTeDUweHBFZzBTVE5ESVJfU2FZbi1WLXJwNzc0MHdseHg4M1g5cGZacEZVTG1kLUJ6bG5sMEc0SmlMd2x4NW5xNzZ2RHp4bU9zc3B2Nl9JQndnSjhJNzVaUGJReGZrdHNsOXBJampfdi1rN3lwZ0lESGFIMzc0ajQxMXdQQV9Od1FHNnJ1RThPZ1A2MnBtQUN4SVBHYTgtMjlWdWhEMDBNLVNuWWxtZ0FGS1BxbUpKSmJYczJMbUdrS0FsMTZyYw?oc=5",
-   "medio": "El Telégrafo (por eliminar)",
-   "fecha": "2026-11-30T16:20:04+00:00",
-   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/8d969d45e143c5cc2af869f829151e9a_L.webp?t=34b4c57ab0b9"
-  },
-  {
-   "titulo": "Barcelona SC convoca oficialmente a elecciones para el 26 de diciembre",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOVJNWVBZcVdKemRQLXVIR2pObGNmUTdBVGtNeE9TUG1hZ01aTHZraUxEWmdSQkxqXzA0bEVHZzhqSC1DaW1QWVJPaXhWZWVGN1FCaDNZUkQxS2VwUXhhSDJUbUpKWkRKQUJpTXMyRG1rbklRYUhscVpYSzl2a1ZKMDFTOFhQTkxEZWE5c1BiTUZOLW5ERnoyR09Uem9UNUZHbElfRDcxZVZvYmZmUXlMMWUtV2hpQdIBuwFBVV95cUxQU3k0aVFIcUt0SFNtd2Z3em5aS0FOYWVYOFRkemVtQXdUeHdlUGxrcFEwQlJSQlhWdWFpTmRDcTdXbW10VkhhMzFqeWFQb2U2REEyYWgtWXN6OTB5dVh1ZjNBWWsxTGdfNFNJQU5vXzUtNXdLaUM4cWNlOUE1UTAzb1JCM3VRSTNfVi1wTXhMUldDaUpKOE1CSFdONUxRSHFmVjFNX3BGb2RNSXktaVlvTXZoUUE2SzRVWG9Z?oc=5",
-   "medio": "Vistazo",
-   "fecha": "2026-11-30T16:06:41+00:00",
-   "imagen": "https://www.vistazo.com/binrepository/640x480/20c0/600d480/none/12727/KSEJ/banderin-de-barcelona-sc-en-el-estadio-monum_2780831_20261130112259.jpg"
-  },
-  {
-   "titulo": "Informe desde Guayaquil: cortes de electricidad en pleno conteo de votos de las elecciones locales",
-   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbVZacEt4N0FiSGVNS0RmTE1NWTFHYm1QakxjNm5fUFdhLVBrdmZiT2EwRVlmdERnS2NpZ2RJM0o3bUNFTnc0UTczMmFZb2g0UGljNEt1NzVlUER3bXZEbGNuZFFFYXRHd3UwclNjUV9yQ0lLbWJFN09lTllWRF9zNTE5Sy14WVQwWDNTTjJURUxxUmZpcmc?oc=5",
-   "medio": "Yahoo",
-   "fecha": "2026-11-30T15:48:19+00:00",
-   "imagen": "https://s.yimg.com/lo/mysterio/api/bb5186c7910363257bb33435cbf143ca3685bd695dee0ac076293f5d77e7a9ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffrance_24_videos_es_latam_956%2Fc2fb2a43a1d1c49088c5296de4a3a814.jpg"
-  },
-  {
-   "titulo": "Guayaquil, en vilo: Viteri e Icaza se disputan la Alcaldía voto a voto",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNm40alZsVDVFdUVveGk4QTljUEZuaGFjN2JUZlRDNzY5SThlQlFpUGRJcDc0U2FxTlhDN2I5cVV1bHNrakUzakRhRTZ4dndmNmotTk1zVC1DaUE1UjhXSTRRRmhfalk4aDN2SUdsUktfeEQzVFNMdXgxMVh6TWlEcnc1OFloWlRGdUwxS0dTcG45X3E4R0lmeDhYQk5IdnlEeDV6TUpUOFZOOS1NamxRQUdxZU9EZw?oc=5",
-   "medio": "El Mercurio",
-   "fecha": "2026-11-30T15:43:13+00:00",
-   "imagen": "https://elmercurio.com.ec/wp-content/uploads/2026/11/fotos_viteri_icaza_sin_linea.jpg"
-  },
-  {
-   "titulo": "Fiorella Ycaza pide revisar actas tras quedar a 0,32 puntos de Cynthia Viteri en Guayaquil · Ecuadorinmediato",
-   "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RcVB1WlFhNGtPdGc3LWIxdTIzal8xNWdCSkJ6RmZIcnV1RVJQZmpLWUYzdW1zdi1GZUhJ?oc=5",
-   "medio": "Howl.Link",
-   "fecha": "2026-11-30T15:38:41+00:00",
-   "imagen": "https://www.ecuadorinmediato.com/api/medios/file/fiorella%20ycaza-1200x675-Ye38ILViyJWtw4oyWahRzFoSaxeVI3.jpg"
-  },
-  {
-   "titulo": "Quito y Cuenca definen alcaldes; Guayaquil mantiene una disputa cerrada",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZU11NEdEa1ZneDBQUlhpVnBodUxDMFNNNVNpanNqcDFheHJVaGl2UmVreGJic2lzN1E5d0s3dnVUdkdoZ1lZNkZjbXdYV0hiNFh3TDN3WEFJSzdpakt2NjBrSjFFbEZLcUVUY3BTWEstcHRQcGVwWXFkbVRRRG95elc4VFJfWTlaa21qdUFwOWhJeWpSU3B5VGViWldKeFFIVzF2WUhhbTVJOU9kcEZGNw?oc=5",
-   "medio": "ElOriente.com",
-   "fecha": "2026-11-30T15:38:33+00:00",
-   "imagen": "https://img.eloriente.com/pics/1280x960/7c4fb9f6d283d9ad51c09accc299ce3baaed5527.jpg"
-  },
-  {
-   "titulo": "Resultados de las elecciones 2026 en Ecuador: quién ganó en Quito, Guayaquil y Cuenca",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbk5tNEpnQ2lGdk9JX2NVWlFxc0NXak1TLWF1TmF1WC1iYzduOGFtcmpGOWo4MXZOeGstcnZJcGc2cXZzbWFsQ09EbVBUTklLTFVYQXViTTBIOURaOFhtWEo2dnBTLTBSRHhHTmlOM2gtbmdWR2hjM1J6ekhzVjNRWlBwQjRpZlNtd0hkdUx5RzZUTnc4M2NkQUNJdk8xSXltT19sNVRlRXVrb1pabDBjRlFITTRENlMxVjdSUHJpZm5NbHNheFVwSUM5YmJiY0xUYU0w0gHnAUFVX3lxTE1MQUUtSE5fMDE1eW80cHphdWtTRm9nLVJCOV9TdEJoSVhsVUdBYjE2NHphcGVEQ2gwOGpEWkd6WDhGc3hxRVYzUmRqTlZvTHNYUFJEMUFjTTZwQVFmRDRPTmhuXzdHdUhfT0tXUXlIYjgtLVYxY1VIZ3ZsbjNtWkRZMDhWZmNYSGZvRm9uRGk2MnZzNElHcXV6eGpSZmpRLUtnRlBxTzhfSS1kVjZQUnlwYzlyUzRvLU1xcDUyUkl0LWVVYm8yckFzeUpVdjRzd0FCMzM3TEkzeGEzaFBfakV2NU1rdm45MA?oc=5",
-   "medio": "Bloomberg Línea",
-   "fecha": "2026-11-30T15:32:09+00:00",
-   "imagen": "https://www.bloomberglinea.com/resizer/v2/JXCKZZO4AJDRHDVFQHBGRX5KAI.jpg?auth=dec45275d461156f099dc1dff3949317b5b6099e59159dd93d3c2c28174d5c84&width=1200&height=675&quality=80&smart=true"
-  },
-  {
-   "titulo": "Los alcaldes electos en 24 capitales provinciales ¿Qué pasa en Guayaquil?",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcmtsNGhwQXBCRzRTYkNoUC1aU2gxVjRmaWFoeS1pVS1WN3k2eHA1bmdOc0IzS2RJZ1VlVWdtZHJOb0p1VTJJenlBYWRWbWhXNUxzYW1KekRqUHc5aktxbWxiaG9KMWFFY2FBYUlMV2J1S0t4Z09WMjBhRnFzWXhHZkhrQTlydG5yVVFtMVBhbzdxZ3FfWGdIbTQ5bE11RHRWTGJpYW0zeHBVdDI2Y0dr?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2026-11-30T15:16:27+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/11/Alcaldes-electos.jpg"
-  },
-  {
-   "titulo": "El Padre General en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LeEpIeWNNWUtiS0RucFdLY0ZWRVZ3cTMtalhJRmc3MUlGMVZkZnQ2ajE2WlYxbENlUExXWk54RFFMVjQ4bXM2YkJZd2FSTmJuYUlPeXUwM3E1b1dTU3JBa0pwTl9wSlJxVEU5VDJWc2pydHV0M2ZMYXpMZw?oc=5",
-   "medio": "Jesuits Global",
-   "fecha": "2026-11-30T14:48:05+00:00",
-   "imagen": "https://www.jesuits.global/sj_files/2026/11/2026-11-30_fg-visit-ecu-guayaquil_featured.jpg"
-  },
-  {
-   "titulo": "El partido de Noboa se impuso en la Prefectura del Guayas, perdió Quito y disputa Guayaquil con el correísmo",
-   "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNnVTSDI3cUNGbGRKclNXeUNsTkVBT0llbXdxdmRWUW1Nb25jLWIyTHpzbU54SFVmTmxGc1V0Q3FldHRCUVY4bEwyelpvUmVQVV9OVTlNcDNEcDBDa1FfZHFLQjI2MUVJMlBETU1QWEFTODZ3VXo1TnMzalduN1RoOWNCVzdZdEtpc0JiUmRvb3NiczlraXFUYUFscUU5UlVfeVZleFhZcFBXRTB4ZUxKRVM2Mm9HQjAteV84QkJMcU1FYjQ3WEp6czRtUk9nSjdzTlhsT181eEtHUEVKc0dPaWZNQkFseW9ydHRWd2duTWhOXzZLZGYyM2930gGUAkFVX3lxTE9ZZlJ2OFhseGlibU1kRno4NVhQSl95OURsbDFXV04wYTJob1RGcl9vdEs4VXZqMVJCTVdwUnllbUtLV0thME11cWpkazVBUGRqVEVuMl9rb3ZtSm5xdllybEJrSHhsV0tSR0xKYUpvQVF3eXhJb2VuQTZzRC14bW1rVGlLbU9IOGdseGRVeWpjLXlJTEIwOXNfS3VpSE5Vb3R1MWdiZy1oV1dwai1TeTZOSW5wdWM2YkJqZTl1UUFXay1BWFFPaDgwcEw3YzhVNVhmWTZVeEFEX0tOZVAwNDZRcjBKaUVGYURoaHFyRVlQR0hFZnVhY1kwd1ZfQmNsTGFpcWpVTHIwZUlnMm9laWpfSDE4Wg?oc=5",
-   "medio": "Infobae",
-   "fecha": "2026-11-30T13:55:00+00:00",
-   "imagen": "https://www.infobae.com/resizer/v2/SY36AWXYK5AIFE5BZYKKL5G7LU.jpg?auth=1ccd70feb72a427165002572d9f612306fb3e79c2ae36c80c04cf7feee1880df&smart=true&width=1024&height=512&quality=85"
-  },
-  {
-   "titulo": "ADN se queda con la prefectura del Guayas; la Alcaldía de Guayaquil se mantiene en disputa",
-   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaGozcVRpUHJGaWszNndqNnlXYU84UElTRHB6dGdJT0IweTNHTi1pYWxyYjJvRWE1Z3JvQ2FUZWVHaGI3NzdEYXhwYlliSGhZVUdsRWhDc3g1MU9QS3FIRzM0bkg0Y01OMUNjT1NrOGRJT2hxaXBBT3lycjZzZ1huY3V5WU1JelQwOERyd2lwRzFxVWZOajVjOVAzaEw5ZHoxWFhTVkt3My13d00yS1HSAbMBQVVfeXFMTnFsejVhYmhDTkZaVWhHZ1hrZ1J2Tk5NWmFmMFFJVVM2OFZlVnRNTjJid0x2Y1lOOFdjYkZzQkN1bVd6a0ROSzZUU1c0d1BNSUFhUldyWVhfenUyYUx4cmlyZVVRWUZ2amFpNlhTZ2pMRl9hcmRtcnlXQjJ3Vm9JZGV5QWIwLUhBdjZLTmY0TlZpX3Zjd2VpeDEzemcwb0dJdzRHSkNlYVp2RFlnd0Q3cWh3OW8?oc=5",
-   "medio": "FM Mundo",
-   "fecha": "2026-11-30T13:51:00+00:00",
-   "imagen": "https://statics.fmmundo.com/2026/11/6b0d821150558.png"
-  },
-  {
-   "titulo": "Delegación escolar venezolana recibió el estandarte nacional para los Suramericanos de Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRzlfS2hFUlRGVXVRVW44N0pOSHluam5JLTBkVWdOUVlqaUdBb2FkZHBGRW9sY1JSWU1lUjJia2dNVFFwZFRnenN3cjdzTktpTmxXYUdsTGRncnhNQjdVcGNPV3ZYdGIzLXp1OXl4WE9uVFNQajlYNkR1SjBwNTd4b0F6RWdTMm4wREk5dkJqcjl1bU43UnlySnZWTHRhSS04N2ZPOVRRU0tuNHF1RWNuUlZ5emdYM2xPUkpnWUU1VFd4NkZUcG9XdzFJcXNXS19P?oc=5",
-   "medio": "Deportes Digital",
-   "fecha": "2026-11-30T13:47:40+00:00",
-   "imagen": "https://deportesdigital.com.ve/public/wp-content/uploads/2026/11/01M8MZ1E6GAPNRQZQ4G7C044MK.jpg"
-  },
-  {
-   "titulo": "Guayaquil se queda sin representantes en la Copa Libertadores después de 18 años",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZDFOX3kxTmdsOTludUpBSkpiSU5kLUg3dFhfQlRxY2tfZ1FVaUEzUW9jeHBMMk85MVNfaDFLMzFCUTJ0QkFvNF9HOE9aS0JaMmlOWU92R08zTnFYdmtrWlE4aHByUlBOMmVXQzNrMDlqdlNWNEItWmlnTEplWERtam03dHJ6WTNOMXZlTUc2ZnZQNEVzSjBhZlBvbExMcXR1cXEtWThQemQ4SkE0bVg0a2xsMUNmbnhxcW1FWDRaanLSAcYBQVVfeXFMTlJ1bzdsN0hCV2xMcHA3SEQ4WmVmcmFiUEhid1hQRGhZVlRwMklTUEhZay11Q3lUZFNNWVVKZkNQeDgtbkNkZ1hjMHlNVGluenVwX1RSdVY0UnRaVDFqamdBczU3VlU1MHdPOW5wSlgzQWJIS01weTUwbjd0YVBFd1lKVmJBeHpTb1JER21LVUlFZmhDQmFOM1I1bWctLThhdWoyaUY1bmVtZG5YaEFuSnFHY2VwTG9jS1p6QzZmWnpxa0NDMi1B?oc=5",
-   "medio": "Vistazo",
-   "fecha": "2026-11-30T13:22:28+00:00",
-   "imagen": "https://www.vistazo.com/binrepository/551x670/0c35/551d600/none/12727/YOUT/trofeo-de-copa-libertadores-en-el-hemiciclo_2780482_20261129212137.jpg"
-  },
-  {
-   "titulo": "Cierre vial en la avenida Juan Tanca Marengo: estas son las rutas alternas para este lunes 30 de noviembre",
-   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOXpON3VQVW9obDdGV3hZMk5KemVVLXRGSnFDVkVtWjE5NnZJOTRlQ3pNSnp3aW9Rc1hUS000T3oxSzVJYVhNZUpKT254OUoyS2c4Wnp6SFpIRFVoLUxzbHdqaVQ5QndZc0VoNUZPaTlSb19CanhicUVEYzJtZ1VZazhCUDk2bGxMR0FSQU5fc0IyNC1Bdkl6WVJpeGh3YVpYTU4yaVlYTEtKa2lBUHctSU5TWjl5WVU1X2RyeHFqX21UVktCZXYtOVRVWGZRa0dNRnNxNFh4b294VlVqVFAyLXhDYlBvNkRHNHl1Rmhia9IBgwJBVV95cUxOQUxVNEhTWkRNM2ZlQlA5TXZONlA2M08tWE9QSU9udlROdXFjZ3JTOHh2VWZaT1dqRk5HV0hfdk14cmlOU1RKZ1lONkFsS1ZRY3piN2hkNHJYMmtUZGJiX05OTENxWGtMTG9sS0V3ZTRnZDhtQkZwVGNuZlVlSmEzT0o1eExHQ0V1UFRKQjkyY0xOcHhZZC1qRjdQd3o3UTBEb0M4dzYyMWJLd0JEUGdvc0s0eTQydERtelhja0hpWThYRTY2TjI0d042ZUpUWEtHUFBvWlNGVTF5dS1WU2ZEd040WnBGRXpPMmhZNjNVZFVhb3k4SjJqRURCdW1EaTVQeFlJ?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-11-30T12:25:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/FFUHS5IFRRAALI3GIGYMJMNLTI.jpg?auth=8f488ae8e09223d55f7870c60085d522846024814febc358fa72a83265339280&width=893&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Pronóstico del clima en Guayaquil hoy, 30 de noviembre: siga en vivo cómo avanza para la tarde y noche",
-   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYVRrRmczOVo1UW13SFNpSjdyNDRGMEV3ZzludUljbUp0RkR6QmhWT3dsdVhRc3psUGtkM2JnN3FVMHlBUHNvTEdXejhoZ1liRGhQOUE4RC1oU2VvZ3hxSG1DcDZFdlVjMFJTMDdPX0d2Uml5anNjSDRFR1JBbUlsemNlUnNPTzdZd3k2Ny1fQXBtM0tLSElwcWRZdzFmdkhVSDAzYkNpUFhHTE0wSXNleW5uRF8wZDFmNkFEWXJZbFJaRHhPb3lvWlEwUVN3TkhTQzFBTVdkZms1UkJxR1FQY2YxaUhBc2xM0gH8AUFVX3lxTE00Y3AyNjR3bEFLY0hGc2RfT01ZeDhuQThSY2lXRmJtVk5sNzVQNTY0STlCUVBpWk9iU1pjdVlwQ2tEUzJqSDNvd2o3OHlPbDEyYVFIY09tcHdzeGJDWTAwbDNWczBCaGtZRzdDYkR2YXJsU3VwX3VvQWV3OWpFYUxVdVk1RDJIZHFEMXpVTk13aG5CeE8xMUdTazN0VzdSRVlxNWJMWGRRS0lnWFVHMEZwV2RnbnF6Ymx3U1JpOVJqcEw1TDRZVEVKVkZqcndhYmdkUUpuTjZxM0hMcnEzSjBod2NaS0k5eUxBcVg1SzhCOHdLRVNRXzJlS0tNaw?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-11-30T12:24:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/CADA7SN4PZHKRGWMCS5N5AMOKY.JPG?auth=b46733fa3aecdfd980f2faa2c1f3ac857448224e2f3e09301a505d43d052a6b9&width=1003&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Resultados del CNE para las elecciones de concejales de Guayaquil: así marcha el conteo hasta la mañana de este lunes 30 de noviembre",
-   "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPWHpRSm8zekhITGtlNzFyTjE2b0lSSHV3bUhod0ZHYU5pb1JTYnFCak1ZdXRKb2NmV0xZbUozQ3RaN18wSzBzYWx1eU5ZRnZKNzRyYjlvZG1HdFEzZDBhUnpFTS01R2hGU1BPcUM4UW5jZ2VjWkMtd1lmY2RCQlgySFBCVHNGX2JiNUtOQTgzMUVtZXJ4WHMzRExWNHZqRG1ubGlwZkw4Z2xLQnNkamNjQVUxQUJfTzJSVXlXN0E3VWMtNUJHQWVTQmRScGstcUpBWVl1T3dNbERBSExlZjJYbzFCWWU4SE8wUnUwRkFvN2I3OVJoaUJwcklSbm9JcXMxcnBRSml1OVBkb3NYd3hxNk9fa9IBpwJBVV95cUxPQUo0dndiZkdtRUkzSm11VUZ4V3VDRXB1d0tWT0l1cDNnNkdEYWVINXRCNDlheUtlVW5VakpkeGdIckIyNWlWVjNBa3NWNWJTUUNJVmdiUjlpano4dm1zSTJUWVM1dHBiNmg4NC1WQnRkX0NBZWM4a29SeTNNREtlMncwajVJYUZ0aGpZRWdOZ3A4bHBHM2V0Nllvb3dQS0p3Sk4xc2x4c016enVPMjFSUERIYWFOblF5S2RSVVhIZDVvck5zS0l3dlpEeGljbEhUV2hXTXlvVVVOb2lxSkRPY21ZMXBIa0RycmdobGpoZklRWDV5d3lHZzh1bm9nV1dSNDIxUi1sdFE0S2N5WVlMUk1QSGtySUNHY2h0YW1zcVdZNWxsZHNV?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-11-30T12:10:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/TV7LRBT4NJEBXLR2YY36I57I5Q.jpg?auth=65e3105d3c4452b2103fc8f5cbe6842f8a86f208fd50a26e17d868f7368d1ff5&width=1005&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "El correísmo retiene las alcaldías de Quito y Cuenca mientras que Noboa se llevaría la de Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeG5hSnF4czJCV25PcTZJQ2hzbW5NSnlYWk1TT240T2RUZEJEWkNlUXZtVUk0YVZDeF9fZnZnblY5Unh4SXVVZVlxYnpTbjFjUUkyUW1xRFh2Y09CSTNyY0V3LTNVYzNHbG5xU3NWVURUNE9Nd0tlejQ3RzRYeDhLc2ptdGtmc1EyXzMtRzB0T2YtUmZMUGFsUTBOREkzQ2ZSSDd2MjY2TFBBZTVGWGZkbtIBtgFBVV95cUxQSW40aFpTT2ZMVUFqUWUzaHp5SWNZemtId2VPQkhDRF8wTHc2TWtvYzNndzNEUEtWODBRV2dkZlBTalVxbVg5ZGtRZTd3dnBqeDhVdENTNWlhRnhBbWhlZEMxYVY0UmxaX2dLS09UNU5RUU9FLUd2bjc5N1lJclNFRjFHeDNfNFpUSDYxN1p0NzZ6V1RHaXlKbUozdFd6NXZPMG9uaTVWMTZrRjNiUUdYNUNPVFVfUQ?oc=5",
-   "medio": "ABC",
-   "fecha": "2026-11-30T09:24:01+00:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/11/30/1521013501-U77828816274SeH-1200x630@diario_abc.jpg"
-  },
-  {
-   "titulo": "Elecciones en Ecuador: Daniel Noboa gana terreno en varias provincias, mientras que el correísmo conserva Quito, Cuenca y Manta y disputa Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNUURJdGFJYjV2bWxaZ2hKWktlMWNhUlY3LU9WRU9mNlA2RTVWc2N6bFdRTHF5NklTcmNjZjNmbzRwei1sZWc3UV9CWHR1OHduTnFkNGNrWGZpeWhvc3d4dFFVOTJOVlplc1FzSlhQLVFkOVctMHZBaTE3cXl4VktqZ2hwRUlFM2FJZjcxZlpqS3YtNWVsTzlfUjRiVDFuNTV5cl9BOWROYmdaN3BhdUJEaHNWclpTSjZ4ei15akE5ak5kLU1pUlVQSXVyQWdFaEdIemJvNmhiZjlTQVpvZXYtN3RRbkFqV1JZNDVndDFIcjA5cVNrNVZxdW1tTFFLVWlaNy1Ybk1Xelh2NkJCTmhEMjFSMkhjY3RHQ2wxNUV4NDNJSVXSAagCQVVfeXFMUG5FU3FNOU96MEt4cEg1cXRWUkJwTkJyOGRVdGlaYTJJcWJRMl9VWl9mdWJYZkZ0Tl9pNTRFNHcwY2NuZnB1RG5Tby1kWk10Mks3OURPel8tZnJJUnZVRVBPcmJQeWUtS2hIblFSWTljREJDX1lhbDFRTDFLRkNJdTVWX2h6U2FsYThZaGJvTWpONnI4LVhGaDR5a1lsN3E2ZTRob3lSOE1aaWl2WnNEb1dCZzJmU252OWJwV0xYMDZKRVlCbU5ZSlBJenZoZW83N21Fcjh1WEpaR25IMlJINl9MVGJEa2JITGQ3MmZ1XzM0RnNUa3JxaW9uUUVEaTE5eXA2VWRrNlBSMjlvTVFhTlRURmR6d2M2ZlRxTjROaEhDZGtXamNnZVo?oc=5",
-   "medio": "El Tiempo",
-   "fecha": "2026-11-30T08:01:01+00:00",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0d273b03991.r_d.1048-1044-0.jpeg"
-  },
-  {
-   "titulo": "Cynthia Viteri se pronuncia tras liderar los resultados preliminares para la Alcaldía de Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcjMyTEJMQS1TZkVGLUFjVkhVZWxQUjhGS0pWclVpcFMtWTRVTjVjV1NET0tDOXJLNk9jU3RKeTYxSjR2QWF5YjF4anZFOGszVTh5b2RTYldTQnBpNko2MmprSXc4a2FydDlWR3lGM2dIc1VVWDg5RU83a3JxVDZUVk4wNC10YU8tZG5HYUFkOVB3d1ZOdzVWd1hxU184UmRaRnRNdkJqcjl0ejVTZkhMalVjRUU?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2026-11-30T04:36:31+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/11/IMG_20261129_225431-1-scaled.jpg"
-  },
-  {
-   "titulo": "Cynthia Viteri celebra resultados preliminares de las elecciones seccionales de Guayaquil de 2027: “Desde mañana todo va a brillar”",
-   "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMExMWGpjd2RGV0JRNldmLUJmZUw4QTFra2N5dlY1ZGMyX2ZwT0tsTm9sOGx1VTVvclZXN1V0SEtrM3Z4ZFpWUWlEQUg5Q0EwOFNVMWZXR1JzMGNocE45U2tzbDBUa215WklQR055VVpRdGNaSk10VERWZU9oMENLZy1SX3BZQzR3SG83eUpnX3dTVHRGSmFPaktQOVFGQ0xlZGhlSjRxNXhEdlF6bzRUTzRGM0pyTmlvU2twcUNaMjdyUUo0SHJfMmdRM1VBWk9JSWhlM2ZrSFo4Z2NQdjBKX2xkaGlQTzBiQmw3aFdLV0NPenppVzNIV0FFTzJyQnVaMkpMeHdLNEplQdIBngJBVV95cUxQZDNSaEdFUHlYQXI1TjZIOXZPTVNpYWI2QzBlN2hBNmN2Z21LRkp2OE5CdmRzRF9vUEY2TkpXZ09MWG1HY0RrYTFNR2dIN2NzeEMyZ21yZkYzZDJBXzVmenVVUENrU2drQ1BqRERtbGdHcWROeExTTm5nMG9KSlNZb0xhWjlJZzl6UXhJTDRSYXJKWnBzRnRxcEJOMHcwTklaYnVPRUM4U3ZJaG9ZbG9UN25Vb21ERmZXSkNmdFdsSEVsMURRWHRYN2RWZzFKNHhtdzEyT3RMaTZ4Nks3MnR0Ym1UMnA2Y0oyQ1hFaU1LdE1id2hBdEpDVnRoSDBwZ0pjb3RCTi1hQl9seE83YzRWX09xWGtsMkxjTTdCNldB?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-11-30T04:24:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/ZY2KDCXGLZF7RN7YCBEDWXRHB4.jpeg?auth=888f9a2f6cf227a605852b41c0323a3967f8a63f3049c8ed2499bee8e9ed9311&width=1191&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Cynthia Viteri festeja su victoria por la alcaldía de Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYzB5THhmN19TYXMzNDRQZWg5TWNSY19acFpNNDRkQ1B0dXRqZTRiYmhPNVdpU0xNX2VSTDNjQkFVdzlPSkEzTG9ibS1Yb1hKbDFWVURkUTN6d1Z5ODRBZHBpMTVGVDZPQ0JsYmd0M19OSVBJRktPQUZYSlJuMGtyQmgxdU9xMk5hVnI5c0YxWWdYQnpvak84a2kxWEZFNG9ZaFUzXzVRUWt5VTZ1bnc?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-11-30T04:09:19+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/11/29/6b0cf6ab528cc.jpeg"
   }
  ]
 }
