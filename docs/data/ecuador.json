@@ -1,8 +1,78 @@
 {
  "zona": "ecuador",
  "nombre": "Ecuador",
- "actualizado": "2026-12-07T01:31:41+00:00",
+ "actualizado": "2026-12-07T10:37:01+00:00",
  "noticias": [
+  {
+   "titulo": "Vídeo. Ecuador: inundaciones en San Vicente dejan al menos 3 muertos y hasta 800 viviendas afectadas",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQzA1a0NlSEJUaTRTeWNPTi1CckotakhVeURzT2swVWNaR0hlR2ktdWpZcW9JNnpDQnRYVTl0U0x2OXRtOXJwOU1ROXI5cWZBbmJzT3RBZlVvYlNMdGRheTdXVDZwbFRMYWNBY1FqZS04MzNnaklvTUdjV01Pa2hBbzBvNkZOOHg0bFNUSG9nWmdRNlItTUJkaENTVk9OT1BzdTlidThyY1U3XzB3Y1hqMWlDeXRjdDA4WWlveFJhYno5QjZ1NUZxWWk3cw?oc=5",
+   "medio": "Euronews.com",
+   "fecha": "2026-12-07T10:05:52+00:00",
+   "imagen": "https://images.euronews.com/articles/stories/10/02/34/11/1200x675_cmsv2_96553932-cb86-53bb-acdc-38d71d255327-10023411.jpg"
+  },
+  {
+   "titulo": "Ecuador apaga un mechero en Campo Pucuna y aprovecha el gas para generar electricidad",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGR5STc0RUJhUEo4bm9wYnZ2R1lZZ2xyXzRuV25qbGxxcUJISDRYRkRSR3FhWlpZbnpkcVFoQzZvYnFTUy1kYmFaU3QtUHR3cnhZREo2TEV2VWJ1Q0FSR1BEUVlRN2dFeWFuS2xlVGFsVXFEMURmUXl5VkdPd3ZXTV9OWTF5U3ExUE5LRURSOEhYbUtYTXhEbzVsOTZUQzhHeTVxbGtKLTVLRnR0cFZYaHo2TEt0cjZfYkFpOTNNUWpjUQ?oc=5",
+   "medio": "BNamericas",
+   "fecha": "2026-12-07T09:46:24+00:00",
+   "imagen": "https://cdnimg.bnamericas.com/jLMwZGVTumIJAyKVZiwGMoYwUmMBdIFDwJfCFQxAtKCbtAzUcCCInYsKhRERjwHY.jpg"
+  },
+  {
+   "titulo": "El correísmo pide que se anule la extensión de 15 meses de suspensión en la política",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSGljTjBhNTFFaEtxWm1LeHZpTlJwb2JVdzhYZjA0SG5LdDdPTS1PTFRaZ01SYWVEYnY1eDR5d04zUU1KdGM1RTZmSU1nNjNfeUdUZTd2dUJuRkRQd3lBVE9zWmx5X3dLZHZfYUM1aC0yZzAxNmNSUGo1c3dVNlN4TGRtT1ZOZFlQTDBFei1GcmI3c2VETWVCWVhlcjk1WXZVaGdzTGZnaGZ4R3M4QkJRN1R5cG1JQkXSAbcBQVVfeXFMTmdsd3BkWXhnZ0hWcHgxdEhNajBKRkJmdXZzZDF2cU9wdWk1SllJem80RFRqQzhibUVDUndIMTlReVI2TGVvM25tVHo2NG4zblpzNWZmWEpocjlZNGV2TTNmN08xYjhxSXF3Qm0xTmZVeDZFem16bHFocWlDM1Q1WndIaEN2WHpYMkNCY3VHSDljZTM3YzEtN3dVWTFIMzRvY1ozMTJfYTJ0TXRzbGlOell3eUpkYjNB?oc=5",
+   "medio": "DW.com",
+   "fecha": "2026-12-07T06:52:40+00:00",
+   "imagen": "https://static.dw.com/image/74128163_6.jpg"
+  },
+  {
+   "titulo": "Colectivos objetan reforma a la seguridad social en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMmVGNFNYeXVRWGhEVXZjZzFEV2IzeFZXamlrcHJrRW1SS1RQUFQ4WEtnc3hzRkd0a1hWS2NYYU4tbFJuUmdFV21IOHBEOGVsZDBwR1Uwd3k1ejE4dm9IandQdVRLdF9qYThWbGpjVUVQMzRnU0FDcXNoTUdHdFRUYlpGb3gwc3BZa3NYXzFHSUo3eDFXMXkxUUJQV0IwTDZiaFE?oc=5",
+   "medio": "Prensa Latina",
+   "fecha": "2026-12-07T05:46:00+00:00",
+   "imagen": "https://www.prensa-latina.cu/wp-content/uploads/2026/12/ecuador-instituto-seguridad-social-1.jpg"
+  },
+  {
+   "titulo": "Ecuador deja al correísmo sin su sello hasta 2028 y Correa habla de dictadura",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU0x3blQzUFJUR2ZOU2FpZWxNaDNLb0FQQURBV2kzWTFOUlVUVjBPeDJiTnUxSC02QmhrbHo5TmJ3LTBNNmczRm9ETWdBZ0hKTy1vX3VkZDFFWGZSMkxuMFdFV1Fsc1VCTXhIZ3hNNVBZTXZpMFd2TXNJT255X0s1ZHlBOEJHTGwtb2ZYYVF2ZUhvaGNQaGppRWFqQXkyNF9IZzVORW8yOE4zMDAzTC1SMTRfbWxKZ0lkUENOVEExRV9vRUs4ZEdN?oc=5",
+   "medio": "El Argentino Diario",
+   "fecha": "2026-12-07T05:26:15+00:00",
+   "imagen": "https://i0.wp.com/elargentinodiario.com.ar/wp-content/uploads/2026/12/rafael-correa-habla-junto-a-una-bandera-de-ecuador.jpg?resize=1000%2C600&#038;ssl=1"
+  },
+  {
+   "titulo": "Revolución Ciudadana de Ecuador solicita nulidad de nueva suspensión",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcU5ha3Jpcjk4Qlg5RHU0b01DNC1jdmdKMkNfdXpwa1liZmNZSjBSV2JJdE9GR09nblNNbmszOW5IZzN6WFhvZlNsUGlRVzh3elZSNkxlNDZVZFhGMHphOVEtaS1pc1Fmc2prOTBWSWFxbklKOUNKcXdlMXZuU2pyWGd0WE1lTDY1NU1LcVYwNDhTTXNxX21uRE9HeThtTlpzUFBiWERKenFPelAyOXc?oc=5",
+   "medio": "Prensa Latina",
+   "fecha": "2026-12-07T03:41:00+00:00",
+   "imagen": "https://www.prensa-latina.cu/wp-content/uploads/2026/12/ecuador-Gabriela-Rivadeneira-revolucion-ciudadana-1.jpg"
+  },
+  {
+   "titulo": "Las fuertes lluvias provocan deslizamientos de tierra en Ecuador, causando la muerte de 5 niños.",
+   "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tdTNwTzZOdzZVQ3BXVjliU3RaMUVtNTBfMldiZXNWVnM4N19QeEVTSFcwaVNsWXlvSTlZODFUM3J0ZXlCUTlHMUJMUExMMTZxbUJ5ZjM3dG85YTVxdVliSXhjYkZzVDNYRzVHeS1EV3dUOVNVS1k2SUxZX1NGQ00?oc=5",
+   "medio": "Vietnam.vn",
+   "fecha": "2026-12-07T03:35:05+00:00",
+   "imagen": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/07/1796611162612_ecuador-png.webp"
+  },
+  {
+   "titulo": "Abrió las puertas de su propia casa para proteger a niños de la violencia en Ecuador y ahora la ONU reconoce su labor, que ha ayudado a unas 600 familias desplazadas y vulnerables",
+   "enlace": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPTDF4MnVyQ0VQakQ3bThOcVlkZUtJNlRRUEdnbmFGbk1ud3ZoZm41S2MwWnI0emJYbHU3aTMxamJObE9wTktYaHlXV1UxUUl6NVZOTjAyb2hzUlhhNm5kLUJzMDZMQ0FKd0wzcmJQTmZxT05HYjZSRjN5cENwSk5zVFJ1aFFoZ2c3M01ZV3plZEVyTm1fR2IyQ3JEeEdBcEhhUGw1OG9fTUYyMm5nQTdnQlJ1YXlseEluZGZ3QnlpODIzQmFOS1ZsUGEta1lKaWNhano1bDMzU25qQmt4emhtWEROdzBBWnktaXp4WUhBS2xUOXExdGxHNGp2RmNOTHhobHhaUXVuX1J0TE9feFN5WUZJay1uMzhBWmlwMGtvNTAyeVdZNm5fcGhoSXE2NEQ3blpqUzl6RDZLWkZ5a2tla1ktZHpUOE3SAeICQVVfeXFMTlJqaW95LW5JYVJsS2VSSDMyN1Q3RFpHWksxZkxHeENfNUxWS1FINUw0blJzNkt3T0hLcjYteW0tb3RBU0JmZVY1TW43VFZMRjZIZ09ZSFFFQzZFc1pPeG01M3F6QjZoOFFDVEFoQ3EtYjhpcnF2OVBxa0o4ZlpnWXBhUlBuT2FTekJCX1IxUHVsaVh3X1YtZWJsX3VtNG8zWE03aUFrenJ3b0ZobksxYzBJMGFUWlJHUUpaTEx5emw2TWlKZXFLQU1sN0NhYl9yMk9ENTE1MTlURDc3em1CZklGbWRkZ0F3SHV6THVsa1lmYTFhR29pcThoallYTHY5XzF3RThMdUdtSXp0elpGaWJYRjVBTEpqRjZwdnAyWkh1ZHZPYTlpU2ZCLXRyY0x2dG41bkx4SUV3MDB1dlpQdTdTQTVveHRsNXVlY1FHTVdXemxGbDRTUDg0MVU1bC1rRDRR?oc=5",
+   "medio": "El Imparcial",
+   "fecha": "2026-12-07T02:42:57+00:00",
+   "imagen": "https://www.elimparcial.com/resizer/v2/QXKDCP5I5VFYZI6ZUFBEHOFWKY.png?auth=2d2142b720576930c663ca85844c9daeec8b80df6673ce46abec6437bee81d00&smart=true&width=1200&height=630&quality=70"
+  },
+  {
+   "titulo": "Ecuador se suma a iniciativa regional de la OPS para acelerar la reducción de la mortalidad materna",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZVBlRk9PbEd3RTNoTk50ZHUzMjhlZGcxcHI1MUtfd1hWQVZzejBfRGpiRW8tM3BBYngwaTVObW13Zy1FcTJkdFNscGVIdDA3cEx5b3JlT0MwbkdnRDI2c3dWTjNER1B1M25JaHpFV0pjaTEtR3d1WlM2djg0dkt2SVZzenFyRzE4cmVCdEZacWV3eFhldUMtUjZiQzgwYlZablNUNFpKNGxUc2Z5bXBVZWZyYW02WVdhSzRBOHlTRnpJb0NBY0huT3lESkY4a2ZlaGt0VG1KOG1NYnlGSFE?oc=5",
+   "medio": "Noticias Venevisión",
+   "fecha": "2026-12-07T02:01:00+00:00",
+   "imagen": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/mortalidad-materna-lara-be0a07.jpg"
+  },
+  {
+   "titulo": "Ecuador: Exportaciones de banano crecen un 10,97% entre enero y octubre de 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVWdaMmJQY0tHSTZDUENxVVAzSWR6VGl6cmh0aHFIcU1rUmZMUGU2QjB3alVTRVZBWDVIeXBybWpLWXlPSWU3T0xIdnNHV21kTHZ1MHB6cS1mTDVWUEFRbEdydTRaeXFJb3BpeW5hZDN4bWMwWGQ4bEw2ZTJlMmVqVmhHNndoUnpnZGxLSUtFLVVnVjRsblVrTGs3TTBxc19TRm16Smsza0c0NHlqQWJ4Rmw5Z1E?oc=5",
+   "medio": "Mundo Marítimo",
+   "fecha": "2026-12-07T01:46:38+00:00",
+   "imagen": "http://www.mundomaritimo.cl/noticias/get_image/67031/600"
+  },
   {
    "titulo": "Deslizamiento de tierra dejó cinco menores muertos en Ecuador",
    "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWVlwdjRTWHVKbnY4RGNCUkVPUE5XZUVsVV9oNHctQnlvWlFOSXRYTWFsMUljQnA1YUFxOWxia1JsMVlxNERueWNCc3FobUtoTHhQclZVTWFDa1NQU0FIUGRtMTVNLXFhMHNGTDZsQmp5czRMVXZyeS1LeDU1S2c2M0VWT3NTelg5?oc=5",
@@ -18,13 +88,6 @@
    "imagen": "https://d1kml8phi77u78.cloudfront.net/articulos/2026/12/ad1bbc2acb11e522fbcc405c1ff97223a491f53fc0913c75f45e9544933833c5.webp"
   },
   {
-   "titulo": "Embajada de EE.UU. pide registro a sus ciudadanos en Ecuador por el fenómeno de El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX0VaRXNZcGtXV3I2alhXbWRDWDVQNmlnOWdSUHhBQmQ1YkhJeGg2aG9yR2R5VFAzSmwwOWZrSEhtTldKaXk0d1JSVlF1cXVUdjBKS0wzN0ZQS3A1dVRVTDkxaWJMaS1zUlduMDllWHE3NHNCanFoLWpPS2txRHhkMy1EZ1ZoZ2FNd2lUTFRiUUNVcU9DUlByRDRqRnhrOWV4d1JWQW16ZG9MNm9BeVVmbW1SZW5YWllHSnc4QUhFeTdTWFJM?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-07T00:36:06+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/06/6b15ff5ee8edd.png"
-  },
-  {
    "titulo": "Guayas, única provincia de Ecuador sin concluir el escrutinio",
    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUTVXQXhYRXdRMmlIb3gwVUE3VHZLbThIMDJZdTZzN3pOUnlpNXVYYm5RVi1zaW9BMmVJVUtMbTVxZ2VDQWVwaFJWM3h0Qml6ZkxiSkU3REhrYkNCc2VPZXplcU9vQTVaRndBZzhVcENTMEhCUjYySFk2SmxRTnJzYnN2OF8tR2duZ2dfV1hBNmhMQlJoNUhnOTl6NXZUdXJOVmhV?oc=5",
    "medio": "Prensa Latina",
@@ -32,45 +95,10 @@
    "imagen": "https://www.prensa-latina.cu/wp-content/uploads/2026/12/ECUADOR-PAPELETAS-ELECCIONES-SECCIONALES-1.jpeg"
   },
   {
-   "titulo": "Fenómeno de El Niño en Ecuador: van 45 muertos en Ecuador y más de 165.000 damnificadas tras intensas lluvias",
-   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQTMxTmZpc1pQeGFILWIyT3BnYlB3T3RIRjJrN2lvelFlRGRrdUwtb2dBUEFfeVEtanpYOEpTTjl3cllEd2tsQmRjTV9wX0lDUlR3cnR4eFU5SnFiTzV2MWt5M20tVENPc2JSOTBmMXlBN1hYWTVMNmxRUExXcWdMX0FOMEVuWmxmQ0hTMVVYQ19tWHRRRXVFcEZwZ3kySmlmYmhSTElnNnpRVHhqOGt3Vm9lZExjWmVscHN3VlF4T0I5NEU4NEU3YU1TMnNoenE2RXBGczJWdWxtaFloMXQxUUhwY9IB6AFBVV95cUxNMXlfZFp2aUl0MmhtVEQ3S25OVWJ5RjBEUi1fcFNlNjZXNTNfSndFZzBZWFVWTEM1cC1xSTBpSXd3TWR1bXQ5cnFfQ1dXN1Z5cmZ4X0dBUy10QWNlaHZhVHRzQjFEUzRlcTJBM0ZiZ0F6emNZX3puQ3ZFT1VXa1I2bkc0M21lYVpiVkNUVENMOXBEMElqQUlNcjBVdG53Sm9pZWNoVUk0Z2luRm4xLXBIcDZySlR3d3oyOVRqd2NRaUVCWGw1UlRaRFBjbV8ybzl6bUtudHRQRWd2clAwX2pfNThhb0dUdEN2?oc=5",
-   "medio": "El País",
-   "fecha": "2026-12-07T00:07:32+00:00",
-   "imagen": "https://www.elpais.com.co/resizer/v2/X3JWJFXLWJDETFWEEJCGLPRCWE.jpg?auth=6030970824e1160f43e9bfe674a7afe97fa8e182596c0af77cfb29356c2f598e&smart=true&quality=75&width=1280&height=720"
-  },
-  {
    "titulo": "Alud cobra la vida de cinco niños en Ecuador",
    "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zZWtXVEVDSDFkUDdpTWNBR0ZHN0dXZTM0Q3NWd2NWZkpMLXJoTEZhSkNGd2lkSHlKaW9FcDFWU1pNZVRGcVc0a1J3TkFEZzU3Y3IyXzdsc3RKa1FZVk95MDJUcmZ3bHRFNG1kdHA3Yw?oc=5",
    "medio": "teleSUR",
    "fecha": "2026-12-06T23:36:46+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Mundial de Clubes 2029: Estudiantes, atento a la definición en Ecuador por un cupo",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ1UtUktLTXZ4aFR1eTE1NW05STZfeDAtYW9OcEhJbUMzS3FTcEZUdVJyUk8tQURsUVNxUG5aQzNLWG14a0ZQcWZjQ2kwRkc5dDVnTHZfZEZ6OWR4Uk9Ic2VFc2g3ejAyY1BqendKdVRxX0xleDkzaVhIT0xFQl9GLUpQNkhtQmk3X3R4eWhESE05VUZpYV9YQW9IWEZRR3VwdDdDbUxZN2hGN2FuS2d3eElWLVYxcTc0WmdOU2FnTVhyU1Q4cGFlUzhWUQ?oc=5",
-   "medio": "Diario El Día de La Plata",
-   "fecha": "2026-12-06T23:34:44+00:00",
-   "imagen": "https://cdn1.eldia.com/122026/1796600088639.webp?&cw=1200&ch=630"
-  },
-  {
-   "titulo": "Ecuador deja al correísmo sin su sello hasta 2028 y Correa habla de dictadura",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU0x3blQzUFJUR2ZOU2FpZWxNaDNLb0FQQURBV2kzWTFOUlVUVjBPeDJiTnUxSC02QmhrbHo5TmJ3LTBNNmczRm9ETWdBZ0hKTy1vX3VkZDFFWGZSMkxuMFdFV1Fsc1VCTXhIZ3hNNVBZTXZpMFd2TXNJT255X0s1ZHlBOEJHTGwtb2ZYYVF2ZUhvaGNQaGppRWFqQXkyNF9IZzVORW8yOE4zMDAzTC1SMTRfbWxKZ0lkUENOVEExRV9vRUs4ZEdN?oc=5",
-   "medio": "El Argentino Diario",
-   "fecha": "2026-12-06T23:34:06+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Mueren al Menos Cinco Niños de una Familia en un Deslave en Ecuador por Lluvias",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0NIaXRDamliSTVpc2ZxLU9zSXNJTmxGY19zY3IwemozdUxIOVNBN09yRnR1clVQR0RJMXVzX1VqWFFldFlZd0JDOUdLUFNNSjFHbW1rTS1JT2pxOXNyRU9nNGlXSGkybEVXZlhqYnB0V3lKSElEWHpzbFpaZHVlTGpYa1lsbXMzMlg5NHNhYXVMaHg5dDd0aXA4V215LWF3OGNPSE9GZXJmYTVxOUxjTTQtMXp6amdYdFE?oc=5",
-   "medio": "N+",
-   "fecha": "2026-12-06T23:01:46+00:00",
-   "imagen": "https://static.nmas.com.mx/Nmas/cms/Mueren%20al%20Menos%20Cinco%20Ni%C3%B1os%20de%20una%20Familia%20en%20un%20Deslave%20en%20Ecuador%20por%20Lluvias-1376x774.jpg"
-  },
-  {
-   "titulo": "Ecuador extiende la suspensión de Revolución Ciudadana por 15 meses en un contexto político tenso",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ2VtT0pqbzJDZ1pvcXF5Q0JYUFlienRlRldHUU1vaXRDWHAta2tzTG1mUjl1dFRJeHoxMnZndVd5Q1R3Y3lERXNGeW1ZeXA2b3Q5TDRVWW5HT3VxTHIxTkI5MFdjWTBHMWtsR19sRlhxdW9UNnpUQ1JDeklMSDBpQVBrVXg0bjUyLWhVNTk2anZxNEVtR1M4cWNGbFpaN0swR0VkSjlqNE9qa3JocFhUYzFLMnVDV2tES1YwYUtmd3lIVlNtS2VzWXF4T3JsLTUwcldhV28zRk51QdIB3wFBVV95cUxNSkdScjg0Qzh2eEwxeXN5enl5Q2h4dy1JZVBoSUVEam4zTElMSDl5Y09sckFkWW5jUHZfUVl5a2o1eGdQTHdDVXg4YkhWa2xzZDdEZjNoaV9xTnpPOFNpSlZHQ3FBT3MwQUlpRlpBNHItQUhsVXpjYnh3a29GSjhrc1BTc3prUXhLbXJDcnE5QTJ0XzA2MmJpQlA1SFcydEQ5OXdaWllWZE9UdERVaDdyTVZCOVN3dXN0RTRPdmJfZ25rYjFJMEZwZ0l0Y1dEblFRcjc2MjhGT2NvMkwtSHZz?oc=5",
-   "medio": "Cadena 3 Argentina",
-   "fecha": "2026-12-06T22:58:59+00:00",
    "imagen": null
   },
   {
@@ -88,81 +116,11 @@
    "imagen": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b15de605586ca2e46fc2f88/facebook?v=ed36c6e688b3fe5c6b25857f5c939a3f&s=0284cac0b79ebc93efaccc3f4ffdf230"
   },
   {
-   "titulo": "Prohibición de adopción de parejas homoparentales en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR05OLXBNb0xkTzRaOS01R1ljajZxMnpWbm03VGNUcjVmNlluZnZuU1JnOEV4VHZZZEdockVwa2p0TE1oZ09iQzFQSnp6UmtjX0dwUzF5T3lCcTNyMWMzSC1Sc3gyVTE5bEotc1doSVEtQ3FsRHFvVmQzSjBYZ1B6X3ZGRXpPOWdyNXlmdFJVX0lUM21EQWZYYk9aWQ?oc=5",
-   "medio": "Corporación Caribe Afirmativo",
-   "fecha": "2026-12-06T22:16:27+00:00",
-   "imagen": "https://www.caribeafirmativo.lgbt/wp-content/uploads/2026/12/Ecuador-1024x681-1.jpg"
-  },
-  {
    "titulo": "Detenido en Ecuador un exmayor chileno por crímenes de 1973",
    "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMkpfVm8yMC1qLTBEM1k4c2NXcng4YWd5Yi1BSU5NMkhRREFFTldGSGJQOGJxczVIVlNJOGNIeWU4NmNoejB5eVJSX3NxLVpkZTZQSDh2QWdPQVJ5cmIyMGpGeEFZX3h6UlJTR0xzRWFCMUhuYUdOQlpoN2pXVWlfa0Nsb3Z6ZUNCQ2c?oc=5",
    "medio": "veredictum.cl",
    "fecha": "2026-12-06T21:27:22+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Un alud destruyó una casa en Ecuador y mató a cinco hermanos",
-   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUWFtLW5PeUhZSDVkbFdnT2JISllZSjZMaExacE10MERUYTluRWJ1UFBmaGN1dmJrOU1VUEl1ckVzQ0ROY0hZQmVfcFNhVVp6ZVFQbDloRUZzN3BCTGFOYlNPbkJyX1lYampmWUt5UVBwSFB4VHpVOVJOb3BhbVhjcThHNUJDZDgtVkFWelY1bG9rMWhEVEQ1Yi1ydi0?oc=5",
-   "medio": "www.noticiero9.com.ar",
-   "fecha": "2026-12-06T20:41:10+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Fuertes lluvias en Ecuador: deslizamiento sepulta una vivienda y deja al menos cinco niños muertos",
-   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVW1RYjN6ajAyT0RQYUdVVlc0ZWcyQWRuOVdOdkN6TGhBWXNhVlVpWWpvei1WVjgxMTNzRTM5ZWswZzVfWnkyMW1uMFhybWVjQndsYnNTbHlSLWlKWXNDYkZ0RUV3eDhSWUE3ME1lemdMa3NWZnlsd1Q4czBIZEhKTC1QczNWcHZia2YzeU11QjJsUWxaS0ZpWFVBZ20zSWpnWWROOWh0el9DeGRCNVBTVFJXX1oyV2R5ajJPMDdjd2QzamFqek9tMkxYNlc3cE5KZEl3dXp4STZ3ZC1ROTdpaTdpbHB4U2RhTm5zM1p4QV9Pdw?oc=5",
-   "medio": "Proceso",
-   "fecha": "2026-12-06T20:35:50+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "El Niño deja 45 fallecidos y más de 72.000 damnificados en Ecuador, según la Secretaría de Gestión de Riesgos",
-   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOVR2elBWdEV0anNSOTNXWmpxem9NaEprd194NEZrbkQyQ0lpT3E3LU9yYUFaZVNmR2N0clZEVWhZYUJPRnRDdVZ1T25tNFc2THZybXRnajRIeElhV2dKY1ZiNld5WS1GTUJFd1RLRkhiMEdtNE9sb0ZNNHBGbnBJcmtoUC1EWVNmMGlqTS1URGx3QVhhdWwxVTlhSVBPbXdGVWJjRUZuTjZXMGE4SU1HNXJQSWg0Qm82UXNqeTRsUGlncG5BQlBzMUR5NWRjSkF6UFlfTjZNUTlmY1Z4d1FXTmlRYWpPbnBGV1lZ0gH_AUFVX3lxTE9tV1hXQjFtS3VIbEdwQVVjdlg5RDNFeERNZ2pIaVJWR3ZVeDdsTHllVXhocXhEZDgwVzZEc1hna2hmT29KSFFuR0RyM2dHcXlleVUyZkZsbUY1TnRkMGswODVCRVg1bVpYa3FDR2lqUlhiakVUdzN1QmhaLWoxUFA2ZHVTWFdZZ0pBR20zTVk4QWdNQ21qT0xBS0hMekw1Y2wtUnUtcjdqaDFTMUZuT0x2Q1UxZnBFMHVvaE55UmZpc1VmTVNNNnlJZFlweWw5cUQzcEItUXVsUjRTNjd1YjJzYkVRTFRMWXJTNmJDTnhpRVhtTlBtTjBsTDRGYzAxNA?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-06T20:35:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/6PW3BWP7UNEIPKKRL5P46FHA6Y.jpg?auth=e9a5379a6c0d9e5005e68bf67f690e8055568bd262d30c66079626cd5352bfef&width=893&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Cinco niños fallecen tras un deslizamiento de tierra durante intensas tormentas en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZzJmS1FYM3ZkT2JkSXdGQTg0WFpENnlCbzIyQ3JMaVBIcUFZTFFaYUF4RVlrSU5xYkxPZy1Yc0Flblhway0yMWd1RjVMSU9YMERJSWlRNElHQ1p5LXBmYTdTNGROUEpxTG12a1NHVHJ1dXVMZGl6bGpCUU5yOXc3NnRsckpLQV9XTUdGb0JKa3JMSTU4QzBYM1VBdUVyMFppMnlmWXBmQ2pSUDQ5Tl8yUGphQmk1RS1CaFFOOVllSkEtLTdJYU5Dd2tUUU5WX3lI?oc=5",
-   "medio": "notiecuador",
-   "fecha": "2026-12-06T20:30:09+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Ecuador importa US$ 19,2 millones en adornos navideños",
-   "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUE5JUnJPNHFmX3pkRnVoZkFLeG9mMjZtdGE2ZDljMWVDX1VnTG1GWHg4bXQzN05YNlZaV0xZX012R1FQbkRCdjlERC16R0FMcDRTRTA5ZEZGOUk2WFhOakNTVDdBRjBXZmRuM2U0Q0E2RHFDVVd6bUktMkF1Vmh4VFN2WHRaUmF0SDZtczdfOVd3c2I3SmNJ?oc=5",
-   "medio": "Forbes Ecuador",
-   "fecha": "2026-12-06T20:28:47+00:00",
-   "imagen": "https://statics.forbes.com.ec/2026/12/6b12f17c5ffbd.png"
-  },
-  {
-   "titulo": "La tecnología nos lleva a un modo de producción cercano al socialismo: Rafael Correa, ex presidente de Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQX1NqOVdYQ1JFbFQ4M2s5Yi1iczZBN1o3VF9Xa2k3Q04tMENnNGl0Zlk1WmxpZGxsRkJLSVVjOENiZl9ZTXAxQzljSVVwN3N0ajhzRVVsWHh3WllMQ1hCOTNSa0xja09tQmhjUW53STFnd3FOSUFVdXdoVDgzRkFBSmZ5YmRBYzBxd0ozMU9BaTNFR1VXSEhUYUhraGdjSHJiUDFyUkJTUmhoLWt5V0JERkU3YmF2MGZfa3kteUtJeDZvRGM1Y1pzUTFJU0ZIb1M0a1N1ZlpSWHUxSFZOYzRvTHFoVGptTURaNFdpM05RMThLZXdKcmdSTUdpenpzYk8t?oc=5",
-   "medio": "La Jornada",
-   "fecha": "2026-12-06T20:27:00+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Ecuador: nuevo temporal por El Niño deja un muerto y tres desaparecidos",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd0UxMXNwcXJRQkNOX25LeW1seXdDeWdaS2pNSmFFUWJrTTJHY2pXVDlHSEZ4ejcxeFNtQVBKOUx5enlkR0M0ZU9uSV9fOFRZeGdQNkVqNUJULXZNZDBmVV9SeFNJNVlGR0VXckY2cUZQR2w1Zy0zNWNVcGxHYlFtSGp4cjdzaGo2aTlmRGV6TzVnbmJSMW5JQ3c0b2tsb1dIbjZxSFc5aFk4VjZCYkY3RmlzZjZWaVJNWVQyZDN3?oc=5",
-   "medio": "El Argentino Diario",
-   "fecha": "2026-12-06T20:11:01+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Cinco menores mueren por alud de tierra en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWlJFMGZ4RU5CbXpRYVF0YWdINHpJd3Y4QVpsWkpRNTcwaG1oTXlGb1JGX1dsNDlIaG9KTTc1T0hOQ1hhRUVKQUYzNE1KOF9ibjdJVlVBMlBzYzdvSnNmT0lxT3ZNTjJoWmJmYk9pZ2pud2JwYnFLSmdUSmJRSlI5Ym1HbGVFUlItQlBuQ1FQZGE?oc=5",
-   "medio": "Teletrece",
-   "fecha": "2026-12-06T19:55:25+00:00",
-   "imagen": "https://s.t13.cl/sites/default/files/styles/manualcrop_850x475/public/t13/field-imagen/2026-12/1796586619.jpg.jpeg?h=920929c4&itok=q0bsgXdD"
-  },
-  {
-   "titulo": "Ecuador prorroga la suspensión del bloque de oposición socialista de Correa",
-   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUWRiR2s1aUg2NXEteVlnX2diNWRZVzZldGI1b0tmc0JYaW5DcHljNC1HQ3h2b00zdHBGN2xOME1WT2FXQUVETUdRM2ZlUXZudm84cjBtMjVzMTlPZl9nQ1ZPXzdXMk81SVJoSlJGOXR1cTNkQjlhaUxyTTlhalFCSU1NeXpCUkFRc2F1dEczYVl4VkFnQ2ZaRy14LUdRdWROTGJVaTNGNFdRSWJfTmpxNGFUQlF1V2FCdXgtYWVjdHgtN2ZNQ0JxV9IB3AFBVV95cUxON3AwdnNadERpZFBYd0lWQnN3Z1pYQXd5N0JmUno1ejRPTmZWN3UzbUdQTV9zVWt0RUwwVmpTRHlEVG9Ia3BNRFoza284VVBaZTNsYy0zMmNIYUVWTDBZRlRlaTdqNl92bXhsbzI5X2pscm1EYjdVdVBvX1dJZlYzQjJYdWZSVlc3UG9ITGRxLXlaa0hINHkzdG5KMmNGQXYwc3JzbGRwOTR5VG9SOGZvSDNZbnpSekNzVHJ0RlBkQTFzdTBwV3NBMXBvNXplWWFLSjRZTllSMk1xamZI?oc=5",
-   "medio": "Bloomberg Línea",
-   "fecha": "2026-12-06T19:52:09+00:00",
-   "imagen": "https://www.bloomberglinea.com/resizer/v2/VZMYC7OMNVBORI4452LKKK5SBU.jpeg?auth=7819e0ab2e8a5275f54f7f0ea68cdbd643532af9e5c84799b6ed2b59fffbb984&width=1200&height=675&quality=80&smart=true"
+   "imagen": "https://veredictum.cl/wp-content/uploads/2026/12/UKhsZGeuLLlXpH79XyUvx_BpfFklFG.jpg"
   },
   {
    "titulo": "Tribunal Contencioso Electoral de Ecuador amplía por 15 meses la suspensión contra Revolución Ciudadana, el partido de Rafael Correa",
@@ -170,34 +128,6 @@
    "medio": "Noticia al Dia",
    "fecha": "2026-12-06T19:47:16+00:00",
    "imagen": "https://camnd-ma.com/wp-content/firewall/uploads/2026/12/angela-14.webp"
-  },
-  {
-   "titulo": "Ecuador se quedó con las 6 Horas de Bogotá: Abro logró su quinta corona",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTWxKcnJ1VFNpSkJBN0JpLVRmVmJScnl2WU5LNGtVYkprc0NIMkh1ZkVHb2lYaTcwRlB6bEJmY0xiTDhPZXVlN1JBZ0R1dU9HNW82aFhCYUVJWkF0dkd5Q2d5WnYwYUpSTE9lOUgyNGgyVWRwbjdXeXgxMlZ1d05XY1RhUk5reUhQREJvX0dZYUNXVVY0cmc5UkM5YVdNbGJvcWhsZkxCWFJ6WFJDclkyVEh1TWN6ZWlnZTByZHR2MNIB0wFBVV95cUxOek9INkNIbWw3OXpiUWp1X1pCTm5JMXJFcmZ5RjJzaFBWbm12OHpOWlY0VVRGWHFGd0pDWWhTRHl4aXVKVmpKcWd5ekdZTndwdVBrUWhfMTFFN0gybWJmMUs5MGVhOU8tYnBHS1h0MmpsTW9YQ0FkSXhHcmxlcER5cFlrTVpEaUZkYWtTWFFxYVRLTC00MW5rQjNpdnFqWWxmd2lNZjJaUGJWRWx0bldwY3UydUlrX0ZmMUNxR0FqMWV6cTJzTkdwMDN3aDM3MFNCa1RJ?oc=5",
-   "medio": "El Espectador",
-   "fecha": "2026-12-06T19:47:00+00:00",
-   "imagen": "https://www.elespectador.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-06-at-11.25.09-AM.jpeg?resize=1200,630"
-  },
-  {
-   "titulo": "6 Horas de Bogotá 2026: Ecuador gana y Juan Manuel González impone récord de pista",
-   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN0hnV0xfQlM2Zm82cVN4VUZkeFhSVkpfaHl4XzR4OVkzOG56VFd5bmtVRkN4QXllZXhLX2J5Q0hTaEVmaEVKMEFqZV9nTEdaTklLMjUtbTFDN2NhVkV6VEtFaWxnMGdrSEw5NjloeHpoam5rdFJ5TWJ1T2liUEROdzNPcUlPTFNWLXpkdjhVSWY2UFVpbXdHZzF4eXFhTHBiNWpmejR6MHd6UGxBanNCdFlMRWppOEs4aWE5MXJEN2dLdHpVc2c?oc=5",
-   "medio": "Noticias",
-   "fecha": "2026-12-06T19:41:58+00:00",
-   "imagen": "https://acnews.blob.core.windows.net/imgnews/large/NAZ_5413923195464dbb93e6247ed5f26718.webp"
-  },
-  {
-   "titulo": "Cinco niños murieron tras un alud que arrasó su casa en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNkRWdFJxT1pjVkIzSHRWSkU4d2JQNWEybWd6cTlSNTBoZGVhLVplUzFQeW5IaVhkWmFpMlEtdWhRRHV6dUJOemdrVk16dXgzaGdTcnB3OXIxbDhMUDZuNW9vRUFQQ05ZcVdTRnBPRmt0cEVRelBNUmNMSG1ER0hkQkFRWlYxdVB0bk5NZ21NX0tnaXIzS041WNIBngFBVV95cUxPSDFObVF5R0pLYlJOQVotZmRhaTJFdkpZRHBpbkR4RVhZNDBfeENXcnNGMVpwLWZLR1pZbERzYjB0b3ZXTjU2ZFNFcVZ5dUxqLWFKQ3N0c25zRUg5OF9DeUlQQmQ5MndUd21MZlpaQllxQXQ3Uk9HOWRLb2U2OUNGTzJpU2pVdC1KVVY0ei1tU2xKUzEybktmSXp6d0huQQ?oc=5",
-   "medio": "subrayado.com.uy",
-   "fecha": "2026-12-06T19:41:00+00:00",
-   "imagen": "https://media.subrayado.com.uy/p/f0574eba9a60fddd214c959251b39d4e/adjuntos/230/imagenes/004/136/0004136713/1200x675/831x340:851x360/afp-alud-en-ecuador-cinco-ninos-muertos.jpg"
-  },
-  {
-   "titulo": "Ecuador suma más de 144.000 damnificados por las lluvias asociadas a El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUWl6bERBZExMa2dkZnBia2ZNR2o4QkNiQjFCV2lQTmNvOE8teWRkRFdkd3hrTEZxU2VCRzVZV1Y4VTg1QzVERUY0aWhmUlNtVlFlVmVReURrQVFnakNyQXNGMGhadFBoTTR5a1VhRmpNNzhELWtPQjcwNGR1T0kwMlY0Y3VkdjY3UENUdHRWWTZpaVVQa3MxVEJBWUlXT1ZnN3ZKaTVVOUtnS1VqSlh3?oc=5",
-   "medio": "LA17",
-   "fecha": "2026-12-06T19:40:00+00:00",
-   "imagen": null
   },
   {
    "titulo": "Intenso temporal en Ecuador deja 5 menores muertos; sigue búsqueda de desaparecidos",
@@ -214,18 +144,11 @@
    "imagen": "https://larazon.bo/wp-content/uploads/2026/12/23f31315b77470cd09bf97fcb605c0e25de0c652.webp"
   },
   {
-   "titulo": "Ecuador tendrá a Esteban Coellar como representante en la nueva temporada de ‘Beast Games’, de MrBeast",
-   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQc3hvWm1GemtpVXRfeVRadXRrT1dQYmhiazZ4Tk1zNkd2N211ZzRpSzEzNExTY1RJNFdBeGJ4UHdTeW9LclkwUll2NFVXUTduLVdtbksxN0g5UGpydGlrejQwNjNHWnNiWDkwcTg0QWR5amphVDJNQjdwX2k0aGFpVDRLOG9LdWNZV3VNY2VxY2ZRSXNLU2hlVTRpYThwXzg0dDdQYlRHdlphWVZDWFFLLV9PS0dReGtpN29ydlIwX05XdVVyYXhRVkhlRTdLZkN3bE1Wd0RRYTYxcFFaMHVzaWtfbGFZQjVlSXEtLTBZelJLUk5uQUHSAYoCQVVfeXFMTjhXMkotdFhTcDJSY2RhQXBMQ2hWWnNuc3ZEX292ekozeDUwZFFONlk0eDJSMXFocjRZMVh6dmdVSjlNTEdZVlBiUkg3X3FCZ1dINXRMMGl2SzBzQTl2YjdXcmwzamdVQkpabWs5U3JUbUhQNDE3U00tdDY4emd4WlQ5d1QzbkRULXhBaFduWUFnZmpzNVZ0VEpWZDlUNzN1ZzBEWUJMSmJ2SkxPUmZhbHZMYzQtcTVyY2wyZDd3eldwSW1FSGIybnhpbG84eFJWWDRnWVN4dTVwRWlfb2tkTUpPNTV4b2xaMjdfWTlxR1ZDS0RZLXhQTEQzWjRoU2FCTHpuQjdLTFNjZVE?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-06T19:00:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/ZVT37473QFAWROU4W3TJQRECYI.jpg?auth=1306849d9b148c3458754da1d5a6aae1493c932b8114b6b86f7439739d8cca8c&width=893&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Deslizamiento e inundaciones dejan ocho fallecidos en costa de Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYXNIZmpSMkdzVVlIMnVSX2xrRXFaWHZ5SjA3N1pVZW5DdEJvVlRSbmYxdjZKZXpxT21GSlByUjFJcGFrR255M2EyNGFsQnFqVzVjYUg2VjRiTF9JNGZFMGwtRl9GdDU2TDhrV3c1RWw1Z3dtdG5nU0ZkanA3S29feTR1TjcyQmZfLTBOU1pva3loZTFsRTZFWmg5WGlYaGVtZGtXNVZLaTdrczdBWkJ5S1FJSWFMTE0?oc=5",
-   "medio": "El Nuevo Siglo",
-   "fecha": "2026-12-06T18:48:19+00:00",
-   "imagen": "https://www.elnuevosiglo.com.co/sites/default/files/2026-12/download%20%2816%29.png"
+   "titulo": "Ecuador. Amplía suspensión de Revolución Ciudadana",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNWZMOC1vdlRXRkJISkttU2tVbWdfWEtoaXBPdTRONVdrclZWTmZBR2gwM19KcG9sN0N0c3BpMGNKUEFVOGxoeHFONzMzcHdJNDFKNzl6Snp4WmhhVnUxR2NnVW1YNjZJd0VrRVAyd0MwQ1BkaHNkNlEtTW1Fd0lZVHdyMFFjU2hRUloxNmIwZGNrRnk3cXhZd2FUWTUzSFJ2dlE?oc=5",
+   "medio": "Resumen Latinoamericano -",
+   "fecha": "2026-12-06T18:47:49+00:00",
+   "imagen": "https://www.resumenlatinoamericano.org/wp-content/uploads/2026/12/images-22.jpg"
   },
   {
    "titulo": "Deslizamiento de tierra en Ecuador dejó cinco menores fallecidos de una misma familia",
@@ -249,13 +172,6 @@
    "imagen": null
   },
   {
-   "titulo": "Detienen en Ecuador a excarabinero chileno condenado por dos homicidios cometidos en 1973",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV2VpUF93TnF2eWJyaEJDSkF1UEJXZHp0OURQZ0Rpcm14UUxFb0p0YkNsVV9IeXl2NHRaSzd4TVRsT0JXQmZrRkxnV0tSYVBRUGxhc2ozdk9jRVpseGFIZXVFSFlwVXloLXcyOWREajA5MVN3cHpHTkI1akQ5TGdiUEJ3QjB3YmVqaVpGbEJJTGZiYkZJNUc4Rmp4ZHhmdm5kZVpIMFVsRWVlSHZlZlUwT3UyaHQyN3pqb3ZiemsydkczT0FuOGN3Q1VGWTFaVXRRWnZB?oc=5",
-   "medio": "El Mostrador",
-   "fecha": "2026-12-06T17:59:10+00:00",
-   "imagen": "https://media-front.elmostrador.cl/2026/12/Captura-de-pantalla-2026-12-06-a-las-14.57.01-700x407.png"
-  },
-  {
    "titulo": "5 children killed as heavy rains in Ecuador unleash landslide and floods",
    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTJKMTR6MEItcDczMmJxQlRWcFMzZlZ6NDdNRHRraUw1Sk5wZzRoMG0tVkhRWGxGZl9MOFBURjgwZTFxNG1lZHpTZ041NEJFYTFETEs3T24tSkh3OGw0VGdCV1kwTWQ2VlAxOG8xZTZ5N3Q1UGs0YWozdG9LVHNsUmJQcXdFbWctWTYtOTM2aUFnTTNDeTktYnBPU3FXeWhPakRQS2t0eDVCRlRYZHRPS2NMZVktcTlq?oc=5",
    "medio": "La Nación",
@@ -263,25 +179,11 @@
    "imagen": "https://www.lanacion.com.ar/resizer/v2/5-children-killed-as-heavy-rains-in-ecuador-IASV43LGCFHQLEVTFONKT6JBEI.png?auth=aecb741e92992539755b9248a694a479755179ad245638a4f914e54053676de9&width=1200&height=800&quality=70&smart=true"
   },
   {
-   "titulo": "Detienen en Ecuador a ex carabinero prófugo luego de ser condenado por dos homicidios en 1973",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUVExUlZCQU1IbzNnWno0S1JkdkRYcUFQMnRTU0Q3aG5pLUU0RDY5YkUzRVZ6R2NNZFVHbDZWSmc0c3hubXc1dWNHSW92UElVb2c1UWFGOS1BWk5xQjM3TTlvXzc2d2ltTmxwWkJJdk5JYWdpNU4xLXp5ZWpHUHBKckRQd3V4bGNQd3FQanFlOE5LNldZTm01WHF1MTZwY3dVT2hKWDJpaDdwQ2JTRmxRemZFb2RhVWlmTjhZSw?oc=5",
-   "medio": "Crónica Digital",
-   "fecha": "2026-12-06T17:48:41+00:00",
-   "imagen": "https://cronicadigital.cl/wp-content/uploads/2026/12/carabinero-profugo.jpg"
-  },
-  {
-   "titulo": "Un alud destruyó una casa en Ecuador y mató a cinco hermanos que dormían: entre las víctimas había un bebé",
-   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdXpEY0l0N1Z5cHVvcnRlVXNBcEswQXpESVFWbDljZVkzaFJIZ3Z4a19KTklUNUxzSEc5OUZld19CZUwyUTFfM1RPaU9XQkdqeFN4NFhMbGNUZ053bHlkTlVvdGtVbU1Cbnk0ODlKSTd3Y3VwZ2JxckI4dTRuaF9vT2w3S19LdnhOSkt2S0x3RHpodHdsa1VUb2hJRUkya0I2NFYyR2d1MlJGUmdUUGt4VGlqdXFBU1JobnVfMEhtWXA2Ulh4Y2pOMFlwMjRnV1dmQ2lpdHNwTEd6dmZfa20tS0paQdIB9wFBVV95cUxOUTZlWHJwWGFKTUhQNWxvazJReGFQUFk2cDRDMm9YQy10TlNGbk83WnpLdHNHS2tUUWM2N3k0UXRpOVVaTmRmQ2o3d1JxN29ZNTdBTXNKUTlkUzVlaGdBUGpHUmE0OXQ1QUNyS1owNS1raEpIX3ZWODAzOUdCVnFDWjJOVkQ1Zk02YllkLVc2ekhEMXZtdFpEZTZiSUZtU0VvODk1bkt3QU9FOV9wQmlvUXZCMnlnNHgzSGtIU0IwbkNwdVJxbTVtcGxXOWZUdU1OV2FsaFhrU2V3QVZIX0pQcFdYS2tWZ2lHeWxvVmU3dHE2ZVV4M1hz?oc=5",
-   "medio": "TN",
-   "fecha": "2026-12-06T17:29:44+00:00",
-   "imagen": "https://tn.com.ar/resizer/v2/una-vista-aerea-de-las-zonas-afectadas-por-las-inundaciones-en-ecuador-donde-las-fuertes-lluvias-provocaron-anegamientos-y-acumulacion-de-escombros-foto-captura-afp-espanol-FG3KLXYSSNDBTNIER54IRPTGW4.png?auth=6c481da85cb082f2672217cad8a4df6ed974b6828ef5cfe08ebfb9e433342b1d&width=1023"
-  },
-  {
-   "titulo": "Inundaciones en Ecuador: 1.200 kits de vestimenta se destinarán a familias damnificadas en Manabí",
-   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaHBPTzYwWkxmaGczZDBiT3p4djlEdXpCc1htRHJFLTB3alhaaFJFU3BLbk52QU1zVzY4enllOEtaek1ZMkZPQ2xSbmZhZlllSlpjV3Y1NG1QQUU2dkRIZFZxRVdCMlZLQWhuTnBGQ0R3aWRaTlc5SUZ1ekpBOEcwb0QtejBCSEVBYVB3anpKZFRrenFqMlloQ3MyeFp2Q1NoMTlUUkxtVFZWLTJpLXNDdDdabHkwekxqeFlOT3ZicHNWMk9hRzVjOVRxZWJzdzd1dnlrdVotZ1J2X29vRGE40gHzAUFVX3lxTE4xdXdDX09QdTliNTRINlFTak4wSWxlRGlUazdxV3E5QU9xTHNkUnE0STdzckdNZDc2ajREVFdibzVVaWhHYkt4ODl2T1RMT1RIVDcyX0RYOFJIMjZjQ25pTzFNaXlFUmQtWDhuNFBaWmhuODh4N1ZGeTYtSWo5U3lfaGFqMWVRQTJWbWhlY2FZcENYWVZ4ZGFCdW5xLWlrcEVVclZMdGtVT0NPeW5lTGZZRVlmaGNmVGcxUHpYUEhaVUx6Z1Z2dkxqNE5XUG1zcGtIeWw0ZkN2OUhGVXFCNlp0R2dlbGd2ZVFhMDd3UFVQb2p3NA?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-06T17:29:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/4PZLANXFCZC6XH3GJYTGRBDX2Y.jpg?auth=54f311c770da6dcda3b34ba2ba83686dcac24e07e9d80612c0719efb41adb0f6&width=893&height=670&quality=75&smart=true"
+   "titulo": "Inamhi advierte lluvias fuertes en siete provincias de Ecuador hasta el lunes",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTVnamlHNFVTN1BCMG9FdTZDaEJtV3ZLdFJzYWs3SUE3eVdrczB2NUZNZW00eEM4TVgxLXlhVDU3bE1YVC0tQUdUVWJieXpveE9pUU9TLW5QdE9iMmNyMVNuSkZ4TUFfbG9NaFRCbTYxTGdKdmJJRkRCTlpLcVNEWDhyV1NRVk5uajdXdWdVRFNBX1VEZTAxMnk3c3VvazZqYVhtbXF5bG4wd2d3eW5yM3JuWk1VUQ?oc=5",
+   "medio": "El Comercio",
+   "fecha": "2026-12-06T17:35:53+00:00",
+   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/lluvias-1.jpg"
   },
   {
    "titulo": "Capturan en Ecuador a excarabinero condenado por crímenes en la dictadura de Augusto Pinochet",
@@ -289,20 +191,6 @@
    "medio": "Vistazo",
    "fecha": "2026-12-06T17:17:00+00:00",
    "imagen": "https://www.vistazo.com/binrepository/1148x601/289c0/600d600/none/12727/WDCS/carlos-gaston-manterola-miranda-2784364-2784364_2784364_20261206113347.jpg"
-  },
-  {
-   "titulo": "DESLIZAMIENTO DE TIERRA EN ECUADOR DEJA CINCO MENORES MUERTOS",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYjFEVWFQTlItUWFMNDZiNTZEeUFCN3A3RW5pb2JZX2dDSzg0VzBoRG9hM1VpdGlZY1ZYeGtqNExielZGR3BINjBsdEpRNFBwcGNLUVl4bGg2d2VCZUhoM0JGWDBKQUFlWkxlTHNfNnllWVZBalBXNWZ4eE1HZU1DOS1rTVB5QjBZZjJfV3h4b2NldWs2VXN0ZzhZTGR6RXcwdFZoM0ZiYmU?oc=5",
-   "medio": "El Heraldo de San Luis Potosí.",
-   "fecha": "2026-12-06T17:09:45+00:00",
-   "imagen": "https://elheraldoslp.com.mx/new/wp-content/uploads/2026/12/image-239.png"
-  },
-  {
-   "titulo": "Mueren cinco menores de una familia en un deslizamiento de tierra por lluvias en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPajMycWQwanp6eXhDT2V3YXdudDBTcVpMdlFMcXpYSHlzUkZtWE9MbURtNG9rRk1ZdE8td3NXbTBaTkFTSjdQb2s0alhUM3VTVm5pMEZVTnpNZzJpNjUtQ0UyeVVDdUFZM2Y1YWp3aV8xZDZCcGhIZWZ0czZsQ1pzOHJPZVZwSTFmOVgyNmZoWEZYa3o3cU5zdFVNY2xNN0NPamxjd3NHcTRYZVZQdWI0cV9BZDRLcTlZRTlnZlE4bTZKTVJGZG5VTEFOZThDSnF6bjlN?oc=5",
-   "medio": "El Nuevo Día",
-   "fecha": "2026-12-06T16:53:00+00:00",
-   "imagen": "https://www.elnuevodia.com/resizer/v2/CUOK5EQVYREPBBROU3MCGRQPLA.jpg?auth=4646c070a03820c2c593a713403302617b33efd0f93351dfcc71eaa3f8ddd671&quality=75&width=1200&height=717&smart=true"
   },
   {
    "titulo": "Tragedia en Ecuador: cinco hermanos, incluido un bebé, murieron tras un deslizamiento de tierras provocado por El Niño",
@@ -319,18 +207,11 @@
    "imagen": "https://lopezdoriga.com/wp-content/uploads/2026/12/deslizamiento-de-tierra-en-ecuador.jpg"
   },
   {
-   "titulo": "La definición en Ecuador que Estudiantes mirará con lupa pensando en el Mundial de Clubes",
-   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU2xpSVJqUEJlbXJEalJNV0tmbUVEOWlsSWJKSkJvSWJ0amRnbXUwN3pQUVgwUlF4Nnc4eGg5VW9fYzNqaUxMQVpjdFZvaWZHWl8ySGlodFlfLS1TRFdVQUtKOXVGbmRwbmpPeW5LendxamV0R3VxTzFMcFBfSmdJSWR2Z0ZqaXA2TlhBSDRWcDhoZFJOQjBDM1ZFekpQakVPTXM0WVJnam1xaXJVQkRzQ0prZ0hFWG5KeHk3SzBhWXNpUQ?oc=5",
-   "medio": "Infocielo",
-   "fecha": "2026-12-06T15:55:15+00:00",
-   "imagen": "https://www.infocielo.com/wp-content/uploads/2026/12/Code_Generated_Image-1.png"
-  },
-  {
-   "titulo": "Ecuador enfrenta una grave emergencia por El Niño con más de 144.000 damnificados | 6 de diciembre de 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS04zd0NlNGxEb2dtRndENUxQLVZNdzRodGxtOVZaVUVOT2ZreHlzOU9uVEJTckg4N2FHRlFXVDBzckl5cTJSaWJTbDRsV2JINjBrTC1ic2tfVV85UktVUnlqV2p3ZlZPSkswdzRtbGNSeldkMEFxbkxpODUxMXdndUZUVW9kU2p1d2NXR1YzdlhFYXBSLUNSWG5GTUtUektXV3o3VWQtSE0wNXpSR2c40gG0AUFVX3lxTE93eGlZSDk1WnphQ0hUQzFSa19KYVpRbkxSWW1kdzdtb2djbW5GMldSdGNpeVhLTDZQTEswXzNlTGRCUXBhNUloQ2RpOEFLMjFqdmdGZ0JhR3dQeGFBelFpQ3dhajMzSzhjNERDdkdWVlJKZzNWZnRveE5xTUV0UFEwR2VHbUpiZmdWUGdwaGZYVkZZZzdIUWRSTmhiLXlEaEhOaFRCbi1WblppQXAtU2U0elJWTw?oc=5",
-   "medio": "Hoy Día Córdoba",
-   "fecha": "2026-12-06T15:50:17+00:00",
-   "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/images-2026-12-06T124846.776-optimized.jpg"
+   "titulo": "Revolución Ciudadana de Ecuador rechaza nueva suspensión política",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ1FURDNwbS1iR04wTlhIc3FSRm95UXhVdXcxM1JkRkV4M19qRnNHUFg0X2piQ2piLXQ0QlBQRG5fSXlpRDhCMEl0OFoxSE1DWlBlbC1EZS13QXpPVXNkVTFkdHNjdzdoN3JmTDMyVzVrVE0xTlVJZDJLbkMzWE5NMlJwOE9GWUE5dTVBbDFGMnh5a0p5MlZmSFRucXFtTFRsMEZTZWtRekF5dw?oc=5",
+   "medio": "Prensa Latina",
+   "fecha": "2026-12-06T16:01:00+00:00",
+   "imagen": "https://www.prensa-latina.cu/wp-content/uploads/2026/12/ecuador-ciudadana-firme-1.jpg"
   },
   {
    "titulo": "Inundaciones en Ecuador dejan tres muertos y varios desaparecidos por lluvias asociadas a 'El Niño'\n\nhttps://mile.io/4CK0IrG",
@@ -338,34 +219,6 @@
    "medio": "Facebook",
    "fecha": "2026-12-06T15:46:52+00:00",
    "imagen": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.99422-6/939671300_1880576216720892_3165012651920119911_n.png?stp=dst-jpg_tt6&cstp=mx942x532&ctp=s942x532&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=6TNL2YdIR0IQ7kNvwF_5KSq&_nc_oc=AdqD_wr-4zBlRVzC9OOsAVRLcqY4DkqeS2dMamkCDPfwytec-ro53fy8gyYRt5zlvxY&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=05BQ10yjuYzati0ki4b6TA&_nc_ss=7930f&oh=00_AQX7oL2EFnXxeEhPAJprSoGGlS3gGoGjTnoKKgCUId5AkA&oe=6B1B7046"
-  },
-  {
-   "titulo": "Former Chilean police major arrested in Ecuador over 1973 dictatorship-era killings",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFZPUWdkRU92RzZOMnYxNzVCQ0M5a0xyeXY3R1ZhQTY3bWd6UjdkOUdWR3praEJYQ0xuZ1Fvb0FkWkU0emlfR3Ywb0tLaFdPaVAzZ0tZUjNscHVpc3l1WkNEUFp2VzB4QXV5MjJQdGpNLUpCUHJ5M2trZ0Q4RXplNjNfeENzN3ZSdm9sQzh2WXpUWUU1NVd0V2Y1dGNSQnRncmpBMEVfaTdnaG9oTGtVSENXdmR1YVRNSTQ5VGJYUmVZX2E0NGpN?oc=5",
-   "medio": "La Nación",
-   "fecha": "2026-12-06T15:01:00+00:00",
-   "imagen": "https://www.lanacion.com.ar/resizer/v2/former-chilean-police-major-arrested-in-ecuador-R33WTASARBAY3COLW3SBT2EMBQ.png?auth=7e2765152b5c77182a3b4bbd9a67b405ded9f6227ed955648b27dae03416eb66&width=1200&height=800&quality=70&smart=true"
-  },
-  {
-   "titulo": "Future Islands: 20 años sobre el escenario, una historia que ahora incluye a Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMlp1Z3lELWE2LWVWRzRFTzREbXNFNHpGckxhNklaU3dQNWNPQUw4ZVM3NWg4NjFhRWlPX05adEE3X0E5UHdidU9MS2M5NTdWamVOdWNvV3RPckFZSFNzcGJ6czNHaW5lNTY3VkdnQ21Pam1VSVcwYkcxWHAxM1J5aWVjTUFET0N0Q2U2VXE3RlBRcEpJdFQtdzU2YjZ2eGNUSnVJRDBqaDA1WGY0bXRTOFF3MXlTdzRNUlVwSEZpeTlld3l4bEt3OW45UVBGY1lFaWRVNNIB6AFBVV95cUxQQWJvV0NCbzlXZnZhbTdTWWdFdElPbHhRcjJBbndEZkFjRzh3YVh1ZENhM0RidzI2dGFYTE00ZjlzeFpnUlNMODhMOFF1TG9RQ1Zab0V1b25ST3U0RlF4Nl9fSmF6MjI1bGRlelNlSHViZ2JmVkl3akY1Rjh2bXZYUERjQmxHNkFwUkpEdzhyb0pBRWo5UENsTFBoOHJWNWo3eEQ4ZG44M0lkR3dWVE16anpYbkxTYjV3T1RFS2ZvZC1aRnMzSE45VDdIdTVnd0JjNUMwNlVJQmZYTjFWanBiZExUUDZGRWlv?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-06T15:00:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/ZE3OZD5JWFFUPCF5OMUWNWV7CA.jpg?auth=695e518f85ee371f1f6b6994192d358c9f87356ed20fdef0eaa38bc3e92bfaa3&width=893&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "¡Pilas estudiantes! ¿Cuándo empiezan las vacaciones de Navidad en Ecuador?",
-   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXg1SURHSmZjWkdzb3BxMTFaOGt1dk16dVpyeDFURTNhR1lWUVhsYVMzdEVHVnJFaUVBWEJGQWNiZkZtUy1aRGRLODZzSmlnX0l1d1ZNNnJRNTdwdDdrX1BmR0p4SEdwcW91djBUSVdadWFjTFpNUy16THBJYVFsMnF5WFB6TFBUU0lXblVJUzJWbjNORUpnSUcwR2ZKeXJ6cDVlVG9pNko5OV9EeVE?oc=5",
-   "medio": "El Telégrafo (por eliminar)",
-   "fecha": "2026-12-06T14:53:38+00:00",
-   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/aa035e2d0d9a52e9dc81982ce6c05718_L.webp?t=ed7126656146"
-  },
-  {
-   "titulo": "Capturan en Ecuador a excarabinero condenado por dos asesinatos cometidos tras el Golpe de Estado",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQndGUDlUS1JwLURUWWo5X0JlS3ROQUg2M2xOOS1hOHlqeS1XdUhzNjlpcUZ0WGw5amJ0YzhJeE5xeFFyN0lqcTVKTUkwVFpXMW55NnNtNEFzZDd1cXNTVWJXZFU2NHBmb2Vva253VTYtVk1hSU82WGJVUllGWVd0UHpmLU9LUHppbk9iZ0lXSXhzWEtQQlY4MlZFUENpLVpEYVpKTlhDUFYtYkFyMS1hN21pUm1oZTdmMWdUMFNvQlVjOVAxSGxjZUc2Yw?oc=5",
-   "medio": "Infogate.cl",
-   "fecha": "2026-12-06T14:40:00+00:00",
-   "imagen": "https://www.infogate.cl/assets/img/2026/12/Opera-Captura-de-pantalla_2026-12-06_113605_x.com-20261206-144118-6f09e1.png"
   },
   {
    "titulo": "Boca Juniors, de Enner Valencia, vs. Rosario Central: hora en Ecuador y dónde ver la semifinal del Clausura de Argentina",
@@ -382,27 +235,6 @@
    "imagen": "https://www.eluniverso.com/resizer/v2/QX2WIDBLWNFZNBI5SGSCIVKDOM.jpg?auth=021baca564a1459d1855fa1d2c27ad92157b30b0649dce9ce01f82697ca5915f&width=481&height=317&quality=75&smart=true"
   },
   {
-   "titulo": "Al menos dos personas fallecieron en las últimas horas en Ecuador por las intensas lluvias en Ecuador, por las condiciones creadas por el fenómeno del Niño.\n\n🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOejVvTm5LM09pblVvUWlqbU1kdlNZUlRiN2NmY1NOd2VISGdySmt1NW1XUEt1QVZwZHJIeVlaajlDTlNFLXJwQ2pzUGE5alFtRXdQb3AyVnJ4YXdPSmhydTVyQ2hVRUZCVFhUV3NTWGJUMnA1cXplOTRIOXcwYkRQbVhUczc4ci1iX052VDRZcVVKYUtuRTRMbS04ZkM0TUplZ05Ea1ZlWnNKeGtfZkM0Ti1ieHpubkt5YVRReTFOLVVUUmhhVUx2QzBZQUg1emxWSWxQdzJ1eEl2MUMwOHRxWk9Nbmdhd2JI?oc=5",
-   "medio": "Facebook",
-   "fecha": "2026-12-06T14:23:06+00:00",
-   "imagen": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/937258356_4079018835738880_3104917905027596585_n.png?stp=dst-jpg_tt6&cstp=mx1600x2000&ctp=p600x600&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=3bwFsBieh6MQ7kNvwFJcCym&_nc_oc=AdqwzCysNRHycF5xoB2JTVpHegMHv5eYRrI6ytftjz2sOUvEzkP-XsptHQL6K56O8wY&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=D8FYzl1aOP_fsO20XSDpLg&_nc_ss=7930f&oh=00_AQUOF7d5Fn9NNek6kLJIeC14z3l0CrMUePdfR55JIw3jfg&oe=6B1B700A"
-  },
-  {
-   "titulo": "Ecuador: el destino turístico de mayor crecimiento en la región andina este 2026 ¿Sabe por qué?",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcW85MjdEN2s2WG9SMzB1bDRqLVBqb3FtSFlUa3JtYklzb3Z5VnZPTnBrSDVNb3lNdEszOTJqRjh4UzNDSFF2Rzc5M2x0OXpGeEFUY093M1ZsSzNsVmVJbTcyRi1uZWFLSUpjUDJjM3NUd2xLUm5pYjhwRWFTX2tMaUR6S0NnR3VEVUZ1SGJiOXNPNURwTEd2WXRJZnBMOFZ1OV9vby12UkxQZTIxaEtmelh6RjA?oc=5",
-   "medio": "farandula.co",
-   "fecha": "2026-12-06T14:05:00+00:00",
-   "imagen": "https://farandula.co/wp-content/uploads/2026/12/Punta-Centinela-I.png"
-  },
-  {
-   "titulo": "Ecuador: El Niño ya dejó más de 144.000 damnificados y un nuevo temporal golpeó la costa",
-   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYk9Ga3Y5UGpVQkJBSElIS0poWTlQZ1VzLUhzTkZTek1ZYUxfT0ZHcEQ3MFBwQWVUc3FCQ3NVcjBmSHNwVkdIRThhUlNrRG1ZY0doYlhxdEh1akp4azEzQUtRMGZ0V3ZtQmJ6Z1JQbFJtckRpQm13QzUtU3Z2MnB1UDBmdWFCVUg1dThpam9BM2QtRXFSdVVhcDc0U3NOQmRHSGpCa0ZHWFZURVFtQTZESWdvOUo2S3lvSXlkQURqRFd1ZGZJN1VmSlpOUHAxZzJ2WDE3aXE4UWtNNk9ibUE5dkoybnF2WVRyNjJQYXhnZDY4Y0HSAYICQVVfeXFMTkpDQjVHRWppVThZRGs4N1VXY1d3MU85aE54QVJUcklwX29OMTlWR0lpRE9FbXJKMGNSMjMxZnl0dXk2U0p5WDEzMzMtb0ZlN1RNTjZHVDhUSzN2ZTk2TTMtd0VDMUVQZFJaZEhBdjd5eWxsc2RveUc4ZENDN2tNQzI4R0lHWGRMNVZGQnF0Mm8tY004VTZ0dHpINGIwTTFvLTFOaVlUdm1TRUJxaUQ5Tk1BU1JlNHc0VTR3eHFXRlU1RU5FWmxiMlBfLTJTUnd1aF9sZWFlZUNva0lUWDB5LWszcFc3Vm96Q0JCcWVUYjJGSjVxZUEyMGg0S054WkozMGFB?oc=5",
-   "medio": "Agencia Noticias Argentinas",
-   "fecha": "2026-12-06T13:27:26+00:00",
-   "imagen": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b15620f5586ca2e46f83343/facebook?v=8311ef5f60c552efde0eb5b276a46bca&s=31920074cd9b3897a5220f9c9522a615"
-  },
-  {
    "titulo": "Ecuador detiene a excarabinero condenado por lesa humanidad",
    "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORXdwUjRFRmNObmZPajI1T1ZLSVVnd1NFaHZXQTJQdmJLelFZRHNlUWpqUGt3bGpPd3hMRnFJeUxHeDN5NUVyWjlFaE96d0tzUjFvV1NfOE4yRHVlS2tRamx2OTFhczBQWG9US2k1YjFtQ0JHR2hlSUE4VGlQV1haLUsyUWdCSE5ETlE?oc=5",
    "medio": "veredictum.cl",
@@ -410,18 +242,186 @@
    "imagen": "https://veredictum.cl/wp-content/uploads/2026/12/AgJNcbu6HiQpkBePgv-lR_24yhqzQP.jpg"
   },
   {
-   "titulo": "Policía de Ecuador detiene a excarabinero condenado por crímenes de lesa humanidad en dictadura",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcmFzREo2ckxkeWNXbFJxbHB5N2s2WHVxdGFsYTlEUkFDTFRHUjh0N0ZqdEJkeHBoakNuSVdGcUxvcVRyT0VRYVpGa0swYnBXUEQ0cFNsVmJFdVdTbW5jYVJtNmgzbWZfNHE4cVl1ZmNYeE55bVB6elFJS182SVM4QVF6bmhzQ3ZEUVFMcGIzYTZPaXdaYk9NTFZaQWRuRG1Zd1p0RjlTODg4TFIweEdJUTRUX1BrMGt3aDAzLW1LVUljN19OU0Q1dFRlTQ?oc=5",
-   "medio": "Universidad de Chile",
-   "fecha": "2026-12-06T12:44:02+00:00",
-   "imagen": "https://uchile-media-storage.nyc3.digitaloceanspaces.com/wp-content/uploads/2026/12/06094200/carlos-gaston-manterola-miranda.png"
+   "titulo": "Ecuador después de las urnas: un alcalde preso, una madre heredera y el triunfo del voto nulo",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdVdUOURrcEZHWXhSMnNlZUNWV1dwU2d0LU5vUzFIVFRiWlpRak01bG9BQ2RqQ1drNnVacXZLN3BwYkN3M0p5QkpsVmxTWndTNDdva2NfMGJ5azg3Tzk5enB3THM2SFVXVjZJQnFYSG01dEMtOHZXLTZzNFBlZmtZTzRvOTRjUDBCdVdqTTZzbVBDeGdGeUM1X2hQMjIzdnAyaFRzUXp0Zkg3TWh1MG4tRjNDVVBiTUY4dFNrZ1ozbmdtOGI5alRVai1yd3IxT0HSAeMBQVVfeXFMTzQyalRicXZZZHE4TDJvZ1VsRGFhbzBxOEx6VUxwYm92MjNPSU94dF9LSWgzSXp4bG5VY1ktN01XNHpTY043al8yU2ZBVXFDZ3pZeG9DaUI2TVNweEpCU2o5X2xJbTludmRXT2hnVnl6dFFHUWlFc25nSTYwcGpESkltNi02N2NuWmFqMmxuMlJyYUk2eVlWd2paemszc0FIbS1BZ0ZncFRpZ1psMTNKVHI0LWY3N0k5dGxxRWw2WF9RSEhnZUhtUXNxZFhRc1lqbXFFTURLNjFZc0VVV1M5YURPWHM?oc=5",
+   "medio": "EL PAÍS",
+   "fecha": "2026-12-06T09:30:00+00:00",
+   "imagen": null
   },
   {
-   "titulo": "Ventas en Ecuador superan los $ 26.000 millones por tercer mes consecutivo",
-   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRmI0Ym14cFU1Z3g1Si1LX0xiYTdQTjJqcTdmQ1RYbW9KY3dhanVOcHEzcHJQSDY1d2R1XzNnaDYzWDBLMXBuQ010bXVQRzBtbGJXX0tCdjF4cXZleEhaeGdFaGtCcXdfTllPQ0pqYVhxS1d6WVpMMXRxYndOSi0xUmNCUTFad3gyRGoteTFSbW55ckhXUUpXQ185eURlT3ZXSzNPTDJyUlRDYmU1NTJnS1RPUVlLVUhMY3dTVWRBQVhrSV9rR1U3a2NmOTZxM1NFYkHSAeYBQVVfeXFMUGp4Qy03aVZVendOMWd3RzNrc0pHa2I2LUExOVdpOVg1d0RsbjhIclhxVWV0N2c0TkdPVXdIdkVHWEItYnBDTVZUU3NKLWhZZzVKSURnYXRsNmo4bWF2WmdVYW1LZzRHYlpvTVdKX1Y2ZHUwTEVGeW1mXy1PV1BjckVyVTJQZ25QeEJsOHdzMUtmajlEMWZqV3N1b1ZjRWxTUGxNWjQ0TzhxSmdMWFpYTjBLYk56RDFSVUZyQ3dYUzVsVmZMVlJidnBObmhIbXcyTkZQMWxNWjlFekJqa3ktTUExWHY3c0E?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-06T12:10:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/DBTNZH6VHNFFNCISN5D43ACHVQ.jpg?auth=85dbad12fc67d5b7e91976ae0177182a00b14d5f528b27c461f960bb33a0adf7&width=1003&height=670&quality=75&smart=true"
+   "titulo": "TCE de Ecuador extiende por 15 meses suspensión de Revolución Ciudadana",
+   "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GLVRwWjcyRkRCSk5DQUgzTnhYWTU5MmRaaDRyeEtScDM1UlRibGs3dmN5bFdoaDhnTHl5WlN5QVM3dnhJQmZGN2xPTVkta0RiTzd5c2xqS0Y5N2NvX0N3ajFnWEdFQ0ZMSl8yMjRXc04?oc=5",
+   "medio": "teleSUR",
+   "fecha": "2026-12-06T03:11:45+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "38 muertos desde agosto: inundaciones por el fenómeno El Niño siguen cobrando vidas en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQM3NXd2FYNy1vcHBrajM5R20xWU9wYl9GNGsyWjZaR0tfcmdrNkkyeHppNXllbVladmtIUEJLb0ZoejRmLTBMSWtkbmpyWEo5UEF2ZkpnUkFkUFpWRGEyTzUzZTR1NmJiVXFJdGF2ckF1clNHYV9DMjhGLXg1d2dDVERDUFpCaWJJTGpBcGxMUnBYWjZMajFjbW1NMzg3a2R4M0JoWE1xRnRuN256NFVIc1lZOXptM0VzMWZVelJtcTU5RjlYU2J2UzgydEhseDZZaHQ1V1NBaGdINkkzQ0tUSVdlZzFUb3RQb3I4b2V0dllaQQ?oc=5",
+   "medio": "France 24",
+   "fecha": "2026-12-06T02:22:54+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Extienden por quince meses la suspensión al opositor movimiento correísta en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1nYThLRnBBTzNLakRfYUx2YVhnRExlamlWeDVvSUk5YnU1Y2dGMTV0UFpCOTVPRF80bUMxRFRoS0pSaWdHWkxRUkUwR0xnUEVGc09YVmJtZWc2YlRoaTZZakpROGhoZ1VDMXZrTVBLYjU1R0s4QW9QWGJB?oc=5",
+   "medio": "EFE - Agencia de noticias",
+   "fecha": "2026-12-06T02:17:38+00:00",
+   "imagen": "https://efe.com/wp-content/uploads/2026/12/OBJ_20230610T202047S0012I_1_1_1_15_7_4.webp"
+  },
+  {
+   "titulo": "Aumenta a tres el número de muertos por una riada en el suroeste de Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXRkZ3UtSTVyOG1KclZJVy0zSldOdUVKTjg5MFJoS2dMX2dwelByRlVENDJZUzRJVjQzVENZdGVOLVZxcHpTbmg0SFFuUGRJeUtnbjNwcHFZa1VqbXJiVEg5TEczTlJiUkpMWTFXZzM0OGUzZGk1NUZoQ0NlSzRUY1ZZRndxdnJlVGlzS2pTTWp5cDFkbUJQUms5Vko?oc=5",
+   "medio": "AP News",
+   "fecha": "2026-12-06T02:07:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Al menos un muerto y tres desaparecidos deja riada en el suroeste de Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN2RHbHNDS1BJRTRkYThtMUQxelJoeTlSQlVrYVRHOFE0ZHU1LXQycXU0XzhSRGxsZFdWMHlBb3BrNkNpdm93bllnV2ZUUE45OHRvQm5yZmZxM3l6SU5oc2pWSXpmc0Zud0FsZnJWVnJvemxGcGN5X3ZaeVBYNzA3M0tVRFduVDlrMEsyN2pwM3NJa040QzZlTmtxczFzdHJhdkM1R3lQZG5sLUdsU1FULVB5bHg?oc=5",
+   "medio": "Audacy",
+   "fecha": "2026-12-05T20:29:00+00:00",
+   "imagen": "https://www.audacy.com/media-library/ecuador-el-nino.jpg?id=68846311&width=1200&height=600&coordinates=0%2C167%2C0%2C167"
+  },
+  {
+   "titulo": "La Selección femenina de Ecuador venció a China Taipéi en el repechaje al Mundial",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX1NFNGdYU1plSEtqZzlxX0pWUXVzMzRCYms3bW5oUkNOSDNXS2J0MExwdmdUczBmV1hQY1FjQlIxYkpjWk90ekhLUnFEY1A1Q0VjbHUxQXFZMnd3QzdTeEczR3ppSmg1X2lIbW9pMzBiaEVadXFvWFhrR3Jadl9MUTNZNlEzMDRpMmYyTVBFTUNFLUtleE51YXZ6aEN6NVU4empTWG41LUI2ZVlpeWdERG1lOXNRa0o4RjFwTDd3UVI3eVFhX1Zn?oc=5",
+   "medio": "ESPN Deportes",
+   "fecha": "2026-12-05T20:06:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "EEUU deporta a Ecuador a un empresario acusado de magnicidio",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGh5SGFLaE1uaDFpQXZSalRPWE5OdHl1Zm1WWHhOSDN3NGI2TkZBSi1maEpQdXp4blQ5WE04andmUVhYWEVIWmRxQVNzbXpRQ3FEalVONVlfNHpweERqbWQzSzM0MnJ5MzJKemlHMGprbzNBV1hqZWdVOUJkeC1GWDMxcW1CSE9DZ3lZTXE4UktEdmhXVy1BV01ZYUlMTDBQOGdVYWVsOWxlTlN1MWFQZVNINA?oc=5",
+   "medio": "France 24",
+   "fecha": "2026-12-05T11:49:24+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ser, estar y pertenecer: Ecuador impulsa una educación inclusiva que reconoce la diversidad y transforma oportunidades",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdTkxNE84WVVoNmpjWkRDVnZQME0yc3hlaWdZSGR6XzBRVFVPTHM5NjlMZW1meXZXUXc0MTNtbFFTUHNRN2xNUGhGLVVkQmhxalAyV0FONllJVFVTM2dUMGVtNmJWbzFJVU5ZaWZjb2ZCQXMwRGxCLWE3XzFreUtUSUpvT2JPQi1LRE10Mmt1MnBSbE5KVmM4dF9qbFRNeUxvdVZQYmFsaDE0MG14ZDkwRGpya3k5SzBqN0JWVTdoekFQbXJWRVVMcjFna0FyQTE5Q1dpUHRBSUo?oc=5",
+   "medio": "EEAS",
+   "fecha": "2026-12-04T18:11:15+00:00",
+   "imagen": "https://www.eeas.europa.eu/sites/default/files/2026/image_medium_resolution/HI%202026.JPG"
+  },
+  {
+   "titulo": "Ecuador. Fact sheet Desplazamiento forzado interno en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY2NqNEV1eFVyZkljWGtTSk1JR0xKSTNkRVFUdDZmV25hd21zU2wwQjVETmpxVzF2RnBaaDRvazFhdHdfNkZTT19lWE9Ka2pIbFM5WDZJVl9lbGNfbjJYcTZBYkk1M29xSWhfRjZsRjQ0S0NITF9rS1VWRkFJaXFTcHZEUy03eG5ESTBhQUtTcWpaN3B6eTZGZkRUakZZdw?oc=5",
+   "medio": "ReliefWeb",
+   "fecha": "2026-12-04T16:03:10+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "En una parte de Ecuador El Niño provoca inundaciones; en otra la sequía amenaza con causar apagones",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXpidXdiaTNKY3Exc2VYUzVNMFZFU0tzRFNRZ2NCa1RoaVE0TGNiVVFUeWQ3c0ZtdUI4My1neHRGWVd3OWhVTkViX1RfVW1YbVh6aVZhaUxfSFNNSzdlUWZwTzVRdGdWaWZ4MUlCbXRSbm9jZU1SN1hBTjl1RFczVHZ3VVYwMnZPSVlIQnRyNm1BaUNHUDBITER2NjBUb21Ra0xuZzFxdFhKWF9vRnJqM1VCZGhpdw?oc=5",
+   "medio": "AP News",
+   "fecha": "2026-12-03T20:12:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ecuador: ¿qué ocurre cuando un candidato detenido gana una elección?",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNTVLSUNmNW5FMjJPWFNQcFBlaUZRczBXWG9xMVU2Z0huT1gza0RBRnR2UGdFM1E2X1poNkFsbGFETjh4YUZwVmRjRl9JYm5jYkdhVUdidDBEY1lMT2dfLUlSUENkMWx6aDczSFRDLXYwX01reWNFTW9oOXpSYUFBcnJ5Q1BHUDVPak1WRDFMcmJEd3VGa3dCVjZLaklILWl5MC0tSEZxNjE3UldsQ1hRTEFEWWt5cFdqY2tiWA?oc=5",
+   "medio": "CNN en Español",
+   "fecha": "2026-12-03T03:08:02+00:00",
+   "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/still-23212021-821-333-still.jpg?c=16x9&q=w_800,c_fill"
+  },
+  {
+   "titulo": "Elecciones en Ecuador: Ycaza anticipa que no reconocerá una eventual derrota en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdEFVZU5SdmNDNXFNUUtHQW15MDRjb1N3WXRURUpCeWFZSm13dVB2dVdiT0pYdm1IZEJTdDdGVzhHT3dDSVBEdXNQX09NSGxxczBWSEVLMVZlTWxyU0pWMHFmT3FsWlEzaVBXWmN1VmZzdVBLNGwwNy02bkhHZWU3WXRiZ2s4N2JQMkhkcllxU0xkOUhuVGR3aFduajlmb180Vkt3a1A4UnhUR3BNRXdZbGdwTQ?oc=5",
+   "medio": "CNN en Español",
+   "fecha": "2026-12-02T03:02:37+00:00",
+   "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/still-23208644-53351-667-still.jpg?c=16x9&q=w_800,c_fill"
+  },
+  {
+   "titulo": "Ecuador, Gaza, ébola, trata de personas… Las noticias del lunes",
+   "enlace": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51YUFGT2lHTnRLaW01WDM1NVNfS2ZmZWJya1Z0dWc2ekJTVlFBcW5PajNvcTlfdUtJNFlRbHB4S19BcnJFYk5PcmFHeEk3ZXhLeE1IaDBiSQ?oc=5",
+   "medio": "UN News",
+   "fecha": "2026-11-30T18:26:53+00:00",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/20-03-2025_UNFPA_Ecuador1.jpg/image770x420cropped.jpg"
+  },
+  {
+   "titulo": "Ecuador pone en marcha su camino hacia Brasil 2027 ante Ghana",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEdlUUZpN1dTdXNCTXB6VDU3SzA3RUVFNVkxTzVOTjRSdy0ybTAzRlBRak5rNEFwWHVLNTNzc2hoS2hkRXRNaWRlRWVCSDdrQm1ZQVRkZmhSdXZrekI0eGQxcjFneU82ZHh2WURQY1prOVE1VzBYNEdMOFRxcGsxUkpia19aQnUxUFB1bG5QX0dPRmNSRXp5TmlWVEw?oc=5",
+   "medio": "Conmebol",
+   "fecha": "2026-11-28T15:16:24+00:00",
+   "imagen": "https://cdn.conmebol.com/wp-content/uploads/2026/11/55458100358_b16c3e3d21_6k-scaled.jpg"
+  },
+  {
+   "titulo": "Ecuador deja ver el “talón de Aquiles” del Ejército de EE. UU. en Sudamérica",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd0lpdmh3N095dDR2d2pmdUM5b1hqMDNFaGRTYllLR19ycmlpYnlmdXMtbzNMTUcwNHhNRnBQV1JRdzlWaHRrSnNGZncxLWVnZlNmenJtaDRWbjZwSmpMWk9CdVhwdndIcFFjSldsLXJHVjlSM2dkc0JnUER5eGd1b0R4OHdZZTBFVHppS0dyTdIBowFBVV95cUxOZXFpS2xYMXRDY1FEZ2l3MkxIZnZqSGZ1UU9QbkZ2TUUxZll5LWpZeUQ3c3hTNkRjWHVDOG5JcFQ5Y3NiS191WHJMRjV1eHBZcEg3bklmVXhFRFhqX1BONnBvRkNvT28tWkdCZnB4bTlWaGhxcWxuTE1oOXZFN0dTcVNiRmhEZ1lkTnBLdl9SNTNFRmdMQjAwU1h4cVJXbzRCU1Bj?oc=5",
+   "medio": "El Espectador",
+   "fecha": "2026-11-26T08:00:00+00:00",
+   "imagen": "https://www.elespectador.com/wp-content/uploads/elespectador/KBBYBOJSGBFODANCBZHQUARU3E.jpg?resize=1200,630"
+  },
+  {
+   "titulo": "Ecuador perdió ante Corea en el Mundial sub17 y deberá esperar por su clasificación",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaFlHUU9zREVSMFdfNzRMeWI5VXE3M0NJWUViNG5RZU9OX1JNaVlRNzY4RkJLSGtnWHByNFRiXzRKTFEwNmlIcXgxakxWVkJJTjJTR3IwNWZaU08ySlNfeHpialRjalhkaFl6cG1XNGMzbU0tVElNNXFxazZDb215aDlDdFlTUTBXcWxCVVhGbmRKc3BaZDRNOXNBR0tsUXNFXzN1NFZXRG9JRlNKWVpDaF94b0k?oc=5",
+   "medio": "ESPN Deportes",
+   "fecha": "2026-11-25T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ecuador minister says talks with US focused on reviewing operations in the country",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX05pYXlYMkcxMk9zREUwdmNFUVlJeXg1U3pMYlY0YjNHOEcxbkZWN3ZaZzBpUm83RW5DWnBPXzR4MFZmWEVqeUlGWUlXU0U1RzBGc3FidUpPZU5FYkN6d2xGNFdzbmd2NUxCR3Z5QkkwaEpZUXVBNnRndGRLLUd1R2pBbXlKZDBOOGNHaG5YNFZ0Z2I1NnJUaDhfcDlxckRtbFhiNzhfeV9jNjRYNFJoLThpMkxLRmt1M3B2V1AwNGI?oc=5",
+   "medio": "Reuters",
+   "fecha": "2026-11-25T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Secretario de Guerra Pete Hegseth reafirma apoyo de EE.UU. a Ecuador para combatir narcoterrorismo",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON1F5eHQwelhTX2ZET2FBdXQ3TTFReUpuc0QybFY4b2RHbHZmT0x5U1lHMTBOb1ZrMmk3Sy1JWjFwVVNxcVhod1ZxTGFpTFcybTB1OHlETkN1c0VtOUJhZzViQW5nTFYtdEtLcnBEUnJ1SXdha0Z3V1ducDVEMEtRaWdIOTFZWEFMVldROUtYSWYwakNQMVN1SFY2a0pHUGJKR2RFOHBZODRwc0tBY1pLRWRqenJwSXJOaHRUTTRR0gG-AUFVX3lxTE12eVhOazNMbW5LT3hOMEhSMG9PR05uN1h4V3l1X2lKbmdoSzg3Rjc2Qk5CMEV4THpCeS00bXBVaW8zMmVuc3VaWDFkWVdmOGtFYmVaaFdpMjV0Z2I1TWtCZHNQemRQdkpkZ0otbEplV2NSdDgyZkhJdXhwUUpDZHZBR1NQTjByUzFiRFRteTVtampGbl8zWG50ZzMycWZPU3EyT05GcEFJeDVtVFpoTUN2MDZIUk0xUTluTGh5cHc?oc=5",
+   "medio": "DW.com",
+   "fecha": "2026-11-20T08:00:00+00:00",
+   "imagen": "https://static.dw.com/image/79986627_6.jpg"
+  },
+  {
+   "titulo": "Unos pescadores de Ecuador demandan al gobierno de EE. UU. por bombardeo",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbWt3NUI2a3hMSkNOWVNnLVI2bFQweDFmTXJsdXRwUVNPdFNKN3ZyOXhIQzEwbU9nY3RIM1VYRFF4bmRIc2tYZnp4MEJQOC1RSGp4VHlRbW1PcVl0Wkk4cHQ4MmtQT29TU09jVjRJVFlUb041S3Y5Q3pxTzBFUklMWVJZaG54MHUybk9oSDhGLUxuQ2dmZ0REWGtvSFA5YVVuNzF4amp6RlVMeU0?oc=5",
+   "medio": "The New York Times",
+   "fecha": "2026-11-17T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ecuador festejó ante Bolivia y cerró el 2026 con buena nota",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeVFXTThlbkdyMTg5ZWVucklhVnBNMm83NTFtLXlkMnRqd05TdFp3LVFLVXR3WlVTZjN2cHpKcFdFS08yZVBtTVlsMXVTaHU5aW1feXVVZHVuV2FjNTFyLXluTl95NnUxdFg3dTNwelN0blNZX2cybk5BRW5Yb1VJdVgyOGpTSUpjenJ4NGMxVFNYdFVkYjBVMXdFcFMyNkV4ZWo5NGx2dXZiXzRzdlF4YVplcmNYNjk3S2MybEF3U0gwcmgzUU5yVk1UdjZZRTQ5ZC1NczNRMkZSQQ?oc=5",
+   "medio": "ESPN Deportes",
+   "fecha": "2026-11-17T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ecuador: una demanda cuestiona los ataques de Estados Unidos",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNVJWdlZpMWVJeWdTY25rUXlIbEJaNzc3bnJ6ZWYxVm9GWTJod3BkcWlBejl5TTYxODAxVkFZWGtTZkpRYV9LWkJVV1VJX0tITGtFaWVuQlZqMWx3UlU5bDZZSFZSQmFOUDh1TmJOZ0Exd2pqSUhXbWZ5UWNVY1NYS3oxYTFfVDJVZENfcVctOW1jalZxSzNSZTBhYUxsSE9TTFdYSUU4MmY1Q1JFWHgxNjRmNWZLSHY4U2ZCRFRCbW5BRGFUdFE?oc=5",
+   "medio": "CNN en Español",
+   "fecha": "2026-11-17T08:00:00+00:00",
+   "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2292760665.jpg?c=16x9&q=w_800,c_fill"
+  },
+  {
+   "titulo": "La última prueba de 2026: ¿Qué esperar de la selección de Ecuador ante Bolivia?",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQmtwUjVObmFaVl9yNmNpVGRjWHVaMldwWXA1RnlKSjZSVm5UVUVieUV4VGoyRzgzMmVzMklZaEhLUDlEalVvTGd4eF82aXhUSXptYmdwMUhfUUE0V3VFTEtoTHB5SnJxR2tUUF9CWnlIUXI1M3hreG5vQ0d2dExPQUJHT1dUN1RvODVIV2lwM2ZFRVNaOWdCbTd5TnlPN0I5NVp2V0pEQmRGWWRVa1ZvSVZGN2xSUEVYdG9IOXRCVQ?oc=5",
+   "medio": "ESPN Deportes",
+   "fecha": "2026-11-16T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Lo que debe corregir Ecuador para su último amistoso del año ante Bolivia",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmctRDdleEJQTUJ0SlQ4LUlhNmo4R2pZSm9kR2dkN3ZSTVh1eG1pcDZoOV9qZjU0ajFwaWpTUGZLbEowYkxoR2J0clBMZjAwUlJXamY4cG5qWGMzU1pmekJxNjRlNmswYURjVm9rMjhPWlNWMVk1bEhxb19fYmxYSDlNNGdoR2tHX1EzQ2hrZno5WlRoZUtISWpQN3V1MFhPTzBfdjhhSzVBUQ?oc=5",
+   "medio": "ESPN Deportes",
+   "fecha": "2026-11-14T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "La selección de Ecuador confirmó a los convocados para jugar el Mundial Sub 17 en Qatar",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdzBfV3FsQnBZeGd1M2NNc3JaSFdtanlyX0R6MERGZ3JzTXgwT2kydi1XTG5zS0N3LXF1VlBSUzRaeW1qSEh2LVdDcFNzRWZ0VV80SUFOdVZIQVRBZDM1U0RVQjhZeG9RamU3WWVndjI2cGFzUXlocWFTX0ozOHdnLXhkYXFHVjdIOU5ObFplT1ZROEU5WUVYQlowSmYySTYyLW9JVkxpd0F4aWZyQ3E1eVZIVW5FZ21aN0RtRlNTcTQ4d0RDQ0hmM0xxMGl5NHJMRVE4MThzRDNTeHdGUzdYenJUYVV4QQ?oc=5",
+   "medio": "ESPN Deportes",
+   "fecha": "2026-11-14T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ecuador logró su primera victoria en la era de Marcelo Gallardo ante Costa Rica",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdGFuNE5YRGNBLWh3dXg3NDBqVjdTcHlVNVl1Q0UtX2d3WkQyaW00UWlyVy1QZ0dUTEREYTFsWUc5dnpEbnNwZHl2UDhQS1MyeWFOUVU2ZjRhQ0RtVzBrRnJoZ05TaUc3R0ZHUVNFbExraUtiOE5ZcktaNi1lSDV2S1ZLdXZpUUdEREJZbzNSQ0hxUmFOYVdxUjlIQVNRZHRuV0Fla0hIYWxWMDJFSkhTaTBRdjBaQlh6UTRnWkhPQjJGNDd6YVZuSFV1QmFFMDVjYm01MDVGQmRBWlA4aGgwVDZjUy0?oc=5",
+   "medio": "ESPN Deportes",
+   "fecha": "2026-11-13T08:00:00+00:00",
+   "imagen": null
   }
  ]
 }
