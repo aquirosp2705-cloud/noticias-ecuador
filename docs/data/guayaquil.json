@@ -1,35 +1,217 @@
 {
  "zona": "guayaquil",
  "nombre": "Guayaquil",
- "actualizado": "2026-12-12T10:47:37+00:00",
+ "actualizado": "2026-12-13T02:26:08+00:00",
  "noticias": [
   {
-   "titulo": "Bellavista, el rincón de Guayaquil que podría tener hasta un teleférico",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2dFck5TUFVyTGN4MGFCSDBTNUJDTWIweTdoQ1ZiMXhpRjFMN3lXRmMwSm42LXUzSF9uMFFkM01VQ1p3ei1tNGNadE0ySmpGOUhOZVZDQlEwRVdtaEs4aTM5VW9iUWl6cHA5YXNzQl9VcDRZV1ZTTWZqSmRKRmNaTGtVLVNPZElMRHFaYkpoNThFY0tBQ21ZcUNUbWZidGFoWm9mQmc1b05tMElGQWRSUFVpMlB1bmZNbGRrMdIBwgFBVV95cUxNWUNMblA5dm9GVHhyY19taW5fSXU1dms4RGtKRVUwZHpIZTV3VEV0Z19McTZJV01weHRtMmJvQlNhZmFtY05WOXNrWVdtLTJvV0ZRUmw0T0xUbzhlUUM3d1RsdFJWTThUTnZhR3FmeXoxT1VRLUZTVm9QS2pUZ2txUjFGdHpOd3EwdDNYZjI1ZTJaclZBTlZtbzhlNlhqc08wU3FNNHRVNDBYYzBvZkxiZ0pWcDl5SVZmTWRxY1hseWJCUQ?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-12T10:30:00+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/11/6b1c9076283b2.jpeg"
+   "titulo": "Un grupo de 18 argentinos deportados por EE.UU. llegó al país tras un operativo fallido, denuncias de maltrato y un viaje accidentado",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeVFXVUNjSFVOMXliWTJPMmZMdFhvem83emxkNjdvTncxRnVPMnk0UVMyc29lOHdTWlU3MTA3Vm9pdVlUZ0p6SF9MZG5CN2hkdVNZbTVNWWhieGl3dUR6RlRjU1dnZWZJZnZpMUFNSFpEdVdfa3NsMkxrb3VHUGhFZ0JRRVlKd3RBMHZHRkhPdWtBNUZGRnZsXzhGNG8wNFdJQWQzNTRCak5LVDFTZmRfdlRtV1UtRlhhMG5PZzdtdnlkcUJQ?oc=5",
+   "medio": "La Nación",
+   "fecha": "2026-12-13T01:23:00+00:00",
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/familiares-de-los-argentinos-deportados-se-QHOPMGD5QBBWJL2XJKZD35LCS4.JPG?auth=b73fef81eea6d6adb6fa843eb00831cfc5df8754e736694835dd30744d58f082&width=1200&height=800&quality=70&smart=true"
   },
   {
-   "titulo": "Pleamares en Ecuador: Guayaquil tendrá una marea alta de hasta 4,28 metros el 12 de diciembre",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQmx2Q3hJMVRUdzNPLTRtend0amZUR2Z6N29ScXR3bVh5em9JRDAzMzd6RC0xUFZnN3BIc1VhOVpkTzFpYzBjVXNtOVZxT3NTRHl2cGhWVGJtUkdtWHV4bjlMNURNYWdNMlg3UFY5SEU2eDhRQk1VY0c2V3pwdDdOMFpBUEYwVkNUUFJPRjBTbFhoTW05bldKNlQyU3R5cWxweGQybGxJSFBsUm04cVhNR0IwLWVKd09DUjRtdU530gHDAUFVX3lxTFBIMEdyWEEyVy16QTlueGM5SWRTb3E1V3NoV1g3bndSczNjcHExVDAwQk51ZjI0TlFYajVid19KaDk3UEFNblBwNGx6Sm9EX21oM1dUd0pGSWNWRGNVTmF0RFZrOHIxNkV6X215TG05TlRQRnlZaXdIdWxUME1hYTJqSnFGNlNlR1JTeHRQMEpqbUJ3TnlWVkpfdTQxc2NDSmVqd3h5NFJqeVQ5NjhLVWlQRzZpZnVTU1BuTnd4WDZ1Q3l2OA?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-12T01:18:58+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/10/27/6ae0a5cc20a4c.webp"
+   "titulo": "35 puntos de Guayaquil tienen antecedes de deslizamientos",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRUNIWGhiMUlqUjlwem5Wdk5lUGV2cXdpREtRd2thb3V1dS1ZS3doZHdmNnVBTWcxVzFLZnRFQ29MYU1JZU5uUzBRZmdnWW1jTVNmWU80Y1pmV1VmWFV5ZV91WGxIV19PdDk1dUQwM2pYT3ZXM3E3SFlQWTNwUkhUYllXdk5Na2xYazFwaGRpZGpOaEdUSWlYczZORmdKaE3SAaQBQVVfeXFMUHRydzZuWVlISGxBaV9aZDJoRHpGMFVPdWEwSjEtSXZrZHc3YTZaeHJIb3V0MFl6V29uMnpTczF6ZThpUjVNRmVCMVNBYm5HMlBRdjVUS2hRam0wQ3RYZHBUOGp2bUVrVTdNenI0dzdFaEs0ZW5iQUJQSmo1SUVSMGtjeHRDaWNna0pZZHU3a0JBVmNyQ3NDNi0taU1RYjFpTkthV00?oc=5",
+   "medio": "Ecuavisa",
+   "fecha": "2026-12-13T00:33:06+00:00",
+   "imagen": null
   },
   {
-   "titulo": "¿Dónde se presenta Shrek, el musical en Guayaquil? El éxito teatral suma una nueva función ante la alta demanda",
-   "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQOW1hVWdXbzZ3c1h4RHJDR1FHMHMzRmdWVGh1bU1lUVhNR0lpbzRGZnpPWWlya2lpcGw3RkFqR0ZEQ3ljYS16RGlCZS1XY1RMblZVQkhDQy05aFFydEc2ZU9pSHFCc2dtZTRCeEE4VTJZOS1FTllpQmtqaHBGZ0VUcHZqbGxzeEdMZkgwbFBCTUh4VmVVcWxqX1IxSW53NkR0RXQwdExvZEhQX2tJamh0Rm8zeURya3A3UmlkZkJYZUU3b3FpU0t6TUNoSklUcC16LTFmU2dHVXp5X2V6N0dfQUhyTmwwTGpxblBLejdXS2ZvaC1HUFc0Y0ZjQXA?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-12T00:17:24+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/ZJ6YVO3TKJEPNCYRZRLGYDX4BU.png?smart=true&auth=19c1d76dddbac593627c4bc6ff61301580c43141379b98175c5bef5a1429195d&width=1200&height=630"
+   "titulo": "Un grupo de argentinos deportados por el ICE llegó al país luego de estar horas varado en Ecuador por problemas técnicos",
+   "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTm1tZlBmdlZMcUVRMW5FMDVSMDNJMXlmZG94UHV5TFVCYlNDa19YRUFad0tyOWE2b21fZlZQOXJSRHBQNkk3NXZpY2QydEJ0YWdZNW1hZFB5WmJPRmFlZ25ZZU5yZ3FwY0pmZUhHbXJyemJYQ3hTSFdnZ3kyQS1mMjFCY1FsQkFCUkpXWFFSMzBjOTNDaFM4eXpPUm43bFBxTkhBaTdQR3pCV2tETFpMT2FpMmZ4cUdNZkY3S3pXcWdfUGZ1ZW5qeXBJR1UyVEZfY1VIQ1VvZURqU29yYWJZR2dmcHVpMlk2SnlGUVVHQWQzMmZDVzd2SNIBkwJBVV95cUxOTlBkSzJiTmlPTC12aEVmeGNXVzRpNGg0ajY3eUNsajF2STR2NE44Qm9QcWxON1lTZG9YVDlVUDUyYXlKcVppem9SQW9JTVZvVU02N3FHUk5ER2lqOG1HbldLTzlzTXhxX01wX0xCcWNlTjd0dmpfcF9mOGlyTHFvYjNZa1dIdE50TWVfWFNGX0NmT2EzRGpnbFNWdFpWc082WnBwejVaRHlwM05ZMWNLb2lXWlFYRU1NM2dRZ0FFWGpWMHh3Nmx6eDl5eGNTVlFkZzYyb2tkR1pJSW9nUzh6cXRIT0htVlc5R0JGSHQ4YURheXFweTVRQklqUkdXSGtlQ09mUENSdngtaHhhX0xFUFBKVQ?oc=5",
+   "medio": "Infobae",
+   "fecha": "2026-12-13T00:27:57+00:00",
+   "imagen": "https://www.infobae.com/resizer/v2/BZYYD42H6NBFDASWV2YQVTWZQU.jpg?auth=719bc8c941ae565cd3760fa7a811b627a71ea657323e303d7af61296595a932e&smart=true&width=1024&height=512&quality=85"
+  },
+  {
+   "titulo": "Guayaquil: la tradición de elaborar años viejos en la calle 6 de Marzo recibe reconocimiento patrimonial",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVFRtaGJvRU1OX05UNmYzV25JcDd1YnRXdk9CWVpsNW16OUxqNmtkemh6MFBkeU5UUDFrN2E5VkFncEhqMEpSRzJuSDlhWkJZSEc0NDFxTWFZaGtKTjdfR2FxeGVHVU1xLXBNRTRaRXVNbEQtT1ZhcDhvM3RtOEthT3VKZ3FCV2w4SlR5cHRYRmRWMGJwY0NHUHpZQmcxdWYySGs3ZURRNG1uX00yZkU5NUlsMzNmNTk2el9UeWI1Ui1LanJCcTNwWG1Eek1XTFctV1BsQy1nbjBDc3VJNFkzZA?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2026-12-12T23:53:30+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D14140F55594941721F121918524245781611-2000x1125.jpg"
+  },
+  {
+   "titulo": "La niña Julia Daniela Alcívar está reportada como desaparecida en Los Ceibos, Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWHZoQ3ZubHBtcjN5ZGxSMmpCVTFlb3hsMlV2TGxGcXpXeVpOTVAtZ2dOVzhGOURwbE5pYjR2dklwdmFuQnVaQ3V6MG1VSTE3OHZmMzFBOEZvZ00yRV80TGJJRjNjRXRac3Y4ek9HZXExNUQ0Z0NIV0djaGhpZ2QxMU5XNWFpNUlLUnhYN09lOXZUandud3VIWng4c0NFZG1TS3lISGJhcmQwWDNtVVZTcXZOczJobVdSMEdGaE9Rbw?oc=5",
+   "medio": "Teleamazonas",
+   "fecha": "2026-12-12T23:22:13+00:00",
+   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/12/6b1dd68b4cb4b.jpeg"
+  },
+  {
+   "titulo": "Inocar prevé que el nivel del mar subirá más de cuatro metros en Guayaquil el 12, 13 y 14 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVF9fbHhmUzBzdGpfWld5bU5PMzBXMGNudmg2RXp3ZWRRMlpQTEVZWGxST3htQlhRbVVtb2gwbFdFclZhQ2xVOTlENUlkODNueVN3WkxtWjgzVEg2SXl6VldIQno0RGZlaEwtT09ncGhicThlUVU0eHBjNmw2WmN3dlVYR3BZdE1ZczA0M2l3Zl81US1vV1BRMkZMaFktVFZGMkswZUxaUWRqV1R5ZFZpUmhQbTBQS3ZmSTJnRkNTa2RMNGdoNkFORWtFSkFFNzjSAdQBQVVfeXFMUG1Ud01uVGV5bmpHcERNN1ZyQWFWbnlOclBuTzZyMXp0RzVBRGt3V25fNFhHcU1SanZUeHhKM3hLZWVKWHMzZHBYRzZScGluaUtQcFVCODlKTWhaT3QwWlo5TW9uY01sbEdQTXZaclM4LXBSVVhZYkFrMkdHSm5CMlZVQkI0YmxmWWhRVDZpRVlXbnAyb0JPaUFLd1FTNFUzczY4bTE0SWlOdktkd3B1SGVMdFRjLVZWTGcxUHdiSEVzc0NwZGpocjBoNjEtU25kUTJSeTI?oc=5",
+   "medio": "Vistazo",
+   "fecha": "2026-12-12T23:00:00+00:00",
+   "imagen": "https://www.vistazo.com/binrepository/847x601/148c0/600d600/none/12727/JFFO/marea-alta-guayaqui-ecuador-pleamar-i_2787912_20261212174700.jpg"
+  },
+  {
+   "titulo": "Evitaron que ingrese al Perú: Frenan en el aeropuerto Jorge Chávez a ecuatoriano investigado por asesinato y extorsión",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMW9JdVNCMi1wYnNrbDJySUxqVXhzeTdORmJuN1Joek5tNE80bWRYYkVmWXRray1BaEQ3NFJ6ZEFRdG80YU5YR2hmdnh3VjhvbXpoaE94UTJ5Wjctc0I4cjJNdU1LeDV2NUJTSm1kS1dJcVRwQTNSc2l2cUxXaDNRamRST1hmQUJWVl9ScnNYRGJlWGswOVVUQU1nR1dwcEdDbmt3eUgyTDVmMnBzTG9DZ0JzazhRZnh6ZmdRQVFHc0FkMXNVTTcxamZRREs2a2w4Zng0ZTFUa0hDcmFLNHfSAfgBQVVfeXFMTkg2NmhHakdFUldmdWpJaGQwcHZ4Slh5OTVKYjA5bGtNLXc2bmVpdGVTSC1RN21pVEJQMFA3b3hvMUl6TlpfM21VdEdLdG9TdXI3V2ozQ1Yybk5TSFQxcDVwRTg5VmJwLTBuSTZncHRJU3lvWkNlY1JxTWNxZzZBUG1uSlIzcUVqMlNJQnZ1MkQ1Zmx2SjB6RFNkVTNhMk1JX2ZtSkY3THpJSEZ3bnFORWdEZUdva2pRbzY1bGktMHJfMTZPdWRONFVYblltQ3B6MjE1alktLWM0bW5POW90dllqTHFXTmVhYzc1d1lsNmlKU0g2SUduU28?oc=5",
+   "medio": "Infobae",
+   "fecha": "2026-12-12T22:07:00+00:00",
+   "imagen": "https://www.infobae.com/resizer/v2/KF2UILSCLJDPJH4MYVVWMOMXDU.jpg?auth=0e2e63370230ec237d6bf05f5811d86616400cc5cdeea66683aff591eed96718&smart=true&width=1024&height=512&quality=85"
+  },
+  {
+   "titulo": "Guayaquil alista 19 monigotes gigantes para la tradicional ruta de fin de año",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSXJhQVZfb1RhMzlKbGh6a1pQUEtTWjE4amxHekVILVdrekkycHc2VkVfQzJWcUZoTF9XYlV6bS1iZDhQdWFuREJuRGlaNTZPemEzbkFyYmVOc1h5TmxkWEF3enIxS3dKU2VBRnhPVEo3WHNEcXBzOURFRjVRNjB2SEdmZjlEMFJSc21wdGdoVXk0VGpqcFFtakV0cVFRR1VLdEZJQkRn?oc=5",
+   "medio": "Machala Móvil",
+   "fecha": "2026-12-12T22:02:43+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Tras 18 horas en Guayaquil, los deportados por ICE volaron rumbo a Chile",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLVlSMmlGaU5pVlhBblJBSFNiVW1GbDdEX2dfSndCUHgxLUN6SV8wZ3NxeUVpLXUwQzYtY1ktTC02a2NvVWpnNDA2QXh4U0p5akRhZ09HaTlwVlYySllGMVZzdjFnbF94blJMYlpnUzNaQ0FkZ0FpX3NucXEzMG9uOFZDWUo2YWFmODVKU0l4RkZacHlMNloxd3JjaWFqNTkxdmFhLXRWcUtOWjEwNXBQWlZocDc0U293andJbGg3TGRlS0FaWFpzZ2s1dw?oc=5",
+   "medio": "El Argentino Diario",
+   "fecha": "2026-12-12T21:09:34+00:00",
+   "imagen": "https://i0.wp.com/elargentinodiario.com.ar/wp-content/uploads/2026/12/retrato-de-una-mujer-joven-que-acompa-a-la-informaci-n-sobre-los-argentinos-depo.jpg?resize=1000%2C600&#038;ssl=1"
+  },
+  {
+   "titulo": "Importadoras chinas en Guayaquil preocupan a pequeños comerciantes por la caída de ventas navideñas",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWhuYWZyblVHV3hSTklZY2xvdmFVb281bkFVSlhwQ1lQc2hkcFF3cjFIa3lCS2VoNVR0S1pJSjRrRHR6dmFueWtDZUY0WmlBM3VOSFlxSDlYUDhVUkp5Q2REWWRLc1RZTi1NeE8wcjF4dE51YWRYeFR3cDhhODN3Qlg5cUxFdllXUV90R0pCVjNSREktRl9zZ3JSYmo5ZWVxT3c?oc=5",
+   "medio": "El Comercio",
+   "fecha": "2026-12-12T21:00:00+00:00",
+   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/Pasillos-y-mercado-navideno-1024x683.png"
+  },
+  {
+   "titulo": "Unos 18 argentinos deportados de Estados Unidos se quedaron varados en Guayaquil por varias horas",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYlNFWTBsTG42Z2thV1hlTG5lMzNPMkZINEZYMl80Z2xZWkRVMWNOTDlOQ2RyNWdiXzJvUHpLdlZUa3FrUnA4a21nNEY0MENfc1ZFUklyZ0lUVVNrT1ZjTHlickxBV1M2aUlHWG9KOUpIUU1BczNWcFNiaVJkZzJBcFJGaDRsRGhVeXhwaU1OUFZJdEtSMmVvMEk1ZVFSZ1JJV2NZa1VVenhQRjct?oc=5",
+   "medio": "Primicias",
+   "fecha": "2026-12-12T20:47:33+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Argentinos deportados por EE.UU. retomaron el viaje tras quedar varados en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3NmFPSWRuR0w3RGVEc1lNYjFLaGU5cHlJUXhoOW1tWTFJTnJYMkc3cWpaMkVwMUlDendPdkoxeTQxc0pQQV96Rk9HN2pOc1A3U0N0b1RPeUZlWExFc3JoN3ZXNWVsazVRT1ZSYjBOaUl0VUc4VjBDaA?oc=5",
+   "medio": "» Cholila Online",
+   "fecha": "2026-12-12T20:45:39+00:00",
+   "imagen": "https://cholilaonline.ar/wp-content/uploads/2026/12/Argentinos-deportados-por-EE.UU_.-retomaron-el-viaje.webp"
+  },
+  {
+   "titulo": "Casi 400 niños compartirán la Navidad con padrinos que les entregarán regalos y jugarán con ellos en Guayaquil por la iniciativa Regalando Sonrisas",
+   "enlace": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQMjlWS2hQMXJYM1hLUWJFV1hVdjdzLXVSblh1dTdBNmRna2p1Z2MxTjdMUjk2WDM3SmJTc0toUFBFcGpudFp6aWxQNkx6ZDB1dXZvRHlxdklxdFBNY1pXQjNQZHFCSERYTkNpTFNIOHA3Wi1VOXdCWkpvbjhUckNFRkg0aENWOV9RY0YyMTNoanNpSmVob3NPYU50bUpGbG9NakxobUc3NHV4aU45MW5PQmxGeEJzZjEyRFlFMUg5aVFvTUJ4MXlzbV9kUThSVHFIeVZ3czlfX3pZYkYtQ0IzMXROa1JSQUllX3N1a1RlY00zNkpNMXNkRk9yS1hXcThWVVNPd2tkMTZpTTJhQW50WWRmcXI0Rk5hNHdPcm9yTUFLTnh0M3ZZ0gG7AkFVX3lxTFBpNVZ2SmZ6UGN5VnNNSmlWOWIzd250N2tNZkdTenhWSjB6cF9QSzZvRVRrSUdrWFg4MjJ5TDlKYjR0SlRNUmR2amJSWjc5bjNmOWhHRXZSVmRyMmI2Q19naXpqdFhaQ05nV3l3bjcxRG5IbTdqbXd0VVFpRjVlVVp1WEU4NmZob2NzWHc2Rl9NMlNGd2FpTDFxSXVDdzliNHpLLWJ0SGMxZDhDbUdvSWZtaHpLNl9RR21rOU5TdmtvOUhRTHNDOTRrZDZZX3pUeXdjcWZOanY4bWcxZmttVE8zVXlxbWUyVTQwR1NQajJJZnk0T01LODhxc1lRWXppQUV1alBkOHpHWXhnek9XT1FFRVFTZjN6MlNfYmhZWko2QlJkZzFNdU96Y09Xc1FvWlBMZmpwclNEN19HVQ?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-12T20:34:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/ZIZBGTFZGVBI5IIB66MNHRYMYY.jpeg?auth=a33137d7cce0a352d8f9ab29749e2c8b11226495e619badc855a77915a153160&width=1191&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Auto termina fuera de la calzada en la vía Perimetral de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaGk1SjhNYzBCNnowZWtOQm1OQUNVXzNPOEExeHhycTNIM25ERjhuVVdhYUg5NHdJbG5OMWdSZUhxRUw2Mm1CcGE0cV9URkZ6T0tVcXlpeTkwSmRJeVhST3RELWxPSzVDT0RGODdlT0hGZWstUG1yQ29nU3lRMUJ6UDIzNktUNUFHYnkyNDNBR2hWQ0JzVzR1UWVTRVR5dDAzdWh1bE1odGE0bTAyX25DT280bjlGazI0TVJZ0gHPAUFVX3lxTE82VXhHaUt6VVRveHhTenIxVWNZaG1BVzRVTjRXTmFvdUZmaUYwNTlqQWl5YVhyQmFvc1VUcGZaTGZZMkk4bHFDYm4wYXdxVVVRaUVxTnpPSHg2cFpKaUlZSlJLek5xV21ERUxiMGFzMzlQUkcyaU0wY2ZfVm45YmtRSHRINi0yQ01wLWI0SzdxOWdfX1NhbFVJSFYtdzBBcVgxVnNLSnVFYnRxU3d4QzlmQnZtVGlrWmJWZ2tGZlRUcDJPRG9KRWhBbXBLMmRqVQ?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-12T20:34:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/LSOO4UCIZRCNRPVDSOUSWIPRBI.jpg?auth=d4dd970d6e7555aa357565761a28d78dac4f304e9ac6c6c6526ec81e4db711ff&width=893&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "“Es un sueño”: maletas y despedidas familiares en el llamamiento de reservistas en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbGExeVgxZnJlQUpURmhtdk8tVnVyeWI4OVk3SUgxQnM4RFNiM2FoQzl4aFFFczFRRUFrdEFPVkpJSXdFV1RubDJUcmlmVTVtWm83eF9NWnFWckh3dVNFdGM3M1dMMGE0eU41V1V0cjY1OUNHeEZMbWRUVUtQcTIxLTN3Vl9OYlg0cGhVT0duU3JJenlYVk1yV0Z1eU16bENneXpXV0tiazFVMmJ4NGc1T3B4OFZJWTdKZlRwZzdQejgwUE5nQkNIQW1PTUlDQWs4RWlLMzNfT05pZ9IB7gFBVV95cUxNdC0wejFERjBLYVpvUE44N1BWRTBQYTR1N1dTU0FNRlZfczFJVy1mSDljZnpKOWV5cXh1VFRSdFc0U3dMWDMxcG5aS2I0cnByMm11TzBSdm03NjR3cDJMZGEyb2VRMmpwOGd1UmN1NDBDWW9INWYyeGdmZTlSV1l6cGVjTGJLc2YwQlUtUkdpczB6ZnNsUzRJbmRUR2cyc1IwYXFoM3QyVS13bGZLcTJuelNCYW1TazdvWmZiVWFEYkJQclIzSnFXdUluLUtDX192NzBRS3dGSjVrUWs0Rmh1eXhNR1ZmRGtkY0Y4eWNR?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-12T20:34:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/SJQY4ZLTWNFMRDFCSO4NRJ7V4Y.jpg?auth=e63a2aab621d2e33792d8ba038bb86d068d307c312b2aa2d88196dbe45b4cb29&width=1003&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Bomberos atienden a cuatro afectados por acumulación de monóxido de carbono en una empresa en la vía a Daule",
+   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcVV0U0tWQkRCSkFpTHk5MnhkSDNxakRuSExRWHVTWEtWWWRZQXZ6ajJURFhGV1hwdFE4eU9jcVpRX19MVHFTVzhISXNtUjZyZ1AxcEJNWG5oeVhDN21MZEdqanBXVFlJSGZEaVdOWFdvSzdaT0xsM3pueU9vcS1Qb2tobGE5OURFZlJPZFkxLVB4cWtzT19ESlNGZ0tiSy0xcGF2YVZIUnMxSzcybkdBYlhFOFVGRlEzMFB6TDNMMGhhb2U0WUladC1HMzk3WUVhNEtNRjUtQklhWWNkYm4xcHJVQ3o1Q0NMTFlxY09qRGlRS1HSAYcCQVVfeXFMTTVKcFRoaUs3X3dmR2VsWFJQb3VhbHVpeGhBek5oRmZEcnFVS0JnTnNEYzVzNmRKQlhUbThBcV9YZlNrbXhQb1ZxakM0dmFUNmdhREpXRnVnZFB5bzF1U29FY2xFeG9zVXBma2t6eTRTYzd2Q1dJczNvYzFVTjFYUWp6M3lKRnFkOUhnWmRxN21fV3lKakdnZDBNNlhUT2h2WHE2VUZ2N0diVTU0ZlNEUG1qcVFWeGlJZkF1XzRWMVFmX1hlTVdNR2lNRUhBZHIwZW54aUs1ZXN1bW1VVzVMdzZkNWpvM29qLVlaWkN1T1VYUC1CUnVRZjhOb1Rlakd4N05TZUlvVTQ?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-12T20:27:29+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/4FRSS5W6HZAEBHDN4SVXB5CE3U.jpg?auth=a8b7632d82f9354136c45d612e3de3f0eeedd076eb53971e63d97616741b8389&width=504&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Deportados por el ICE: el vuelo quedó detenido en Guayaquil, según familiares",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcmtwUGo4cG9oeklFbzV2MjM3OURpY21qT09PTFRSb2l5QXRrb2o0Y0NMUUhOUHBJM1lPSXVCei03eHl4LTFSaUxzWFJtQXRSWHZocEJxcEVNejlXa2REQlFJZHA2TzBLZVExZDhseUp4UU1TcVZKeGtZYllhTldGYVBkYUZzQTFBR3JWNjh1LUItMTc2dUJOOFRpam1uZHBtOXdvbXNad3ZkZmV4dkR1dXdyUW50N2tpM0otekxhUUs3dWhE?oc=5",
+   "medio": "El Argentino Diario",
+   "fecha": "2026-12-12T20:21:25+00:00",
+   "imagen": "https://i0.wp.com/elargentinodiario.com.ar/wp-content/uploads/2026/12/retrato-de-una-joven-de-pelo-casta-o-en-un-patio-con-plantas.jpg?resize=1000%2C600&#038;ssl=1"
+  },
+  {
+   "titulo": "Argentinos detenidos por el ICE retomaron el regreso al país desde Guayaquil en otro avión",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcktFS0RHUWpPYzVOYmpXYWRwbXZTcU1zb0V2Um9TSlBqTGNkRkNrdjFZN2kyeHRORkFEZW9kRDdnazdBRE5BcXFHd0hPcHNQNFFUWm9BdnIwWXRQYk9FdVRfYVpTazZRSlVsZDhkMjdJcXY3RTY5NjBOMjJXdDI0eDByTUVFeTA1VVBIZVE0bmxBeUVMeVVtblFKU3d1Qy02eGRGTlhHd05kaU9lS0pkQVlVRDRSOHctTHFvaS1QZ0pLUQ?oc=5",
+   "medio": "LA17",
+   "fecha": "2026-12-12T20:02:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Guayaquil prepara una ruta de 19 monigotes gigantes para despedir el 2026 - Radio Rumba 107.3 FM",
+   "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5JQVE2RDA4QzlBeTZFN0RtbHJOVjN2MnlBRmVHcDhjbU11TDhvQ3hDZm5WN1FlQk4yMU9R?oc=5",
+   "medio": "Howl.Link",
+   "fecha": "2026-12-12T19:59:11+00:00",
+   "imagen": "https://radiorumba.fm/wp-content/uploads/2026/12/monigotesgiga.png"
+  },
+  {
+   "titulo": "Donaciones para familias afectadas por el fenómeno de El Niño en San Vicente se reciben en una universidad de Guayaquil y en otras ciudades del país",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNNUt1LUh3UFlNNUQ3UGdDYTdqdVAwcmR2TVJyXy1jaF8zWnVqc1NUSGhfWk9OMXFVV1lMdThpNGlRT0xFempvTFVKZ1p2dkpISmxMUGtkdlczZFNoUmQ0TlQtaG5oNVhlNWlxRHJrR1dQaEJ0X1Q1Ulp0ZnhKYTBrRnQ2UDMwX2tLdFZPNHUxVHY5dTdZNmNWTkFJSHB6YUhWcV90QjQtNlcwUTZ2eGlvWGFxUmRnd3UxakhNMTY1cHFiUnVDUG5ONnZWOWZSWHFLNWdCalJ4TGVfcVZLY2tsWUZiTk5kMnhDMEo3YVZwcFA2SEhkaXhiNnd6ZHI0azltQXcwU0pCOWRKMlJ3TVM2dTEtQjhtMmgwWW8zV1NieTFYYWtIbHVCUNIBvAJBVV95cUxOVEJZNFM0Y2NMWjEtOTVzRG84SFlKUEFwR3F3ZVpGTE1pT1hpMU9HRHdjS3RuTE9FWHRvUXlBZ3JEcXRoaFNMOVRmMmx1LVJyVGptNjhFYVdKcWlTbVdGMVVLa3c4dmk2bWZKMGk1WllyUERQOXc4SlNGNGgtWTB2NGpLejJkTHJ5dFgtWV9XTVA4SElTS0lhS1ZjaW95clRDa3BmT3lCcU1XT2pGd09takJhRlRoZ0FSMDNjdXliYndBbjdsdTdLZDRlTVRNR1h3QlM3cmN4TzFoTm1uVC1ZSFhwMGp0ODBWUC1YZ21qcTVZbVZYV2twS3AtTVJncVVwa05aQjE2SUNtZzB5UlJVOHExemJSRTV3cmtRZEZnbzJITlNyem1JWnU1ZzIydDlvS05PSVdHUzd0c2JC?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-12T19:54:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/EMEY6BZWANBAHHAQZO5ZPTT7RA.jpg?auth=c60c291f0b7eab7a2a4330595c9ea2b008f7dd506a2ae15529407185f82c93f0&width=1191&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Un grupo de 18 argentinos deportados por ICE partió a Chile tras estar varado en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV01qODhPNXRicDNVeVo1cWxJQWFicFdrOXJMZ3d4Qm9JX3FidmRnbmZpNWUtYlBDWmt0MWNuWTJVSFMweElQRVJ6anhORTJ1eEx1R0ljQkNFc2hmYnpmUGF5UHhoTkRZRUx6ZTYweWRjOGhPSHpBUjYxOGFOOWREcGlVOTltRHNDMk1kMUhBanJpYWc1VTBfVVVZbkV5TUp0Ml9xdU1CMjA2OTNNeUIzR1ZHZklJYzBmUURFVzdNV21sdGNXaVhkdjlVQTZYSnA1ZmVySEJGaTJGNk3SAeABQVVfeXFMT19xNmJFSDRJSEZETnNITjM2RUUwekxtWXJsQlBpTlR3TnlHVUdjcVczeWRZelZNSG1PUllaTU1MaVBoOWdITGZjUU0zOXpGejB6cEhJbjI1bkdXR3Zld215UjUyVTM4ank2SHpocVplMWU0bEhyeDlHQ1dwc3Zjdll5TER1Y3QzS3dmTGlCaDFJQ3gyYW1BdnJzc2l5ZDE0TjJXRFB4TksxX1QyMHRsdTA2MkZvM0ZGdGJZU3JkSEZVTUVxdUZqVFUtZncyZUhhbVl5d1MtU2lhS2JfVl9sMFc?oc=5",
+   "medio": "El Tiempo",
+   "fecha": "2026-12-12T19:51:52+00:00",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b196b47f04ec.png"
+  },
+  {
+   "titulo": "Vuelo con grupo de deportados chilenos desde EE.UU. llega a Santiago tras permanecer varado en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yX0pvLWFuaVZLRXdyeDJHUHIzN1pDM3hZSVJ2MGJwMVY1WWp2NGdjcXN0Q2h3RzU0RHRpVHpVQ0V6Mk9fWkI0ZGxUS0xlSVp2VXRHS3ZzanJrVmdJTXJSRG04a1lWc09GTnRIVW9kSWxIVXRF?oc=5",
+   "medio": "Ex-ante",
+   "fecha": "2026-12-12T18:36:05+00:00",
+   "imagen": "https://www.ex-ante.cl/wp-content/uploads/2026/12/Portadas-Ex-Ante-11.png"
+  },
+  {
+   "titulo": "Preocupación por 18 argentinos deportados de EE.UU. que quedaron varados en Ecuador: Estamos angustiados",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcEFWRFVfQ0N5Tlp6VDV1aUx3YnEzSzVRV2FpM0Q1dlRSbk9CNG9XcTZ2VkhpdlJCWEYzc2lJLWMwRV9vb2RCTmFSdVFETGtfdnNmY0twOXg5NVNvOXhaMjdKdXJhM2pUelR1bmxORUl2NnNfbmJHNzBaNkpQVXdBdU9wa1c3ZWk3OVpSVW9vTWdfaF9sdDJ1dVB1RDJDQl9OWHJjZ3hDLVZZbXhyVjhUTHRyMnlNT2twc3JiSGduTmcxV0hlUnQyU2hObmFCbXFRSjdBQlRrWThDQdIB3wFBVV95cUxNYzVmTjRwVUptSnJrOE5IN1RZUWh6V1paVGpzQzBDRmg2WFF2d1R4OXhWZ0FWQzhPUC10VDduc2NPODJ1SGd4YWRWVXplNHIzU1cwWUV5X0FjZ1FCV05XX3EwNWo0NTdyZjFINGFvYkJOazNWdWg0SXpvYUFkX3lhREEyR0xTUm5sZmZZZVc1TkJtZVEzcTU0RXJteVpkVmhydk90cEcyMnZQdjdnTDBlUnRwdGdZX0gxOEdvZFRyU3dIY29hVF8tOVJRcmdWWGlkM3pJZzY5T1ZjVERZcXln?oc=5",
+   "medio": "La Gaceta",
+   "fecha": "2026-12-12T17:51:43+00:00",
+   "imagen": "https://img.lagaceta.com.ar/fotos/notas/2026/12/12/preocupacin-grupo-18-argentinos-deportados-estados-unidos-quedo-varado-guayaquil-ecuador-1166738-145055.png"
+  },
+  {
+   "titulo": "Apolo 43: cae alias Federico, investigado por cinco asesinatos, en un operativo con 17 detenidos en Guayaquil, Durán y Samborondón",
+   "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdEc3S1VNTHZHbHJmUGk5QTFUd0xXRzlTS0dXVHhIelJPWUNzMFdvcUZ0cTc2SWkyZl9VVFU1dXROc2dKbWNWVXpRUVZOOXA5Y0hsNzVid1JCNGtvTFVjX25iaDl3VXd6WDJHYW9HcFdVNVlmWElFWmJ4NDB5eUt3MjR2SjZjaU16d1FxeE5QQjI2LTdzVjJDbVNHSFFSTVdBSnJ2MXNMRFJDODYyem83SHYxUUpMdllfdnlLdFc2Q2RXWXlyTHpldTBFTjI5NWpOR3hSRlFRSUNVQnJ4SS1XbnoxRG1vRl9fZHgtWVhNMkk5ckU0SWZ0NWtobFhLQ1U?oc=5",
+   "medio": "La República EC",
+   "fecha": "2026-12-12T15:21:01+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Los Últimos de la Clase saldan una \"deuda pendiente\" con Guayaquil: Manu y Tito regresan a la ciudad",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkFyWjg3TVZ5dlZ6VVV6ckRuLXhrM3l4U2kzRktMZGVPbks1d0xZUTRmRGU2Skx2aFNvd1NkMlAwNk9rQ3ZTQ1RSOFdhX2laVTlsZWxnLWg5U09CX0xRWkdrb0NWQ0FkN3NSbk1wbnFpdG1hMkx2NUtFeEdpWGVwcXF5OFNFMktRU2dfQWtUMWNMWE4yY3IxSlNQWGZvbmU2X29DbEcwMzlMM0h4Y3fSAbMBQVVfeXFMUGlndlgzajFYbHVIYWd1SHJvX3c0aFJYMGhkaTlKRHRZci1yeXVXRzZsMW9KLTFnREN5NTJDQThtcVFHamxocWpKSnVoSmF2RWJUamhCTVQ3UmlqcTdMekx1cVppVzNsdzNMVlQ1WVVuZlY4bFNlVUVKMTNUSnJ0d1RTU2lSekZvXzBuOElmX3d0aVF0cVNfbzlMQXNvVVhjT0tRWGNCWXc5TVdGUnlfYWJQelU?oc=5",
+   "medio": "Ecuavisa",
+   "fecha": "2026-12-12T14:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Pronóstico del clima en Guayaquil hoy, 12 de diciembre: siga en vivo cómo avanza para la tarde y noche",
+   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRUhzbzZEbUpVMXMzTjJrYWxwUVFjWWtVNkxVeGcwWHFZeWhSUnVRN0tGall4a1g1QVRUVmx3cWprWU5LY3ZtbElsT0dyeEhvdk5JanBWNTBKTmNiMnhvOXBpcWlnbWhYT0dRcnNSV0NPM1hzZEt2UVJlVDlFSnBEWGZzZW50eHEtX21sSmlKck12QlZud1JxbGowNERRWWU3czlvTlFhZlZaSWZUdWQxWlJOWkxfMklKWHpmNF9fcjNLYkpBNXBBbDdpSGZ4VWpKc2tWVU1YczZGdzU1X2NTZkM3N0NoSEdt0gH8AUFVX3lxTFA2NDJfTlZheEFUb2ZYd3liSkNkbnJONWp3ZlF0UDdIU19lcklkdnJ4ajdGeWRMMnZHdmM1ZHBEcXcwQ2p4QjJZZTNzMkpyckw2Y0FIazU2TVV5TGVualBMeFhpRHlHalFsMWp0bnMtamN5NnY2SlJoR2lFRm51VDJMY1I4eFNSSF9WY0tQME9lTmh2cWV6czZIS2plMmk0RVhvaVBxM0J4cVBHbWxMdHhZWHZvbFEtci11a28xdjlUODR5QjVKUXdCWklOcndmQVhRY3hCdktaYUJnSTNiNGFuYi0wdE1VVmN2YVZINzNBQWxpaWNab05mRGhuOQ?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-12T13:20:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/KNSVUAMOQBABNMTQKDFCVO4PW4.jpg?auth=215fc4f5d51f1cb276e3b23f49395dfcab796fadc5d8daafd07a7f44e32392ff&width=1005&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Ecuador abre la inscripción para 1.000 becas de fotografía y producción audiovisual",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbm82UzJrZlQyejVOZGdrNGNEQkN3UkxCVHRDckZtRS1zWU54dFFGc3BERU8tdnNBYjFCQmFYbzJHX040R1JTVlNwQ0NhX2ZTenE0V0RiaXJyTnJyRU80aVdEbVB4MkF0c2IxUFF1b3N2bW9PZnJOd2pJMC1GU0FCaDNjeU1lTHZXejRlOGUxYWdZZHhFWjJhOWVCb2tUN25GeXpEVHNLVXhvQy1XZ2thaVRtQ05xbDNBUVZpbFRONThERjVNYjlCSmZlOHhYUdIB4gFBVV95cUxNM2dLWk1NX1plTHFyVER6d0t1S21ITzl0SEdYVE9KSEJuNFdwWEc3ZkxzVTFTeVRaMEIwOE9RcU9qcGIza3c1V0l3OVVsaGV4b2J4UXA0aHYwQW84LWdYNW5VMGJTczVEdTRXNW9oTm5pSEREZl94V01ORmtEOHRTdEhPU01TMjRzdk54aTdrZmNEVzhwZVVvN3AtcGEwaWhfTHZVMEFEMG94VGJoQkxWOUltdGhYNk14Q2dzbnRYVG9XX1NxS1BrWk1oLWc4LVY5SVgycHNOV2xfRkJIWFJnZzdB?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-12T13:00:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/E2EALAXQORGEPF7BBMHBRFREIA.jpg?auth=8235783ea422459d2efce1648393fc5804d5ed3dde18fdf9329cbf9cab353fed&width=1005&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Pronóstico del clima en Guayaquil hoy, 10 de diciembre: siga en vivo cómo avanza para la tarde y noche",
+   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObVJDekQ5LVJBdmwtZmJmX1VFeURCcnUxeXFPRjRvc3NrZ01ZMFZ5clZqdE1CQ25XRHdPdmxhRVdQWFBpbTQyRzQwY1JaVDVXYWZuVkVRQk9lejNvXzVTTWlYZk51TVZCMVpTckt3VGVfVDR6bUNycm1aUUZia3NLWE5hb2s1Nl96TjAwMlZhNEFNMktRMy1TSmlDbm0wYmhpTS1IR1ByMnh2VDU0NWNmQkRYNGR5R2Q1VGdSaEtJYkU4Y2ZJSkIzLVRxZmJBTFYxSDltTFBwcXNncXN4dXgtVmlMbVZzLWpm0gH8AUFVX3lxTFBFY1NDZWRETEx3Q1NiY3hQME9OVnVNcUhmMWg2NUJZM0toZm12R3Z4eTJPZUNYemsybkFTNVBzUktlaVFveG9FNURmWk53THFtWE5zRm94SUtuaWZyMnhkRUR5ZUIwZ3NVX0hyV2tIclpSS2RmV0RfamxhTThMUS1vMWlkeG4zd2ljQU9pVHBSUThrNTBEaE1CVUprMXEwRDl4czFKMEhjbmpHZFNucWdJa2pJd3BsOG1DUDFBVWpzNXNrVjlJaEZnSzRDNlM1YWZtcG9HNU1PT2JJb2hwWDZzSW1aRWZhQ2tGbXJPR1NCbjluU0pMS2RDVTJjcw?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-12T11:54:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/CDWAOJLZCBFRRBANHHUTUFXJZU.jpg?auth=4bc00b392aebe5f59bc45f52647da7b017bce789f2daf088819564681a879d54&width=893&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "La ruta de los monigotes gigantes exhibirá a 19 personajes y temáticas desde este 18 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNX1NlMHZaVVB0TlpETWtYVHRVU0RCUmlUV0pIR1ZISXVXNjl1NGtmODYxR1JqR1htRW4wN1pLemFoeGlwRktqOE45MmJReUVSMGdRNGxvQUVTanNtRjdhUDFtRndWZmdtaFZuenYxaWZGRVFneUF4RzlTWTFTd18wcW04ODVLY1RXR1E1RGM3NEJSSnlIR1p3YV9feUV5RkNOamUydl9NS3NJY05TR2ZhWDN6T3FPOUVCOWtLdkR3dUd5MldNR3JuWGFhcktXUEp3QjRuX0ZrUS1WMFBuWE02UUxiM1nSAfgBQVVfeXFMTnAwMXRScHFXc0lVb0R4SkNFTHE0MDdpQWpUOU84UmJzbjJoMTBGclM3cnlLVzRDWlJjTmE5ZVdKYnhIQ2F5dmtRaU5nMjJnNzVOenlvMnpXU0pBYWIzd19HN0hMSk12VTNuTk5HQmFBdGQ1TktQVGN3cDFzN0h6QXUxTjVjMzZQd2piYU5TdjdsOF9ienJYbndINDl1S2pVdnFmR1ROaTY0anJzY3V2MTVwT2NxYlN1WGhwU1VoY2h4ZnZTN3VRZ2hxaU9wUFNjaFVwYW5vdmtDVmpaUkd3QU4zZlotUGFTRlJnaU5aR2lWMG56bHVFTDA?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-12T11:54:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/W3SGKLY4N5AQNMNIZGZ4TPYQTU.jpg?auth=ee9b4a6fe178447120f10bf55fc608fba1e76c50ffd5498d2bf649a8a829d229&width=893&height=670&quality=75&smart=true"
   },
   {
    "titulo": "Enner Valencia tuvo un gran recibimiento en Guayaquil tras su exitoso semestre con Boca Juniors",
    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUjhUcmhfMzlyVGxPdTg0b2pEUzctWll5YjRoYlQ0aXN0Z3JrWDUtQmsxeGNWTkJPTHFab3JDNDJxS2NzallMbjBQN2dhank0VE0tSkFoaDBLYkQ3TE9VV3RLTWpUTm5sSkNnVFB3SU5XTXZwMF9XNC1OSnAzQ1p3aHBIOWUwdHBJdllpeVJvT0ZCeEVydGtJeFZlWlBUT05CbXdFUHhZS3ljdUFjV211VmZEY2hmQUR5NXNjdnFEdVQyUV9qLXQ0OVp6M0prc1dMOS1aY0V3bEl2U2xhNjh0SXd1VG02RGJlMlZR?oc=5",
    "medio": "ESPN Ecuador",
    "fecha": "2026-12-11T23:40:06+00:00",
-   "imagen": null
+   "imagen": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1130%2Fr1753373_1296x729_16%2D9.jpg"
   },
   {
    "titulo": "Enner Valencia revolucionó el aeropuerto de Guayaquil",
@@ -39,25 +221,11 @@
    "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/valencia_resumen.jpg"
   },
   {
-   "titulo": "Mujer es detenida con arma, municiones, balanzas y droga en Juan Montalvo, Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSThWSFpITkNLT3p1bkRjQzY1My1iVUlJNU1Ud19lbmlEVG5iLU5KNWJlcEhrUk5SakE5dUI5Q1RTQ2xUX0lyNnNmeHJVTjYtSzRhQmlObmx3Mktva0otNUt4Y3IzbXFhdnFrcnYtMEc0RlNaV0JXelhaSVVpODVLcVdwakxMNmh4dE1oUWF1UHJYQTQzU09lTFA4MjZkUXdITUVmUUxRTmREZlgzSkxjMVVuclA0UG01MTYwU3JHU0NaZw?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2026-12-11T22:00:00+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D14170F55574941791F121A18524245771215-2000x1125.jpg"
-  },
-  {
-   "titulo": "Guayaquil realiza jornadas de adopción canina y atención veterinaria este fin de semana",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWGdxcHJwaTdlWEwwRmd5cm0yQjBqUkxiM3FXQkYxQ05fX2REckQ1SXh0UlpJdndXYjZJUzF3LTl4di1HbzB0MGpVNkFsM0RRUGdHOHRaMU9CeTJ5UFU2UkY3WklLRl9HZVhxZmlTZGh2d0pIMkxQbG1sV0VZSGxoMWI1dnEyNGo0TnMxNHVIX0JlWmVpcXdWYUd4emtwVV9MNTZKbE8xUmZPNHBrMERrM2w0RnplYVhpZEJya3dzUXV6SzQ5Q0VxQzlxZHZRM3pVTGJr?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-11T21:54:28+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/11/6b1c6fe0422ae.jpeg"
-  },
-  {
-   "titulo": "(VIDEO) Enner Valencia llega a Guayaquil entre abrazos y fotos: el cariño de la afición ecuatoriana se mantiene intacto",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRUdzYU00cFFJZ0J6SGtQME1EYnRSbHgxMWl1cFhfaWxsWkhSVzF4X0I1RWtuUGdTR3R0YXQ3bEJ6M2EtS1ZWcFNxTm5BODluQW1ZT01Kc0toQUtnZHRHMnFhdTR2VzFMNlM1WmFZeXY2bTRsbnJ3U3dxY1o0ZGo0bEliVlcyS1pzVFZpWV8tbjBCZEl1UEIzLVQya0hlZTRxcVQybks0d2djMjQ3RTBkNkJIMFg0dXFGc0JNUmNKakNQV1V1ZFNmRG9kaUx3RktaSm5XSjFnMDdpSDFlOUNXMndTbHc?oc=5",
-   "medio": "Studiofutbol",
-   "fecha": "2026-12-11T21:28:23+00:00",
-   "imagen": "https://studiofutbol.com.ec/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-4.20.26-PM.jpeg"
+   "titulo": "Franco Escamilla vuelve a Ecuador con ‘El Juicio’: Guayaquil y Quito recibirán al comediante",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd3FKVk1PZkhYejZmaFY2THBCWG5JUG1ZNGdOczlHTFhvYXFWUUlHalBlYnZ6UmxLUmpVY3puRGx5ZmxFTjVwM19xbExFSE52QzBOc3FVTHZqNEZOaUxRQWFldHRiWElQR2VOQkZ3enB6cXZleGg2RExvaFBHQXI3dGdhR1hpeUVwRDExNmdKN09UdzF0X1dUWTNhWXpzUWY5M0Q3R2pWaGt0ZEYwcFZIRFZjbXRaR05zVEZGcXRpVEJCbHJBUE8yT3AtLUxOMjNnc2g40gHYAUFVX3lxTFB2T0FwREI4QWc3RkdJcFNod0V3UUp0cUtnd0R0eVVtdVJWOTB5akY3VUg1UDk2dWpfQUVfYkRnVEhOWENIbFRnMmw1ZWpiR05LQ256SlBhZ3lidnRWRGh2WUI1d0ZiMUZ6Y0M4UE9UY3J5NEEtZ3BXN2JoUjFhUnZXSFdETHF1ajVPVUwweTZ1NkQ5NlFmZmxJTXVUZ2hSZWFUY2xmWjFHQnJfQ2Mzc2FITTVTOVNwUDYyaHBma2E3UzY0MTUxMDhNUEpTbE41N1dLanNVaFNNYw?oc=5",
+   "medio": "Vistazo",
+   "fecha": "2026-12-11T21:52:18+00:00",
+   "imagen": "https://www.vistazo.com/binrepository/1148x601/286c0/600d600/none/12727/SCFY/foto-cortesia-2787654-2787654_2787654_20261211165040.jpg"
   },
   {
    "titulo": "Énner Valencia llegó a Guayaquil para las fiestas, luego de meterse en el corazón del Mundo Boca (VIDEO)",
@@ -65,27 +233,6 @@
    "medio": "Yahoo",
    "fecha": "2026-12-11T21:19:00+00:00",
    "imagen": "https://s.yimg.com/lo/mysterio/api/1c2f2f8d91639f3c5db02873364d41d970400aa785be0ff36e06a9f275a3063b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Ffutbolecuador_316%2Fd821db813aa3e983cfd32fdcdc1959b9.png_up.jpg"
-  },
-  {
-   "titulo": "Personas con discapacidad reciben ayudas técnicas para mejorar su movilidad en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdTFrVUVZcGppMGJsZjdUMHc1enR3b1lLNWVqb3FHSHk5ZmFKa1JFODNmV2ctdXp0cEVYaHRJUm5UdGxDeTJ0dWxhMFYtVVhaVlhpSUJaZk00X2JaSHRIN0kzTmVLei04anRBVFFZcGlqZTFVTTBNd05ya1RGRTQ0eWpCZDBia0g1aGdMUXZ0cjFGWGxpcnhTMUFtUWZqV2J3ZTNVZDY0RjFSTTc4VU5BZlBMTWVMcG9BOTRNYjIycUx3eVpSbjJnZDV6WDQ?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2026-12-11T20:53:24+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D14170F55544941711F171B18524245771017-2000x1125.jpg"
-  },
-  {
-   "titulo": "Guayaquil interviene dos canales de Bastión Popular y Mucho Lote para retirar sedimentos y basura",
-   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTUQzZVZQRTk5dE91UXV0cTNURVFRVThJZlRhUWtVSzMxd3pnaVFhX0RTdURRTGQ0TFdyUzlCaHZZOUR2Z3NUdkxYX2hzSXN3ZE5ZMmg1bXoxMDR3Zi1JRHBNRGktQWgxSV95ODQzX2lxdGQzT2ducmd4U0xZTXo4bTRHSlFLTWZTdFlyTlZZSUNHZl82dS0yT0k0US1TenlpbmgtRVJleTc1LTdTT3NOOHN4T0lodE13TS1YdU9Wbjl4d18tV0JaTzhQb0dYRll4eTE3QkNfTWQ?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2026-12-11T20:47:00+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D14170F55544941751F141718524245771015-2000x1125.jpg"
-  },
-  {
-   "titulo": "Noticias, jueves 10 de diciembre del 2026| 24 Horas | Guayaquil | Central",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVpFNlNrRGRJUzR4QW5vSWtKLW9oZEtpWW5pUEN4TjJGNUQ2c3hNalM2RTUyc00wbXl4WERLTDJhSTd2T19DWTF4di1YMUQ3NnB4aXV6TFZ1WjJxOHlfZ1BfazFOSmpaMkxackk3Q1FmQjBFempxdVY4NVdiS1NldmFVUjgyNGd6cTVGN05kUVFuN1JoQVY4cm5fWmlTSDEwN1lwRUlDVGtJNS1tbk5FYTdzbjhuUjVpbXYwZVM0SGV5QUxH?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-11T20:44:06+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/11/6b1c606da3683.png"
   },
   {
    "titulo": "Guayaquil proyecta incorporar áreas verdes y renovar la infraestructura peatonal en Los Ceibos.",
@@ -102,11 +249,11 @@
    "imagen": "https://confirmado.net/wp-content/uploads/2026/12/entrega-regalos.png"
   },
   {
-   "titulo": "Sicario colombiano cuenta cómo fue contratado para cometer un crimen en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObDNIeDJ1YmItTzlSd3JndENqR2FQTXBOMFRnaEdVcHJaZFFIWHpGRkdySktKTzNKOVpwUTNvRldEbmxBbW1uQ2ZYYmZyYmtLNEF0S0VldTFEQXdLWEJWUXZPOHhaQ1AzMi1xWmJEVlNlcGdDV2VIQ3k1VDRxRDFsQ2hQeVFnNkN0Vkg0VFZXbmRmdVNSTzQzUjRodmVoSElGQ2ItdzlxOWRGX2ZlbmVTRWNfaEFGVXdtZEdxc3ZuTHl5Zm5GMkJxMDYzbXdFakE?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-11T19:15:11+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/3V3FPIS4MBHB7ON7GGW4XYEA5M.png?smart=true&auth=135852a5a1f7d9b81c0db28d78f6c19411e69dbd99d7c4c02a68e945fe4b3359&width=1200&height=630"
+   "titulo": "Cortes de luz en Guayaquil: CNEL confirma falla en línea de transmisión que afectó a sectores del norte y centro",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQakczYWl5YW9jX1BoQUJhMUd1dklCZWl0NTczd1RnZ2xlY09ieXVScFFPQmlVaGR5aWhNS3hna2ZjZUd1S1FuN3N0bDczZkJfWG1LcXVRWUJ6LU0yeUE4Wk9YRzh4ejVUOV80ZnBhM0JaR05xR2lFZ0JjSjZ1SUMyZ21rZXBkUHZrUHhqTy1lTXB5Rmw2VDIwWFRhNNIBoAFBVV95cUxPUkpuTVNyWjlfQ193TGZGb1BFQ1U0dzk4S2hPSlBjaGRlRlpMWElYN1U2R2lfTlQ3S2l0eWxJQjY3Q2hjd181NjR5VEU5c2UtLXRHbU5CenE0M3BSUXNIVERXTTZmbU5fd29WNmFzQ1lfc19rR0g1TlBZVjJfTy1zNHlvTDN3MlBNNEN4cWI5emJKTldWNzljcUpyTkpFY2tk?oc=5",
+   "medio": "Vistazo",
+   "fecha": "2026-12-11T19:33:55+00:00",
+   "imagen": "https://www.vistazo.com/binrepository/600x609/1c9/600d600/none/12727/TKIL/imagen-hzqxygbwuaakc9k_2787543_20261211150015.jpg"
   },
   {
    "titulo": "Apagón afecta a varios sectores del norte y centro de Guayaquil este 11 de diciembre",
@@ -116,27 +263,6 @@
    "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/05/4aabf883259892ce9e45431d8857f40c.jpg"
   },
   {
-   "titulo": "“Los amo para siempre”: el doloroso adiós a los tres pequeños fallecidos en la Balerio Estacio",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRW1obWw0VTNVejBjZm1mWXhHbWxuNnpsR1NUd3VTT3ROVDZKaGRhMGEzM1o4bkZGMFFyNXdOS2VHUy10V01wcnZJYzhSNG00RDlsZElWdy0yTHU3bUMwRm1rTnRfUFBKTmtVdDh0anFNbjRzd19ZUUYyb2lQWEpCLS1kWXczSjI4Szh5U3AySF94S2t6R1k0elpueEhvMmNnT20zNzJKdTFMYUJSR1ZNYkc4UzlfR09CblHSAb8BQVVfeXFMUFVOS0tOc053Ni16Z2YwbTE0eWxrMG9mWWFnZXctc1N5ZXpNTHdsYTc0ZXRtVnotYkJCM2R2bW54NU13S3QxQnRLekExb2ZZSDRDY1dNSlE1X3RheHpyalBKZ3JXdVpEVDZjM2VWQ3dpTDhIYmp0aXV4SDZiTFpZZnc4azUwYjJjd3dPcS1DZUFZbWRJTlY1bWdYOHNQVC16WWRReEJ1U3pMNzQ3bFR1cmpack1rNTluRmNDQnJQZ3M?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-11T18:04:33+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/11/6b1c3a1392059.jpeg"
-  },
-  {
-   "titulo": "Noticia Banco Guayaquil | Flamengo confirmó a Joaquín Papa como su nuevo entrenador",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNelhLcURENjB6R2I2b0trbFVGT2J5R1pZZWVUZXM3TTk4VE1naVRkcE9QRk9YUVRrbXY0czlrMWN1azU5emphN2JkdjBwcFRTSjlNa3lRcWxjU0dpWUNDcm9qOEViN3VXa2tJck00Y2FmbU9NWGVHWVgzYzkxTzlHakNENEs0MGtnWDJVSC15dW5uX3c3ODJGNm5GYWZ6VkVvSUdIbFdxZDZ2MTV0MTJYbXkybjV0M2lSOVB0R1dB?oc=5",
-   "medio": "Studiofutbol",
-   "fecha": "2026-12-11T18:03:48+00:00",
-   "imagen": "https://studiofutbol.com.ec/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-11-130004.png"
-  },
-  {
-   "titulo": "El relato de una madre que rescató a su bebé de 11 meses tras un deslave en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeGxXWU5rbkhJY2dXei1LMjFiVkhEaElaTmNZVlg5amRyT0JBX1p3VUoxSVV3RTdzdjZrV3czMlZraGgtMVo0b1FpMVhVbkpKRERoeE55YXFSSHVTS1JJdjFTRElVTnI2R19IVTlQa1Rtc3FpM3BrQU5BRlg0QklOc2xETHZZQU1ENE1TLVA3Y09kWExOdTZqcERqRkNvbzQ?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2026-12-11T17:27:29+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-11.01.03-AM-1.jpeg"
-  },
-  {
    "titulo": "Operativo en Guayaquil deja 17 detenidos y el decomiso de 14 armas de fuego",
    "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZDJkWlJ5SURsWEhLVndsTl81YVRSaVZ3QUNISjI0MmNwa0RIeC12RkVfNVN0UVdkQmc0T2I4UEhGbW5RX3dZVzFqODNKOGtnbkVZdnU0ZjRlOEg3SmdNWGk4aDlnWlRRYm5xV012QWxMczd0QzRKSnVJVmExSnlwZHp3dm56ZnZjbkk3N0hMTzVXaUp4cTc0RlZtUmh3VjJicHRpRWlnbGtzQWtRbXBENGo0WnNpYk1zWjdtRTFuRW9KX2RPQllJWjBB?oc=5",
    "medio": "El Telégrafo (por eliminar)",
@@ -144,46 +270,11 @@
    "imagen": null
   },
   {
-   "titulo": "Megaoperativo en Guayaquil, Durán y Samborondón deja 17 detenidos tras 35 allanamientos",
-   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVnhsVGIyZDJtV3BSSzhFMEQ2S0RRRFMxY2IwcERZOUpkSFIwQ05lcUJaZWhNQ1ZSN3A2c0JobVJ5VHl5aWlLUm0xOHMzVnY4M05ycUltSGQ4LWlGVkRjTF9FS3VFZDVZbU5fcDZqR2pDaU81ZFdKTzY5UFdFRUxhM0JuS0JlTXhXQTY3STF6bU9KcE5RaGVfeUN0VVBsZUdkZnA4dWRBNzVuNDUtUTRFYmVFaEpTR0RaN29OU0pKaWdoSW85bHEtVmJFdENUajhzOG1BYlVR?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-11T16:25:24+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/PFWIXBBGTVFNRFPUGOGHL34SMI.jpeg?smart=true&auth=a01e09df53015427251cfc7840ead12ee05f1c9cf900609bf4109fb7328491ed&width=1200&height=630"
-  },
-  {
-   "titulo": "Tricimotos en Guayaquil: una llegó hasta el Malecón y terminó retenida",
-   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTHN2WUlyeFc4Q3RGTlI3LTZ3enZRZk50Q09pS2x5dFRDRHdxTmtBU0ZrelBINTJjYV95Q1BCTWVrXy1mazFHSU9pSTE5VmtwVlVFZW5PbUtjZEwyM2x5aV8tOUFZOWhJcXhwek00UU1RSzNLVXRJT0l3Wmc2WWRnZm53NlVvS3dXZmlGbDFvRkJCQzRoaHNyME5yU0dfb2ptUDNCUtIBqgFBVV95cUxQV0NxMk9WeWZRdC1FLWhMWDdnMlJ0UTlmWFFfVkJDNEJEbHF4amNaWFpGdDZ5OTVUcmw1b2Mxc1hkOGhaNGpuQWFwLWRneXNHWDhKLWhOTFFsOF9FRE42UWkwc3loOHQ2UWczekp6ZGo5MHQxZVdoQ2hpaFZlbGg5dUI1Y2FrU2hqRHY1RlZINlBROWhmcl9YUklrTjhMM0FLUzVuRUI4RTFVQQ?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-11T16:03:47+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/11/6b1c1b81b5d04.jpeg"
-  },
-  {
    "titulo": "Clases no presenciales en Guayaquil, Durán y Samborondón este 11 de diciembre: ¿qué dispuso Educación?",
    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObll5TnN4UUNhY0dWckROZV9DYmx3RGFxNmI5Zkw5WHc1VERzcUZjOTlpblNFdFV1LVJDd050dUQ3blN5QmRUQTRVQzJVeFg0cXktNGtzaDVmV2xCMlRSNHFnZ2gzV3VVQmFIWFV4R3VxU3pMRmVFMHcyZ2dVRUF4dGpaV0RFR2doMV9ydEEtVUk1WkNNOHVvT3VmYzRCeFU3ZE9GLUp5bWZ5dWVwQ0VrblFOQ3o0T2hZcmVZQTdSdw?oc=5",
    "medio": "Confirmado.net",
    "fecha": "2026-12-11T15:30:27+00:00",
    "imagen": "https://confirmado.net/wp-content/uploads/2026/12/clases-ecuador.png"
-  },
-  {
-   "titulo": "Franco Escamilla llegará a Ecuador con dos shows de comedia en Guayaquil y Quito en 2027",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS3FLbXptQnZXZmcwLXhfaDVHRXV0VXZVRklNeDJKWU9ycm9iMzdUVkNyVWdiMWkxU0dlYy14NmhTekN0NmZZVE9CaURXRFMxb0VQeXZiSTBOTVoxUzEyNDVISTR4eUVQSWxSczFveFRLbmN1UGtBZEJpMDRqd00zdW1EVnBfM05Jc2ZJYTk2OVRqV0RyRGtJYm5QVFA3bXh5WkpHU0NGT0s0VWU0N2FWWXc5SEFTMWZHUnh4SDI1czlBU0laX09JbkthNC1TdGgxZG5YWVVQNi1fWlhJRkHSAfIBQVVfeXFMTlYyOEliQ01lS1JPZVVfT0hiVG51dTJheVlEMG5ZaHdQZU1jbWtHRVNVYmp5OEpiRmcwM21XQWVEREN4UklVaXRnck9mZ0gzRVFDaU1nT3ZtNjk4Q1JLenh6MDhZNXVpN1ZiUkRIZnlDWnZwRTgxUm5qQ0tZTzIxQ3lIemNEa2RjYndrNXdhZ3FiUWZ0amVZQnJTNlZYcDFOX1pYNklraTNPOTYxb2p5RmR0dzNibXZzRmRWdEZ1RVhRM0ZSYVVoQVZ5MjNWWjN0QXFPQXlmaUFnN0twdF9qZ0YtUmgtcmE1RzlYMG9GdU1HR1E?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-11T15:08:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/I5DB6U673JEFRF5FMGDBDTB6MY.png?auth=10710bf232d2bda006848a23425cfc4cf2d4edfb42c6c487e7677b141a172513&width=908&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "La Ruta de los Monigotes Gigantes ilumina el suroeste de Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObHBCeWdOQzV3Z09fNnZiMDIzMEFDVUZ2SEV1N3J1eEt0UTZZTkU5cDduc0tKdUtTX3dvNXNzOGcxMVJXUzkxRWhYeFgtckJVV3BxUjNYQnFYRmFZelVkYkFEbGhtOHpQY0dxXzFpRG1PZkJqQUEzbU1UNW9HRjhoMmZlM3JiYVF1Wi04OVl4Vld4bWlNeFpPMTBrWjFCT0FKU2pWS2FzM3hwWU9RRnIwWGQyM3ZvaHVtY1Iw?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-11T15:06:40+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/FEHJMWXOFRANHD2ZCGXDEHQQ7A.jpeg?smart=true&auth=6f1e5cff7b0e439051b8a6c83f1baf0c95ebd5393e03e3ce33a9392cffcd03a4&width=1200&height=630"
-  },
-  {
-   "titulo": "Los Últimos de la Clase llegaron a Guayaquil: ¿cuándo será su concierto?",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOU9TTFZqWkktc2J0LW1UVTJRcE5JMC1JdzJhUnNoekQzM1BZRzRzOFk3VlRteXRlTk5UZlF1Ym1jTTFGWXVwM3JHNEk1cmtCb3JJODNpSzdCQWU0MW9NMHBfd1ZLcksyVkJNUVZhWWhzdTlFZUVsLWhFRk56T3NZaE1YR28yUnNMN3hTVngyNDE5UlVjdHZsckpHNjA2VzTSAaQBQVVfeXFMTkphMFlhaXNSQ21tRDZoSWFmYU4wMkN5Tzhtc2Z3ZjhFbEc4SFo2LU5JelVFTzJjektrUTFjRlJPLVdtUkNjaFNCcU1JU2xtaVliNWdjazc5dzctRzQwdXl1S2RLejhvVWhJNkNZRnkzRi1kcXZzQXZZSVVvUmhzbGRHRGxCbmF4YnJfNGZZLWFpSWdJREpZTFR4Q3liTlZLdFQ5M3M?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-11T14:57:17+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/11/6b1c097324d19.png"
   },
   {
    "titulo": "Clima en Guayaquil hoy:¿lloverá esta tarde y noche? Este es el pronóstico",
@@ -214,6 +305,20 @@
    "imagen": "https://www.eluniverso.com/resizer/v2/LZPQSG6VWZG7PA23XXR7JLRUB4.jpg?auth=47ebe97481b61c1e3d3f9f56355b2077629fb5a1ce969a162a3238aed29e775a&width=893&height=670&quality=75&smart=true"
   },
   {
+   "titulo": "Rescatan a taxista de aplicación secuestrado en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSlJsQkRDdzZFczMtaDdBRGQ0ZUhFNk5aU0xHb3Uzb21jTVV3TmNpa1N3RS1wbFprOVNUVFJzQkNES0c5R0l3RWRrNGNHeENHTm9aUE93MFZiejJMZjNhd1pvQXkzS3phSmNRX0k5OHowVEJDYTV5R2hkTWN6WFhfY215LXFnS3JrU21vWVh0ZkVub205a2NCZDdJU0ZHRTM0dVVCbUV30gGrAUFVX3lxTE9rMlk3Q2hpVjhOZWRoOHZwVmk2QjlyUXBlcENkUnl5NlNQUWw4U1dGUGdYanZZSEkxMlpNYnBlNEN1T0o4Z1AwX04zaTVGYWx4NlBILTVKMDBkTmstQnlqYVRTVFhvMVpSNjdwN1dpck1seEhPSERkaGpjZjU1MlY5WHRfYmprSWNVNFFpUm14OFRXVVFkNVNJa3VXZ1VDc0lJTzI0WGo3amU0NA?oc=5",
+   "medio": "Ecuavisa",
+   "fecha": "2026-12-11T12:41:04+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Guayaquil: 700 familias recibirán sus títulos de propiedad",
+   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY2VSZl8wMGo1X24tRHpRdDJzSDBtdHNYOHR5eDNDMFpScHlVY0dXeDFzMnQwenQtUnVWNkF1MW1JdjdSaTJETUpTOGpqY2FiNkoyVS1HamZWXzVnbENLMWlIZ28tZDR0QXd2RkNCVGdySDlvRzZpTUFlNmpXVzdnZ2V1NDNIdXJHM1RRbQ?oc=5",
+   "medio": "Ecuador 221",
+   "fecha": "2026-12-11T12:31:00+00:00",
+   "imagen": "https://cdn.ecuador221.com.ec/uploads/2026/12/guayaquil-700-familias-recibiran-sus-titulos-de-propiedad-ecuador221.com_.ec_.jpg"
+  },
+  {
    "titulo": "Las lluvias adelantan las fiestas navideñas y llevan las celebraciones a espacios cerrados en Guayaquil",
    "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVkRjWVVZSk9Oc2ZNTHBfcGUzUWN3NmVZMkRpVnVxbjlUTFp3ZmQ3UXJUR2hPMnNMTF80MUlCLV9aMHRSYThQMVJvUW5SaWtIZ01YQ1ZocVN1b2NTUG1EZ3BsQkFTRzVtR09tVi1sOW85ajdrZDVzdzJSdTR0TGx0bFhfUDlpeU5XTFVnM2NsZzhaTjQ4ZTViS3dTRGlMODhHNXdCSGJocHBUVnZyZ0J5QWdyWXNyVHNiQkhBQXVYaDF5aHVrMEh2MU5kaXZwLV9WM1VBcnhmOFNkUzdaM2RrN29ZcWx5Y3dxZGhFRtIBgAJBVV95cUxOSDVncVppaTBNZm1ERGx4Z1djT0VpTjdBdGNac2lzb3lxcE9zTkx3aFNLRjR5N2RpbWNCZUhZMXpOYXJhbENPQW0weVhWZnNHWWppZDhJb3lmWjRndzIzdEt5VWxCcFZlRnZYZ19GMjVYS3o4dnctaEhtTFh6cE1vQ3N2cktiajlEWjRDa1BIVEJJZEI5dk42ODhHdkZYR0pqRmp0RmhPXzRxbEhOT3d4TldiM2JuQkc4M1dIZWFpY0lwc3ozVUY1djBLUzZ5d09TTGRCanJWWXYtX0pFLTl5S1gzT1o4dHdhZEFRV2xxSHJfZ0ZweXk4Mk1zLTVWbWRv?oc=5",
    "medio": "El Universo",
@@ -221,18 +326,18 @@
    "imagen": "https://www.eluniverso.com/resizer/v2/AKJCJTHYYJDDVDVI2Z4REYB3FA.jpeg?auth=33a5ba926ec9c8fe90754dcf46691de8c935657280762b2f4147c8f9b8f6f174&width=893&height=670&quality=75&smart=true"
   },
   {
-   "titulo": "Vehículo choca contra un muro en la av. Juan Tanca Marengo, uno de los siniestros de las últimas horas en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQnd2MTdYZzc5SHd4aFQtNlNTdzBaNWI5bXZ4MGl3T3VPZTB0UEE5R21ZWGRBdDN0aUNDU0d1ck81NThJMVhMeDFyWkVqRk92dGFjWG9nQTc3bDZtRXhvRU1ldEJGWXdZRU5YbFRxbmlTOUdSSU9XSW1GWG5pM1I5SjJPUmxud2ZBLUVRQUVvRFhiWXkxcnpnLUhtZnVzUzJmci0yVU9nZTVIbGtpaERzQnE5OFA3U0VYTlR1UHFWTUdxZUQ3eE50Qm5NLTdhbDRFbV84a2V5V2pzd2hVUFpGaDBsNGNkUXZSangwcmxic1hTQWc40gGIAkFVX3lxTE5CX1JXX2tZU0ZId3VORTdpYjAzRTFDYmhqYTZfOENDc1RycjFVSGJzeTlCOEQ5S2lDbGhkR3UzdHdqUWdwOWVvNkxNOEdHMGU0MzBCMlBFa1dZUXRPZC1vUzdCeXl0aDB0Y1JZTU1ZOEFXdTl3Z2lWS1lyUlpPbnMtdWxSeVpfbHdOdFNydGs3RXdwQUk2RlZZWU5sQWpINXUwNlRsY0g1UHRQTDczRlF4WENncTVCVlZyOVYyZ09zMzhHX2lLUDZ0c0FFWEg3WUJwZDFudHRSa05TdTZJOVM2TjZrV0Z4ZzBNR0tISFFHWERNN0lkSDdNd1d3Si1tMFBlNDhoT096ZQ?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-11T10:40:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/MN5FUVJJ6ZBI3OHEEHLZ33VPLE.jpg?auth=49211c1d46398e8c26d99d36a2fb887dbbc809c5565731af188aecc4673ca8a9&width=1046&height=670&quality=75&smart=true"
+   "titulo": "Clases virtuales en Guayaquil, Durán y Samborondón se extienden hasta el viernes 11 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWXh2UjVlUEZUYkVSelgwSUxvZkZiVGx5Ym02dHR4ai1VQWVZaV8wYWY2Tld2c3BBR0VweVBYVTdOLTVyVEJoUGNhVHZESkZJc3NwYVFrdEd5MEhRSEV6am9wZkVucXZaVmt1MU1Ud0VLVDdYak9lT3FjMS1kN2lSQzBHZ0pzOTFVc0h2WmxzMUExQ09HcWxoUl82Z2ZiZkJVdHZiZGlWRVVDempKZnlDS0FocWVZUjdYVWhGdk00N3h2dlVwWjVLaWZaUXrSAdIBQVVfeXFMT2xYNWFsRV84Q19QbHd0eWZqUExGay1ZbFh2RHNvLWluMlhqQ2kzTklGSmxELU9ZNkpGYjFlSk5nUjlwM25lMVlKZjNxRUhPc2VxWF90WEhTalRWVFpMMFNjcVlCMkIzLWtXdl91eTJyRjR4anZrQ1ZSeGdwbVZkS0ZNLXRocldoSUNlSVdNT1g2aVMzbEFaY1RkcjZ1djJ0aWIwWnI5SHRSNHRKY2gxQjdadlVQQnBzV25kLUJnNUNpZlNfcUVkMDZoTFNGN3Q2bkV3?oc=5",
+   "medio": "Vistazo",
+   "fecha": "2026-12-11T02:23:00+00:00",
+   "imagen": "https://www.vistazo.com/binrepository/961x600/0c0/600d600/none/12727/RWTX/heriberto-1200-1000-px-1200-x-12_2787026_20261210205624.jpg"
   },
   {
-   "titulo": "Los Últimos de la Clase regresan a Guayaquil con un concierto de despedida para toda una generación",
-   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYnBNOVIyRUcwcWNLeTZjcEFOeE1UMHphSThnbjhpY3pLM3c4TjZCMlpXeXVLN09fYU9ZcjJsbEViN20zd3k5UmpYb0lTLXJySWp6czh6eDhyQkNCdjB0ZTlaRG4tTi1uZm95Tk5hcVFHNTJSWElicFRiaXJWUjg0VGtkamNBUkl5M2JuZ2RCYm1lNUEwVVBXZlpOREw4SlhkalpvWXhIWUNNVVVFbUh5VVpvaFlNZHdJWHM5OVU2a3dkd2FnMklCaDF1aUlHbUMxZHZUVTJKNWVrR0I5M3YtSU5OeVl1ckQ0T0V30gH_AUFVX3lxTE41cFQ4TG5ZaHhKX1ozN01tSGUwRzZwTGFlY2ZYUWtxZkNzM0kxeFBUTExubXRXMFVlaVdZODJUUXBJZUpxM2pscnRFRDBjTG5fTV81TGlKT05fZ0x6dDdId3R3TEswdndBUm5YZG9ZN3A1Ukc1SzVrQXNIN3BLa1dfcEVOMjdYRm1qYkRRRExEQWZ6UktkS3hYQWpZcHYtanliV1hDWjJ2MlVuZHlITVRRZ0Ztb3ZtcUM0NFFmSlozQ2s5Ym9ZSy1xVUhHR3FoeGlINDhoRzV4T05MVXVMRUhIUURwMXNXbGJIS2xLYjBxdHljYzZldEEyc0lxeVZkMA?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-11T02:20:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/7Q4UWYLUMFBWZDH4SXDTZ43EUY.png?auth=2088c411a3c4d981b11d76321a9404a572198cca4c083e498f5e5d6a0a1c45e3&width=833&height=670&quality=75&smart=true"
+   "titulo": "Municipio de Guayaquil suma 16.500 títulos de propiedad entregados desde 2023",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRDJ4TmZrcTNFOVVMSkVid3Fway1UMXM2Q3AtQTR4WHNHSjJOeUk3dEUtR3VheGhxWkwwd0JCdVFFUmxzQTVJSDFRS2ZwREJDMmU5eWF6RXplejFZeUJUT3hEMHh4LUJvbER5YXRYeXAtczBrbEF0ZktnYjVJNE9RdmQ1cXlVVmJKb192cUtpMVZPT0NGS2JUVEN3Z3psaElmcWVSSFhkRVdVSV9HbFBGeEc3QTlacl9YTWVvdg?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2026-12-11T01:42:45+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D14160F56514940711F171718524245761C16-2000x1125.jpg"
   },
   {
    "titulo": "Guayaquil destina USD 27,8 millones a la rehabilitación de 136 kilómetros de vías",
@@ -249,11 +354,11 @@
    "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/06/c02c99e6a453bb1d978245f0f6592360.jpg"
   },
   {
-   "titulo": "Clases presenciales se suspenden el 11 de diciembre en Guayaquil, Durán y Samborondón",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQUJEMDdIT21EZHJSWExLUkxnMEUxNzB0VUNsM0V1RUpvQUN5TGY2Vm94VjhrMmxxd3VTVXIzVjRzRE1nOEk3N0cyUkdFSU0tbTFrcTAtUFRXRWo2eHVUUEFnelNGb0N3ZXZkQWdoY3Nfa2JxeEN6ZkQ2bTA3c3Rzd1JDWjhid3dkcUpIMVJPbmlicGpUVHFZUVlYVVRtZ0ZDT2IwUEZBeFhxS3QwUUx6alc3YXo1eENmNjNrYUhIQ25XeDZC?oc=5",
-   "medio": "Primicias",
-   "fecha": "2026-12-11T00:08:04+00:00",
-   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/12/10/6b1b3d57891d2.jpeg"
+   "titulo": "Los Últimos de la Clase regresan a Guayaquil con un concierto de despedida para toda una generación",
+   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYnBNOVIyRUcwcWNLeTZjcEFOeE1UMHphSThnbjhpY3pLM3c4TjZCMlpXeXVLN09fYU9ZcjJsbEViN20zd3k5UmpYb0lTLXJySWp6czh6eDhyQkNCdjB0ZTlaRG4tTi1uZm95Tk5hcVFHNTJSWElicFRiaXJWUjg0VGtkamNBUkl5M2JuZ2RCYm1lNUEwVVBXZlpOREw4SlhkalpvWXhIWUNNVVVFbUh5VVpvaFlNZHdJWHM5OVU2a3dkd2FnMklCaDF1aUlHbUMxZHZUVTJKNWVrR0I5M3YtSU5OeVl1ckQ0T0V30gH_AUFVX3lxTE41cFQ4TG5ZaHhKX1ozN01tSGUwRzZwTGFlY2ZYUWtxZkNzM0kxeFBUTExubXRXMFVlaVdZODJUUXBJZUpxM2pscnRFRDBjTG5fTV81TGlKT05fZ0x6dDdId3R3TEswdndBUm5YZG9ZN3A1Ukc1SzVrQXNIN3BLa1dfcEVOMjdYRm1qYkRRRExEQWZ6UktkS3hYQWpZcHYtanliV1hDWjJ2MlVuZHlITVRRZ0Ztb3ZtcUM0NFFmSlozQ2s5Ym9ZSy1xVUhHR3FoeGlINDhoRzV4T05MVXVMRUhIUURwMXNXbGJIS2xLYjBxdHljYzZldEEyc0lxeVZkMA?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-10T23:00:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/7Q4UWYLUMFBWZDH4SXDTZ43EUY.png?auth=2088c411a3c4d981b11d76321a9404a572198cca4c083e498f5e5d6a0a1c45e3&width=833&height=670&quality=75&smart=true"
   },
   {
    "titulo": "Guayaquil reclama USD 87 millones al Gobierno Nacional y advierte riesgos para obras y servicios municipales",
@@ -277,151 +382,46 @@
    "imagen": "https://www.vistazo.com/binrepository/901x601/96c0/600d600/none/12727/YKBF/ambiensa-2786824-2786824_2786824_20261210142106.jpg"
   },
   {
-   "titulo": "El insólito relato de un colombiano que fue contratado para ejecutar en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVFJnaGxZNkIwRlU5VTdkSkFiY1NFLUFYUGpOWUV6RG1LRG1EMVJZd0VZZk13dUtzNEVjQjRmcVlRYVNVamo2LUF5WTBfVExVTE1rUGc4YXZzbzhDWmdMTWtHdWdOb3VTUkowNXk4bDluWTgyV2R1Z2t1enR3NGNvNHVEQ0J5dEM3X3h2ZFBXd1BYR1BsZ0Z0bHJ3bHJnQkdMWTdRVlYzcE45MmfSAbABQVVfeXFMUEhUVjVQaVQyM0FyWjNqekhKUWlQbEtZSEJsWGR6N0NPcVc0SnBjN0FuZXRjWDdtZURqSFJLXzRfZUlmM2w0bjU2RHhrNUUtcHVGSF9LYmg2WGZ1eGxUdXFRejl6NFJaYXNTWThtdEpWcmlyR0J3VU9ZTHhNR09DeEpkeGZwU1JSUk9iMEJwaDU4dWRjNzlqX2ZiaDN1MUdxUUY1TG1hVnlpYkh6eE9BWFg?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-10T19:51:02+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/10/6b1affef48e0c.jpeg"
-  },
-  {
-   "titulo": "Municipio de Guayaquil alerta que hasta el pago de sueldos peligra por deuda del Gobierno",
-   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGlGTkhsdFlJbUlKNlNvN0hpUmhJR2R0ZWhGNWZiVG0yb3Juem42RG5sN1pGaThfV2hVWTFObE1JTnhXS3N5NmdqV3RJYWhXdVItZi1weHRTYldTTjh6SlI3ellscTE1WEthWWM0azByb1VYRzV6QnBSanhWcHNYQ094UTlnaTFFRzBXS1ZVb2RvQVVvTEJNUlZXcnM0RUpCT2RpaDU1OGJiWU5jWkFGMFpB0gG3AUFVX3lxTE85OEtFREpJUlpGMUo2STd4SkRKa1Jpa1JWZllQRTJKQXJYTTNRR0p0cGc0UVREYjBvLVFKc25uMEpFWTBwUGhSV0VLRkstd1JtekQzRU1ubGsxN2hXQzV6ZmZnc3o2dG4tUGhtLVAyOGxTZ0VhdUVoSE5XRi15cHZUR3Q1QU1sSzRMTkFDQUhRZndEaC1HZEFHQ19rSzltdHNFTnoybjk0MmQzeVZjNndPQy1OMFBJUQ?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-10T18:09:56+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/10/6b1aead63fd91.jpeg"
-  },
-  {
-   "titulo": "Deslizamientos en Guayaquil: los 30 puntos de la ciudad señalizados por riesgo de derrumbes",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFhOZDVGMjhoQkloenhVS3l2d3JjWlNiaW5MYWwyVWdQTm8yV0FscGdqSGdoODBfQXdGa3VjMzAyRGdwOTNEUFZiWTdNVE1USGNTNW5wSEdoTXFxdEhqZ0puQXlCdEN0MjJ5WmRoNEZWNy01SElrNEl6RWR5clR5bURta0JjZGdxM0NyNWFBSnNrXzVtQlpKQ1lhTGI3bXZUVUoyVjFvcTM3b3pjcDdHemRoQdIBuAFBVV95cUxQN3pLZ2RMMzJsUl9oSlRhSHFhVWtuTklSejdvRFJMZmM5bFF4Skx6SGItLUUxV0J4SzFmUllKSDNhcUlmNjk0UXhmZ19WRU85TEo4NFRrT21Pc0JjSTVPWVFXYlpwY2p4ZVZoU3BtbGwycDVrRE1IU0JmQ3JPRFJCYmpyNFRHT3N4bDBrQzJEWVJEaEFYdElKTXlzUkdBR2QxRlFsUVFUQ1R2b2Q0MURQZWcwMXlZX1Uw?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-10T14:00:05+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1aafae22ca1.r_d.715-430-10000.jpeg"
-  },
-  {
-   "titulo": "Tráfico en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1FkYUtoZUlTSC1COWUyWk1IQ2tuTEY4S2VYbHlWQkFqaVBfanRBN3JHSG5yXzFVcW1qejBFUHNjb3lEZUxwUi1aeUd4ZWcxZGFTcGtUSEtnWk4tbjNGWjJ2b2FvVXNZdUtiNzdUMlZ2TGdDdkhLTGdGenY3V1dEWkdPWTI5MXPSAZsBQVVfeXFMT2JDVW1xbnNoOGJVS2d5LUtHWjBRNmJld3VkX3hxakx3NF9FdmFSSXVYYkg4cm52U0RnZlhsTXlTeFVXc1k2SXgyTmZsWDFEZTB1MkdQM19KYmNlelNnNXZraGdfQ0Y4OG82WGxFZjNzQ1lBSFVnWDM4cUg0UEFMTEZFSlpobU04OGRQUXgtUFI0RmFkTlZkc05uMWM?oc=5",
+   "titulo": "Dixon Arroyo renueva con Guayaquil City y apunta a la fase de grupos de la Copa Sudamericana 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSGwxa2VKckJYSjlyTmlFZ2NkY1REa1BwdWIza1EwREJKOHdidDJVai1uYmc0VUJKUFV5amlEcmF6aGY5QW4yOFJrc3I2T1BaRDBGNGJqSXkza2hnZ0xLZnB2MnFMdjNmVkVFLWRfeFlNUFp6VDFZV3Y5RHN3OVdNYlRLakxvSkZvcnpsS2hYZ3dFUE55Nzd3cXo0VF85Q1JPLUstLVdYTWh1OVpBMVgzRmNmZWt6VHV2SGxuZEFzUzM4RnY5WVJNcUI0blZGUVI0Y0k3R0N4Q3dSRld2dEpOTGhzQUNTUWxIMnJGZEZ0aXUwSTNC0gGIAkFVX3lxTE5tM3o5ZzJuM01SSTk5TEdnNEhrMkFDY1BCNFdwRU9aMGNrS1RoOEtZRDZGZUFZa0E1ZGI5R1RwWTgtS2tTQUFJQU5qOXljaVFPMW8tS19uU1ZvalZlUE9pS2FneEFNRVlHZjQ1anp4b3RpcTd2Z0FMUWhfX0VZa1I0STBGRi1yRXlFRmNGZC1wVDJFUkRuT3otbWI0TV9jMUV5Q1RnZHZFQnpyOE9qVGo4YnYwTXFlZjhPSGRXOTRBN296RFVwZnptZEpxaFhTNHg2RXpSM2VnTjdwb1dYSmlHQWx2eU5qSkQtXzRTR2t0UFl3cXJRWHhPMF8tTEloVW41Q0Z0blJVbg?oc=5",
    "medio": "El Universo",
-   "fecha": "2026-12-10T14:00:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/UBJCCBZR4NB4BCWGAX3MD5RI3Q.JPG?auth=e1b5c705bb84820015fc968e0961d2c3a190953e6c04ca503d3dcbfa03bfb7e9&width=1005&height=670&quality=75&smart=true"
+   "fecha": "2026-12-10T19:21:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/KDWEWHE77REDLAGBQY4VGQI4VM.jpg?auth=f37cd421b18e63ad481fbd23ac139b8d8452d0f2be14e255da04a9e0cab58f2f&width=510&height=383&quality=75&smart=true"
   },
   {
-   "titulo": "Corte de agua en Guayaquil: ¿persiste la suspensión del servicio este jueves 10 de diciembre?",
-   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPajdjeWttQzRmSHNKS0pTQXQtSkZ5bHRjZUFaa3dGM25jZnJqNTllRmppN04zVlBLZmZDTWVudDdKOHh3d0t1WjFpWVk1UkN1UE1TUEh3V3MxYzlhdmdnSTlIbjJnLTNpLUlPcnN3dHU4XzA3R0FwYXB5MnF6S0pVUFQ5MFVWRW5JNC0xTF82TWx0ejNqMV9pZmpCeUNWVURFSTMybC05QlE0MFlaZVE1N1dkTUhMSkdzTHZia2hKNllJd29FaGfSAcsBQVVfeXFMTkxrZjZTUnpqOXZqcmhPYkpSYUJQQjFLYjJxVzREckR3LVd3NkxPWC1wcVY1d0RQc2ZUcmZLbUtkVV9MWjQ5OVlCYzJwVVNVRFdKMVdmSmR3MDM5Wi1TY2JBNXd1Y1hEQi01QlFuT05QZzV5amR5U3ExNVlWUl9mQzVuN0pyTkhYOXRlckY2MGExZ3h4M0VUNmhDQlBlUG5UYjM2NVNPV0ZrQlBqcXdvUUlVSFlvTzljWUNsV1N0Vi1JTW16a1Fac2JRaEE?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-10T13:38:53+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/10/6b1aab4aab194.png"
-  },
-  {
-   "titulo": "Corte de agua en Guayaquil: Interagua suspende el servicio en varios sectores",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaURldkFEQkluaTBXY0EyZE5ZZ3EyakFleEw5ZnppcGtGRTZWbUtmekg5aU84QjBPbmFhdk9ETjl2U0oyazN2dWcwazhkZzZnQV9qLXB4RFdKZS1ZVXlFMjlLbDJzcGw4RE85ZE80WGZsQ0I5NnRBZUxPWE1oYUZ2TjZTT25RWGtJM25SWW1VY2wzTFBERWRaeFJEcm9PVXFSdUNUVk5CRUFqYUdU0gGyAUFVX3lxTE1UcDJPcDB6YUVwdFYzUDd2SGxSbjhETm5YeDRFem02b2ZFYWVkY3Q2OWx6emQ3TVZnaFE4MHVmTVI5dE1aU1FtdFNVY0tTNTB3VlRpSUJ4enZJS3JacUpMUi0wQ2FKbnZSUzA5VlpZTTZWQUhnRTJUeFdlYUd2R2hhdDNhMFg3dXR3RjdhV0M5dXlnWjNqRWp5cngwTVlQVXpSSDRaQmRlWTI2cWdQeW9naUE?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-10T03:13:23+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/02/6b107e21c5f14.jpeg"
-  },
-  {
-   "titulo": "Corte de agua en Guayaquil por falla eléctrica afecta a 12 sectores",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNi1mSXNSb0ZKM1RmQzVON21VZ2FuOWVDTXVJMjRxN0p5ZGJHbEFjTy1kNXJ3UFlFaXVBSzhJX2ZTN185RUdoUUM0Rnl5UVFPeWFqZU9NQTFlcWwxUTZaTmFhZkFhUGdBOXZjNFJIdFdTMU1fUzlMNjNFTzB5VEU3VkczSzU1dEswMUFaZXVjd3EtdkpjQWplWS01M3V0ckhfeUxUZEhKWUhmUm84Y3VuMGx1bHYyUlJCaFBUag?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-10T02:30:30+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/VINZVRNIPNEPHKXZREAS35UQQE.jpg?smart=true&auth=40c51d1ab1f2e812d40ff09bfd9790d971a7d85acb885e18a36cbf10086d8dd2&width=1200&height=630"
-  },
-  {
-   "titulo": "#EnVideo📹l La delegación de #Venezuela 🇻🇪 se tituló campeona de la XXX edición de los Juegos Sudamericanos Escolares Guayaquil 2026, logrando así el tercer campeonato para el país en la historia de esta cita deportiva. Con sobresaliente desempeño",
-   "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwVGVlcjRjcktUMXRrRWh3UXJUUWhSTzczZi04LXVibU11a0ZGLU9NUWNFZExUZU95cWRIUlNWbFk3bmIwc1ZNSUdiUW1XT2pNTnVTdld3?oc=5",
-   "medio": "Instagram",
-   "fecha": "2026-12-10T02:26:02+00:00",
-   "imagen": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/945687175_1912404873260249_2104604584293779826_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=4O43sEMOKvkQ7kNvwHisu-u&_nc_oc=AdrOpQVKSd_IwYuPfRgT68MIRPRBM_k5Ib3rDN1mBhBpPPac7IeGcOT9iffpDuKGfmw&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=deOCYEK1QfDwb9nFJeL3hg&_nc_ss=7970f&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQVu7SIkcbpFFkrPuSi_GLHDR3tH7tCqvhwlhO_-sWrYvA&oe=6B2309C1"
-  },
-  {
-   "titulo": "Clases no presenciales en Guayaquil: ¿qué pasará con los colegios privados este 10 de diciembre?",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUnd6dkVzQi1rRkFucU5ELUlqSkstNlBGNW1ybHYzSTA3aWtTblJOV0c0cVNLTGFiRjh3TlNxaENabWpwV0dmOFI2Q2NnVVEtOG9QWFVoUHFxRkN0RXVqTHNVZ1RsOEc3NWhWbG05TVVfaXZmRTN0N0tQXzZsa01VbjBTbDBFNWpucjJ2MHlQNEVlVjF4YlBqZ0pKekF2Ql9YZFhtLS13eFVqRXpnU2pFeU9KeTZSdEMwU1ZOOURGd1hEMmp50gHKAUFVX3lxTE1HblpNc0NqazFVdjJFaml0X0tsMlZ4SC0xMmZEalFxbnliSHpfTnZmZ1Y5R0lvS3otTk1DZkdzOXFTSEVxdlcwWTFCT09heUJXVTdxVEJOaGVjUUpobHdBN0paNy1mbkFfa2RlWmxiVHhkVktUaUxtMm9tVEFhUHJxRURON1BGS3I2ZU9fVUxYSGktV1pZbWxPTWgyZm9zemhlZTNaMmNLLTNiNEh1T3ZoZWlXaXYxSW1Fb0RZZFZkcUtPMjNRTGsyZ3c?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-10T01:17:18+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/09/6b19835f15124.jpeg"
-  },
-  {
-   "titulo": "Guayaquil registra anegamientos por las lluvias de la noche de este miércoles",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbXBLNTRXY0NMd2JTRXZ1MkZnZTNDMnNjdGRIMzFJbFhrWEhCX05uM2lzdVRwcHBhZy1VRmp1R0YxUU0zeGplcnBlVDN1aUY4OHN0aFY3dzFCekxwWlg0aVV4bGZkY05waWVvQlVfM3Z1SXJYcU9RR3hTbUdlY05vdXI0ZUpMWE1VVHNENHlWNHplOGFERkhFX3RuZE9KLS1wYkdKcThrcHpZNEV2Q0loQXg1S21PZjh4TmpnQnNZUXRfLTlmVUFF0gHbAUFVX3lxTE9rR2wzeWN4dE9JclpSNE5tZ0NBY1BuaDZCNkFoSjBnXzF4S19VYjh4Wl9UV190Mld3RjVnS1RjMFN5bm9kTFU2R1BVdTF4TkZHeEJpUkNzOENsN0lRb1BHSDV1S2FtZTZFU1R4ZFQyd1NjVnJxRmw3QTlYeW9ubTRvZEFCRnJUSEdPVHlLMXFnMFVRQUVpekc1M2xkZi16cUNHXzdlZVROMl80R2lhSFFRWkJ6Rm5TT2N6RjRvZkNvT2l6NzRjYzN6Xy1Pd2h0bmZ5Vi1oLTZNTTNpaw?oc=5",
+   "titulo": "Programa educativo gratuito de Claro recibe premio de la Cámara de Comercio de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMENhcDJ2V0FIV0xaWDZpNjE3YS0yT0pCWmNaeGpsR1NkM1FmZ1JxbjJCZkJKLU5Hcy0xWjFuRmt2cEZ6VVdMM2FEMDVlN2JNc0VaWS1tZVFyM2FUWmtJWHdtWHNwejJ6WGxRQlpTLXk2T3N2NDM0aE1xZGVmbnFDTXhwb0lHOVRCRUVsQk9xemdnbWI2MTU2WEVVUkFfbHFKNTBxMUNnckVXeVl1bnFoVXVwZjVQb29hc1daNDFlekl1bUVDNmxvZkh3WGhxQi1tX3VYQllB0gHqAUFVX3lxTE1nY2F2aU5CRFRGR1ExSkduZUU3aEl0a2tKRGhPaTlQQ01JYklSbTA0cTAzVFpTdy1vSW1sVDJaM3dHa0Q1cHVlNExzS3d1RmxDR1o4QWlad1l5OHFkbnJBb3RtQ3Q2dGF5cHktVGlvc1ZKbkNSSGoxMkJKNnhWQWxaeVl5MkFIT0RXb25sV3R4TUp0YmxwQjZjVy1pVXRKUzd2UXVZVldyLURORnBzUW9QeTNGTXhYR0g0TF9NOVUxTC1jNm10emUxX0k4U3pPTmd4cFRqV09xcVhPazBBdFFmRDlQY2NjQmVNdw?oc=5",
    "medio": "El Universo",
-   "fecha": "2026-12-10T01:11:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/4GKQKY5W65BTDJVFGP7YD3WHZQ.jpg?auth=08f62678dcfb4f3958693b658f17a7db19de689eb76ab6b29e136f4881d07feb&width=625&height=468&quality=75&smart=true"
+   "fecha": "2026-12-10T18:45:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/BZGVXZDN4FGDFDY7ZXQNG4W5EQ.PNG?auth=0831fc39ec6025dbad688846187dc93ceaedf1aa972c5928500aef21d3640bd4&width=447&height=670&quality=75&smart=true"
   },
   {
-   "titulo": "Estos son los concejales que podrían alinearse con Cynthia Viteri en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa3RSMXJvZnAzZ3h2WkxZbXFJWHcxQjRlWVRkdHd4cEQ3TXdrSldtNGxvRDdXWk5jV1NKSy1icUVVLWVVYzhTVWRhb3pxYjd1WHRBNDhvZkwwNzdqUGdsZDVzVnJHSENacFA4ZnBtQWtOdkp6aUV3elA0d3Btb2NyTGY1TUk1TFdUdWhtaXE5Zy1JUzhmQ19CVTJNVnpqYkNqeUIzTlF4U2d2TFB50gGyAUFVX3lxTE0zZDIxOHJBdHN2aFBlVXJUNjFXZEhLRmxTeXUtZDdjX3JFUEdoWUJjZUJmbkR1LWdORWVLdGQ2djRqbjlMWG1jNjh4d0x2dTA5eERWQWdmQmFjS0JnVzlDQ1NVbC1pZkJvSDhRU0M1Vy1PcmF1cnhoanB2RHNHVXdXMFhzMW1fQ0Uybnh1Rl9XN2JPOEVNSy1scm5FdlB6TThfSTdJUHpxYm9mRnl5cWoxSkE?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-10T00:48:25+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2023/10/06/65207ca756d88.jpeg"
-  },
-  {
-   "titulo": "Lluvias obligan a suspender las clases presenciales en Guayaquil, Durán y Samborondón",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRFcxdzN6MU9ESG9PWDE1N3RfQk54MVJSMWJ3UzZESEI3aFRWSmMwN0x0OHpyM1ZObVgzVWZVMXZuY1U2WmJaZDZCRlpnNU52NXZVQVZIZ3BmWWdsTFFITkpYdkZpNnFwOERfR1ZCZFJXRUtBWHhoNkFSVEpQdk1fMGFFLVpZLUZ2dFkzemtqSFdYLWNZeTFBTVdKckJzMHlMQTFqVzBZc0RIeTlpV3BZZEhQY1dyaDV4Q0hMUDNlT3I?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2026-12-09T23:27:52+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/11/image-32-13-1024x576.png"
-  },
-  {
-   "titulo": "Lluvias complican venta de monigotes en Guayaquil: artesanos invierten más para protegerlos",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMy1URnY1RW1tZFo4b1Ftcmktb0dWM0lqRHJaZHF1R1VEVG5vMnY0d2l0dWl2LVBVeWxGa1pnc3c4dGlISGRVcTB5Ml91cVJXMm9yN2FwYWxLMW5lS19qU0FQNC1Id0FhOW9RUm9XX2FNd0lZS1RmcndpbUpkNXZXbjhCY05zdjRWemU4WmluZDJCclVYNzJzTUxTWHZhMHpvS2NyNTBzeG52MGNZZmZGR3l4cWpCeUp2WVR5Nm1aYmtBTHFt0gHKAUFVX3lxTE80YWN5UGpjdE1KcjJzYjFqc0lwODk1M0YwRURRdFcwMnZmaWtQZ2RwWFlENkNxbUNoOFF1YXNiTHl4T3V4czhiR2VjWUYtTDZNTUdSeFhzSVAtWm5ud29tTEwtRElkUnJhV3R4OGsxQTF1Z3h3ejhtQWo2NF9uS3J2c3Fnek1acXRFbzdfUnVQSjVhdkN1aW01OFo3dFg1WjhrWnJHS1MydV9MemdLcGdUMVBPQXpXRU10MXB5NzFqbGdIMlVzdFRlcUE?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-09T22:32:20+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/09/6b19d57a9e4a9.png"
-  },
-  {
-   "titulo": "¿Hay clases en Guayaquil este jueves 10 de diciembre? Esto dice el Ministerio de Educación",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN2d5Q0hMSHlWenRfb29UQlB6VGJKLXRPWjMybUI1cFJXclJoVnJ1Ni1Fbm5Dal9PN1B6N1RkNUl2Z05UVjVjMF9Icl95bVN1OFRHU0ltZFBjVjNxakxXUWE3ZE5RbDRseEJoRTFtcUxpUUlqN19SaTJvTlZSWjl0NElCSmVUTllsanVfZzJtXzFYWXhGZThVa2NuUlpLR0s4akw5NFZlaDdqMHBhM19ndUdUQkg4SkhrN0tOWdIBwgFBVV95cUxQekxNaDJpNWdpc2t3a0U3d085ZHFrUHQ1S2tlN0JwWTlYSUYydHE1cFF6NHF0azlzcWxGalZWaG1Nd2NXYzdHSmVCR3kxTVpQOVhaZkRtalYyUkJqeURJVm4wc3B5Nk1GQVNKbFVrUGJOY2VkU1RPT2JDdHJzRGRNdXU4S2o0UFRDbzFsT1RuWm1MdkVJdk45bjNYdkVsb1hxQndMVHZjcHVUNGxaWDMtWk4tV2Zqb0owMnpTYXdCdkQwZw?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-09T22:30:33+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/09/6b19835f15124.jpeg"
-  },
-  {
-   "titulo": "De Guayaquil a la cima del deporte tecnológico en Estados Unidos: la historia de Andrés Fócil y la evolución de WMT",
-   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcGhmXzBLWHpkU284SzJxa0xyZVpkcC1RZm9NbmR1dHRKWEJjbms4S2FrRk10Unk0V1pHQUFWbHlGR1BkWUhQQW5VOHh5bmZCV0hUTUk5d1RqQkhUSkFVLWVPUVNUQ0RqS0kxWm95eW5pS2s2X1AzUXprQVVnZXBqaUY5VEZnYklRODZ1MWJtbDhzaFVUVjd1bDZSZ3A4ZTUyTUhkWjFPVl9JVVY0aF9YSk9DR2g2X3l2T2xqMmFxbzJXN3RGYkhjUEg0dDVCSXFLWlVXR1BfVWhYZWw4NUdCMlBtTFpfZ9IB6wFBVV95cUxOeTc4aU5CNGlZR19BN0pRazdGX2dJcHFlYndWal9tOWVrdVE1amFMcElsVTNKYkFTQ1pQbUd0MnpJeWc2OTVCZmFnc0hHT3FwT0E1cGZQelc3R3RZYTlEeVYzd3BkUUZsSl9nbEVvaUZkZ1BJQ0s5U3RZZWV1QXRQWTJKWXloUzA5Smo1dWpWVVFRN3dYQmZPTERaOGw5UXI5bnpaMTZDTmpndlg5OUljMnlXZUJHeERrTHlGNlpsUGw4OUxyTEhZUmUxdjlDT01WTmJZa2djcDRPOWx1LXpWR1d6WUxXaTAtYW9J?oc=5",
-   "medio": "Vistazo",
-   "fecha": "2026-12-09T20:00:00+00:00",
-   "imagen": "https://www.vistazo.com/binrepository/600x1119/0c260/600d600/none/12727/QEVQ/img-2609_2785320_20261208145309.jpg"
-  },
-  {
-   "titulo": "Tres menores fallecieron tras deslizamiento de tierra en Balerio Estacio, Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZG42RHhHZFBEbmNvZXl3eDRzZVYwTk5FcU92bmdUcWRnTmhuNzBTcFNQZnVEM2FRbTBvd0F4bUttc255ZkF0VHF1aW5WSHp6TnlENmVjbThPTGd0OUxvS1lQVFoxSXp6TGtpS3l5dUw3RWpiTmdSekMzZUFaVzJTaEs4bGxmZVhyR1RjZjg2aWtuNXRpX0VxbGlSRTUwMXJIdVhZVlluTjBmODJfQWJ0OHd1N0JPNW1iM28wTHM1b9IBxAFBVV95cUxPVkZSRlNlMWc5UVQ3ejBUdWc3NEQxWnkyZlR6U183RU5hWHFyWDlkSThJY0hfQVVHYjJPSFlmZVdZWVlZR1dSSm8zcm9ZUHBoekNNRjM5d3d4LVRKbHZmVXE1NnhrV2NMbHlNLUpXSTF3OUxxNTBmVWMyV0ZKVlNKbjNiOWx5dzVkekY4X1FnZVQyVENYMG5zUWw4ZWJtSHJZb3Nic2NGWTE2S1M1UWxESHk4cTlKZ29QLXM3ZG5PVWVqTUc0?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-09T18:25:43+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/09/6b199c53affe9.jpeg"
-  },
-  {
-   "titulo": "Mindep Los Lagos reconoce a deportistas que ganaron 14 medallas en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb0JzemQ0S0Q5R2dGUEE0YnAzeEVQTDA5X0Fla2ZDcDJTVTFqMFNpMVpMcWk4NGxwUktzVDJBRlNPLXRzVU1EZHRiWG9ZVVFRbUVkX1VFVVQ1SmhkaE1kMnAtNEpxXzM3MTNGeUNZbmtHbWRFSm5xWER2dFd6TmY4TTBCYWg1aGJqTDZFUG5qU1diSFcwWVJ1T3FuTTQ3ZGh3SjZZOUc5c1YtYkdYeDd0UzZB?oc=5",
-   "medio": "CLG Medios",
-   "fecha": "2026-12-09T14:19:52+00:00",
+   "titulo": "¿Estalín Segura llegará a Guayaquil City?",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONVVZNTVVUjRxeHFXS0wxd1ZoS242SmpsWnVYZWRDNFFJZWFfQzh5YWYyamw1ZzQ5aDFRTWMyYWF5QUVQRGFFNmRiYzBqdjM4a0ZqMmUyWWlSZU1tcmRpdEFlUmlOU1ZpVU9yd0pRNUw3cVJBOHU4QzBhcFR1NHVSR1BNSmdvYlJlTFpHek5uREEtRHBjc1BxUk0xY3NDMTdj0gGmAUFVX3lxTE1uN0hOOV9rM0c4S3MyTThTSkJHSjBSWlhoUnJpNFBJMV9LRFYzUW4zMTB4bVFGT3NfbVh4NEkwWFotbXJBa0FWLVp3SXo1aGtjXzhRUXBhWVlMdTVZUERnam1mZVNreFRJRTAwWkEzSEloLU85WWZIZFJ3TldhY3BpbnRlN25WREwzM3VEZTAtUmdJNTR1V3Z2c2NGVW40ZnpJcktKQ3c?oc=5",
+   "medio": "Ecuavisa",
+   "fecha": "2026-12-10T18:26:54+00:00",
    "imagen": null
   },
   {
-   "titulo": "Lluvia en Guayaquil este 9 de diciembre: Inamhi advierte que las precipitaciones continuarán",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX1VITjFFMzFpUkxSRzFWS2RlSEdlcmY0UHRSTE9oa2hJUDlJaVNnX3pUOTBzd0JBWVVPMVNhWTZubkF3SXJhLVNaUWJJZHgyd25BTEEwOUpjeTh2UnRuSm5FdWhGN0k3QVgwcEJYM2dGOGo4R2dFalR5OTBpN2lmY1R4cUdydlBGaU1pOFA2RmNvMkFnQlV4b2NueGlJbWlNZjh3NTNvdVRsUnBPTU84dUpkS3hKMWUwWUF5cnBXaTfSAcYBQVVfeXFMUDlUQllVN0h5cFUzcUxnVU1YZjRKblhkMnh3WWRGNnJhRVNEX095d0dWMVkxMVR1RGxEMmUzaFJ3MDB6cWllSjlPR1VhQmJOWFJDNHVnUm8xUWNySktDN3YxOTFNSHM3dnQ0ajZXS2l1TVVyMDlVYU1Da1U1c1E4SEdPTE9mZUpGWUl5UEtVX1VrRkRoNmgtRjZEWm9FcUtkZmpPMmpacVdhd0p6enNtc3Y0YVdMT1BGS1B5NlRPc2RWa0RQb3B3?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-09T11:06:03+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/09/6b1933e98e565.png"
+   "titulo": "Ecuador | Más gasto en datos móviles cuando el internet de casa falla durante los aguaceros en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQREVFY3FmQVdmVjQtVGZTQmhTTFpIWEtELV9Mc01SMHhaUzN3TDZ0cV9wODRvbUxYbzdNMDRvSmZmdnJLdi1udzhpWmFaSGRhS2lqSkJkMDhQZlB1Tkx3ckVFcDlKeTlwa0hoYi03MkVuejFkQUhrTUVxcWdtZ0luclVNVXZSNGx5ZzRVeGdqRzAtUlVUU0xaU29Yb09lcDJwdVlsWmV5Vk9wdU5GQXJwRW5mbWQyZUdvaFFjWFJHZ3Y?oc=5",
+   "medio": "DPL News",
+   "fecha": "2026-12-10T15:35:04+00:00",
+   "imagen": "https://dplnews.com/wp-content/uploads/2023/01/dplnews_usuaria-movil-smartphone_mc23123.jpeg"
   },
   {
-   "titulo": "Tormenta en sectores de Guayaquil al amanecer de este 9 de diciembre",
-   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNlZucHlNRnlxT011a0ZJZlZKaUZJS3g0S0l5TkhLY1hLaHVWMjlnNjNyajN6aHRGODdYS3EyVnhxcV9tRmtuVzNZbnBNVjlUVXBKbDVPRkticFlPVzFhOUV2ZUlLM0pLQ3ViU2tIVlNrTnFPQlQtWFAycjVqenNVeUI4cXlrcUJaSzVteE5EekFqUDh0blJhbERXaFJJbDFRZklGRktMY3l0dlFzbUlWWFk5RzNXb1FDc0s40gHPAUFVX3lxTE8wbFE0NzIyTnBqQ1lUeHNnTjNGdXF2SW44MVJZMDFmSjZxaEo3eW9HaG1QRHMtN3hvak1LaG41Y3lGVTMxTjdCeTBIaUdZZ0NVMlA4RUEtZ0NKUVVGakxQQzFSdjZUSzliaGxieU9aSnNJTXBpbHpRS1B0YzZhNjN1ZkJZdUhveDhiRjdpUEdLZFB3RmdxYUticlFoSWFxRGsyTEFOYVJBdEo3RkNZQ0swczRIOHNScUt1SVlEN2NtWHcwRmk0eFZwa3hoVHA3QQ?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-09T10:43:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/HANC5KXN2JFBFLCK7PZWQZPDME.jpg?auth=d6612ab1afa3fbf645f4f6adf66a0820e091fd70cdde89f4d1ef3249449a879a&width=1199&height=609&quality=75&smart=true"
+   "titulo": "\"Saqué tierra con mis propias manos\": lo que se conoce sobre el alud que dejó tres menores muertos en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHVpbWVEcGloVTJRYVhrV1p1X3NtUF9PYU9BZVhEamNrZnN4TERZTkZWZVdzZnVab0dEZnRNc1h1cVBRdmtLV0MxMEhUSWt1Vkp1X05VN2IzdUNSenBudTByR0hNQUdqaDN2NGNCZi1Pc2xGNGdFcE10WlZhSDNhQmRscS16TGNqNng5WTJDT3JvOE8tWlpJUFd2eVg4ekNnbHNZbjlYaTI3c3pXeXdXZlZRMNIBuAFBVV95cUxPWDc4eHZSa0t6aWtpeUV3TXZIQ3VFTl9mRDhaMHhvMFhhcUppNGtuMEc3NURhTjY3NW5IRWo4VU14UzhtdTlIdE5LdTEyODNFUnh0U0hYSEZkaXVpOWNUR1RJNWFlZnhjQTNoLVJ6Ql9RUGN1aHExYXN4SDRsQ09OX1dsbDdkaUlMWEV2ZWJ6T0lwYzBFWk0tZTFhdjFiZU5oQVdVUk9YVzRZelNfUV9OdjgzSXA5eGhj?oc=5",
+   "medio": "Vistazo",
+   "fecha": "2026-12-10T15:29:26+00:00",
+   "imagen": "https://www.vistazo.com/binrepository/900x600/150c0/600d600/none/12727/FCDR/balerio-estacio-guayaquil-casa-destruida_2786517_20261210105609.jpg"
   },
   {
-   "titulo": "¿Ibai Llanos estuvo en Guayaquil? Una fotografía del ‘streamer’ español desató rumores sobre su supuesta visita a Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNU9XaW5nT203NjltQ3dydGhKZXdJTjB6MWg3NVJoTTZYcVloLVZld2FDTHhrMU9YSWY3QjlTTkRxVUlFMXBKRm9wT1F4Tk1lU2gxTkhfRm5xdE1uU1FmN1MxY2x1MUJZdUxwOG80SDlJSmpXVGNRZk5vdWhrVEc1UUpCQ1M4UThpVW9OU0ZTM0tkRWI3NTYtSFVTajNid1c3Uy1JM0JjNjNXR2QzYzI1cWZmVDR1VXhBZXZmaFEzcU1WRDBvcnA2cnR2NGxYSEFKRFVmNjU2dGhZQnNjSS1VTktoV1ZjXzNqTE1DRkNzUVZMZ01oQkdyTVZGMU1CMzNxUnfSAZYCQVVfeXFMT3k3Qkpqc2dBdzhubDFzRTdfQmJhMTJ6TmlJRk9Fck91TzZ4X0M4cTBHM0tDMHMzcXNxSXhQMDBTLUhSZjZvM3hLZVc1c0JqTzh4NWNGWHNDb2Vhd2ZaQmdSZER5SWFoTzRCX0FtTnlHUUtUOUxfUmVySTVKVUphNXhLYS1iR0RKbG1WT01DclhmUHN0bTVMU25RcVBpNHlKTkt2czIwem9rWnNHaWw1ai1XLXM4eXJWUEJwUlZ6LVYzYXFyeVRLRjFlRG5SeFo2eVB6cTJKY2FTN3NZLXRUeGFKOTdnOV9OVlZCQ1JfOU9NQjFwd0x6UXJ6bXZHZGZESm5FWVpJSkE3XzNpYm0wenJXS19ac3c?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-09T08:00:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/ZOVPEOHNN5CQDD2XONJSP6PAO4.jpg?auth=be0dc1c35e6566d8035307d2626dcac5e41f6ffc3f3802ddef92ab75ebe953b7&width=389&height=593&quality=75&smart=true"
-  },
-  {
-   "titulo": "La solidaridad de Guayaquil se prepara para llegar a las familias damnificadas de San Vicente",
-   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObU02blRKS0RYaTBYWkdrMDFvR3RXUjJadm1EOXBDX2ZYSGFmOXNQVktYZWhHTU1weWpucGpQTmdxOEItUXQwTmRuNDJPYTFmZTlEaVVkMC1HUGtLRjNlZHRZbWd0djlWTk9Rb3dURUhzTEc0ZTdFd3JfZG1lWUNvWEhiMGpRbDVjMElBd0pFeS0zTjBjOEFMYUZXWGJfZU5qYmEyWHZKRTlSOWhFaUpyd1ZpeFhPR01YU213N2lPMGMxSUJRMFFWZzBYU1o5cXZQU1VlYy1vTEZTTWszcE930gHzAUFVX3lxTE4xWXpfeXpCRE01Z3RDZ1g0OUsyTzQwaVItYmZTVnVGU3pRRTYxMG5xSzl2VEFIa3hhclEwQkJTTmFZX1k3NV91U0xZMmIxRVp2QktyUzdjWkpLSjhTUGFvLWJUVHBjZUlLNXNUVEY0WkNnQkVkQW9TS0tSdUx6dXg0MjlBMElGVUNvcVJXdFJXZGFSRHdETmdXenZvS2s2bUpnTUI2a2N5eUxKLTFRdG1JS0MwTFFtMDNNNHg5eko1YkJUX1ZNVWQ1N1E3YWtjTy1MZXdTQnNsdGs3UFltTFlSLXdBTkpObGxqLVZhdTMwQkpndw?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-09T04:49:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/RVRTNIMRDRDGJIZORIZIQYLZVM.jpeg?auth=3d208beddca8ad7faf1e07446cb23b01e13898ee3b297c320116576b106c85ab&width=893&height=670&quality=75&smart=true"
+   "titulo": "Guayaquil: este 11 de diciembre vence el plazo para matricular vehículos con placa terminada en 0 sin multa",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObXZDWklOSGx2Mm84cFZGVUQydXlEa3VmNnR6OFE5SmVhYndMS2o1N1JFdGtfX1FEUVZsM3FZQkxsQ0tFdGNwWTRQN0FPSGdsUGl3ZjNqZERsUXB1WVNObktKa0QyTnc4Y0Vibm5tSzNLLW84ejFjNDh2RTEwSHMyc3BCVW9HQkhYOWxrZGdEQUVQZVBpVGx0aXQwQmFCc2lqcmZMMzZpRnJpelBFZnI4NUFuV1lrbzVmeW9YLWRDdFVIZHNHS051MVNR?oc=5",
+   "medio": "Confirmado.net",
+   "fecha": "2026-12-10T14:38:44+00:00",
+   "imagen": null
   }
  ]
 }
