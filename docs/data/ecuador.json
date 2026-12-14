@@ -1,119 +1,252 @@
 {
  "zona": "ecuador",
  "nombre": "Ecuador",
- "actualizado": "2026-12-13T16:45:45+00:00",
+ "actualizado": "2026-12-14T06:49:40+00:00",
  "noticias": [
   {
-   "titulo": "Militares descubren robo de combustible en Sucumbíos y Guayas",
-   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRnBiOHZ1bEtpUUV0TXZPV1pWbXotTzRrWEJ2SEg2Q2dRMTh1bmpQQWhJRWtadmlWWW9PR05JbG1ZVzVUOW4tZGVhaXlSZERhQlc1LUN1TFVsWmZRTkctcVBmeEQtZ3Y4YlFCSFRaQjA0bnl1UVFHSjdZU19ybjFxclk2THpHSFB3eXF5VjRsd21iQQ?oc=5",
-   "medio": "Ecuador 221",
-   "fecha": "2026-12-13T16:15:32+00:00",
-   "imagen": "https://cdn.ecuador221.com.ec/uploads/2026/12/militares-descubren-robo-de-combustible-en-sucumbios-y-guayas-ecuador221.com_.ec_.jpg"
+   "titulo": "El Niño obliga a Ecuador a declarar una emergencia nacional de 90 días",
+   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU2xhTjl3bDdTbGlFMlJ4SElvempBc1hGWUZLYlpIUUxpa2lack94Sko3WTVMSnRhWmRyRHdJeHB3ZzB5NjdFRzZ4Y2JUZWhXNllRYmdJeDUxNW5Nc2tuNWJLdktWZEtxbEdhZU9QOWJWYVZxLXpuenBXWlppR1h5YUZRQncyZ3kxYmhZekJn?oc=5",
+   "medio": "Euronews",
+   "fecha": "2026-12-14T06:47:02+00:00",
+   "imagen": "https://images.euronews.com/articles/stories/10/03/31/23/1200x675_cmsv2_5fe74f20-2368-5f8b-b1d0-35b29850360a-10033123.jpg"
+  },
+  {
+   "titulo": "Una mujer y una menor mueren ahogadas en un taxi durante inundación por lluvias en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN0xpMXRZVk5JVFo5Nzh2YkJfRnhuLXZpSnNVZXU4VTBjRHN6RFdwS09HbWNPc2ZIX0hubF9yeVB4RUZQODY1Y3hNRm1naEp3QnNsLVJZZWJaNk5CcFJoTVh5bG5sSWxlMVBsd1ZRWUVOVzNiYTY1eVR5WGRRYXA1WVFhdG1GeUg0Q2lmZGY2Z08xeFVMTXF2dURTcUFSbXJCSk5XZXBEQ3F2UzZmY25zdjdFR0pFVlAyMjZHemw1VGQ2c0xwQTZROVI0TFM0RDNVejU0clN4NVpWel8x?oc=5",
+   "medio": "Noticias Venevisión",
+   "fecha": "2026-12-14T06:17:06+00:00",
+   "imagen": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/inundaciones_ecuador-a3b441.webp"
+  },
+  {
+   "titulo": "Ecuador: La espiral autoritaria",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYTI5TDNQRXZGREI4MUUtSExqd0Q4WkZwWkowS2wxS3FSa3hhU2RGeFlmSEVVOG5vRGRFX2hWTTl6QjQ1bTRNR29uM1NJTV8zMzdKYTNyOG9lSjlGTUVibVg0aUc2a1hpU3dlMnlXYlNvOU5nbEVZSHVqMjdLa25ydzAzTGw1MFNkdEExUVBNMDZ5S09aVUFyRVJicTVWbHhy?oc=5",
+   "medio": "Cubainformación",
+   "fecha": "2026-12-14T05:43:52+00:00",
+   "imagen": "https://www.cubainformacion.tv/storage/portadas/2026/12/126662-ecuador-la-espiral-autoritaria.jpg"
+  },
+  {
+   "titulo": "Perú y Ecuador activan la respuesta de emergencia ante el avance del fenómeno climático de El Niño",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd29oX1dFdDlVTVRZUXdTbW9ac29mSk5PYVl3cnlxcVJja0pGLUxqdUZTVDByc3pGYnNuVjRyeERHUE1POFJjNC1nMkhEVnIyLWpxWEoxRlBiOG5kejNGZ0FqRWxkdzl1YjgwZ2hnR2QwR2prVG5MYkEyZ0RuYkFpYmM3cEpmTUg1MkRFdHMtOTl5bE1DdFNXV3ZDMEZORUstUUloempaak92TmdvRkg3QzF6SVZvZUpVU2hWSnR2aUZyckpMWF80LWpKaFXSAdIBQVVfeXFMTnFwdnlIX0k4cFhwTGM0cG5ub2Q0Z3BLQkhsSXQ3Zk1HU0daWlZKQVhId29qWEVTWTF3aXlIR3VWQTA3QVlrUnZUeG15dGF6M1FTVlRoZEN5VmRaRGphZUlfNFlzeEU2RURfMjNSOU5vTnl3WkpDMjN5WEdWY1NWZHFYdWNIOFgzdzNCbmpHNVBCSnRoVUFhZkRidzEtd3BKQ3RGYkQ1VE9WVDJCRFRyN2xQcDA0MTBMS1dKaUF3cGk3RVlBcmtOdjRodWtaNjNXQkxn?oc=5",
+   "medio": "El Debate",
+   "fecha": "2026-12-14T05:30:09+00:00",
+   "imagen": "https://www.eldebate.com/files/article_social/uploads/2026/12/01/6b0ec6601b17c.jpeg"
+  },
+  {
+   "titulo": "«El hecho de fondo es que Ecuador vive bajo una dictadura sanguinaria, criminal, que ha desaparecido niños»",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZnk4RjZhT0FYVG1odnZvOHM1eTNpRXNsVmdHMlZfQ1NKOWJHSmt2WEYtaVVkbGxabHpyWm1uVFdLYW9pcFIwWDA5RHFDTVNtdTVzTGpnRUJfd2t3OFpFc0NpLUptUkpmTjltYk9DOG9JanIxclhFclQtVUdpVXdBT0xiQnZBZjJ6M1hTX3N1TzJBbjcydk1nMGpraVp4dUhlRnhaQTNaQ2VEV1hEVlg0bEZJLVpqYkl5U2hsT0pvdFhuRmc?oc=5",
+   "medio": "Rebelión",
+   "fecha": "2026-12-14T05:20:33+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ecuador declara emergencia nacional tras más de 60 muertes en lluvias impulsadas por El Niño",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLU9XZmwtZUtZT1ZsbXBWTFJmYXpRMzV4OGRQeFVNdGNTTjc2c2hDaHdMeU03dXVESWZBNzhmZWN2bXppcHpqWXk3ckVydHEwUUVRcElkdmE3enNCQ1Ayay1uZ21XT3A1VnNFSXQ3a0JYdV8zWUpVd0ZnMHBIOERUOWRfNHNrRUFWZ0R2VGt3UVNIRnpIU2N3TGFTMXRGTDA?oc=5",
+   "medio": "AP News",
+   "fecha": "2026-12-14T05:14:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Una visita muy esperada por ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQelhuZzNWbkhBWVVlallBNjlyZEUzN2F3cHd4UV9hdFRuUVZYQmM4NHQ5OVBmWVZPcmNyaTZQUTFhNmtld2lyWkNVLWFWNzhhRUN0QlFBSmg3TEM3TWdRbzNhQXF4RVBIc1EzcVdWUjRHQkYzMnlpelFmOWg0dV84akJXU2swNFRoX1NzLWk1cVA5QdIBpgFBVV95cUxNRmNORzRhMlk4T2FUYkZpeWRaZlFfQ1NPZkZQN0txeGllUGUtbERKckhvbVFadWJDOWxNUTNoNHJHeFQ2VlNITHhUcTBRSWNzR3J3VGlnUFBnejFWSzR3Q2hDNFNoT0NIa25rWWRmb1poN29Lb005eWdjU1l4cXpBcXhTOHo2MEcxUGVLQTV0LVlLVmw5cUc5bGppd05fM3RaMXBjQzBn?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-14T05:00:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/Z54KIV7GJRGZ5FNO76GULLY27Q.jpg?auth=49683bb9de8e12456592eea40ea1409c87d1fb92acf7d6ed4bd249cfc8b10b7d&width=964&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "EE.UU. afirma que coordina con Ecuador acciones para enfrentar el fenómeno de El Niño",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEdWWXExa3ZUa19qRW1BV3MyZlhLSVJCWWRuZFdfWE8tZllnbVdsVTNHdzJTX0Y2bTdKN2xZYWlLQVd3RXNiWTNEY3hnUkFvMWxyRjBqcmc2ekw1US1xUjVmMjhNU3h2NmlwTEM5TnIwVHpaZDhKa0w3TVl2Sjk5YWFkSkY2bkVZRGVtcW12TWVNcXFVVHg3VEE2S2hlVUNGRWpFMnJjc3otYjl4bF84cXJIVUFOVUtXSVAya25TMEcxWE1TZk1B?oc=5",
+   "medio": "La República EC",
+   "fecha": "2026-12-14T04:55:18+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ecuador declara la emergencia nacional por los impactos del fenómeno climático de El Niño",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQklYZHd4MmFBWEpiVld4R0V2QU1XU2Q1amh3RUNaYjNFYVVuc3R0XzJvOGtrRFpOZEp4b2RWYmsxdVhWbk85b1VLMDB3a1hHdGhPdjEzMTlicEdkSjRtSFpIRkNFY2lxVzlxdkpmYnlnbEk0YlZQdlpsOGl6RzloQnNuOUJOaUpkVGlPQ3NZWlQtOXFjU25lcnNXWnZKSTJZRFpGeDVqcmx1MGR1ZlNDUnUtVW9WTktqUUVVTHJMU1dWQ05Nd0U4UTZ1OGtIQQ?oc=5",
+   "medio": "La República EC",
+   "fecha": "2026-12-14T04:55:18+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ecuador declara emergencia nacional por lluvias asociadas a El Niño",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZXJkbWh2d3l2U2ZnYlFRVDBIUzRjM2tSemJ3M3FZbGJ3dTZaajhpa09aUzFCbU9vdXZzeGlzRjdOVEEzb1ZkQUtjWDZQT2gzSTBGMHM4WXJUTVNsTzdOWlpCdk1OTUdnUGpFUnZ2aFFQRFp0YUxwbkpZWW1OSllLaGpfVlQtUzJXUWktU2dISlVJZnQ0OEw5N1gyX2VQRkJrTEtiZ3NsVTRHVVM2?oc=5",
+   "medio": "Prensa Latina",
+   "fecha": "2026-12-14T04:32:00+00:00",
+   "imagen": "https://www.prensa-latina.cu/wp-content/uploads/2026/12/ecuador-clima-nino-inundacion-lluvia-comite-operaciones-emergencia-1.jpg"
+  },
+  {
+   "titulo": "Ecuador y Perú declaran emergencia por \"El Niño\"",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUXlVQVhZaEhpYldveFE0Nk5mdUFzWVI5MjEyRGxpVHZ1TUExazc5eW8xT255QktIUHJRcnNxMG9WTzFQRFMwT1FPWVhSeUYtbjA1ZzdtY1lmNjNldTVZVzBFbXFwYXl5eUhBVXpRZk1HQW9UOExtd0VaOEZ5R20xMWF6LUFoeXpBTjJfU2Nsc3h3Wk1vZUtSMG1pcHBwc3NXNU52QUE5Q2YxQWQzOFV2cFA3aXoyVHpac3NMS2R4b0p2M2lqc3pz0gHbAUFVX3lxTE1WUU5XdXkwNlNRMGNjZDJ4aHFtRUFWNGk1VkFOV190ZG9jbHh6bGlHX3dmRXhIYUdKaWtuMUxmNHdXbmRBZGtDQWtjOHJnd2RQWmVwNGVDN1B3NW9sdGJWTnZhZGhHVGlFM2dWS1NjVDB6V0tCLVR1LXBtTkEwd1lQaFVTbFZld2hTdUl4Q2lLRDBkeVV2NFBlM0VYdW94dTdhUjRtalI3ZGJxZ3RjaWliNnc4NFhieEJmZGRQUFFGRmF4bTlDVEJpVWlsNF9kZFJNbXNtcjFxemFKdw?oc=5",
+   "medio": "El Universal",
+   "fecha": "2026-12-14T03:36:55+00:00",
+   "imagen": "https://www.eluniversal.com.mx/resizer/v2/D7O2T46SEZFVZAEBZNKJWO6BPY.jpg?auth=54410ab8129344f6f6523711d3aeb077b927cc34484249675212e493b0ccd641"
+  },
+  {
+   "titulo": "Ecuador declara emergencia nacional por El Niño durante tres meses",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcjdIT0FfazBWTlFNRkx3NThMUGdNVnFCU3V6ck5ndExhQ2VKamV0MDkzbHQtcV9JTVFERmZFRHJmZUZrTDU3YkZldFNNOXkzSlZSVlZjU1BabjROeW04RGJVSVplbTEtUDdhQWZMU0QzRFZXMFJDVVM4QUx5UDRub3JzLW5ZQnhjalJ5cHVtWXd3QzZZaWZfQWF2akQxek1ISktZWXVsaUpLR3RQbXUw0gG0AUFVX3lxTE5MNmVaNHRxR2c0emdnSTQ2ZzdvN21lcHNqSWRNMmx2TmVCNXVEUGtSZTVWMjgtTElpZWpURFkxMGFCVlVBeVNLb29mVWRyLVZRMGh5YzRlODkwTkJja2JaOXZSRFdfdVY5M0pXOV9EM09KeXNabkxiRUtqektBeS1oZHRJNDZOcWJscTNOUml6UktDeGROUDcxWFJibmtlblEzbW5qMDZCZGE0dzZzUlNEM1o2LQ?oc=5",
+   "medio": "Ecuavisa",
+   "fecha": "2026-12-14T02:39:18+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "José Fajardo seguirá un año mas con Universidad Católica de Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONUx0Y0l3anhYbnpzSkxTMndRcFZQZnhrUnNOZlJFVk81SGo5SmpscWdwYllsMTFSTW5yRmpqWXRTX3B1eWZlVURBTHhNOXRkdlpiZXZ0dFJ2WE9Ba3JzX1RCNXpCMk5KWk5ycE8zdmRPYmJLNS1ycUYyQllFTERrNmFGb2FZdkRqTElyQVNGNjI3bHFRUk95NkVkRnItaHVFOU4xUEhrSTRuZ1VPODBF0gG0AUFVX3lxTE55LWJDRVNxN1Y2b2pwMWVsRFI3cUhta1BVNXdjdXdpbldqdE5HSnVoZkZkSWVnS0JobVY4NndXZXFScldtdnVQZWtBcjNUdDVOLTRnWngwdGVvNVBIWXBBRVd3cWk4ekVQWVJXckxkeXVrQjM1a2xPdHlScS0zcER6RHFqQ2FhdUFtdUZDMmIwVjdNalpLTkFfcFE0UWw4Rm5xNXBqa3VfazRlRUNFa3h2bGdKSg?oc=5",
+   "medio": "CRÍTICA",
+   "fecha": "2026-12-14T02:06:43+00:00",
+   "imagen": "https://www.critica.com.pa/sites/default/files/imagenes/2024/10/29/49218180.jpg"
+  },
+  {
+   "titulo": "Ecuador halla 2,5 toneladas de droga en barco pesquero en el mar y detiene a 20 personas",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNF9LRWEzNUNuMWlwYjNJcHN2cm5vZF9LcklCWWx6UmhGY2RhT2VzeHNyNzNVd240N3I5MVBDZG5kM0RfZUVfcjg2a2ZBZWljbnIyUjh0YVhUbHotdWlJRlFPczFETTJMdnA0aEM1bWNPN3J0UXJuMjJFWG1JZXhNa29oSVg2S0x2QlJONjlPNmVkV0FMb2NqdVVrRHg1U0lPbldmSGVnZE5YUHZXTFE?oc=5",
+   "medio": "HolaNews",
+   "fecha": "2026-12-14T01:52:18+00:00",
+   "imagen": "http://d3k76ktnld9l0g.cloudfront.net/wp-content/uploads/2026/12/14015226/rss-efe21fd6e2b8d6a598485160e9474779b4b0c6f1a7bw.jpg"
+  },
+  {
+   "titulo": "LigaPro: clasificados a Libertadores y Sudamericana 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Db2V6MHF5OEZZNi1lV1VjeGNwLWhDc2lFbEpESHJIdmxwSFNmaHlEbE9udmZnSXd0V0t4VFZ3MlZXM1JWXzZ2T0ZTSzlOVXBZLWtEUmJhaFR1dklFVVNJREZlZ0c5NXZYd29lMzlBRzNWSTVoQ01SOWtucWk?oc=5",
+   "medio": "365Scores",
+   "fecha": "2026-12-14T01:23:47+00:00",
+   "imagen": "https://www.365scores.com/es/news/wp-content/uploads/2026/12/Ecuador-y-Libertadores-bajo-las-luces.png"
+  },
+  {
+   "titulo": "Aucas se clasificó a la CONMEBOL Libertadores 2027: los cuatro equipos de Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVUtBWjZIR1FqUkhyX3VJTnBQTUVSZEFmb2dZZHJPV1pQdGdSM2pfS1lMbFZCME1kU0RLZU16UDRLU09hZXBtSEVzRWthamFYWnFab09BcGVILXFmdlVMZFA1RGhXME5kSTAzSy1jZWZwd0N1T1R4RW5KUElQX2ZjMmpwR2xNRm5LM0xMcEtLbmczbVFCTVI3eFRRb3V3bFMyUFFIbGh5ZU5qcjZjM1ZCOVR4RFVGMGdzVWc?oc=5",
+   "medio": "ESPN Deportes",
+   "fecha": "2026-12-14T01:01:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Autoridades ecuatorianas incautan 2,5 toneladas de drogas a bordo de una embarcación",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFdEWnJtSDdzTHQxbHBfUDhNb0t0MjJ6SnVfeDNrOU4yOUJ0NlU5TllLNWM0d00tbE9FRDNRRVNPNDVCMzAzOVhma19QQTVleGtJRjVqMjBxa1I4dzFieGgzMjdyeFNlQWR6ZWc3X3NqS3NEV2VPOFRwa2lFTnc1NWc3a2Vtc2JUbU1JUzl3dGZEZWhOZ3lSZTU2Q2hzODE4?oc=5",
+   "medio": "AP News",
+   "fecha": "2026-12-14T00:40:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Perú y Ecuador afrontarán nuevos periodos de lluvias intensas desde el 15 de diciembre: estas son las fechas de mayor riesgo",
+   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOOXEwOWVqbjNJcVprdWRrVi12bGlOQjB5dE9rZzk4d2dxcW9HNG12MUJYRFhJQXBLck91SjVkS1BybEU3czU1eGJna2UzRGNJbUFfdjE4T3hxUEV1N0poTFk3Nl9zd2ZsMXN4QVM0b3pvdG9yeXE2MkF1VVhkaEhnT3kwNjdJQ1pwVHpFYUVIcjRZdUY5YUZCLTlkcTFEV0tlMWFPUWxCcnZmbElZVXFmaGRCcnplb3RKT0h5VXE4a2VTczNmY3dqa1Z3OEVfWHk5MzczZEs1bV80amY2Wmd3R3hCNGhMNHpUcmF6R1hQSVlxZmQ4OUVN0gGSAkFVX3lxTE1TMHNfTU1HNWFYa1FFUTFEZUQxc1dwY2tYeGZiZWp4elVBczZmRTJQMlRraUlVdmdFV2lCemk2ekxOLXJrMm1tNlR3WlVZanllOGtSUVZfM2M1dDdSRDc3ZmtmTGN6eHJKbFFMR3hNNjNPWlFLMVBxYjBBa3cybGV5Z2lVTHlPSjAwQms2NklYNXpzaDNMQTJNOElvQmJuZlZMWVJvdk9aMjU5VndsOTY4S3RDQ0MxUFdMSlJFTEpyNldvZ1RVcF9LQmU5S29KdHlTcmVFbVZjU25IaUVzS2hlZGF0ZkI4bUZqa2FWOUZ3MFlDVkJ2RUV4TWJPRXU1WG9mUWRSSkEtWENjbW8xNzNfd0E?oc=5",
+   "medio": "Infobae",
+   "fecha": "2026-12-14T00:10:00+00:00",
+   "imagen": "https://www.infobae.com/resizer/v2/JRZ4FYF3KFDG3O7FZ2CXFNO6C4.jpg?auth=b969030cc1eb9da07f0605d17bc838aef76cec4f20e4d305fc8548c80587e720&smart=true&width=1024&height=512&quality=85"
+  },
+  {
+   "titulo": "Noticia - Revista Atletismo Peruano",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdVYwa0x0OWFEd1h6OThWaENtb3Bwa3p1V2dscjh2aW9uWjh6MmY0SkpHa3lxZkxhWENURlpPWGdXbjNCSWdVSC14OXdqcEVHV21lY2tHc1h3NTVNT3BYcWNERXZUMTF3eVZxRERaYTNSVFJfY29HTTNuQTdlXzA3UGNXbEkzeS1XVFh1SFFCb3ZVdm9BVVZQZw?oc=5",
+   "medio": "Atletismo Peruano",
+   "fecha": "2026-12-13T23:56:23+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ecuador halla 2,5 toneladas de droga en embarcación en el mar y detiene a 20 personas",
+   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUnRhYS00SHNHaGxsQVNHekxBZVcxb0lZOE85eHBQd3k2X3RHTXl6WTJlUmRGSnEweGtUclRHNFJ2TlNlMEFkZHd1TWNmaEU5M0s1S001d1k1elhJN21XaXh1T0FXT0pMclctdGlxSnhVTzBIajU4NVNyS0tDODN3OQ?oc=5",
+   "medio": "Yahoo",
+   "fecha": "2026-12-13T23:52:12+00:00",
+   "imagen": "https://s.yimg.com/lo/mysterio/api/16154d8be3f748e76611145d783cc0673d7e7a15fd3da668f01340617d6d7626/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fefe_latam_videos_321%2F6a9784ff5c632af886e6176c4d559ec4.jpg"
+  },
+  {
+   "titulo": "Clases en Ecuador: ¿presencial o virtual el 14 de diciembre?",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOUw3SWJSd2h6N3hGcWhmX0RhQUtIU2dSM2lVNUwybzJ2eEtNcEI4RWZOQURJX3M3czdqYXpaaHhsbi1zODVMeS03N3EtdncyTWM0Wk5ZNm8xM1k2WnJlRmhGenZDRm94b0N4X3VvUkRySG5zM1lGeFhKZ2I2S1E1V2EtSnFMR3JNWEpzUTZOQ1VVTURueXREVUlOQTM0dw?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2026-12-13T22:34:52+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D14150F55564947721F161A18524245781210-2000x1125.jpg"
+  },
+  {
+   "titulo": "Ecuador. La persecución a progresistas en AL, estrategia dictada por Estados Unidos: Rafael Correa",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZWNOS0FydEJEalJobmpONFV6REhMQ3lPTjIweFFhSjY0dWdRZ3Q0M2NBRWl6R1gwSEVjN0lnNngyRV8tNjRVYVpyQkVJaTc5NUQ1ZU5LRTJJNWtDUWpzamxaVmVaUHpRNHR2by1WV1V3ckt1ZTRzOGZrdnB2dWJQNWxpQXZSTlY0MHAwbnJqTHE0OURwNWZtU3BELVM4aS1jNEoySHJic2ZkMy15WDhvYVFJWV9hNWtPc1AxbkVpMGtKanoyUW80djRhQkdXR3IwV0NRd2p5aDZoTGRYV25R?oc=5",
+   "medio": "Resumen Latinoamericano -",
+   "fecha": "2026-12-13T22:34:02+00:00",
+   "imagen": "https://www.resumenlatinoamericano.org/wp-content/uploads/2026/12/la-persecucion-a-progresistas-en-al-estrategia-dictada-por-estados-unidos_094f30f1-feca-482f-8d60-fb87cdebdbcd_medialjnimgndimagefullsize.webp"
+  },
+  {
+   "titulo": "Decomisan más de 2 toneladas de droga y 22 detenidos en Ecuador: autoridades",
+   "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tTlhIRjJMTXVoM1AtX01KUURVbmFSckVqS1FvU1pFYk5jbUZaNHhBZ01FYmJsbFpXNk1lQ0kxZkZid0R1WThsUnlhZjNfdE1fUDJzeUFfUU5Yajd4RmhrVXZQcEg3amhmbjUwQ0hOT0l5QTZfWjRz?oc=5",
+   "medio": "TradingView",
+   "fecha": "2026-12-13T22:04:52+00:00",
+   "imagen": "https://s.tradingview.com/static/images/illustrations/news-story.jpg"
+  },
+  {
+   "titulo": "Barcelona SC, LDU Quito e Independiente del Valle: fútbol ecuatoriano en vivo",
+   "enlace": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kVjdjLTFoUXA3RmhkdElseTZnZHUzMlBKWEo4SXVsQmF0UEZ6TjZ6dnJuVVFRUGV3ZWxjNjVfdTF5SlpaaXRwZDdfQjcwa3BBRHhMYjdsRHFOMHN6emc?oc=5",
+   "medio": "懂球帝",
+   "fecha": "2026-12-13T21:52:01+00:00",
+   "imagen": "https://m.dongqiudi.com/allfootball/icon-192.png"
+  },
+  {
+   "titulo": "Universidad Católica del Ecuador vs LDU Quito live stream",
+   "enlace": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UclA5SlpjeFNHVVliS3pXYUVjX3FybzNIWDAxMmxGTFpUNVc0WWhId1FvbndHMkZiQmd3US1yQ2dKbWRoR0ctaEhId3ZOSzBN?oc=5",
+   "medio": "懂球帝",
+   "fecha": "2026-12-13T21:30:00+00:00",
+   "imagen": "https://m.dongqiudi.com/_zb/og/50004986-50000500.png"
+  },
+  {
+   "titulo": "Universidad Católica vs Liga Dep Universitaria Quito – Live Stream, Kick-off & Score",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObTdxNHVRZ1piQVhoblVSenpDRkt1Nkt0Z2YxQ2ZaZHd0M041TXlIUFhYY21wNXhxcEE4WktHclg1cnpyczJKUXJtb0dSYnRjZWM0eEFVRUY5SENINXZmOVBCZ19FZENmTEpMQm9SUTBmNGVCWnNaNndZbkhiSkZncXFQUDd5b1BpM3p2UzdJRWc3ekZUV2Rpcm5MU0ptSUx0RHU1Vw?oc=5",
+   "medio": "懂球帝",
+   "fecha": "2026-12-13T21:01:22+00:00",
+   "imagen": "https://m.dongqiudi.com/allfootball/icon-192.png"
+  },
+  {
+   "titulo": "Domingo de lluvias en Ecuador: las precipitaciones podrían extenderse hasta la madrugada del lunes",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSktyWURPRWl3c1FoQUpZeFg0VXdQc0VsMjlBa3gtNTlLMXo0ckpZSkNHbGNYZ1UtYkZPXzhfMVRQSm5lTllrUTcwREdzOVNVd1NUSEtXRHRyaHlaNlh0Qkd4em9VaHI4aW5ESEZVTHI1dUh0alAyZHFBek95Y0U0NFhONFotck1BdlZDcm5vZ3R4RGw1WkxZdlJMaE80UV9HbldTbmlnVDF0RGR1b2NXUzU5RFd6Nk1CajZTRVp6enFxU21Rck1xUmRhVjU5cHZTNE81ZGZrUWZGNHZpSzdCMmdn0gH2AUFVX3lxTE8xMndOa1FCdlNVenpWZFlqbVpHT3NHSDUyWHZPUnN4YlN6MjlWYTNDSXotcnNnWUFkb3FXMWl0MUNHZ0pJVDl0UW1ReC1INXVZb2ZSZ0twMUtnLUU5ZE1oMmNpaG5KMjJxRkQ5Tm9XaHBjSWstWEF2NmhiTEV6c3Y3WXVpeElHRWwyRS1mSmxhQ0dBNTd3dm9Mc0xhaVpSZ1drbGkwYnNZMXlDQVdBcE5PUDlYOHRRc0VBd05sRkxXQ1lMUFRybjRuRkljTlgtemhrWUZkZWFWczBGdEpLWGdudFhSNUdkc0VLeFdTTmgyTnFORzlDdw?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-13T20:18:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/MMDIOI2ESNDZJOWSETP6GR7EQ4.jpg?auth=474f244c68949badb56327e5adc9a973a2af3b104318e4dcba7bdaa523a25432&width=1073&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "El presidente de Ecuador, Daniel Noboa, enfrenta nuevas presiones en su lucha contra el crimen organizado tras la captura del padre de alias Fito. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUmdRX3kyVVRrNnRadGlUMmljcjN4Wk1XYmIxUVNMYU9pRFRjd2ZsQlZUNTJDd0hRTWJ2TTBxbGZuT2VSSy02am9CZ3l5LXB5SF9HZmRZblk5dmhZbWctcWVkZk5NLUVFS0RscmpsR2IzYmhaS0dPQjYtcDNMeXd6YWQ3VU1MQUFhSUNVZWVubExLbHJ5R0V0aUNlMnE2WHNZcXh1Uko2Nm9MdmU4ME1SRVBmaHVuLUVlQlJEMUtqVzVrTFRYeE5hQk9sZ0pNeURrOURValpDTGhqU1o4VEJpOXl3?oc=5",
+   "medio": "Facebook",
+   "fecha": "2026-12-13T18:32:18+00:00",
+   "imagen": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/957314841_1868009077567599_4294272534148013319_n.png?stp=dst-jpg_tt6&cstp=mx1600x2000&ctp=p600x600&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=YqrZtKVW_8MQ7kNvwE4TmzL&_nc_oc=AdpTvv3WtnwYywFEp69Nu0ifWHa7tnx7Krez2qJ962fl5NN_JhmCrNroePoUR2_j7nI&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=cgTpFGreYGgntpEVCtmglg&_nc_ss=7930f&oh=00_AQV9AeZ6Qyee7qEVvK0lp_tvtNsURDQgrIi2S4RI8Iwjgg&oe=6B2572F8"
+  },
+  {
+   "titulo": "U. Católica vs Liga Dep Universitaria Quito en vivo",
+   "enlace": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KNEtMZ2NENWNVbUVKNlFzd0xZbDc3Z2tSTXFyN1FMV3NjdWJFeDBPa2F0U216ZDVCQkFpV25hcHN6bEl2ZmxFUEtOcC1CNUpn?oc=5",
+   "medio": "懂球帝",
+   "fecha": "2026-12-13T18:26:55+00:00",
+   "imagen": "https://m.dongqiudi.com/_zb/og/50004986-50000500.png"
+  },
+  {
+   "titulo": "Lluvia de estrellas en Ecuador hoy: horario de las Gemínidas 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMlZqclZQaFdPRDZoMjNLdl82c05MNEJfZXc1NWw5VEhoSUdhekFjSElURXJaLTl2dllqOVFhQVltVmRRVFJZSlRudmNkVVVCbFh2bTFqMDlSRGdlaHJYQkZwR2kxb21zZG9TbVM2OWdfMWRRN3NqYmNBSEEwLUZFbk9PS1M2UzRCUG1xaXpMbTRmVzBpWmVNZU9Cb01HMTAwQkRiTEoyWndhZw?oc=5",
+   "medio": "El Telégrafo (por eliminar)",
+   "fecha": "2026-12-13T17:44:58+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "León XIV visitaría Chile, Ecuador y Colombia, según un obispo",
+   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTGRTdUdEalNUR2dBMkNQQVpzaksxSXl0MEZaeHZ2VEFDWi1paEFmMlF0MWc0T29nc2dkQkEzSDBxOVBYU3NwbFNzTHdYSmVzbTBJczQySlZCQnZHdUd0SnRKQmFOdkhBWUtMZ3Z3blRXUzFodDh4VDJDVzhwR1dwempBRTlHNHJzRVVUTkxnNHpxeDJoS3VmeUxaakF5SDYtUDRRSmVPclJCUmo1c0IwU0pNQ0plQTNKMTNhLTZtSGJoSnVGa2RCWlFTbVVxZEY0OWd2VFdRQWx5WTlQaG02OFN3bHVKY0FIaFdxcnE0YVdwX29PXzFTUVZsWlJpZw?oc=5",
+   "medio": "Iglesia Noticias",
+   "fecha": "2026-12-13T16:56:30+00:00",
+   "imagen": "https://www.iglesianoticias.com/images/noticias/imp/scr/cit-6b1ec990c8b2b9.97306487.jpg"
+  },
+  {
+   "titulo": "La serie A de Ecuador no tendrá ningún representante de Manabí luego de 13 años",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONUo4aWxzWG5IdDZzblhNZU15T1BNeGxuNGU0VDlQRGNWczBqYTFoUTEzRGJoOFVhVEdxMXhZOVp0bVpNRy1rRExBOHp0WjdTWU5FeWN1N05rdm9yUjhJZV9LWEpCQlRNbm1uZzA5U2piWkNWSDluZW9STHI5LU13Q1ZUMGJXNmFWSnAzaWlwS25vWGIzTFpRZWdhTXRzSDFMNTJkeGhhWElQdFhZTlVwWWppemxpbkdsRjFhRzNZbW5qNlNkR19tTHBMWExIYzFRcVZXbURxb3hsallz0gHwAUFVX3lxTE03X1hxc0h6UUhvdnQzTDhoeWJocVZVQ19YSWl2UGt4U1JmMHgyWXVramJTclQwYUV2YklpVmNRaGR3STNXMUVXbk1la3haOGNmTU1UTmttUjc0VVQ2SVpQMVF2V1V5eGZxWWQ4RTRmS25GSzgxVzVodnloTWM4TnJibXVrN25EaHpETGh3b2c2NEdZQncxNnB6cGJiZmc4MDNuaEJzSkM4LXdNTWRSb2gwQ2Q2MWdUZWMwenRBZnhBcGxESVA3QWZlMERWcG1oUUtDYzBQYWF4NEE4d1R0SzQzaDJVR05WNk9NOXl6UFNraQ?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-13T16:39:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/KDSSAQQ3EVAVLBXYG36U4ULXRQ.jpg?auth=b6c1b563f45b86300812cc732c25b4774bf9ad3aa3dc35a61ecb9b1f41f21649&width=1000&height=670&quality=75&smart=true"
   },
   {
    "titulo": "Concordiense campeón sudamericano U18 de atletismo en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQazNQWEsxWkZsemI2VmtyTDdNaFhFSjRFLUpPSzYwa3h1bjZHdUd0Q2Z5S0tPdXU3SkpiM29aaUpUSTJYb19lU1ptdTBBa241RDRnQWd3c09vOGRsWHpSWDcxU1RIeHRpWGR1MnNhZFVVNGY5RE9SWGM3MjZfNFRPdzBfUFRmU2VrdlVHbmpPUkkycUd3S0JySFoySzhPQVA2OFJwMw?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNlpoamoyQVdHbVFuZmgtbFRCSzE0YURnNmdyY0R4MjVhdllwMERTaW1HMUtQZGdUNFR2SHpzWDVrVnl6b2lvVkFhYnU2b1lCVnNLZEdCSk1zaDFJcHFiS19NaGhsS3UtQ2ZqMFR3bkVUcGE4NmRkX1ZHa3JzLXB1M2hnS19SVW04eUIzS29pWE5WWVF2WjZ1cWdLTWowcXlhMnZ6azd3?oc=5",
    "medio": "Diario Río Uruguay",
    "fecha": "2026-12-13T16:09:02+00:00",
-   "imagen": "https://diarioriouruguay.com/galeria/fotos/2026/12/13/o_1797178203_84341.webp"
+   "imagen": "https://diarioriouruguay.com/galeria/fotos/2026/12/13/o_1797185096_89606.webp"
   },
   {
-   "titulo": "Lluvias en Ecuador: Inamhi prevé precipitaciones leves y moderadas",
-   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVG5PczNYckxEWUFlaGdKQThMdk03U0xwTVZuVkVYMlAxcGpya1U2cHQ0aENoejZSOWVwQkJRdU4tcHlGemNPeXRwQnQ5eFJKMzFYZE90SFlFcmI5STlQWkxESERjZ2hZSjJWLXZWWGVDb2hPTmR2THNXYkdWOUR6ZDk5bkJGVHRKdmhN?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2026-12-13T16:07:43+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D14150F55504944741F121C18524245781110-2000x1125.jpg"
+   "titulo": "Fe, música y tradición: así se celebra la novena de Navidad en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54WFB6YjVZNzhZeVVJVTlVYnFvOVdxR2pXLV9zSmZ3UzZjZEV6MUwtMFRMUDVTdEx4ZHh4eDRHWnVmSUhDcDhyRXhGNGJyMUVYV0VfWWtLWDJPNHNkRjBpRkl6YnhTSlU?oc=5",
+   "medio": "Ecuador Chequea",
+   "fecha": "2026-12-13T14:43:37+00:00",
+   "imagen": "https://d3tyyr0l6dag5l.cloudfront.net/wp-content/uploads/2026/12/11115940/novena-navidena-ecuatoriana-familia.png"
   },
   {
-   "titulo": "Andrea Marín, de ECUAVISA, gana el primer lugar del Taste Ecuador como mejor comunicadora gastronómica",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcnVzQzlmY0xLSkZXa211N0xXaHczMnc5QUF4czI1azVEaVZIb1hJRHJ6cEMxTEpjVF8xNlZjdVdaSEZnRUg5S3M0NWhPQjFITWFFSDdzOWw0VTlOQ1h6d3Fhc01nZDFFcVctb3FGWHE1MU9XTWpkRGpGaUJ4UGxXR0hoX19JcXl3SVBvWUY4WVV3UzIzMTRaLU5RaThCQWVneVBBRFVlQ0hIajRLTE5MYVdHUkZtN1V2Yk1MUThJaFjSAcYBQVVfeXFMT1FnT280QkpBbDliZ1ktV3piWjdvWEVjX0R1RmJ2YzVJZElJNElhRmd0ajdfVXNXTlI4NUFOc3lnc1M3d0hBejRJUkg5ZlM3YXQ2aTYteDBMNFhEZFRCMUI4dlFaNzNsNDRJVFlXZ3RyZWxtMWFWeGlzV2E4aThqOWlmbmkybWM2Q25pTHI3LVhGeGJCNjM0UzU1UXNoSnBrT1Z4WHZ2cDNFem5LSEVaRzl4OWVsTVR4ZTJrQXdDbTV0MnJCdmlB?oc=5",
-   "medio": "Ecuavisa",
-   "fecha": "2026-12-13T15:53:21+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "‘La luz de dos mundos: la historia de José Mejía y Manuela Espejo’, un matrimonio cuya vida está ligada a la historia del Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQai1Qd0FRY05oNkM1TWc1U2d5ak16a3E1anQ5X1dYRGwxaTBfZVFpNEU3YjJSempPUHRHS1FHTEZZTGw3VVYxLWZZQlVhb2NEMGZIT21nbjdsR2E5U09Qck8xbGxPbktuQTlOVnpIUjdKNDlZQ1BPUjJfaDhONEItamZSSUxkekdrRGlzYmc5WWJScnBjOGFoSXJOa1pialE3dkpEUGRVZHpIQ2RGdFZjdFZlcUpJVUp1RXdSOTRtR3MwU0JUU3ExWUlHRGhhTlZxLU82eUhPVzEyM1ljSEcxcy1wRU5XSk9FT01NUktmMGN6UVE5ckgxdEg5enpJaHlVbDNxRkRNNXhUUE9wc0hF0gGjAkFVX3lxTE5JRnpmWFprcENUNjg4V3JkUmc2UzRYZGJhOE0zVFZyanlPLW9SRUlvNkZWeHFoeTRuOFI1OUEwTEN2VlhyaExrLUQ1UklGcVNJSUZlVVc5dHRnaXVGUWtrMzVYM2lMRU1Sdm54T05ZZExnMk1Kb2NJVGNCZkNnMy1kYXZsOG10cEMyN0R2R0FyZ1hUdUxiZExkMWEwTF9rdTVDXzMtTVN0LUhtWFpHby05M05PTWplZDFsNmdzM1JJSE1uamtndWhHQ0dTRGY2TDlzdTdIcDBDZm9iU1RqLTJyWUlITTI3TTdhWWhvOTlRN21hVXRDcnlWMUgxUHkta2ZpVmxzdjJJYXRVd250Ym1fWVZGMEpXNHVMTTI5UDZ3eExIRQ?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-13T15:42:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/TUHUSMDOJRGFLGC642E6EE2NP4.jpg?auth=65f2310ab9b1c510d9756ef99c620d0d6904bf4275df66141b1671d581dd3a38&width=1026&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Los 18 argentinos deportados por Estados Unidos llegaron a Ezeiza tras quedar varados en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPc0J1N2prNGhId041UXlsb3B1Q0E4Vl9NdXZrbTcyNGUtZlZ5LWpwSWJiMW9RNHVtRXFYSXZ3bWJFcnpPRkRPWDNGblJXRl9hWExRZy1wLTlYdk1RY1FIZjFWUHRVUlZEbm1vMHlHWGx0eW8zZG1lbGVUSms2UUJPdlExMnlJTHN5aDJqOUtrOEM4T1Z4QXlZYURkNXhYY3ZURGZ1WUdrMTAzZkNjd2RFNUhMeUswNWc3ZUdJWmpaTlpHaVZ6c2g1OVhJTGdDQXU2YXg2akJ3S3RrNUZnNFQzUTFJYjhMeC1DTFHSAe8BQVVfeXFMTVh2SG9YdUlEZmlGUEl5R1dYdVlsQTN5dE9oTW9LX2Q1ZW42Q3U1cUpzelczOEk4Y1ZrVTRXUERKTW1lUVB0Mk5RV01RQ29vd01LdExtUXloNm5YOWY3U0MzYXB6dThfTVlndUdEeUtyTThKWGpVTEhINzJTNFRPVjJyeHNaVnVSYjR1RTlLaXBIbF9YSk0zMUtvSU9LLTV0NVpJUlk1QkJCSHh0M1ZwMDRYUkFlblI5aHpHMWZjN0FJbV80aWNxT1YzNHJ5cVc2aFZSY2Q3XzZyMjBnZWdhd3g5VjZMQjJ6Z19XTlJUU1U?oc=5",
-   "medio": "NoticiasNQN",
-   "fecha": "2026-12-13T15:32:06+00:00",
-   "imagen": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2025/09/noticiasnqn/images/02/27/09/2270905_84096c3266bc4df22676afad85bece9ea61637ee2972373d653d7c1fdf5dd632/lg.webp?_v=v3-245"
-  },
-  {
-   "titulo": "Ecuador: hay 13 desbordamientos de fuentes de agua en Guayas y Los Ríos",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0VaMnBxWG5URy1GWWkybTJXN3UtOWRUY2lZZDVibGl6NUZSb0F2RE9qRS1sX0VvRjBMSl8wYlRPaGQ2M1NWTWhGOXFCdUZYeFZ4Ulh4RmRhMGxRaGNSVnRxZE56QmpIVm9tVjJmbjdHckVvOHM2Tk54cERQak5LT3A5MW92aEdZdVVBWGVSZFdPZW4ydjJHYUI1c0RYWm45eXpaODZuNGdScTJ1YVJCZUVNX0pOc3VNRTBSYWQ5SGZQRzg?oc=5",
-   "medio": "Diario La Hora",
-   "fecha": "2026-12-13T15:26:25+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "El Superniño y un brote de dengue dejan 120 fallecidos en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR1Q1eWp3SWhaQnl1Vmo5NklfZThYVm14dzZER3c0MG9YNWRzSnI5OTFLMDViS1hybUpscHV4S19TMDQxNXh5TTRQLWRwaUlmM3I3dUQ0LTVxa3paeEdIT3dqZTRYTDdFSGFnMW00ekhZZXpYVUZBTGRfLWF0a3lHc0RUUjBRMlk1ajlLMWxOMFcyZmJCYWlYSUVXTkZoRHdNa0MyX29uYw?oc=5",
-   "medio": "Misión Política",
-   "fecha": "2026-12-13T15:14:30+00:00",
-   "imagen": "https://misionpolitica.com/wp-content/uploads/2026/12/egbfuevduevb-1024x683-1.webp"
-  },
-  {
-   "titulo": "Bono de Contingencia de USD 305 en Ecuador: guía de cobro",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSEhyaU1RdU1xSWZQX1NLbWFiUUFzSUNKM0lZTngySnZudGVqYVVDaVlMUDZ2MTZDZUJCRjE3OXpGRFFnWnZaOWFXZWNERmExX25lbjJ6S09VSFdnTXdYTS1VSTI3TzBPTGZCRkl3M01vZXlMZ1hyUFVSVkVNMTV2T3VySlN5T1ExWm9jU3lpU21jZHBMRDJ3R2J0TTNRUzNuTmxISkR4TEdOc2dSSEEw?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2026-12-13T15:03:22+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D14150F54584941731F121718524245781113-2000x1125.jpg"
-  },
-  {
-   "titulo": "La Costa de Ecuador es zona de desastre",
-   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMDZEZHN4QXlyYkV6ZUZiX0VVMTZ5MmhMSlVFamN6QURrYXg2a3M2NUxmSGFiTmR1X1VBeWt1TkZfdnotUjZLX1VqeVZTTkNKdHBEamVOdTVUVklQUHl6YVd4M1hIZE82WW51bXBoVVBUMlBLYUVQU3NLWFkxLTlTUnl5SjNWZEp3VjFLYm0zUDFXQ1JhWXVfb01lamluU2c00gG0AUFVX3lxTFBqNjJQTzRocE9LOXcxREc4VExBendYeEh0ck1qdF9MSGpyVUo2SHFpeGxsM2VoSkJLMzVRR1lQdjlKbFYydzdTeXZMSHVsTlNDWWt6WkRrbzI2ZkVyQUtnQ0FwSVlwMUQ1SzlKOXcyZGJaZE9pWWhjV2RERUw3bG91cDFySW5zS2s0SEtrNFJPTGtadVhTb2NZcXhtT2VzMTdyWFJtWHdPUlV0OEs0ejZmSGZiTQ?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-13T14:56:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/Y6YGKAHTXZHWLDVWHUUPLNYZRI.jpg?auth=090e0776c96f0960e5298b4c6088f50ed68809f510d2cb8cb1f5b386c554d947&width=893&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Llegaron al país los 18 argentinos deportados por Estados Unidos tras una extensa demora en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rSlNzYzRIeTdKNXYwZm1qV3hlTkRtbDRwSF9ZUkhETVhwOXZXcjlHMDVZT09JY2dtaHhvenM1OGVXZ3Z5NW0yUWVSVUZ3LURRZndZWHp3WG5VVkhnQTJsdFh4LWY0d0VJRDdFTzJRZE02RjFFZ29J?oc=5",
-   "medio": "Revista Códigos",
-   "fecha": "2026-12-13T14:21:59+00:00",
-   "imagen": "https://revistacodigos.com/wp-content/uploads/2026/12/Llegaron-a-la-Argentina-los-18-deportados-de-Estados-Unidos-tras-permanecer-varados-en-Ecuador.png"
-  },
-  {
-   "titulo": "Los 18 argentinos deportados por el ICE que estuvieron varados en Ecuador llegaron al país y se reencontraron con sus familias",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUVdZMy1wVzJoYnhmckhRQUxLV3RFQnVlZ0VGM01MM05ESXlmX0FCbEpvaWd0VkxUZGx2Y0R5SC1IU0RkaXM3WmNqbjNqeFlWZW9aVU9Da1Q4R3ZGUnVOQ0dWT2tsMEpFUjZrTVY3eEtOLW5fSTV0LVVOYzFnYlRqWkZ5WktEQ09mV2pDYW00TDFnT3FkcHNraThsaG1yOEE1ZThBR3JFQzlyak1jUUNXaWlPMzBnendMTTZPc1hCTEhnY05BemhnMzRuTQ?oc=5",
-   "medio": "Clarin.com",
-   "fecha": "2026-12-13T14:06:48+00:00",
-   "imagen": "https://www.clarin.com/images/2026/12/13/XnIv0a_Ib_2000x1500__1.jpg"
-  },
-  {
-   "titulo": "Llegaron al país los 18 argentinos deportados por Estados Unidos tras quedar varados en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZUVKWUtFRWpUT19WWUlHc2Rmc2U4Zk5peWVCOURuU2YtTnh4UFhUT3Ywa01yZzFERllxVVI2ckFQeTNCVXFpSzBWbFk3TWN3TjdYZjlrUHhONzRydGpUeVRkTW1rN0h2N25tVk5Bb09KXzd1Ulk5dzZLUUFOdXhDZmFMWlhIMFA0S1FYM1RobTRDV3RDb1lEdEE0SkY?oc=5",
-   "medio": "Canal Doce Misiones",
-   "fecha": "2026-12-13T14:00:00+00:00",
-   "imagen": "https://i0.wp.com/www.canal12misiones.com/wp-content/uploads/2026/12/Sin-titulodeportados-ICE.jpg?fit=655%2C368&ssl=1"
-  },
-  {
-   "titulo": "Aumentan a 60 los muertos en Ecuador por lluvias asociadas a El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZHZSbTRFWHhBdDJIdkJldTdvb3hxd2p5dkdTcllzaTh1VlJFWndlZW41dlFNTUxKV0VWZXpjOGFvTEFQanVIOUlUWHJyREF6dU41eW44bDhITnVHYlJOSVFLejQyUzhkV2ZhOWxiNGpmTXlEczJ6dFJrTmtPc2VCQ0Z2eDN3RDVjUXQxUDRBUlpVbVJkU1hhR2dubHA?oc=5",
-   "medio": "5 de Septiembre",
-   "fecha": "2026-12-13T13:53:31+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Llegaron a Ezeiza los 18 argentinos deportados desde Estados Unidos que quedaron varados en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb2J3UXZqLTZBUFFsR2RHUXdTczBoWER3NnNXUnZzQkFPQVZ4d3ZNeWFwbXlqM2hLWUJncHpNSGozTUstek9BVktPVmVmM2VVcXNRa3hqTUZ1WW82QmE3QjU0VGF4aW5HWXBzY01rTHJtemtmN1dvUVdXTXJBRXNsMEpmc2VfVF9GNFlVN3B4RFkzMl8zXzR0aFlNR29JakFOUVJxc2l1Qk53c3VoUWJER0JLWlpZLXk2bkN2YnZWWXdIXy1lN2ZleksyQWs2ZUhibHdXQlNETGRlVEZ4Vm01X19BQndESzMxZHc?oc=5",
-   "medio": "MDZ Online",
-   "fecha": "2026-12-13T13:38:16+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "El caso de los cocodrilos en Ecuador: una sombría señal de la creciente violencia de las pandillas en el país",
-   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOS1FnNU55VTZvUURfejdCX0dsMUs0NGZqVHhxaldXbWZiZkNOd3VRNktITFBSeE85aUhBbjVfRmprNGhtNU8wMnF5Q19lV1lWQXh2YnJQMDZ5SGJZNjJ3blM5aFZJTmozcVNiekctNG80dUIzMTdNR1FUcjR2VkpKSFBDSm5pZHFsYlBDZGtTNy0zdUFzcGZ1b0FpOXpRcUxFMGpnNWdMdEVOenltb3dXVmdaRmdQS3VsRTNWTU5xZEJwdU1QUkpHekZsZkxST09tUDNyTExxeEtjUnFTZEUxR2ZPd3A5QlpJRGc?oc=5",
-   "medio": "LatinAmerican Post",
-   "fecha": "2026-12-13T13:35:15+00:00",
-   "imagen": null
+   "titulo": "El Superniño y un brote de dengue provocan 120 decesos en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHRjBJOE5SY2E1MVlscmZfc3FaLU5kdDZsRENnRE1aX3JpT19LaGEzQWJRdGlxUkV1ZVY1UWVlZFFSUm13Ylk0RzNUV0pkbmhaY05HMmlpT21vazYwWUZzck5VdnNZcFFITEZlNFpOOA?oc=5",
+   "medio": "teleSUR",
+   "fecha": "2026-12-13T14:39:41+00:00",
+   "imagen": "https://ikona.telesurtv.net/content/uploads/2026/12/egbfuevduevb.webp"
   },
   {
    "titulo": "Angie Palacios abre la participación de Ecuador en el clasificatorio olímpico de pesas en Doha",
@@ -123,67 +256,11 @@
    "imagen": null
   },
   {
-   "titulo": "Clases en Ecuador: estos son los 31 cantones que podrían tener clases no presenciales este 14 de diciembre",
-   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWURjeS1jVW13ZVB2NF9zVkxIdW43V18yOHhEYTdJU3RrOV9ZMWowR290UEhHTGloYW9CXzJ2SFg0ZzhtQVRZZGxaaWFuWHNHMDE3V05qWXlhaXRYQzdpVm1nN3lQYmJqTHh4R2NsNzdqZVJzQVM5RXJzYzhSZGxfUHpqdVlaM2J6TTZIZkpNajhZUGs5SzczRDNR?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2026-12-13T13:04:04+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D14150F54564941791F121E18524245781115-2000x1125.jpg"
-  },
-  {
-   "titulo": "China concentra casi el 95 % de las exportaciones de cobre de Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRkFxVl8zXzZlTnhfM3loVUpTZXhmUG05Ul9OM3VPRm5qZkJXWElpZ3NBME5wclB2bFpzSTFoZ2E1ZjZiWHNFTVJHaFlHNXYwWGJEZ2czemZLaVN6cnl5X0dRVnQ3a2pLbzkyM2JMQlJCcjJqRERfYlJqaXFOVGEtcmVlaHNLU0FzdjI1UVpNdVRzN0VPQktVTlMwM3lsN3BDNU1mXzAtcjU3QkRx?oc=5",
-   "medio": "ElOriente.com",
-   "fecha": "2026-12-13T13:00:54+00:00",
-   "imagen": "https://img.eloriente.com/pics/1280x960/c7de3c79cf83ea90fd2d7c991d3d9f723bbb2b0a.png"
-  },
-  {
-   "titulo": "Olivia Conesa, medalla de plata y otro récord nacional en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2tzdXdzTWE1bTY3b3NfbWZsUW5hSmRRQWt4N2RvbmZXbGI0VVB2bzhpc0pnZTJmS0szaEVqRldfQnNUNExwM2RFNnJaeXVYSFVMTHJhZ0ZNMEU3SGhKelBPSkN2cGo0bmdDSDVibmhaUF93YmtwcmRmV19rRkpGTUhDaVZwRnpQME1lVngzWE5iRmo2c1E5REhlMDRtVXRyZGtORE92aUhZMnluSVNoSGNYUQ?oc=5",
-   "medio": "Diario Jornada",
-   "fecha": "2026-12-13T13:00:22+00:00",
-   "imagen": "https://www.diariojornada.com.ar/imagenes/2026/12/13/428696_2_0949034e79_raw.jpg"
-  },
-  {
-   "titulo": "Fuerte oleaje ocasiona afectaciones en Tonchigüe, Atacames",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcmE4U0RuZncyd0xnelNWNmpWOWU0ZHRzcVpXUUZMb2tkbHNBTEpNcVZZbXY4UG85WU1IUEx3UzViNkEtbi1XeVhMcUd1MmdYMWNMa21mdEFBd19VRC1FV28xcENxaV9OUWRWRTNsaXV1ZU9rV1pXaVVNRUxMVHg2QjhMZXpzbmZxLTJnVDdCVmxTRTJtb3VQcFhDSDBCZ09lS29ldUhpNlY0dmRX0gHAAUFVX3lxTE1MOWJnZTNYaGxlWG5WU3hJb1RCODJubzRsOUwxMkU4U1hXWUo5YUhNWDVlWldoUTIzVTVFeUJLdjNoRFlVdjhkNzdXTXlzbFZ6c1JfOHA4d2l3Vnp0ZmFTamdrajgzcExZMmoydjBvbmt0VVkzbnRFSFpaZzRrQ2dTNnFKbUFyS1ppSU1ycUdyUWV5bG8xQ3ExVF9wSUZrVzZWeGk2ckMwUjlKRXlFcGp2N1l0T0lRQWYtSjhzU0FuVQ?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-13T12:56:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/MZIQTMR4HVDFZDXUG5CBW2KZ2I.jpg?auth=a32a38ac06dbad3007daf2d766b28b95973131d0e83d6471a06950976bb9d09f&width=1190&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Llegaron a Ezeiza los 18 argentinos deportados por Estados Unidos tras quedar varados 18 horas en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON0FqTzJISTdqWGh1ekpzaHBiZmJ6OG5VRE5SYkJhMzJ2THJsSmpvOXk0SndEelFWSFZTa3FNeHhESWFJRkpzNmlLRFgyVlBxNUtHNGhIOUlpM2tQeTF2QW5NTkZTbUsxYlppei1YWkE4R3Zuc05yaGVoQWp3dGlkd3JfVHVCREt4RVZ4c1BGRHB1X1JQbXdfcVBoS3o4M1lSejFVSWZRdDMya2Q5eERnbF85M3I0OU1va1dyZFMtdWlhQ2k0Vlk2c0t2SllDamg2LXF4NWZiT0MtM1RzS0dz?oc=5",
-   "medio": "Filo News",
-   "fecha": "2026-12-13T12:54:55+00:00",
-   "imagen": "https://assets.dev-filo.dift.io/img/2026/12/13/capturadepantalla_2026-12-13_1056239458_re.png"
-  },
-  {
-   "titulo": "Suben a 60 los fallecidos en Ecuador por intensas lluvias asociadas al fenómeno de El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUXVCaUt2MUhzd0MtRjdwWjF3YjJLMzdIaklSTUVkNnNLNFhhUVdfT2tPV2xWS0YyR3g5X05vTGRiX09aRUNjQ05IT1hUWTRTOGhMdnlQLXd6LTZyV000aFNBZFBYOVdjbk5haVlOVk5GRS0ybXBOWWFKUnJzcUptT2phRDkwVy1xcGV1dWlLVGx6cEZYNUU5Tk9GclFwOU5fOW12Q1ZVbWItRk9LNWxoQ3A5OHNvbEk2MzkzOE0tanQ5b2hYdkRkR2hVaW1JM2p5ckh3?oc=5",
-   "medio": "Radio Maray",
-   "fecha": "2026-12-13T12:45:40+00:00",
-   "imagen": "https://www.maray.cl/wp-content/uploads/2026/07/lluvias-lluvias.jpg"
-  },
-  {
    "titulo": "LLegaron al país los 18 argentinos deportados por Estados Unidos tras demoras y escalas en Ecuador y Chile",
    "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcnJDcEtUdnRwSnZKMEowNnJkeTJicGplZ2U4Wk9CaFJxSEpQa21mMW9ObWc0SjN3ZUVGOVlHTV9yUGVjVVBYWk5yVVoyZlp5WERrQ3hrZTlzVXdzTEl3aUdLSUMxY09kQ2stMkNBZklDS2hNUEV1QWFvMEltLXdSdW5GYjQ2dmNRS2dRQWpsb2xkNThwb01YVWh0ZlRmdms4cUR2bXo5ZGRWbTNDY3o5Qjh2dmNHclV3MlVEa2EwZ0JZR2ZqbkszOXdLSDVZVTdPUFVzeGRDbzlpQWMwQWhDbUJhMzRDcjcybGwxY05NMA?oc=5",
    "medio": "Diario Digital Conclusión",
    "fecha": "2026-12-13T12:38:56+00:00",
    "imagen": "https://www.conclusion.com.ar/wp-content/uploads/2026/12/1797126023892-xkz2qi-copia.jpg"
-  },
-  {
-   "titulo": "Llegaron a Ezeiza los 18 argentinos deportados por Estados Unidos tras una escala de emergencia en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNTdVYXB6b0UtSzhNa2tuZk1uNi14Nmx4UV81SHZnZloxMENoeWpRZmZIV1A1Slo1N2JFVGVQa1RMRVdCQTRlTk1kTWxlMENROXBjVXFBMjR6WnN5TUV2a1A5bDIzX3ZUb3J5YTlBSnpNSlNLaWZzR2lEelY5dHdQbjZFZjBtN2tPdElNQ1hfRDROMnZDY0FwY1Atc3dvd3BzN1BneVJGZzRSOWE2SF9BU3dPWUdKSHdBeEJrVDhNVVZaYmFDeG5wcnhpSzQ5dldNWnYxMDYyWmw?oc=5",
-   "medio": "QZ | Noticias",
-   "fecha": "2026-12-13T11:29:09+00:00",
-   "imagen": "https://n2.cdnartic.ar/ajGWKETbNZqR7kLO_29n6bNtdO4=/1200x630/filters:focal(273x140:412x279):format(jpeg):quality(70)/https://qznoticias.cdnartic.ar/media/2026/12/vuelo_deportacion_ice_estados_unidos.webp"
-  },
-  {
-   "titulo": "Violencia contra funcionarios públicos cobra más de 40 víctimas en Ecuador en 2026, con Manabí como epicentro",
-   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTUZRN1NjRVgxekRzWTBsYnFxUlZfeVpZWXBMWTZCQS1seFFpcEVEOWU5UUZTM1g5TDN3U0hIN0tFSEF3dENfWXdZTUEyZ2pZZmFkajdBQUJRS2FMWTEzbDN4WDlsTWlHXzRqOWpISDBsQTlPM1pldU9vdTJQN2tSQjdpT0hjM1dFbFlYT08zcklGTWxpUVRUcFdYQnZUZG9uSzdKQ0FEOEJ1TUNpNnFDRlUwYWJpY3dtT1JRSDZIMVg1MHM0WUpJM0lBVXhsYTdpNU85YVJRMWJEalE?oc=5",
-   "medio": "Primicias",
-   "fecha": "2026-12-13T10:55:00+00:00",
-   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/12/11/6b1c1c1d9bc63.jpeg"
   },
   {
    "titulo": "DT Sebastián Beccacece y su paso por la selección de Ecuador: “La valoración sobre cómo fue el camino para llegar al Mundial fue extraordinaria”",
@@ -193,41 +270,6 @@
    "imagen": "https://www.eluniverso.com/resizer/v2/UO3O2J2JB5GOBJUFB3OAHZMVNY.jpg?auth=d97ecf8cc81a40e61df699318ff06e415e7a729fdb4b6015fd02667b404d3c1d&width=1005&height=670&quality=75&smart=true"
   },
   {
-   "titulo": "Exportaciones de Ecuador crecen 11,5 % hasta octubre y superan 34.000 millones de dólares",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPel9CNEx2U1l1MUprZGk2cGRHSDVDeTYtRmpIQ0k5cXVtNDZsYXBscXdadXNwTjBSZ1R6ejNBRHFtaVRPZW9FLWJIbmp0NVhqMGI1Wmo3Z1gzY3FrYTY1aElDQVJ0dFRUYkc1MldIalVlME1PMXFZbURWQlhYaGpNRTE1SU5KSi1BdXNYSl9wMUp4eUlwUHphcUd6dk00ZjF4N1JULUVfMGhLaG93ZGZSclVxX1Ewa1dkLXd4bUViellJRjZ0MTdHMVRVR3FJX0pmbmhCWEF4eTdLNVV4cU1ycm5OUlBja2ozSlRXbXZJckZ0NUUtcWhPMFNCNnVPa2EyZzRKdUNfUjB1X3Q1NUFfc1o3YjFfc3k2TDhJdVBqQUFweXJGS29XZllMSzZDeHFQbGlWVU9xcFBtSG9jUW5rWQ?oc=5",
-   "medio": "Noticias Venevisión",
-   "fecha": "2026-12-13T09:59:39+00:00",
-   "imagen": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/abigail-youtube-2026-12-12t125616.661-0d7c95.webp"
-  },
-  {
-   "titulo": "Expresidente de Ecuador llama desde Marruecos a estrechar lazos entre África y América Latina",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUHhkaV9fakppQmxqbndTMkh6ZWgwZm1VdG02UWFoeGZqRTN1QktiUGR0UGdOYUIzUFpCU3Q4ZERXTzVHNlFsV3FoelBCc1Q4UjdkZXlPdlh5dEc5X3JkclkzWDdHdmZOYmJZVkFkYVRfVWE5VWRmTkYwOEhTd3JIVnhuejU0ZS1CSnJYRG1ZdEJjWFY1c1l3ZzF0UW5KbDh5c1dKUWJwc3ZjaFhxRlpqSXlZU0k2Umo4UXZtdi1WaWM5MDlM?oc=5",
-   "medio": "Rue20 Espagnol",
-   "fecha": "2026-12-13T09:36:01+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Ecuador: 13 de diciembre, 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaFhxQl9fX0pyTUFUYzhzZXZJd21TNlhxVXllTHlBQzBWdkt0TnIzbUJOTC1TOG9fMEFSLUtoZ0R6VGRycDdVaHEwOVZKMEZRajhjN1Jxa0RfMXMzZnAyUFJraVBmXzRkNzdBLVhWaE1VaFZnMnlIWEU1aFBFSW9zY012Y0NSQjlvd19F?oc=5",
-   "medio": "Diario La Hora",
-   "fecha": "2026-12-13T06:00:00+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Colombia podría recibir al papa León XIV en una próxima gira por Suramérica que también incluiría a Ecuador y Chile",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaTNHbU9ERmEyaFBVQVBwMkZjNlJvTmJCcU1tOEZRZUswLTRFNVZVT1N6cnpaWndiY3hHeFpnLVljSFJ0eHc5U09jYVBzQ0dNU0prMFJQbGJISVdlWWtpRU9rNXg2UktWT2NRX2RkS2tfQWdVcWl3OEpSUnNnU0ppcEdKVVFhajkwclNtWjQzNVhhMUcxcUhEWkpELXhjVXFQMmMwNFhIMG05amdMSlB3REY5cWM3dTliajhtaDQ5M012UExyQm5FNWFSemxyYTJ0TjI1Szl3Vm5sOEtvT0NTeGFsUWk?oc=5",
-   "medio": "Análisis Urbano",
-   "fecha": "2026-12-13T04:08:41+00:00",
-   "imagen": "https://analisisurbano.org/api/public/s3/wp-content/uploads/2026/12/au-cf48a5b9-441c-4d9c-8af5-06b84271fd60.jpg"
-  },
-  {
-   "titulo": "El estreno será ante Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM1BhQlBrT3phX3JXcml0ZTlCQ3BoU0pydGY2OWNxWnp5R0V0dEJyRDNwcDgtZnVMY2NDT1lDSzlGQzZxOTV5VWdDQnVMdWNvWlN1NjRZbzRWd29kWDJYaWRQbVJVWllncDhqM0V4UTZGZ01WMFk1RU5ycHBzYzlhczVyaVhtRWRjSVpJMlRKbTNzMGpO?oc=5",
-   "medio": "La Nación",
-   "fecha": "2026-12-13T03:23:06+00:00",
-   "imagen": "https://www.lanacion.com.py/resizer/v2/5DHFJ7YBQNBBVNSYKAH2XZY5SQ.jpg?auth=944676b440a353fc0e6b2c3b10e41e5be92821c9dcd1913de588ccdbc5c78850&width=1024&height=512&smart=true"
-  },
-  {
    "titulo": "Elecciones locales en Ecuador: el correísmo resiste, el oficialismo avanza",
    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdTctMzFtREctZW1MSFktQTJOWXhIN1ZsX25TS0M0VTR0dXVEVHByT0x6X2xyUmhVUGZEQlNOUkE2NFhiZmlyTGtnbU1hdGkzaGFsSmFpT3VfTDNGQVdRMmN5MjhyZXlpRnEzbGUzUHgwdFUzdGhUV3RtNGUwMnFuN1pkdTRJTFhNLUpHMVdNby1RZU9QUnhYWXJhZE5UeGcwV3B5OS1nWkd5dGVkY0xPZk5B?oc=5",
    "medio": "Latinoamérica 21",
@@ -235,39 +277,11 @@
    "imagen": "https://latinoamerica21.com/wp-content/uploads/2026/12/IMG_2153.png"
   },
   {
-   "titulo": "Ecuador captura al padre del narcotraficante Fito, líder criminal encarcelado en EE.UU.",
-   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS1UyeEhmT2lJRnNJTzhvOTVDTG83QmlWa2d0eGgtVi1FX3BfMlg2N1hHS0JQYU1yclNrT21Pci1QTFVKS0hZbWpHTjZBZjdIWXFjSGt2RllXUXZvTmJvX1dwUExOamNuM2RRdzlmNVVONWFJYzZfWWZ1UWRJNl9uWDdlakk4VERXUjI3Mk1SRWM3VHNQSjRlQlhfcVprb1V1Smx6YXFLUXFSQWJ5ZlBhQkdDYXlwaUoyUDZyV25fT3d3bW5QYVhPNg?oc=5",
-   "medio": "La República EC",
-   "fecha": "2026-12-13T02:42:36+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Llegaron a Buenos Aires los 18 argentinos deportados por Estados Unidos tras demoras y escalas en Ecuador y Chile",
-   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaFMxWFhpcy1vWHRKV3FQdGNROUVTWTlLalg4LUVZNkFRZlBNMjVkV2dtcUFZMTA3czhkSnFUSDlsNjdxYTV3dlZOUHRtQUxOSVRMM19FOHR4aVNJNFNGNHNZZkc4YVAyTnhDVklKejh3MW9WOUpLNTJRSnJ0WXRxVHpsY1lUelNfNTl6Q29ocXVLS2ttT0llTWNHQ01tZnlxLXJ2RGFocGR6QmtvblVXUzZfb2hQNHZIYVBNcjZCOV9jLTZreUJ4RkRKWmhneUdFbUY4ME00cEVfb1hYM2x4Xw?oc=5",
-   "medio": "AgenciaFe",
-   "fecha": "2026-12-13T02:35:00+00:00",
-   "imagen": "https://agenciafe.com/data/img_cont/img_imagenes/llegaron-a-buenos-aires-los-18-argentinos-deportados-por-estados-unidos-tras-demoras-y-esc-275690.webp"
-  },
-  {
-   "titulo": "Quedan varados en Ecuador 18 argentinos deportados por EEUU",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPajVyb0lNd2x0UnBZamZWLW9kajkxTUZuMUlWWEJHeElmMzR0eGRBQ2VhWHZKWldBU1Uydk1FYVJXbmIyV2thNThvbmtBeVlYSnA4cUp5OGNXdjFqU2tobFo0Um5YWjFSWWJob2p0NTdPTGpGcFBuUmxmQ0dRcTVDOUR6TjlVV284Vnd2eExHQy10QW9lTTlWcExqZl9Od041Vmoyd2NBVQ?oc=5",
-   "medio": "Diario El Atlántico",
-   "fecha": "2026-12-13T01:54:20+00:00",
-   "imagen": "https://diarioelatlantico.com.ar/wp-content/uploads/2026/12/Sin-titulo-23-1000x600.jpg"
-  },
-  {
-   "titulo": "Ecuador registra 54.363 casos de dengue y 61 fallecidos en lo que va de 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb0hLSnBrRlFqT25obTVmNm82aG1xeTZHLW4tZDBaa0Iyd0N6WXJTeldBUXZ2VV96NWpnNm1jSGJ6WEM1NUlyZEdQWEhwdXpIVGxPNDFRaWtaSkJGLVVvem1IMWQwUHA3bVhMSHBKQ0pkSTktYlkwQkcwYTR6MXREZ0kxbm9EUUJ6R3hJbmFGTWRBRVp2NWVfN3d1VUd6azlHTHVpVG1YZlNaZzQ2cHpaZno4WVZVaVRpeUdOUTJB?oc=5",
-   "medio": "Noticias Venevisión",
-   "fecha": "2026-12-13T01:52:58+00:00",
-   "imagen": "https://w2a-noticierovenevision-net.s3.amazonaws.com/public/media/images/f7au55spvfc4jfkpacw7krwqvq-690cba.jpg"
-  },
-  {
-   "titulo": "El Niño y dengue dejan 120 muertos en Ecuador; medio millón de estudiantes, sin clases",
-   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRzI3NVU0SUFUQ0dRNW52cGt5WnJvYmF6Z0ZIdk9KMjFjYUh1MDdESXdINlZDY0EyYUVsOWpSQzFWLVc5TVN6S0FLM0dqaVVoX1d3SHYyd2FSV3AyTUdiVk1kYWloc2w2MWFGSHljZXB2NXBMcHVDZDAtNWg5aVBsSEVPVUhfcW9oaW1pWjludXY4NUNrMThJRXlXeHoxaW9RMWczVXVfNmZmdFJMR0NuRDVGaXQ3eXBFcm9vZ0s2NnZkNldpMEZoTXE1WEQ5dHJMalE?oc=5",
-   "medio": "La Jornada",
-   "fecha": "2026-12-13T01:06:00+00:00",
-   "imagen": null
+   "titulo": "El Niño deja inundaciones históricas en las Islas Galápagos de Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR2VySGJMSHhjeDFaTHVhNGwyNjU5eDRVdUVmOHBQXzJFamVMdlJsOFg1Q0loZ0VTb25FOVgwNGJza19jLWNYdlc3SDJMY0U1SHBZS2pna2xoa0JYa3dveHRfWkZLR0QwQTdfT2FHejNhN3BzeTFiMEFELW5sSzRWWnFudHhwOVdoeWdpb25ibndqUGRmNWFXLXplZmwxSG5GVjhwYmlmNk5GRnRNREwtR0pkVmtvVFc4SE5qQzFmQ3BlRlpPbGRST0tlMA?oc=5",
+   "medio": "DW.com",
+   "fecha": "2026-12-13T02:18:14+00:00",
+   "imagen": "https://static.dw.com/image/80030604_6.jpg"
   },
   {
    "titulo": "Un grupo de argentinos deportados por el ICE llegó al país luego de estar horas varado en Ecuador por problemas técnicos",
@@ -275,13 +289,6 @@
    "medio": "Infobae",
    "fecha": "2026-12-13T00:27:57+00:00",
    "imagen": "https://www.infobae.com/resizer/v2/BZYYD42H6NBFDASWV2YQVTWZQU.jpg?auth=719bc8c941ae565cd3760fa7a811b627a71ea657323e303d7af61296595a932e&smart=true&width=1024&height=512&quality=85"
-  },
-  {
-   "titulo": "Fenómeno de El Niño: Ecuador registra 60 fallecidos y más de 225.000 personas afectadas y damnificadas",
-   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOLVA1ZmM4MXJVdXR2ck16bVJkNUszdkNEZDJqT010LU1uVFI1MmNLZFlPNzRiOXJQQ1pXMjlMR1VoUUFqMkR1NnlBTVpOSVpDNHpyWnZHRHZTaUJkdnM5aFNWSERzRlM5bDdUZ2FCZkRSbHJWTDAxWmhfZ1RwNTctZ0V1T2M2TkgtQm0yU0JEY256ZUw4cnVLQ1BOTGdmYmJKTU1FUzh1dXNzLXlfX0w2LWlDS3dldkRnLTlHbWY3OHJaWXZtYk9zcWxPTldtZ3BiZmhKTGVhbGx5M01jbkJLMnp2dU10QdIB-gFBVV95cUxQWWVUTUVKUmV0OHlLazZ1MWVydW5feDE2TGFTQ3A2TjVpQ3lTYVV1T3M2Z0xLZ0JQWXFYZUtQb0tvSjZ1ZzNWYVdsSGREN29LS2NrOGF0UFJGMjVwQ3VONDVMVzhMVlJvVVlWM0FKQXBuQXh1cktNdjFlcnk3UnVBVXBZUGd3OFFINjZTcWtHV29lMFg2eTRNZjByQXNFb3ZHMExSR2s3bi04Vno3M21CaDZMbm1NZi1vOUQzSER3aVA1T05ESng5Y3QwNzB4Q3NDZ2RrTFhGaG4ybXlFXzBERzZyTU9vNWc5TnNzSDRmdE5GRXBWSnVFOWVB?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-13T00:00:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/DSZYLGJWVREIXFZMWIS6HZHEAU.jpg?auth=5815e978257b5402a382e88a2c04524ac345916815fc9d1f52bc2af51d706c29&width=1190&height=670&quality=75&smart=true"
   },
   {
    "titulo": "Los argentinos varados en Ecuador ya siguen viaje",
@@ -305,81 +312,11 @@
    "imagen": "https://www.infobae.com/resizer/v2/FSSH22XWFJBCNO4A6UBR5MOS6E.jpg?auth=cbff36360efa3bde5fe6f0b1e3756964863446d84f0dd4d20a7f046d5cae0c20&smart=true&width=1024&height=512&quality=85"
   },
   {
-   "titulo": "¿Quién es Ramón Macías, padre de alias Fito, capturado en Quito por presunto lavado de activos?",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc29nSEpqRjhsbDFGdXlHN0Y4S2duVFVESmZpN1NsN25pU2lMZnVUWkVzcXJCa2J6M1NyaEwtX1UteHgxczNvdk1XSjRVcXZsbzRUcDIyN1dJMV9OdWlERGlJaTdtZ2xuMjRCYTNpSUN1bXRuMmw5UGV6Mm1Bd0RoM0F4aVVBSnk4YmptckdjUzhpbFU1MU45MQ?oc=5",
-   "medio": "Minuto60",
-   "fecha": "2026-12-12T21:34:37+00:00",
-   "imagen": "https://d33tk5b80rpokn.cloudfront.net/images/ramon-macias-padre-de-alias-fito-fue-capturado-en-quito-ecuador-20261212-163357_20261212_163357_twitter.jpg"
-  },
-  {
-   "titulo": "Ecuador capturó al padre del narcotraficante Fito, líder criminal encarcelado en EE.UU.",
-   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMGdCZ1hSRlI1Uk5WaUVoYndnU19ZVTA0QTlqdFN0a1B2YzMtbWNWQWliRVJ0ZllhNXpGZWhIRHpyVFBtak1Fb3EwVEV0ei1fZ09KUDN5d3dzLWhtbXpaZnc3UnFtWUtSRGRJYkJ6SmRHZklhNU1pWjJsMkFkVU5kVGxoOExublRISGROckgxY05ZRG1EbExUajhndnRHUFVpMlBudTB3WmVvVHhkVGIwYUx0amo0Sk5UMnRn0gHPAUFVX3lxTE9Fckl5cTJuMDBFRWgxX0dEMmwzeGxMOXVkc3gtSl9JeUdraTZGLTNuZWRqZy1ZVFpPQk9lNzNjc25pR2NSaHl6RTZYbHVHbEpSN1V3MXZSTVVWRHBaVlZxVUFtb21SenQwXzJQOFF1dEZKcjJYVEVENW14S3pnaWFuUHQzRkNZZnktbkNYbGpSMUlzdjVXb3JfSXpHQmNEUjU5MEZqdUk4QWpCSl96OUpicnFCbGVOc0lQaUpNc1RVaVlnUEpzUWdGM2JYNG1pdw?oc=5",
-   "medio": "Caracol Radio",
-   "fecha": "2026-12-12T21:34:29+00:00",
-   "imagen": "https://caracol.com.co/resizer/v2/4TNZ4G2ZYBFOLIRZTI7U4E647U.png?auth=02dc03094779880ad701916992087e4788e03402dd4dc4103ba5a78f8b743005&quality=70&width=1200&height=675&smart=true"
-  },
-  {
-   "titulo": "Ecuador captura a papá del narcotraficante \"Fito\", líder de \"Los Choneros\" encarcelado en EU; tenía orden de captura",
-   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOazN5eHZodll1SE1MVE5XRXkta0dNOUNLNDRlcGF5dTRJNktOd1ZuTVhjZ0YySFVaWG5LWGdxak9jS3Rub21USmRzd0I4Y0pUQTJEVDdTSm1rY1U1d0w0QjllYXVJTDViLXhKd3hpd3gwN0lFSF91VmtJWU94Q1BSSjlrMXpja2lrNWpsaUxPYXhBNVI2NEdqODNuN2xoV2FzNEt2QWdDaW1aeGJ6TjB4NzJaRmN0MXB2X1M3TVdvYWs3a1RONkxyVGNzX3JSOTZwT3BHWG04OXB0bUxhMXBCdXd30gH2AUFVX3lxTE9xOTB5YnF4c1NlR1lIM1ZKWWpudDJPQUZYZFkzT2lGcTgxdi03MW9GZlNKV2tjakNPRngtRGJPaXY2SFpVZjA1S3gtS0ZTcW82X0JVWFplWG00LXJaV0NQWFIybnVYQ1V1bUZESWhyQkh0WkNfbFFTNGlmdUNCdVB6TTVkZ1IyeDQ4ZkluTmMzV0l5RjAyNVV2VDkwazg0QzhwNl96MVJOYURJMG9WY2xvbzk1TEFCZTJuT0kwbDBaVThxZ2NZTkpyM2hEU243R2pYU0VyTFE1WmV6RXdXUXhuQ3hzMHFUeG5va01MMTZTUktHbXVaZw?oc=5",
-   "medio": "El Universal",
-   "fecha": "2026-12-12T21:04:06+00:00",
-   "imagen": "https://www.eluniversal.com.mx/resizer/v2/7AFZUJSXG5CLNAI5QT7Q4SIIWA.jpg?auth=80beb96acc3915ab8e9bdd2272a962eda2a0bc8918a58a79a6fb414248281871"
-  },
-  {
-   "titulo": "Capturaron en Ecuador al padre de alias Fito, excabecilla de Los Choneros extraditado a EE. UU.",
-   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN3lYVFVBbmV2OFFJRjVOUnQ0X29mckYybmNyRUEzaVB3OW5jZHdKa3A1MWIxNVVtU2xJd1U4RHZkc1ZZT05OY01PNDZUblgySU9HSnE2aVlHYTNEY3RxbGhVYmNVTi01OWRDc3VEcFZEVGR5WHIwM2xUM0s4WmVpU1E2VEFSNDhGNnhr?oc=5",
-   "medio": "Yahoo",
-   "fecha": "2026-12-12T20:56:20+00:00",
-   "imagen": "https://s.yimg.com/lo/mysterio/api/78dc89ad03c5a4ca0838419718e2a40180a1faef8e18c5c5fc3d24ddfe08738f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fel_colombiano_410%2F23d3d9ff7513845d5ecb9d73f4f87aad.jpg"
-  },
-  {
-   "titulo": "Capturaron en Ecuador al padre de alias Fito, excabecilla de Los Choneros extraditado a EE. UU. | El Colombiano",
-   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSGVzemNLcDhFNFdYNkVLS0F0ZkRCWjFoNlRPM0JYNGlzZ3Z2ekh2bHI5R3prMWk5aFVOdG81ZmxwS08zWDU0Yi1qSjBNTU9jX0hIRUVsdTNZZGFKOWFjVGRzXzlqVG50WVBKcWdjMURCejQ0Wjh2eXdkYTg3eWp3UFdvb2NGd3RCRVpFcENnUGJfbmk0LVpRUzkyQ3QzaFgwMEdCd9IBqgFBVV95cUxPci1qZWhWc252QU8tM2xCMVB5QThXendRSzJRTGJIek5RZ0tMMXRVWjZMQVlXaTZsVmtfSHFkQjRvcE1CZDVnUmwtaENQaG1aSXcwSVdDQUl6TTZ5dGFYV1gyd0hIb0pDZVFtYkthaW5OZWxNdWNnSGZMZG04SGRsU1JGUU5FQ1l2Mjdaa1ZPZm56NjFzbUpmQ0pUM1ROVldxUkNsa0JzZlFaZw?oc=5",
-   "medio": "El Colombiano",
-   "fecha": "2026-12-12T20:47:36+00:00",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/1281x854/0c0/1280d720/none/11101/VCAL/capturaron-en-ecuador-al-padre-de-al_52365083_20261212155054.jpg"
-  },
-  {
-   "titulo": "Un vuelo con 18 argentinos deportados de Estados Unidos debió aterrizar de emergencia en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc253Y0dFUERpOEJlNHQ5TmJETVJ0MC00ajB1T3NwbVZOczJMN3FZS1Z4MDRJUTQ3MDU1S1ZJeDZ4ZVVRRlVfTFBLbUpuMGVmNmtiTWtDMV81b3JoeEMyR1RacklONlRuLUszNXF6RlZFbUN2RWZtc053N042LTlaT2ZwU2Iwc1dwZENZVVQzQ3BYSlBoTHN1NjVxWU4yQ3RNOFZ3bjh4dndHcldOSjg1NEFVUjI0YUpkbUlMN0V5djBueUQ0WHk3NHAxZUlpZDVldE9B?oc=5",
-   "medio": "Filo News",
-   "fecha": "2026-12-12T20:27:00+00:00",
-   "imagen": "https://assets.dev-filo.dift.io/img/2026/12/12/260323826scaled8032_re.jpg"
-  },
-  {
-   "titulo": "Tras más de 18 horas varados en Ecuador, los 18 argentinos deportados por Estados Unidos retomaron el viaje",
-   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRTZQd2dEQjM3czB0Rk9pX191UnRQdF84TGVEMlZ5cklBUjB4NTdCTVFZejk5T21iQ1J5a0p0aHRCSS1EYVlHV2lfcnZMT3ZMZnl1UER3NXppM2xKcFlmeDBfRm9TbXVJVlFpaVhfWW5yX2V1empsZm0xcFpzMk1aaVJWMUZEMG9JTEw1aEhpMUd6X3podXBDeGtlbjY3SFlycXpGZS1wZTdqcU5jcHlXSkNNXzBRaEVScmFQbGQ2RVowOVRocEJ3TzFoclJEdXpVcVRkUlFn0gHbAUFVX3lxTE1hWnYyekZtRnJTWnplMVgwN2ZUVWU3M0tLM2R3Y3Rtbmx4bnZ5WW03TUZsc1VodUQ5czVMQ0tsV0xCdEV6bTk0Rks1bFBKbmh1ZVJlNXozZUZrY1V3cnlqSy1INXJOYlBvNnhEZURpWEQxNk9Kbk9rY21IeVhSOVYzZHc2OE1nenIwSFE1Q0dLMS1rWG1lUWJtWktEQ29JSHhHckVDM2ViMHU1cmd1ek1TY2RMeWhuT19PN2tqSFNrT25HUFU2THpXN0o0Xy1jQ3JTcUdoQUhXLW5sYw?oc=5",
-   "medio": "Lmneuquen.com",
-   "fecha": "2026-12-12T20:15:00+00:00",
-   "imagen": "https://media.lmneuquen.com/p/19143aaba44af45862cceab5bd515605/adjuntos/195/imagenes/008/464/0008464637/1200x675/smart/deportados-ice.jpg"
-  },
-  {
-   "titulo": "Los argentinos deportados de EE.UU. que habían quedado varados en Ecuador retomaron el viaje al país",
-   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUkJtQUZXQ0QtdGZ5SUgxODRsLWFWWGl5MFVWRzBySzh1RGVzTjZadFNPVVNEcXJYRHpGZjhDNkJFLTNaOHZ3Q0RGNi0tUmRVbG5FRmpqZEhxRXIzRERmTGx4N0twZUxaRWkxZDk1R2ktNnR2LUJKVUtZNW56UXp0Zm9wZHBTd09kRHNuRHR5TjNQSEgxNDFpYTEtUnpTQ0JHMkI5Ym4wclBKZ3pkQ2NBWDRUZnA2OV9paEhV0gHAAUFVX3lxTE1IdUpRT1ZFdmExVGxJMUhzSWxudW9LUE5rMVp0Tm1HZFJvcXY4b1puOEhDY0RSQ194bmFVY0MtcVZPN2J0TkZ4dFVhSzlON3VwQ2JVMHZvMGhuaEtSNUctVFkyS3UyUjNvdTBTaHp1bXRXY0kxYVhLQjU5VFlVQjkzejZhc0tDd0h5dFJPVjZQaDJlOEk3dVdpSmtiWjB0SWo3YkpvVlVqR1RZdkZyT3paM1B2eGxXTUw4SjBiOHV5bQ?oc=5",
-   "medio": "A24.com",
-   "fecha": "2026-12-12T20:13:00+00:00",
-   "imagen": "https://media.a24.com/p/e4e07550a4d464890c7b0fe3d8c8fc7c/adjuntos/296/imagenes/009/862/0009862439/1200x675/smart/los-familiares-de-los-argentinos-deportados-de-estados-unidos-que-habian-quedado-varados.jpg"
-  },
-  {
-   "titulo": "Tras quedar varados en Ecuador, 18 argentinos deportados de Estados Unidos retomaron el viaje",
-   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM3hNTlNvajdIeTVFQ1ZnSkowand1N0YtelNnd0M3ZDNGTmNWTTJyMlpzRDBlMVlVQlJRQ0o1dk1mM0U2QmZpZ0I3VU9iQmxWVl9QaVhTdEN5Q2d5ZlRXa1NIWDJMcm5PN3RwdHFLUGdsMGFsc2ZpdERvQ01WWmd4ZGVKNFY5Y2FQYXc5TlR1a1hsMnJvYnRqS1lmVWpzYU50SXVHYU9yT2RZRkZpb29WaGtJQ21GY00t?oc=5",
-   "medio": "Radiofonica 100.7",
-   "fecha": "2026-12-12T20:02:16+00:00",
-   "imagen": "https://radiofonica.com/wp-content/uploads/2026/12/ice.jpg_315682333-1.jpg"
-  },
-  {
-   "titulo": "Combustibles bajan de precio en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSEpJaWV2OFFGTkJwV3FYZ0xaX3hxUDk5RUVjbnp0c0dDanF6cWYwQ0c2dURVWDhBdVkzbWxsbFRvVnJtQ01DM0E1dTNZVl9EVm5VbXd3bjJUS3dSaFNYMzhzWWxMUmxxcjQ2Ni13czVFc1NhZU9LbnFjaEhGSWp5N0h6Vko0N28?oc=5",
-   "medio": "Prensa Latina",
-   "fecha": "2026-12-12T16:45:00+00:00",
-   "imagen": "https://www.prensa-latina.cu/wp-content/uploads/2024/09/Aumento-consumo-de-combustibles-en-El-Salvador-1-1-2.jpg"
-  },
-  {
-   "titulo": "Un grupo de argentinos deportados por el ICE estuvo varado en Ecuador: qué pasó durante el vuelo",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRmZmaFhub0xZLVJJdTJoenZWaV82dFRkcm9uVnBGTHJWcmRDcDVLZ0ZuZ1Qta3ZUQVp5VmxEa0RaT2dqZXcxSU5GdWYwUUkwUGZ5aUdYMGZXc3NzdEpOaGNBdU5ZaTViOUU2ZnhyU3UzRG5PU1h2QnA5cy1KRzQ0TXVXWEdsYTVVMU8xQV96R1F5d0tOZ3Fjc19ORmVHRDhoVDJxam1zVU1BMTBsbWRhZk53aw?oc=5",
-   "medio": "Clarin.com",
-   "fecha": "2026-12-12T16:25:29+00:00",
-   "imagen": "https://www.clarin.com/images/2026/12/13/eJ8ONjLB5_2000x1500__1.jpg"
+   "titulo": "Ecuador captura al padre del narcotraficante Fito, líder criminal encarcelado en EE.UU.",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeU9fcHpHRm54cGlOd25VTWVpenBsRG05RHNXamNHSXdLcW80LVVUeVNhTTRqdk95VWsyVUJucWF4bjZpeVZhenBNaWw1cERmTFZqSnNud0YzUDYyUzkxY3ZvT3Q4X2c2ZkN5em1NeXVyLXhQeF9YenR1X0RNWTEyNTAzNGlTckhCMjRoYks0alkzSjB2NWJPVzhmR1JGVWVJb3dzTDJoWlJaZGN6NGpXN0pheDJWa01FRUF4RkUwUXpOYm5MX3ZBYXVIMkU4ZUFmQ1pF0gHuAUFVX3lxTE5wRTliSlA3RzBnb0RxX21GUWI2bXl6M3pXMTZ3QXRLb1d3QlUya0RhbVlhQ3dnQl9yNEhncGczbmRZZ21LeFFCYlFlc0ZWT1F2ZFdoOGFYRXNlWERqc1U5QTRzLW12WmhRY3VnZFFmenRSdFIxU0xraG1GY0hBVy16c0NKSzR1X0Etd2lJang3Qkc2VmJLak9mWGhJbTlWcjQ5aWdGanQwOG1rck0xdEcxdVR4MWdQSVRMLUI0U2I2eXBMNUg3Uzd1UGU5bE9zanVSUDBpVm92YlpmdDlNVmY4VmdJbjRVV1RCZ0tad3c?oc=5",
+   "medio": "Infobae",
+   "fecha": "2026-12-12T20:31:00+00:00",
+   "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png"
   },
   {
    "titulo": "Padre del narcotraficante Fito, líder criminal encarcelado en EEUU, es capturado",
@@ -396,13 +333,6 @@
    "imagen": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/11/22/1797025917090.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.1500.844.jpeg"
   },
   {
-   "titulo": "Informative Bulletin - Acquiring And Payment Cards: The New Rules In Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaThvUUkyQ3lZcnFCa21uVE9EUjRkOVZ4dVRtVG9QZFN0ekotWkdmaGpjWnJnZkh5VFg2WWJ4QkRSVVoyX21xUF9VemNuYWpFbUxCZlh0dUdEd0M0Z0gxS3ZQWlJnUkp3NFZMajNYUlhNTEpfbF9PZmR2UHdPUkxQR3NxX05lSmFkTnRsZ2F5XzBzenl3NGFvZVBoR3VvTTdHdl9rekhraEdvTy1hTmpxdzBmbW9CTDdDV2RCZE5jWXhnWG5ua0VxMlFMc21UcWpKWDVzZ05n?oc=5",
-   "medio": "Legal 500",
-   "fecha": "2026-12-12T15:23:04+00:00",
-   "imagen": "https://www.legal500.com/intelligence-og-16x9.png"
-  },
-  {
    "titulo": "El Papa León XIV se hace cercano a Ecuador en medio de las inundaciones",
    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYlZoVzJ6Qk94Y0pibThsQjZ5ZVJsQ3pNRFRnSjF4MWRZcEllWmJpaU9MWDZMNTk5VVoyemdWMFJFbWY3bUxJTHN5am9QTkk1RGF5ZERSRmtWeDFEQnh4bkNrQy1UZzZGMjlLd05BejNRanBSeEVtRUlKb3I3WUFxcWZjVlRsTW1MWjhFeTNoX2lVem5ONUt3NnFZaXIzRDdZUU44bjZ3aWJLWHVGNml5cFlaWTNHdw?oc=5",
    "medio": "ADN Celam",
@@ -410,18 +340,88 @@
    "imagen": "https://adn.celam.org/web/image/76565-7b0b9d6d/Publicaci%C3%B3n%20de%20blog%20%27El%20Papa%20Le%C3%B3n%20XIV%20se%20hace%20cercano%20a%20Ecuador%20en%20medio%20de%20las%20inundaciones%27%20cover%20image.webp"
   },
   {
-   "titulo": "Ecuador. Daniel Noboa y el desgaste anticorreísta: ¿punto de inflexión o no retorno?",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZXkxekM5VTRSVWYyYmVPSWc4NjYyd1k0ZTVtWDdSdjZmR1ZyeXQ0R3Z5ZXBpTmJldDlrbmF4R3llVXVzWFBkVzNBX29VWnlPek9tRi0wdmRSQWU1dmNPQ0JONWpNNlpOSFZUYVhJZXpYYi1xcFlXdHdLLVpYdE1rWlowYTlQOER3N1hPbllsX0w1SEhOYWVkX1RvUjJmLTdpZ3A3VmZUOC02cEhPVzJqOFJGNk9QcDl3YmpIMEZtYXZ6SEE2UGFHRXZ5SQ?oc=5",
-   "medio": "Resumen Latinoamericano -",
-   "fecha": "2026-12-12T13:58:42+00:00",
-   "imagen": "https://www.resumenlatinoamericano.org/wp-content/uploads/2026/12/Noboa.jpg"
+   "titulo": "Detuvieron en Ecuador a un ex piloto militar acusado de transferir conocimientos de combate aéreo a China",
+   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMFQ0TjVjMnJkQVNsckpfVzg0eUtoeHE0R0M4S1c0M0F3Zi16dnJMNUhQWVZxbUtXb1FpNExlV21kLUlKVlctSzhCdU1HVlpsc2xmRUxVaEh2SWVmQmlIaWVYT1VSXy1HcDQ5YXdtQ1BZRmJlMVZRamVFLTlMcmZLRE1wdVUtWmxpRjBUWXBHWjlSNHlJYXdRUnZVWEk0ZmhCcFRUaXdRZEU2TVFnbmZHbmJvT1JDOFJzVWVVbzNJc2JuQy0yVjZxa21YdmVhX2tKcTNjQzdwYUV2UVc1eEJtNzFtWXBhcDg0UDkyOTE2WnM3ZG1ZT2FZ0gGSAkFVX3lxTE1ZN09Ea3RKdk4zRzJEQWhhRmI0WG1nXy10YTVnaDJDcUlVNlFudm1zY25iVUhkWHYtQWpoelNsb2U2WlBOQ21XdnQxU2FPRFFBZG5mY2FaM180RmxYY3Z2QndEaVZsaWJyakh4NS1penIyRzZCME1SRVR5cmN3cFhxTjVuRkhFSm1wYkNTalVEcmVERFpCYnMyWl96REtzNFJiblE2WWh0VXBrUy1kOG84MzFmUU1IVXR6SFdPWFJuUU9SUWpoN2pkNmJLQVpMdXlFLVI1cTRmbjN1LVF3MjFrRVZWdGtMNzB4ZzAzODZ3WkRQMkhtZHh6T0J4cFNVVVNmc0tDV1E1T1ZkSTk3VXZxbHc?oc=5",
+   "medio": "Infobae",
+   "fecha": "2026-12-11T15:50:00+00:00",
+   "imagen": "https://www.infobae.com/resizer/v2/QVWCTYSM6NEBRIVGWYDD5MLWY4.jpeg?auth=d50ff8f6620f48fd7ec2c2f4fe334864d26d5e85fee0a7352d2e88dbe3549576&smart=true&width=1024&height=512&quality=85"
   },
   {
-   "titulo": "Ecuador abre la inscripción para 1.000 becas de fotografía y producción audiovisual",
-   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbm82UzJrZlQyejVOZGdrNGNEQkN3UkxCVHRDckZtRS1zWU54dFFGc3BERU8tdnNBYjFCQmFYbzJHX040R1JTVlNwQ0NhX2ZTenE0V0RiaXJyTnJyRU80aVdEbVB4MkF0c2IxUFF1b3N2bW9PZnJOd2pJMC1GU0FCaDNjeU1lTHZXejRlOGUxYWdZZHhFWjJhOWVCb2tUN25GeXpEVHNLVXhvQy1XZ2thaVRtQ05xbDNBUVZpbFRONThERjVNYjlCSmZlOHhYUdIB4gFBVV95cUxNM2dLWk1NX1plTHFyVER6d0t1S21ITzl0SEdYVE9KSEJuNFdwWEc3ZkxzVTFTeVRaMEIwOE9RcU9qcGIza3c1V0l3OVVsaGV4b2J4UXA0aHYwQW84LWdYNW5VMGJTczVEdTRXNW9oTm5pSEREZl94V01ORmtEOHRTdEhPU01TMjRzdk54aTdrZmNEVzhwZVVvN3AtcGEwaWhfTHZVMEFEMG94VGJoQkxWOUltdGhYNk14Q2dzbnRYVG9XX1NxS1BrWk1oLWc4LVY5SVgycHNOV2xfRkJIWFJnZzdB?oc=5",
+   "titulo": "¿Es previsible que Rafael Correa pueda regresar a Ecuador próximamente?",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOamQ3ZjY3bXdoa0pJNHlRQWpFNExGUFJyRXhaR3FhM3JSelpFMkliS2lRbk5qWkhXZldLRjhNOGdLV1B5RDlHSEd2OUgtdkZzaGNWOUY0WnpseWNrc3BKTXBVWHQ5OUJYQ2IwdXV1dUNUaXNVN0xBTHdGWXF4VUtmcnJBS05zUVZXYi1MRlAyWWFiaUt0SnBMMVNFSDnSAZwBQVVfeXFMUFNzbC0xaU1UcDQ4VlNjRnRQOU1GT0t4aW9tamJLMzRHSnZtOWd1UTk0a3hteEk3WkExZ3FKRW5ZWmJsd1JCMGNFSDY5OHVLdUh5NHhvNWRucENxaGsxNXJWU2J3eXRGbzY1NFhoSFN0dE5LN2FnMXRPT1k3Y2FyaGZYZGtReE5RRXdHUldtLUZvV2tRaVVTMEl6eDhT?oc=5",
+   "medio": "DW.com",
+   "fecha": "2026-12-10T19:44:57+00:00",
+   "imagen": "https://static.dw.com/image/80187230_6.jpg"
+  },
+  {
+   "titulo": "Comité de Derechos Humanos de la ONU pide a Ecuador revisar proceso judicial contra Rafael Correa",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdWZ0c01jNnVoUjA0VlRzQ1VpNlBmeWZ5dG05REl5cFZUSDJncnBHOURHSEVMbnl5MTgtTVpfS0UyMzl1QmxqTWdkcW9nOUNuR3VBUEdhVG0xSThNZ3JBSV9xQmU1U2EwYVB5RkNPRnk0MFVQT3JIZmowTUFWbUJnNGVUNzdrZ0o1M1Nfd3kwLWNvYnlJbURGNGtWUHJBRTM2TDg4V1RLRFdzMHZF0gGsAUFVX3lxTE90UTBOWTZnZDlXTzkwMndIRGNuWDc1UFVVdF82ZDZzdE4wbW9XdmRQeXo1TUt1MGpYbHlxTnFXZzVkcEpaTnhxTmdQZlZxU1ZrSHhYeExNWEQzaWhsM25vTGtSWS0wQVVoTnFZd1Z4dWJrMkt5THBfb1F5VVpWU283SmdzYXVsZ09mVzIzQTZmcVhfdGVDU09uMGJLdWpfa3VpSEpYNnl4dTZHOUI?oc=5",
+   "medio": "DW.com",
+   "fecha": "2026-12-10T04:52:05+00:00",
+   "imagen": "https://static.dw.com/image/77523181_6.jpg"
+  },
+  {
+   "titulo": "ONU se expide a favor del expresidente de Ecuador Rafael Correa y pide la restitución de sus derechos políticos",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUW02VU92Yll0dTBsUU0yZktRZ0twQUVQbkFMZi1zR1g5YTBybFY4U20zcy1NU245Z2NaMUxxOFRidDVqVnVheUppRFU0dFJfSWhLNlBRMnpaVThkRVV6c3U3ZjVWWlhHUGNNU3hqN2xJcTFPRjJyNkpuT2JIc2Q2QnZJdXhCazl4TncyUHRwWmpTVE83YlB0eU5Sa0h0LUVzakZRU2Y2UkxVRXlK?oc=5",
+   "medio": "CNN en Español",
+   "fecha": "2026-12-09T11:32:00+00:00",
+   "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/2b1c055b200370a131dd963a88b0ddbeaafd4b80w.jpg?c=16x9&q=w_800,c_fill"
+  },
+  {
+   "titulo": "¿Está logrando Ecuador debilitar las redes internacionales de narcotráfico?",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWnF5cldIREZhS3VWM0pfQ0RpRWFzZUpNMjI5LTlRNDZRZWkyWjE5VnZFd2hnZDFmblBidTh0MGZqM1RnSnhpUVJtOUc5VnJvd3I5MnBQY0d4cVhPdzh6ZjI4SkNVRUpCbk44MmlJaVhYX0VXbHR3QW9IVEdoUjhSTGVxQlJfejRDdHlVczktT1c5eDcwSVJDanFtb3IwN2xVR1JzN3lvemlpWnE3YnA4UXB3bHlfaXdDcnNuZ282NnJkUVlYQk1uY05FX09aaVlweHBZdXR3RzVTdw?oc=5",
+   "medio": "CNN en Español",
+   "fecha": "2026-12-09T02:49:18+00:00",
+   "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/still-23227036-20690-667-still.jpg?c=16x9&q=w_800,c_fill"
+  },
+  {
+   "titulo": "\"Los pequeños productores somos los perdedores\": el lado oscuro de diez años de acuerdo Ecuador-UE",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWV0MDBMRDNYbFNHLVM2YXBaa3hPMDBzckNDbGxlMjZXNHNKZVh2MDRGMGhZZHlZN1lpVXhFN2Z1Z01RZlJSN3RiY19JYm1DN1A4SVhlVHhYUHhjRGNNQVpoVlVUVF9pYXlQV05ac1JyVnp6LXVpSlJMMnVISmtScU1tOGl4Rm1TOVhwNzRwdUJteEJpaFZYYUgzbEZvZWPSAZ8BQVVfeXFMTkxEQ2xKQk54aXhqZW9kdzBLZE5fdF9rbl9wUU55d1Q1YWd3Z3NsckFFRlFCWFFCY0ViNzMyMS1MWXFfMHV5YzVPeE9Cb2d4aGl1czBrQkxBVG9pV0tUVmZma25UdzZQWFU3XzI4a0JjSzZqMlBTMzdYSDBTVldDSkp2U09rQUVLdVB4Y0xTcDFnQlU2dDBjS3p4OTdCZDZF?oc=5",
+   "medio": "DW.com",
+   "fecha": "2026-12-07T21:16:01+00:00",
+   "imagen": "https://static.dw.com/image/64810242_6.jpg"
+  },
+  {
+   "titulo": "Ecuador: ENOS - Lluvia e inundaciones - Flash Update No. 03 (al 6 de diciembre 2026)",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMll2alhGSG1lZFZlU3h5TzU5ZUQyNF9QbGFsVDVNSUs0Z1d4T19sVnZ6RHFWSVhicFY5OXF2dTNMa0VkNC1uNnJZRFJ1dlE5dEJFOXdxX0VfR0R2WWFSdnhjVjAtT2h5dU05SFZmbVQ2YzdURGRuN0RxTFZsTkdUdEtDeEYyUUZCUHpQYlN4dFoxejMxYkwtR3pwR0R3bkJIZnZ6eTJ3OFROcUpaU2Q2OWdkYw?oc=5",
+   "medio": "ReliefWeb",
+   "fecha": "2026-12-07T14:21:26+00:00",
+   "imagen": "https://reliefweb.int/sites/default/files/styles/large/public/previews/73/a5/73a58e8f-b978-4f0b-9199-b468c8b9e419.png"
+  },
+  {
+   "titulo": "Intenso temporal en Ecuador deja 5 menores muertos; sigue búsqueda de desaparecidos",
+   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNFRkOTJJa1JnbGJLdGhBR3dGeGhsYkxGclJtQ1lLbHRHUTVvWUhzdmlJcUhUNjFlZk5vYy1FQmlMV3RtTFZDcHU0bFhVa0hRM0RmSW5VQ0VTYUNXVW90d2ZFaXNMMkFYd0dSd0FNRkxCR0hEbXR6SlNXQWNjaGhHTHNSVlQ1REtySXIzdg?oc=5",
+   "medio": "AP News",
+   "fecha": "2026-12-06T19:28:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ecuador después de las urnas: un alcalde preso, una madre heredera y el triunfo del voto nulo",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdVdUOURrcEZHWXhSMnNlZUNWV1dwU2d0LU5vUzFIVFRiWlpRak01bG9BQ2RqQ1drNnVacXZLN3BwYkN3M0p5QkpsVmxTWndTNDdva2NfMGJ5azg3Tzk5enB3THM2SFVXVjZJQnFYSG01dEMtOHZXLTZzNFBlZmtZTzRvOTRjUDBCdVdqTTZzbVBDeGdGeUM1X2hQMjIzdnAyaFRzUXp0Zkg3TWh1MG4tRjNDVVBiTUY4dFNrZ1ozbmdtOGI5alRVai1yd3IxT0HSAeMBQVVfeXFMTzQyalRicXZZZHE4TDJvZ1VsRGFhbzBxOEx6VUxwYm92MjNPSU94dF9LSWgzSXp4bG5VY1ktN01XNHpTY043al8yU2ZBVXFDZ3pZeG9DaUI2TVNweEpCU2o5X2xJbTludmRXT2hnVnl6dFFHUWlFc25nSTYwcGpESkltNi02N2NuWmFqMmxuMlJyYUk2eVlWd2paemszc0FIbS1BZ0ZncFRpZ1psMTNKVHI0LWY3N0k5dGxxRWw2WF9RSEhnZUhtUXNxZFhRc1lqbXFFTURLNjFZc0VVV1M5YURPWHM?oc=5",
+   "medio": "EL PAÍS",
+   "fecha": "2026-12-06T09:30:00+00:00",
+   "imagen": "https://imagenes.elpais.com/resizer/v2/BZK3XEDP6FLJXDHU2FHFEYBK5Y.jpg?auth=b16cc5efaccc3e65e12a80447a46ffdbb746e2c5e25853b2967ff0d4dac8e1f6&width=1200"
+  },
+  {
+   "titulo": "Inés Santos, la mujer que convirtió su casa en un refugio contra la violencia en una de las zonas más peligrosas de Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GSlBKaUhWWmVHVFdFd2xZUU1VTFB1LU0xd3FudDBMc1NWSVg3S1VFSmdSZ1dYbjdTMS1tZDR2bzZ0aHlYWTVaR1dab01tc2ZPaG9tTm02MDVLYmZ50gFiQVVfeXFMUHVjQlpkNFF5UVUwMXduR0RMOUlXemk1YjY0MnhYaEZNSzVDU1pGSkhScTR2UDQwbUc4WXhZdmNxNkRsSXYwMS1RUVdkRS1MNzBNelQxR1hBc2lWS2ZRWGlqREE?oc=5",
+   "medio": "BBC",
+   "fecha": "2026-12-04T08:00:00+00:00",
+   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/8e45/live/f2623c90-edd4-11f1-a750-ab88967d5025.jpg"
+  },
+  {
+   "titulo": "En una parte de Ecuador El Niño provoca inundaciones; en otra la sequía amenaza con causar apagones",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXpidXdiaTNKY3Exc2VYUzVNMFZFU0tzRFNRZ2NCa1RoaVE0TGNiVVFUeWQ3c0ZtdUI4My1neHRGWVd3OWhVTkViX1RfVW1YbVh6aVZhaUxfSFNNSzdlUWZwTzVRdGdWaWZ4MUlCbXRSbm9jZU1SN1hBTjl1RFczVHZ3VVYwMnZPSVlIQnRyNm1BaUNHUDBITER2NjBUb21Ra0xuZzFxdFhKWF9vRnJqM1VCZGhpdw?oc=5",
+   "medio": "AP News",
+   "fecha": "2026-12-03T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ecuador y Estados Unidos firman memorando de entendimiento para desarrollar el potencial de recursos del país",
+   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNE0yNEx3NEhnR3ZzeUNXaXRzTlBUME5kSEVaOXMtRUJISUZyX3AwWEF1RFVfLTlITFhjRy14Z1JnMmxWR3hTcUdPOFNmY1VIWC01LW1iLVZzNm9xVVpRUkNnenluT01HSlhuRjcwQW94S3VNMFVxME9JWUZTdXdIOE85S2JTb2dZTHlDcVVOdWVFbkZCWG93eVRqX2dhYUxhQlZlZGpUUTVqYUN6aDVMLU92ZUFNZ2ljbXVBMm1CbUNJQXA3eHVjRmVQWS1BRERwSm94aEpaYllrUlBwazBwZXhmdWh5TTdtcG1uMmJ1ampuNUHSAYcCQVVfeXFMTTNpYmxUdjFVV1ZFQnFZQmw1TUtoNG5IUFBWbkJtZm9pUWlhQzQteXRTaGY5d2xpaDJjQm14dTlETVpiaEFpbElwVGpqQnJreFp3eEdGRE9DQldOZ29LQjFZaXlyR0J3SzRkTXN1SjhBQ2Nrc0FiQjY4bElNWjRmRG0zLUxDWnhYR2ZVLXpTTmdrM1I1QWkwVlRtWDBpVWJZRWlnU0hUN21XZlBRWUNJVnBPUnE3N0lWbEF6N3dxZmdwcnQzUXh4NjV3SmlGS3BfSHRpbzR2OXNfUUE0T1llQzVObjVfZjJ3MHZ5cUUwanlEM1haSVNRajU5MDdZYm9JZXVobEFRTzA?oc=5",
    "medio": "El Universo",
-   "fecha": "2026-12-12T13:00:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/E2EALAXQORGEPF7BBMHBRFREIA.jpg?auth=8235783ea422459d2efce1648393fc5804d5ed3dde18fdf9329cbf9cab353fed&width=1005&height=670&quality=75&smart=true"
+   "fecha": "2026-12-03T08:00:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/YNVJB4UG2NFR3OQFWZS653QBN4.jpeg?auth=94e0856a89d43a0cc9776ab91b8ef493657b3da455f24dd0ad771adc03c57adb&width=1004&height=670&quality=75&smart=true"
   }
  ]
 }
