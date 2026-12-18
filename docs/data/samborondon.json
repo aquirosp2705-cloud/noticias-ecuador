@@ -1,14 +1,14 @@
 {
  "zona": "samborondon",
  "nombre": "Samborondón",
- "actualizado": "2026-12-18T08:56:20+00:00",
+ "actualizado": "2026-12-18T15:29:30+00:00",
  "noticias": [
   {
    "titulo": "Planteles públicos de Guayaquil, Durán y Samborondón no tendrán clases presenciales este 18 de diciembre",
    "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWXRRbFRvajdsR1BDdi1rRnFra2lvY1hqUHctOVprWVlyM3VfUXRCNURWNDVuZ0RjNWNKRnJObzdvVjA2Sk5pR3NkYUg5aW15ang2ZlNqbFQ5OXZwTXFodDFmSi1EdjZ0N3BiTDRMZnF4V05mT2M4VGFzaWJVWFlVcHdsSmF1bmVNQmNxQks3WjQ5Y1RfOVZBTlZBQ191MkhWQmtpWFdYWjA0RHZsTnlXOC1VdnVHdGhJRzEwZ2RqSFhYd3JXbzNWdzF4R0Nfa3VqT1h5cUFEMDRqckVUa3pVbUZBb051bzA1T1d0Zjhhckp4eVdzajRLNmZqNmYtQ0k?oc=5",
    "medio": "El Telégrafo (por eliminar)",
    "fecha": "2026-12-18T01:48:47+00:00",
-   "imagen": null
+   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/d9a3ec155fe1f584e7b7176147f8e993_L.webp?t=de2362e0cc86"
   },
   {
    "titulo": "Clases no presenciales se disponen en planteles fiscales de Guayaquil, Durán y Samborondón para este viernes, 18 de diciembre",
@@ -50,7 +50,7 @@
    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcFpTeWVyb2hXSWJJZUFBVlJnREdXNzZ0bXZUVG9QVEZqUmN0Y0diRVR0WjQ5bHFQa0t2ZFZiNm4yeDVNc1gyRm1mYW44M3FWU2dndURLQnBBcU90NEM0OVg0WHZpdFJwbG9EWEJvYmJWRGU5YW5oUUYyWHlSaW5HLXpXdi1sMG04T0UtTnN5dzJYdElUNmpydE01ajBJX0E4MGFwdVNhS0hTd1FNMmh2dVNQSXJfRWVNRnUzV21tVFMxSldTdGpVeDRkSDU2LVdUeEJBS0xkMVA2THNMdVdCN0pWSQ?oc=5",
    "medio": "El Telégrafo (por eliminar)",
    "fecha": "2026-12-17T00:53:07+00:00",
-   "imagen": null
+   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/9852386d1a14848a6b1addec09ab31be_L.webp?t=983556cca9cd"
   },
   {
    "titulo": "Corte de luz en Samborondón afectará a decenas de urbanizaciones este jueves",
@@ -137,6 +137,13 @@
    "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/10/19/6ad6c2c3b7587.jpeg"
   },
   {
+   "titulo": "Clases presenciales se reanudan este 14 de diciembre en Guayaquil, Durán y Samborondón",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDhwMjZFQV9pOWtWbUk3WnNkWmdrUW9SM2hEOEwtM29mYi1rdDNpa1l2OWZKVG1ldVpmSURXaThsMmRrb3dDRWhkSEVvX1BTeWxKaUdZYjRwaFE0anlxam5hQUVrcENsaGRGeVotSmtRaEJXV2xteEJUeElWVUF5X21YREVOYzFYeHRnMzRRcnVRZ0Fud2lUd3hnNnQ3d2J3SXpWeHY1VjdYeEdBTFZHRXgtaVM2V29s0gG-AUFVX3lxTE5JbllITVNDbzFCbXFVc3JzSU45N0xiNUhlTjFlU3otRTUtZkx6OXRNVGl5U2V2TnBmRmlyaTN4bEdGdmZwWENGcGU3emVaUzMxSG1MVjA0MW9YSTdiYjF1bFJtMDZlZWxLbUtmWGlGRlJObW9paDB5ZnZUU0NodzBJb0hDR1pIejZFWVdXLVlUNkNZUTJmeUNQcGRxSGRQUmtKdFlnbUNlN2JGc2UwWUJxN2tlS09JUlpaWUxNSlE?oc=5",
+   "medio": "FM Mundo",
+   "fecha": "2026-12-13T21:31:00+00:00",
+   "imagen": "https://statics.fmmundo.com/2026/12/6b1f0f8db1adb.jpg"
+  },
+  {
    "titulo": "Guayaquil, Samborondón y Durán retomarán las clases presenciales el 14 de diciembre",
    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSGJUTUNMby1hekRGa2RyQ2xhS3MzY2htU0twdGZ6eExNN1JUWVQ3SkJ0emg1ODVIQXpVREpQR2FMV2RLelRacDFvUXBNUFZMMXo5QjQtZ1RKbXpzMF9UNDNaRF9EXy1TUUJ0NEFCTENMVUo3YWhRRldoMGVUdzV2NFotVDRRME1hRGpyaVhvWHBaUW1hYzlMekl3U25wcmtjd2lSX0d4bGdOdzZGNnFkbWZvcjNWdUUxNUdkVzBTR2dxQ3Js?oc=5",
    "medio": "Teleamazonas",
@@ -195,16 +202,9 @@
   {
    "titulo": "Clases no presenciales en Guayaquil, Durán y Samborondón este 11 de diciembre: ¿qué dispuso Educación?",
    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObll5TnN4UUNhY0dWckROZV9DYmx3RGFxNmI5Zkw5WHc1VERzcUZjOTlpblNFdFV1LVJDd050dUQ3blN5QmRUQTRVQzJVeFg0cXktNGtzaDVmV2xCMlRSNHFnZ2gzV3VVQmFIWFV4R3VxU3pMRmVFMHcyZ2dVRUF4dGpaV0RFR2doMV9ydEEtVUk1WkNNOHVvT3VmYzRCeFU3ZE9GLUp5bWZ5dWVwQ0VrblFOQ3o0T2hZcmVZQTdSdw?oc=5",
-   "medio": "confirmado.net",
+   "medio": "Confirmado.net",
    "fecha": "2026-12-11T15:30:27+00:00",
    "imagen": "https://confirmado.net/wp-content/uploads/2026/12/clases-ecuador.png"
-  },
-  {
-   "titulo": "Operativo Apolo 43 deja 17 aprehendidos en Guayaquil, Durán y Samborondón",
-   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdGVjZ2VZTW9TQkFTVWhKVmNhazhPaEQtN1JiWFo2dGNuWElJMllmYTlGdFpjSGVibWxnTEdROTNULW1CcXEybllGQjBoOVQ3aTVOT3lpTkN5YndULUtQSUduTDV3bUR0dWJiYmNKMEcyQV96d2Q2Z1BtSWhDaUFMYjJNV0p4UHh4ampwZTRpbEJOaDhUQml0cDFXZ295R1BVX2Y4eWR6OGtpc3VpcmFDTm5vWEhVZGRTVzJLemZIMXd6YnlNNncxaXpQQ21vQQ?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-11T14:33:34+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/11/6b1c0978e33b9.jpeg"
   },
   {
    "titulo": "Guayaquil, Durán y Samborondón con clases no presenciales este viernes: ¿todos los colegios?",
@@ -228,13 +228,6 @@
    "imagen": "https://cdn.ecuador221.com.ec/uploads/2026/12/colegios-fiscales-de-guayaquil-duran-y-samborondon-no-tendran-clases-presenciales-hoy-ecuador221.com_.ec_.jpeg"
   },
   {
-   "titulo": "Clases virtuales en Guayaquil, Durán y Samborondón se extienden hasta el viernes 11 de diciembre",
-   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWXh2UjVlUEZUYkVSelgwSUxvZkZiVGx5Ym02dHR4ai1VQWVZaV8wYWY2Tld2c3BBR0VweVBYVTdOLTVyVEJoUGNhVHZESkZJc3NwYVFrdEd5MEhRSEV6am9wZkVucXZaVmt1MU1Ud0VLVDdYak9lT3FjMS1kN2lSQzBHZ0pzOTFVc0h2WmxzMUExQ09HcWxoUl82Z2ZiZkJVdHZiZGlWRVVDempKZnlDS0FocWVZUjdYVWhGdk00N3h2dlVwWjVLaWZaUXrSAdIBQVVfeXFMT2xYNWFsRV84Q19QbHd0eWZqUExGay1ZbFh2RHNvLWluMlhqQ2kzTklGSmxELU9ZNkpGYjFlSk5nUjlwM25lMVlKZjNxRUhPc2VxWF90WEhTalRWVFpMMFNjcVlCMkIzLWtXdl91eTJyRjR4anZrQ1ZSeGdwbVZkS0ZNLXRocldoSUNlSVdNT1g2aVMzbEFaY1RkcjZ1djJ0aWIwWnI5SHRSNHRKY2gxQjdadlVQQnBzV25kLUJnNUNpZlNfcUVkMDZoTFNGN3Q2bkV3?oc=5",
-   "medio": "Vistazo",
-   "fecha": "2026-12-11T02:23:00+00:00",
-   "imagen": "https://www.vistazo.com/binrepository/961x600/0c0/600d600/none/12727/RWTX/heriberto-1200-1000-px-1200-x-12_2787026_20261210205624.jpg"
-  },
-  {
    "titulo": "Guayaquil, Durán y Samborondón tendrán clases no presenciales este 11 de diciembre",
    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZk9DZldnRjNsR3dhVWl2U1NldkF3dVlGUEoyOG5JbkFIV0ltNkh4Y1A2MTJCNS05ZFVXdGgyRnYzVVlMRWtpd1ZLYktmZXdVclNaQV8zTTluWmxWMm9pTHlIVkYtLVMtNXh6ZTlMVGVuRFU0U2FwTmJqX2p1RTF6bEtOckRnUm5OSWl3N0hoZEQxWE1zVXd3ellwWjJ3MFBnWG1MMDEtdkRzWDVEUEFBcWJyOXRaUDlOVUdWWNIBwgFBVV95cUxNd0ZkUG5ldlFWMWdRS0RIaE5jdDc3V0s5ckZTTU9xMlVRd3JhMTZrZ0ozWGhBQ3BLVjZYZ1Bsbk5fVjVHWnFZOC1zWGNXRm9YbkE3UG9xRmpGWkVGVU1SblFmOE5MSkZNSTRvOFhKZFptQUNMRmlBdEszazlRckpqOVJsTG5GbngtN29WaHlQTm9IR1drZHpjR1BOYzZxTkhwOTROdmh2eDVEZDctcEpoX1NUQjlUVDl6cDIwR1U2RGVidw?oc=5",
    "medio": "Diario Extra",
@@ -254,13 +247,6 @@
    "medio": "Ecuavisa",
    "fecha": "2026-12-11T00:44:46+00:00",
    "imagen": null
-  },
-  {
-   "titulo": "Guayaquil, Durán y Samborondón tendrán clases no presenciales este viernes 11 de diciembre",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdm9xNG9wb2RzRnlsN1RiY3JRdTYtNlFiaEdHUVh0VzVjbFZfR3RvU1JtdHNxd3JEeDUzcXVDYXkzbjNzNFdHR3lFWl9CTzFXSm0ySTd5WUlIdW5xUk5Va1ZwRFROMWZrbVZCekN2cmFpU2kxOXoyMW1rYWpnSGdRVFBoamJXbDBOMkpQQTg3cHA1Y3VoVFY0c0VMczdma01JdFNVQ01fVG9aN0F2WnFIZlN6Q2d4UkVtcExJU1ZRZVYwcXF6QTljWjZ2VVR0el9NR2JLYjNHXzYzdw?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-11T00:35:55+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/2Y4LTWDHXRFBTKGIS3SNPZ3Q5Y.jpg?smart=true&auth=3f909ad60b0d7c94f4008927f88fecca04c5dbea0f92b5f37532aadc0fc2b70f&width=1200&height=630"
   },
   {
    "titulo": "Millonaria inversión hotelera se desarrollará en Samborondón",
@@ -284,18 +270,25 @@
    "imagen": "https://author-service-images-prod-us-east-1.publishing.aws.arc.pub/eluniverso/d2166e70-0c28-4476-aca3-1d790025ac1e.jpg"
   },
   {
+   "titulo": "Clases virtuales en Guayaquil, Durán y Samborondón se extienden hasta el viernes 11 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWXh2UjVlUEZUYkVSelgwSUxvZkZiVGx5Ym02dHR4ai1VQWVZaV8wYWY2Tld2c3BBR0VweVBYVTdOLTVyVEJoUGNhVHZESkZJc3NwYVFrdEd5MEhRSEV6am9wZkVucXZaVmt1MU1Ud0VLVDdYak9lT3FjMS1kN2lSQzBHZ0pzOTFVc0h2WmxzMUExQ09HcWxoUl82Z2ZiZkJVdHZiZGlWRVVDempKZnlDS0FocWVZUjdYVWhGdk00N3h2dlVwWjVLaWZaUXrSAdIBQVVfeXFMT2xYNWFsRV84Q19QbHd0eWZqUExGay1ZbFh2RHNvLWluMlhqQ2kzTklGSmxELU9ZNkpGYjFlSk5nUjlwM25lMVlKZjNxRUhPc2VxWF90WEhTalRWVFpMMFNjcVlCMkIzLWtXdl91eTJyRjR4anZrQ1ZSeGdwbVZkS0ZNLXRocldoSUNlSVdNT1g2aVMzbEFaY1RkcjZ1djJ0aWIwWnI5SHRSNHRKY2gxQjdadlVQQnBzV25kLUJnNUNpZlNfcUVkMDZoTFNGN3Q2bkV3?oc=5",
+   "medio": "Vistazo",
+   "fecha": "2026-12-10T08:00:00+00:00",
+   "imagen": "https://www.vistazo.com/binrepository/961x600/0c0/600d600/none/12727/RWTX/heriberto-1200-1000-px-1200-x-12_2787026_20261210205624.jpg"
+  },
+  {
+   "titulo": "Guayaquil, Durán y Samborondón tendrán clases no presenciales este viernes 11 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdm9xNG9wb2RzRnlsN1RiY3JRdTYtNlFiaEdHUVh0VzVjbFZfR3RvU1JtdHNxd3JEeDUzcXVDYXkzbjNzNFdHR3lFWl9CTzFXSm0ySTd5WUlIdW5xUk5Va1ZwRFROMWZrbVZCekN2cmFpU2kxOXoyMW1rYWpnSGdRVFBoamJXbDBOMkpQQTg3cHA1Y3VoVFY0c0VMczdma01JdFNVQ01fVG9aN0F2WnFIZlN6Q2d4UkVtcExJU1ZRZVYwcXF6QTljWjZ2VVR0el9NR2JLYjNHXzYzdw?oc=5",
+   "medio": "Metro Ecuador",
+   "fecha": "2026-12-10T08:00:00+00:00",
+   "imagen": "https://www.metroecuador.com.ec/resizer/v2/2Y4LTWDHXRFBTKGIS3SNPZ3Q5Y.jpg?smart=true&auth=3f909ad60b0d7c94f4008927f88fecca04c5dbea0f92b5f37532aadc0fc2b70f&width=1200&height=630"
+  },
+  {
    "titulo": "Clases no presenciales rigen en Guayaquil, Durán y Samborondón este jueves 10 de diciembre",
    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd2JfNnA5TWRTbVJHWFdnX2tmOElVdGI2MVhvUkEzNkdrVnJFdjZibG9IUmZNUHdBd1FrNWl2eVllSjE2eXpjUndnSjV0Q1pOaUI5WWk4ZG1EZnBZemtMXzhkMFZnZXg1VHE0M0RVN1dickl2ZThMbmpEdUFMREViVV92V3FDNS1NdHBnTHJETzBIMzF5WFc4SVRYNnIyQmRUb1dfeUphUjMwNjFrZ0s1YVEzaGxBdkZMdDFOdUFuQzQwTTJvOFVkYmhGLXQ4Ni15LTdKZVpzVTVoUQ?oc=5",
    "medio": "Teleamazonas",
    "fecha": "2026-12-10T00:06:58+00:00",
    "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/09/6b19ec7047448.jpeg"
-  },
-  {
-   "titulo": "Lluvias obligan a suspender clases presenciales en Guayaquil, Durán y Samborondón",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaFVMWmNGbUt3UE9ycWlYbVkzMGUyNGN2bjY1ZDRST3FvalNGQTcwM3lTT3pJTVJOWlB5TGgxYjl3ZGNvNjVGdUFWdDhfUUxndjNFZ1dPOGh0ZU1HRkd3VmM2a3NMOHFmd3ZMbU9LSXlkMDBwZmJRdm9CZXM0Q2N1anhmWlR4dmZhVXM0S0hUZ2ZBenZ0WTRwX01jd0k2UFlQRmZmQW9iSllVNExZelg3NHY0cVFyYS1sdFJFWk1n0gHDAUFVX3lxTE9tSjQtMzI2SE82MEJrNGFUVGNLZkRCMThfQ1FZZlpUWkpwSlhVWGZRVmhBajN0Z0cxQUJteDBUZjEyYlZteGREam5QTGx1cXFSS3JIZjV5Y0pkQ0Q2dUFuWWJYbXI4OWZETDdkZE5oSXZSTXM5YzRCbXpiSFB3dFV1S0pnRXpjVzZpXzFTOTUtdTBkakc4ZThPcVdFcE1XNDUyU0xpcHhhaWtBZ0tlVUt3c243TktBZVpmNUFZTTMzVTNxbw?oc=5",
-   "medio": "FM Mundo",
-   "fecha": "2026-12-09T21:20:00+00:00",
-   "imagen": "https://statics.fmmundo.com/2020/08/4f785f2af310a5c8d22c54fc2fbae03d.jpg"
   },
   {
    "titulo": "Johan García y Luis Fragozo jugaron en un torneo benéfico en Samborondón",
@@ -328,7 +321,7 @@
   {
    "titulo": "Clases no presenciales en Guayaquil, Durán y Samborondón el 9 de diciembre por lluvias",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd0YwamZaQ2RsVVRhWHl2VjBuTlkyVlJoR2FwcnRUdUxJWTN1YUpPQjNFWUZyOTNEMVBlTnhETWlBNFJwZEo3R2VkeS1sMHlBcHRpUnZ0N0hfbFd2a3I5U3JERnBfVk5jUGNjd3JDTU42ZDFHTlFyeXRDTkF6UEFCOGhzQmtfbkRULW5fYng4TjVhMVRsVF9fMnNYM0owSXVQbmpkT3JLaWdJMm1IMTFXWQ?oc=5",
-   "medio": "El Comercio Ecuador",
+   "medio": "El Comercio",
    "fecha": "2026-12-09T08:00:00+00:00",
    "imagen": "https://media.elcomercio.com/wp-content/uploads/2025/07/plantillas-manana-GIOVY-2025-07-30T081043.528.jpg"
   },
@@ -338,6 +331,13 @@
    "medio": "Ecuavisa",
    "fecha": "2026-12-09T08:00:00+00:00",
    "imagen": null
+  },
+  {
+   "titulo": "Lluvias obligan a suspender clases presenciales en Guayaquil, Durán y Samborondón",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaFVMWmNGbUt3UE9ycWlYbVkzMGUyNGN2bjY1ZDRST3FvalNGQTcwM3lTT3pJTVJOWlB5TGgxYjl3ZGNvNjVGdUFWdDhfUUxndjNFZ1dPOGh0ZU1HRkd3VmM2a3NMOHFmd3ZMbU9LSXlkMDBwZmJRdm9CZXM0Q2N1anhmWlR4dmZhVXM0S0hUZ2ZBenZ0WTRwX01jd0k2UFlQRmZmQW9iSllVNExZelg3NHY0cVFyYS1sdFJFWk1n0gHDAUFVX3lxTE9tSjQtMzI2SE82MEJrNGFUVGNLZkRCMThfQ1FZZlpUWkpwSlhVWGZRVmhBajN0Z0cxQUJteDBUZjEyYlZteGREam5QTGx1cXFSS3JIZjV5Y0pkQ0Q2dUFuWWJYbXI4OWZETDdkZE5oSXZSTXM5YzRCbXpiSFB3dFV1S0pnRXpjVzZpXzFTOTUtdTBkakc4ZThPcVdFcE1XNDUyU0xpcHhhaWtBZ0tlVUt3c243TktBZVpmNUFZTTMzVTNxbw?oc=5",
+   "medio": "FM Mundo",
+   "fecha": "2026-12-09T08:00:00+00:00",
+   "imagen": "https://statics.fmmundo.com/2020/08/4f785f2af310a5c8d22c54fc2fbae03d.jpg"
   },
   {
    "titulo": "Lluvias obligan a suspender las clases presenciales en Guayaquil, Durán y Samborondón",
@@ -421,7 +421,7 @@
    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcm1KTHpPMlJQbmdwc2tfMFZLNjhpSHFzaFBHQTFFOU9XNWtLd0tVeHdYd3p0eS1SUjJyQlFmQjlTb05PcHBZSGRoaVlxRjRMWjlLUWJvd2NZeFRpaUpDUE0yTEJQX29TQ2VULU1tRmhIbE9pNDVuSVIwZ2FFNTFMaUNBcGtqM1RqTUtuM1BSSkR2cEpDREVjdGdlMHZYLWZLUkNYU0QzdWIyUEV3elJaUUJjOXVNV0dKU3lOYUEzbG1BdTBlZlFRMVZrN0IwVGpnVXJ0SlpqQVlEZGRTblVz?oc=5",
    "medio": "El Telégrafo (por eliminar)",
    "fecha": "2026-12-01T08:00:00+00:00",
-   "imagen": null
+   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/baefe7bc37fcd5e5c152f0b7f058c9d7_L.webp?t=b5740e29d019"
   }
  ]
 }
