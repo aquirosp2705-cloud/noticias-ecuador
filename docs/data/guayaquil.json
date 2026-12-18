@@ -1,8 +1,15 @@
 {
  "zona": "guayaquil",
  "nombre": "Guayaquil",
- "actualizado": "2026-12-18T02:53:13+00:00",
+ "actualizado": "2026-12-18T08:56:20+00:00",
  "noticias": [
+  {
+   "titulo": "Alerta meteorológica: tormentas y fuertes lluvias se prevén en seis provincias de la Costa hasta la medianoche de este jueves",
+   "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUWQ3WlZUcnVkWEU5ZDBXU2tUc0F5MWpNbWpHQnQxclpJOXdFR2hjVmlyN0diLUxBMzBvYUxrbEs3b0tRV1I2S19Bc3ZUaXBNYWh3My1TMXhiNENHR1ZJS0hNd2VFYTFOZ0g3MWltcnFPcWtWc25HRXRkY21kXzdLSEJuNTBRVllBQ3ZnWXozX1VteEd2aE1mX3hqaGxmV1pNOUZIenVWbWlrYVljalF6NTBBZlBxYl9TaXNBQzhyc1R0RHR4LWcwblFVbnVxYXlkdGl5Nnp5aTZpblpEQ1VOYm82M18zODRhWmtzUVJIUER3Vm1SSlFod3FZUnFMLWVhSzFvYk1R?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-18T03:01:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/FYBW4J5V7JEWZP5PBX3OJUCBWA.jpg?auth=91da97aea390c862fa152ab8b7890dd3867817bd77de1984476ad28fd6b8b4b0&width=1059&height=670&quality=75&smart=true"
+  },
   {
    "titulo": "Caso Triple A: Notifican sentencia para Aquiles Alvarez, alcalde de Guayaquil",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOanJmSk84TXpJRGl0N0NCVzQ4NGI4NmswNXZWM29Za1pkX0R4UVJvS1dfR2hZNGRCdXh2RU56YnlYdFZMSWhPUUZGb2hJRXNMRnpTUTlkck9TNFNpaWpaUUswTHZ5TTY0S3l2QzRIcWc4WVRsRFBacEJUVHE4R1FadldGbGVQNy1TTU5oVDgwY3AxSi1uai1hYndHRTBwSEdaVmluX1g1MWNveHdvWWdEdw?oc=5",
@@ -25,6 +32,13 @@
    "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/02/6b104eee40c5b.jpeg"
   },
   {
+   "titulo": "¡Rival confirmado! Universitario enfrentará a Barcelona de Guayaquil en la Noche Crema",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHFhLTB0X1QxRnFjRDN0ems4cXBiRVh4My1lbHhlSWtQSHdjbVJKRWVCMk9fOUNkSl9FRkg4dGVDblIwLXZ2ekJmMTM3endIVGxKeGNVRjZlbktHMzZFSlFzdEpRRGZqQ2RBWks4SEtWLW9lZTV4ZElXZDJWLW9LS3pDWU5uRkJUWFRRUWF4UlVxR01uYjFyTklZbDJYRDRZQURTMnZlN3c4QjFqbGJRZzJkVGtZQQ?oc=5",
+   "medio": "ovacion.pe",
+   "fecha": "2026-12-18T01:54:07+00:00",
+   "imagen": "https://ovacion.pe/sites/default/files/styles/facebook_1200x630/public/articulos/2026/12/nc.jpg?itok=9fbFGeP3"
+  },
+  {
    "titulo": "Dengue y proliferación de roedores: Municipio de Guayaquil intervino más de 144.000 espacios",
    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNHdvM0lxZzllNVh6blNjd0ZsU01iWGVubV9VSU5ndG8tRUl2N0FkMm14dVFqenpQWEg4c0VvODVheUttb1NBY3ZJZlJWRW0zX0Z4UW0xUzNFelUtZldEd3VfNWZlSWZsNjZrWFNHQ1ZKR2l2dHVqaXZjNS0teElmNWFDd0Y3ZEV2TmxnaFFtdmZ3dE13bUVlVzgzd1p4c3JVR3NMNVNQR1hJUzRfNi1QSzFjYmNSaE84eWNRNXB2eUNuakI2Y3N1bXYzVS1SeXM?oc=5",
    "medio": "El Diario Ecuador",
@@ -32,24 +46,10 @@
    "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D14110F56514941701F161918524246731114-2000x1125.jpg"
   },
   {
-   "titulo": "Clases no presenciales se mantienen en planteles fiscales de 15 provincias para este viernes, 18 de diciembre",
-   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQa2ZnUU9BVTBrZHJvejZ0dVJJa2FjWE9sZEF6cmJ3RGprdzdPLXN5cWFHSGRmTU4zT28waVE2c0dLRlZfY2xlVlNiSkc0RW9xVTZkb2gzN3ZJdkZINDZkWWpUY051RWVUN3hIdXItWVZibjdzWW1YM1IwVG5KUW5qZnRrdTU5S0tmNzFxRWF6dEpGODFobFpCZi1KUlREN056cU8yZFh2N19lem8wVDhwTTBlUVBBQXN0allpSVVYSGlfa2tBMmJ4M2x0UFR3UldVemwyM21MOW56UkJPZE9zWUpoVm1qdlFWZkx5RDB5VG3SAYQCQVVfeXFMTTlQOWFWT0RRSWhwb2hTTlhCbGdOVVZCdmhJTzZ5ZVFsZm85amFrVVJVUWZDWTEwMjFoc2V4Q1pGMmhZM3ZVZWd3ZGRsRUNmeV80aTFXQXowOEExaGVvWEo1VjNtaGd0dHo2UTlSRGRpQkdoZTJiMUVxa1Btdk1zZ2NkdGsycGhtUVRiSFJ5VVBnREtMTnRCZVhBaWJRaEpMRjdadW0xN3FzM0JENVpSRGRZMlMzWVJaTDJKd2g5MWI3NVlhVkg3c1JNVUNiSHVsS3lRbHYzWWo2a3VtT28tN3MyRjBOODlxQm5UUENQZVVXZGx6VWhrN1ppZEtqVFh4bDBIZE4?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-18T01:32:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/EHLX2O73UBCJLKRRQ3GRCN4SVA.jpg?auth=ac903474914631feb1775254d89671b7b27de838659a1105b180ab798eb7c3ef&width=680&height=510&quality=75&smart=true"
-  },
-  {
-   "titulo": "Clases no presenciales en 15 provincias de Ecuador este 18 de diciembre: revisa la lista",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQVpHaHFkb1dSV1dtNjVvdWtMYXZ4U2xlWkhlTF81RnNZMXZma0VhWkFCUGRkYVBqTTF0UHVleTNXdGZyRlRVWXhtTmQ1dEttMFJkckhsNEF3cjhqcHRBUjgxcnhDQVVoTlJBbWVkTVNGaHNZNVV5OGNRYk1MRmhWNGxqdnowM1lIWFcxS0RTem9Pcnd3SmV1TGxzTmE1SFNEd0FESk1hUHNFQkZpd1VmMNIBtgFBVV95cUxQdmZialpuYWFnVVVCR2M3VnQtOGtDMXQ5Q0IzYlhzSFJJYV9kSXRkS0VjYi0wZzNucEhiSmZXRkFfakdIQ1hQZF9Ca1VJWmRLQzBscXhZcGFWa1lFNFptR2J5VktzZmdvNGJ2eWVsNzhkXzRoSnVuQXJKdWV4U1JIT0E5RTVtQXBtbjBsY2llX1N2UDVZa0tyVC1TeHZKUkVqX2k4RkRsUzVqT2hvaXppY05GNUdoQQ?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-18T01:23:05+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/files/fp/uploads/2026/12/17/6b248a53c039e.r_d.207-138-28985.jpeg"
-  },
-  {
    "titulo": "Planteles públicos de Guayaquil, Durán y Samborondón no tendrán clases presenciales este 18 de diciembre",
    "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWXRRbFRvajdsR1BDdi1rRnFra2lvY1hqUHctOVprWVlyM3VfUXRCNURWNDVuZ0RjNWNKRnJObzdvVjA2Sk5pR3NkYUg5aW15ang2ZlNqbFQ5OXZwTXFodDFmSi1EdjZ0N3BiTDRMZnF4V05mT2M4VGFzaWJVWFlVcHdsSmF1bmVNQmNxQks3WjQ5Y1RfOVZBTlZBQ191MkhWQmtpWFdYWjA0RHZsTnlXOC1VdnVHdGhJRzEwZ2RqSFhYd3JXbzNWdzF4R0Nfa3VqT1h5cUFEMDRqckVUa3pVbUZBb051bzA1T1d0Zjhhckp4eVdzajRLNmZqNmYtQ0k?oc=5",
-   "medio": "www.eltelegrafo.com.ec",
-   "fecha": "2026-12-18T01:09:20+00:00",
+   "medio": "El Telégrafo (por eliminar)",
+   "fecha": "2026-12-18T01:48:47+00:00",
    "imagen": null
   },
   {
@@ -60,11 +60,11 @@
    "imagen": "https://www.eluniverso.com/resizer/v2/37DK2ROWFFDU3PG5SKVRZ4PUVU.jpg?auth=e4becc28aeba90cf8bbd16a308cca2e7e12b051a171377cce2950a96a737efde&width=1009&height=670&quality=75&smart=true"
   },
   {
-   "titulo": "Guayaquil, Durán y Samborondón tendrán clases no presenciales en planteles públicos este viernes 18 de diciembre",
-   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcHBWTnFCc1ZqblFwTTJOZFhoUDZONUVQMEUxSFljZEgwVHhyd1Y3NTZMMV9XQ0F2U3lacElvcDNTTzNnVXZmUFdGWHI5eVVkSmJRZlJWZTFsaU0tYXBzUExhNTBLazZUTExMTm84QnVpMFNjaXRFaWtJQ0oyTS1zS0NUQWEtYnlXMUQtOE0xcDRnX0VFVVJPRmlWNlM3UHVrZkI3V2JjdGk1eUxzRXpmR3QweUpLbEZTQ3BFRUl4aEdLcnE1RzlSSVpvZkcyNjhnY3FwYzJRRnpMZmtwTnN4Q1B6MWt5NmNlTHVhZ2tTcW96dW54cjJ3?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-18T00:54:27+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/C55M5RNNBZBJVMJKZZY6URO35Y.jpg?smart=true&auth=64d5324b979c94b51a4fcdbe7cbca39e1ff7b66ae33e4641035de959ca5adb42&width=1200&height=630"
+   "titulo": "Tras revés electoral del correísmo y del PSE, junta Electoral del Guayas ratifica a Cynthia Viteri como alcaldesa de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMEdVbFNPclNkNUItem9kN2ZiNGdUbW5YbmItRmh2Nzhyako1T1MzaElwel9uR3AyWG9teXNaQ25zOFZwZkdMc3B3b3BKbGZ5Mk01VmhsMVd2aVFGeWs3NEVWLURLUVFqSk5XMXNlaTQteGdtczA2d0FILWkxbDVvVkpYMmtfX0tCT3d1SHNaT2ZiZEQ4WXQ4TC1NT2toUFpWM24zaERDUXVqcl9pVDgyTkJyM01INnUwUW1hRGxvNHVTZHhYSnNqcy1sVXpKclpRNDdzSFJPZHROX1dTTEd5WWxJSmZOdi1ldkxpYWFMSEwyc3FQeGhza3dUT0tmZw?oc=5",
+   "medio": "La República EC",
+   "fecha": "2026-12-18T00:50:33+00:00",
+   "imagen": null
   },
   {
    "titulo": "Feria de pirotecnia en Guayaquil ofrecerá más de 1 000 productos y shows en diciembre",
@@ -81,16 +81,16 @@
    "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/17/6b248012200a8.jpeg"
   },
   {
-   "titulo": "Resultados del CNE ratifican a Cynthia Viteri como ganadora de la Alcaldía de Guayaquil",
+   "titulo": "Ratifican a Cynthia Viteri como ganadora de la Alcaldía de Guayaquil",
    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbEE2WDE5bEEzT2JrSFd6NjlaaGZmb0t3QVFfdEh1V0wtWWJRNzJYV0ZEbkxxT0lJdFc0TV9EY2xVal9sNEhubGFEZ015UWZSWXp4dHp0U1V1UUpOVXpBSm1RV0ItRm5OWVJXRWJCMFBVSTNOdlJmOEM0VmNVempfQTdrc1U5eGhuNi0ydnFZdnFTZFJSOTREdGlVb3JxQ1Q2UURjN21nRWJEZGphb1BYc096QW5xbkNoQkxKY2lxckdTSTFvNHU5MldEaXYwTzFYbDRLbVZR?oc=5",
    "medio": "El Telégrafo (por eliminar)",
-   "fecha": "2026-12-18T00:08:57+00:00",
+   "fecha": "2026-12-18T00:32:40+00:00",
    "imagen": null
   },
   {
    "titulo": "RC y PSE insistirá en el reconteo de votos de Guayaquil y llevará su reclamo al CNE",
    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzhKV2lDWTVtbmlsMVNSLWh1bkZQUW9aUGNScWxBa21mRzdCb3JuSDZjQkZkZjVnZmJHaGVTRFJ5bGZpRWluTFNwTnhUbzZmamIwZGk3a09wbk1oQ09MQWREYVpvNkVSc2tCMUNGUFFPckY1bVQyTERoTXZ1WEtITGlpRjl3SlZINVd1M3E2ZkJ6S3dLcFE?oc=5",
-   "medio": "El Comercio",
+   "medio": "El Comercio Ecuador",
    "fecha": "2026-12-17T23:57:02+00:00",
    "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/6b0e0e0a78b28_gye-fiorella-ycaza-cne-1-scaled.jpg"
   },
@@ -130,13 +130,6 @@
    "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/17/6b245629ce334.jpeg"
   },
   {
-   "titulo": "El Niño al Día EC | 58 puntos inundados tras aguacero en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUW1jY2JkVDFTTkc1VjR3clhUNzJPVWtjR3V6cjdXeTk4V3dTdWktUU9QUm43bDhKcXByR1MwMG0zcDZueERlclgtVTB1bEs5azBOQXRRTEZ2bm9xTi1YaHNwU3BYYlR2OXVqNmNNUmZXRzRqRG9BcXdXZk9GTkhSLXdSSmdBSVU5UV8zd2hGS0ptVmR0SlNYZU1uYmxENWdqZEtIc0JXcUZyOE1nQXNBUGcxTGdfS2VNRkl3TEJMSQ?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-17T21:09:19+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/17/6b244f4f5dca2.jpeg"
-  },
-  {
    "titulo": "Correísmo exige abrir 315 urnas por presunto fraude en elecciones de Alcaldía de Guayaquil",
    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdC04dkJ3STNNdW1PMi05NjA5SFhvMGNqbmN2WmNvNEFRZzlnaTlNNG5sN3FSem91dWlPQm1MNlVFeFRlZzY3eEZKbU5Fd3h6bGdwcmpRZ0s1dEdHS2VfZExrOExVSERRQTJKRGRmWko4ZXFpZFNGRldqMjk0WU1TWVBNUU02Q1Faam5ZdXZ1cV9iUTJreDRIQmlFaTJoTlp0Vk5OVXJBLUNzalRLMDVTVmJLSdIBuwFBVV95cUxPX1JvTnNhSGgzUzZaTXA1TkpMZ2lRbDhjOGg0UlZOZWVlVmpnZHNFQXdYTm1PNjZfTWI3SXlaeTk4aHp1TXB4Ty01M2k4SDA2SnJ6cEd0Sk9JNDA5YkpjdjU0dXVsNF93M0tRd1FFMnV1TVFfWXZ3ekM2TUhSWWpnR0dpZEdMRl9UUEVyWl95MWE1RW9KS2xrQ1ozWFpKWGRkdHpHeFg0M1gwZ19TSW9PV00yNGJtY0wxbDcw?oc=5",
    "medio": "Noticias SIN",
@@ -158,20 +151,6 @@
    "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/17/6b244049079be.png"
   },
   {
-   "titulo": "Noticias, jueves 17 de diciembre del 2026| TA Noticias | Guayaquil | Central",
-   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS3VCMjNtQmczWjVnbHU2bXZzYWMxbUNXdmdHekRfVkRMY3BZMXMwRktTMjlIV3dXTk1YN2VBNFZrY3dGWVBEUFYyUHVZMjRXalNRaDVSYW5uODRlbXBUUVBWYXNkeVVwRXVKckJvTjNwRUJnZW05N3ZvZS1wNWRLejZSMnozRWxtaTlpQ3ZDdHJLR1EzLWd2SVJiRkthMUVmb0RWN0xMelJpNnZaZ05XdXA0Ri1ra2NBQkQ3ZzBycjZpLVN5c0Z3Zw?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-17T20:24:27+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/17/6b2444cfd8007.jpeg"
-  },
-  {
-   "titulo": "CASO UBER EN GUAYAQUIL: Freddy David anuncia acciones legales por difamación",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcU9nYTFCWUl6RGR6c21KT0ZHaVREdEFQTjZXSVZlbDh6VkRfSjJaQW9tSFRYZUJWS1ZTMHc5al9RbDg0eFBDbHhISWE5WHVwbDFYd2VjT2F1WHlIQWpvVjRFUTZ6MnJLN29YOWloNzFDNG1feGN5LUZkTlJoNm5FeDFWSE5yakRLVHdxcllCUDNLSml3Um5NWHU4WmJkc01telcza1NEYTI2Z3NpUUJXd0hBUERzZw?oc=5",
-   "medio": "Studiofutbol",
-   "fecha": "2026-12-17T20:24:06+00:00",
-   "imagen": "https://studiofutbol.com.ec/wp-content/uploads/2026/12/Screenshot-2662.png"
-  },
-  {
    "titulo": "Las fiestas escolares navideñas dinamizan las ventas de las confiterías en Guayaquil: comerciantes proyectan aumento en ventas de hasta un 80 %",
    "enlace": "https://news.google.com/rss/articles/CBMingJBVV95cUxPNUJOUGlsX191dlJ0YVhKbXFWWDdDck9sV01DSll1Wk1Tdm5GTkJ2cW1MazlsMWs0V0pCU0hOX2o0RGt3QmZiQ0NjVG9sblRFVktRU1o2dzNrWFR0TnN2TFJINGlqZVV1aFRwZmcxcTRsaFpmdmpBQ2p6ZzVUZjdxd2dsZVZoTE9rdkQ4b0FLX0c2MFZGZWJSN05XenBGQlU1b3JLelRybzFSdzI0OGxxRUc5YW1BdFItRE1pazcxMTltN3c2VzJoM3E0bVRuYUFhdWNaZUcwNmdvemVKbi1WRkRpV1RRd3E0X01WSm1qSTdMY3pSbW5xNWNxb05xQXhpRWRWQU1HazV3cWZETk1SZTVWV3NEaFl6Yy1aekZR0gGyAkFVX3lxTE5WZjFQYVJ3bGNRWWx6QXRvNzZzMWRNeVdXenZYSjNPTGtyTmZQUFpJWnFoNTFmZko5UGV4OEo5NElfajNKUTdvUmpjT19DQ2RiYURzaWdwdlJxQWpOa3FHUFJITGFic2NETHludy1FdVZsV0x1REYzRjN5ZUNZRXhUaHNudWViOHB5S2duQ0M3eF8xR05lMEJxNzIzZXUzR3EyMFpZNTdVb09JMWJxNjVnQUozUDRXUVVSa2dWXzJSbGRFR0FIV1JYNC02aDNNU09PTUdBdkJrdXhNLUVfR2F6OFlUa284Q2hLWHJkamRETDV4UXNvOUxxRV9hdnFuZU9hYzZZTVI0ZWlEaERmNGRkSHN3M3NqQXlQWFVBVmlOc0puQmE5djg4REthSXBBeGMxdw?oc=5",
    "medio": "El Universo",
@@ -179,11 +158,11 @@
    "imagen": "https://www.eluniverso.com/resizer/v2/7LCMB7FKUBCULN2BN3RSSKAE6M.jpg?auth=537942184f8ede33ef0ef82b6d230df3fa2ac446387a6c3c4298719c525448e6&width=893&height=670&quality=75&smart=true"
   },
   {
-   "titulo": "Moradores del suburbio de Guayaquil denuncian cortes de luz y daños en electrodomésticos",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS0xMb2ZvTEliY3pIOHFYUmhBNExfTmRiSGYwSC1qeXRUUnNLcjVCUEhLRzBfSkg0VXNpelFZZk9DUVlKcm1talliODQtN0hhTzhLQl9lQ3dWOVRKd0xpT3A2S3ozUlAzTGJ2dHVQaVJiSzhzc0twTUpiU21LbHZWY2daN3VEV1lMSXBNVDZGOFhvdHpZb09XNFBSck1sdjNiX1RENlBsd29Ubm12SmFsdzRJcFhaM01NSmpzVWxR?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-17T19:16:21+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/17/6b2434f625fd0.jpeg"
+   "titulo": "Sorteo Copa Sudamericana: Libertad FC vs LDU, y Guayaquil City FC vs Barcelona SC (FOTO)",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX0JyVWU0TmcxZVN4UWphQ2owWEpzQkpoak9KSXFCSkw2UUpPQU11ZE5xaHN3LUlPWmN5ZGhOdF9OWnB3V3JMUHhmQ2U2UTlsaEtLZTlHM3FmWUx1VXYtLXkyUGJ6WFpIWlNpenVPTlVqOGtwemliNWJRZTh5eElhaXNRby0tZzh6RlVfUUVHSXhhVXR6Z3lmWW9Dd1cyRFVFREppbHhJYVZJQTJCR2Y5R1RQTXUxc1JhYXhISFNDTHV3d0RCclhGVg?oc=5",
+   "medio": "futbolecuador.com",
+   "fecha": "2026-12-17T19:24:53+00:00",
+   "imagen": "https://www.futbolecuador.com/imagenes/images/thumb640/4e5beca449b855ede9a522d971404897.jpg"
   },
   {
    "titulo": "Barcelona SC vs. Guayaquil City y Liga vs. Libertad: las fechas de la Sudamericana",
@@ -200,13 +179,6 @@
    "imagen": "https://www.eluniverso.com/resizer/v2/ED2WX4OMQVEFPJLECRMFZPHJM4.jpg?auth=5b8bdc029592a6c98e1de6ce03a229e512b69b77a2437baf3f1b9030fc200c6e&width=893&height=670&quality=75&smart=true"
   },
   {
-   "titulo": "Barcelona SC vs Guayaquil City en la Sudamericana 2027: solo 1 sigue #Shorts - YouTube",
-   "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9rTWNxdW1UVFF4Y3JPdVhYMmo3MVBvNjFpTVlUNnFuTEZrRkRWUnZqTWkzTlg0VndjMVNZ?oc=5",
-   "medio": "Howl.Link",
-   "fecha": "2026-12-17T18:51:42+00:00",
-   "imagen": null
-  },
-  {
    "titulo": "Comerciantes de la Bahía de Guayaquil reportan cortes de luz y pérdidas en diciembre",
    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV1RRSVM4d0ZFRk5Wa3AzVS1nY3V4WW1xTjVMUFNGeC15cHlxYUVGU0FnYXhkMzlpY0dVRGdJalhmX3lGUDFHY2FCU2hTZlVvSERSMF8wdU52S21CQkFHM1NoTmFzOHFFdG5DeG1ZS1lsZFZXOEo2YjhwM2dpMWVXRmFSQnplb2YtRmRSQmJTMnMxaXAxZW03YzBJekxSd3paYWcwblRsWHJQRkdLZmRnSTZnbndHX1dEOVJYLWtDdFpvMXljdFdwRzkyZTJ6UGc?oc=5",
    "medio": "Teleamazonas",
@@ -219,13 +191,6 @@
    "medio": "Radio Atacama",
    "fecha": "2026-12-17T18:33:00+00:00",
    "imagen": "https://media.cms-mspress.com/production-secure-uploads/objects/829f23a8-a783-4158-a8fc-aca02c9a447e-extra-large-standard-q100.jpeg"
-  },
-  {
-   "titulo": "Exigían 3 000 dólares por liberar a un comerciante de perfumes en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUpLNjhycEhTRDZBa2FYTVlJSllqT1B2WUluSi1ObS1SVFNKUlBLdTI2c21CZEt5OU5Qd0FIVXFEQkoxRTI2QmRIT3Z6WEthOWdtV0hzSE1taHN6NWNqdzJHaEJrU0hWWFFkYjF3QUhiVEV3X1pLa19KSDFVQjV6TFE4cG8tOG8yNEhnSm43TFdsZkdrWDFjQ2d1OHN3dw?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2026-12-17T18:21:33+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/image-43.png"
   },
   {
    "titulo": "Gabriela Rivadeneira pide al CNE abrir 315 urnas en Guayaquil",
@@ -249,32 +214,11 @@
    "imagen": "https://www.eluniverso.com/resizer/v2/4F6YXQ6FC5GULADYMWPYLIH5EU.jpeg?auth=f55b616e17a43b172141c08d12a37afe3060bddcf6575e4f43c3f5caecc6f51f&width=770&height=458&quality=75&smart=true"
   },
   {
-   "titulo": "Correísmo sufre primer revés en su intento de revertir resultados de la Alcaldía de Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWjRhdlVuWjFQbVg1RlFGODZuaWVhdDBudGN2ZW50a3lVUE9ramgzUDJZN0R2cXQ5ZXMxX0d0LVBvZVdiNE9KY29yNEJLUVZDLUpDUXhRRE9RQ3dhMUpmVkM2QWdqbVJhbm04V1BsS2IycnJydVBZVzliOUxqbTRaaDZXRndyNDFlNzZlSllfbTV0M09TSVZPbFlHUXhHZ04wYTRmX2hjOUpEVjYxZGFmR0pRN3hrdmh5eUxseFNGd1FVOHdyZnJScWJXa0FlWlYzY1dLT2dBVlY5ZGFKUTJPbXRXUGJsSHQtNlctNlJEV2VlVVJ0cFVhTg?oc=5",
-   "medio": "Primicias",
-   "fecha": "2026-12-17T17:21:48+00:00",
-   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/12/17/6b24130f830cd.jpeg"
-  },
-  {
-   "titulo": "El Niño en Ecuador: lluvias vuelven a inundar calles en Guayaquil y San Vicente",
-   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQmk0UlNyREZkblluSGFCMTJ5clIwcldSOTBkUFRocE8tMTlzaWEyZldQWjl0engzODVUV3FUeWRaN1o4UGU1QjNqYU1DUGNDNS1IZXp1N240dG1pdElfc2YwY1JTeUVjcGk5OEpMdTFrYzU3QXg0WWpGYmw3Mk1wMjI3Nm81Mlg0SHU2SzZEZTFnZUIyTUxEcmF4b0hHMmNkNmRPdFl6ZENVWnM?oc=5",
-   "medio": "Primicias",
-   "fecha": "2026-12-17T17:16:55+00:00",
-   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/12/17/6b24182f0ead8.jpeg"
-  },
-  {
    "titulo": "Barcelona SC enfrentará a Guayaquil City en la Sudamericana 2027",
    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1hlcVdaX1NBUWlsd0NFRURiLUhiU2xYNzVZeE1FN2psVFBjTUlxSW95N05NMExacXI3emw5Qno4eFh0MjhtNHJBQzdFY0xTTURtYVhRbnliYmx3Y2JBalZaN0xDTjNadE1mVVZod1d3UmlndTVadzNraGZKQ3lNc1d1TDNacXBfUG5zSkc0XzFQQQ?oc=5",
    "medio": "Barcelona Sporting Club",
    "fecha": "2026-12-17T17:06:44+00:00",
    "imagen": "https://www.barcelonasc.com.ec/wp-content/uploads/2026/12/G.-City-X-Image.jpg"
-  },
-  {
-   "titulo": "DatoHavoline Historial inédito: Así llegan BSC vs. Guayaquil City y LDU Quito vs. Libertad para la Copa Sudamericana",
-   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYTU3YnZ5SlRHYTl6dklxWWxBMEtJdnRrOXN2cVFsN3ZFWWVBOWhaM1BQd1JCUVE2YjItNlFSVTJvT0FJZF9haThIVTNNRHBZT0hCM1FoVXNTT0plNl9PLUtJVXUwcDNOdDlJYk5IM0Nud2g1SnFfaWEydGtSMkdTX21IUjdnNE9EVXUxLW5VMkhyUmZVSnhfakl6M1d1RnZLWDlvWnVhYmVnUnU2c0VFYXYzQWhYdGVuUkVFX2tRc1I4Q2JONHdHaVBjRjQ3VVdfdDlFcDhPZE1MOFFjUnFSOEFpekVBVTJy?oc=5",
-   "medio": "Studiofutbol",
-   "fecha": "2026-12-17T17:04:25+00:00",
-   "imagen": "https://studiofutbol.com.ec/wp-content/uploads/2026/12/Gemini_Generated_Image_1103510e473f7516-1024x576.jpeg"
   },
   {
    "titulo": "Alcaldía de Guayaquil: Junta admite irregularidades, pero niega abrir urnas, denuncia el correísmo",
@@ -305,25 +249,18 @@
    "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/07/15/6a5831cdca5b3.jpeg"
   },
   {
+   "titulo": "Camioneta chocó a un bus de la Metrovía en Guayaquil y dejó cinco heridos",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdkVmQkRDMFBuU0ZERG41b2lGM0FPYWxWaXBINlYtTHFPcFVVUFRzd1JobEtCdllMVURLa3QybDU1ZFV6MlRjOHRPWnFiT0NWRHNWd2ZkVE00UGJ2M214Nl9NVm5RZHFzNVF1ZXpXRTB4eFdmU0dFQmx6ZmtGMWpGblluRmxFVExnTTBqRVo3MjN0OWpYZmdNV3c1NklLQ3lwd29KRmN1Rzh1RjVqbE9NN1ZnMUNUQdIBuwFBVV95cUxNcldXcjQ2UmtkakxyOThVU3JsSUs5RGEyRS13ZTZrS0U4THFNSVRUcE1DbTFpbndpQWhseFJTX1VzWmdneXlDT20wZlBzcHFtZElQSHlGYWR3SE9mTl9HVFVVZF9PLXdqclc1LU1zSndCYXg4XzlBcllUZld0NzR2dEZ4ZXBrZ05MeW95aFdTQnREWE5jVWlBRnBUNFpmRjNpSWgwOFl3a2NRRjVHcG1OTFJrTGZ3X3JVcVFn?oc=5",
+   "medio": "Vistazo",
+   "fecha": "2026-12-17T15:37:00+00:00",
+   "imagen": "https://www.vistazo.com/binrepository/1067x601/0c0/600d600/none/12727/ECGV/choque-camioneta-metrovia_2790669_20261217103707.jpg"
+  },
+  {
    "titulo": "Barcelona SC se enfrentará a Guayaquil City en la fase preliminar de Copa Sudamericana 2027",
    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRzZvZU1zdlQxTjhneURIR1NoMmRnYUR4NXlBcHRjcy15Uk5feUliWV9CRHdtTmxYYlk4djNsekVEVTNuNkVLbnk5QlpWZmJZMk1nMi03cFNRWnl4OExJVTZRbi04S3hQZng3RldYYXNFNnk1ZzNxNURNeVJSR0ZVbXhCOW50R1dJM01IcU9xSldIWmVieERial9EMTR5RjBIMThVZ2k5TWNxUWwzNzZZUlFuQmhNWDE3bXVuRTVDUGZIQ196QjZ3NEdkRmd1QlhIbXFKRldKb9IB6wFBVV95cUxOQmQ4WGVWWkZLTFJxU2RxUlR5M1J5LWM1WlBmNnFxZm9POGNEQWN0VkZNbjJHa2FOajV4ejNKS2FuSEllWTIzRlB5MGR2LW5WNmo2SWI0NFY5MUFQWFdVbGI5M2RYdGVkV05sTTJ3bXhXRkV2X0I1V2p6UTRaYVIwWXdkV1BfdDNoLTNIV2wxTG5ydmhFQm5Xd3ExeUxRN0RabjluY2lYVTJ6TnZJQVoxUlNRMklJSzRCSTBLWlBXb0xnQ0VWRlhOUVZJSVA0dUZvUGZNU1hWdXhxakdGWEtkRzRSV1RvNDVYbHBB?oc=5",
    "medio": "El Universo",
    "fecha": "2026-12-17T15:26:00+00:00",
    "imagen": "https://www.eluniverso.com/resizer/v2/PTPNR2V2W5DDLO25UOQAL4AXYA.jpg?auth=b4f72e7bfe0bb8a925b1452b511a5610595e760669c342af5559596e9c49e0b0&width=1038&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "CONFIRMADO: Barcelona jugará ante Guayaquil City en la Fase Nacional de Sudamericana",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNenFxUkctVlVvUFlXbFdDemdQdEwza21rMjlfRk92THNFOXRaZWxWenlUcU0xMEphalBvN1QtbFJXdGRYSEdHZ2Y0WTVRd2NzNm5BallFb2ZaaV9uN2RPY0N4VVplWVlub3BpMGlicnRvVDM3cGdSX0JwWlFYZHp3YWlnd1hONkxyTGVOZmlxWkJmVjQ4QlhVd1NqU3BTV3hxd0Z2NlZqRWs1ZHdsTVgwci02dllNMV9udEhoNUNpNEM?oc=5",
-   "medio": "Studiofutbol",
-   "fecha": "2026-12-17T15:17:57+00:00",
-   "imagen": "https://studiofutbol.com.ec/wp-content/uploads/2026/12/BSC-2.jpg"
-  },
-  {
-   "titulo": "Noticias, jueves 17 de diciembre del 2026 | Segunda Emisión Guayaquil | TANoticias",
-   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeTBDSkpvc01CY3ZmeFVIN3VYRkFoNHFWZmIzTHdiQnZnUTJyWnRZaG9zZ3cydDJXM3B5NzlMNXdtNDVVakZZcHZXUDZlSWVBandnZzlNQnE5X1YxN1N6SEMxcTZsbTdzcFI3ZmVoQU1xUUVzem0zZklLbVRlQkdDdXNQX3A2TXdTOXZQNThpc3hKdFNicEdjNExMZ0l1Q0hZUHBxZEhWWm53NW9PMWo3bVcxUjV5cjF5TWhjRGYwTTFBWFl6ZldfNXQ0Q3JfQUJMSGc?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-17T15:12:47+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/17/6b23fbc18e95b.png"
   },
   {
    "titulo": "Contecon Guayaquil establece récord nacional al movilizar 11.916 TEUs en una sola recalada",
@@ -354,13 +291,6 @@
    "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/17/6b23db3977351.jpeg"
   },
   {
-   "titulo": "Álex Anchundia: Guayaquil y las lluvias por el fenómeno de El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMURaYnQ0eFEzNUVKNk01enlPbEh1c2pPWWJVR0NJTldjSUJCUmJyRUVCWlN6c1lwTGp2djhLcThwWkhBQWVIMXQ0d0lsZ3RlVGhIeEd0TjRxMGNrV1hxT0ZQSzBGTElXTkxZdmZqT1l6WG11Q3lKV2Y3cHZ4R3liNXlDc01CNm1naUlKVks4LUYzcU5qZnpMWDBfMXlGT1N5UXNNSzA1WDhZaVc5SXZacE41NlhELVk?oc=5",
-   "medio": "Ecuavisa",
-   "fecha": "2026-12-17T12:34:41+00:00",
-   "imagen": null
-  },
-  {
    "titulo": "Cómo estará el clima en Guayaquil hoy, 17 de diciembre: siga en vivo el pronóstico para la tarde y noche",
    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZk13X3Q5Y2Q4TlUzRjRyanZwYWZoVktEQWQwWnZ4SGhMTzZ1T1JYMkIySU45dGI1R2NWdmtjSDV0RU9rMk1FTURnb2pGNmJFdnVXeVhkRWYwRGxPTGh2M0RxQjNXNUNDZGVWd2Jxd3JrSE9CQXh3VlVraTZFZEptYV8xQkZ4dzZ1YXdrZlNoclJja3BoeE5LdWZYcnNrWGgtM29tWl9lX3BLcWlfc3A4TG1NVHJGLUJmS19hTzk4eW90SlBISEEybkFJNmZqTFByQ0VMNDZfRk42OGVUd1VWbjdvcVMxU0xSd05j0gH_AUFVX3lxTFBIMHVVQVBPM0k3MWhZaFFxR3RDWjJWbTBtZExiX1dra1pUamdHYXJxV0wzSy1ZQTIzVm53UWJxN2FwNlVySVBlUTdyWlFZWnJUR1l3Zm1nYUVySE01b1lPVXJTb2RPUnVKbDQ3ZE0yWVp5SzJseTJtencxeUU4b1VaYUpVRWNDRjhxSGpaeTNGanN6cmdPUWdQazV4eFREdm0tTTd5YWVuZGEwSXI1VVVqUENSaE13eEhGWlkwSEFXT3FOU3B1VUhMSDlxTUFkSFFFdy1UbWt0a3JIdUxSUGxPaUJzaVczZm1Iak5qMDd2NmZpX0lhS1RxYkhoeVpEWQ?oc=5",
    "medio": "El Universo",
@@ -373,6 +303,13 @@
    "medio": "El Universo",
    "fecha": "2026-12-17T12:00:00+00:00",
    "imagen": "https://www.eluniverso.com/resizer/v2/KDWEWHE77REDLAGBQY4VGQI4VM.jpg?auth=f37cd421b18e63ad481fbd23ac139b8d8452d0f2be14e255da04a9e0cab58f2f&width=510&height=383&quality=75&smart=true"
+  },
+  {
+   "titulo": "Entre pasas y aceitunas: comerciantes de mercados de Guayaquil se abastecen para atender demanda de ingredientes para la cena navideña",
+   "enlace": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNSThvZGZzbVFsVlV5X1hIOHAxVnVSeURfNGNBYTJwQXNTaUQwekk3UkFVWUNNZUk3TDlXVGdhODJwOFFCcHBsQkFBN0ZwSVcxOG8tWkQ0T3ZpdUZta09TY3hxVzNSU2xsQW5YSTFTRGN3OEtPLTBsT0stZ20wMmR1UUcwUTNQNmhPNll0cl9uY0dlRDVwTFdZaWkyX0pwdHRrV19kaHJIQ3JWdTZRYVhjY0poWkZWSHRqOFpSZEtJOXRyN29XV3RjYjZicU9hbENDTzZ2c2tUQldhcUFBT2IyODdRcXVWVFN6V0djWkV2ay04MWxHYTNOVUJ6UzFGOC1FdXYtQ1VJVHkySE9abHVPR24xUnNpR3Q2Qko1RtIBsAJBVV95cUxPUlRETGRrQXM3R3hkTUt5Q21zNGtJNVRUNzJHTW8wSjd0TzJMQzc1aVlmVU1YY2RpdGhIOG96YkZSQ2x3eUJDYnNRM1FQTnd1N0ROVTBWek5rUlJVdEpMSXlSVl9vV1gxa3RJbS1ycllPV2RLZVdDLXozc1p1QlpZcVlxVEVCa0VpY0NtWWNWOWVHNDE2TW56MUFNbjFBZFZOVjBrZjhOUkxGdnJnemJ2bzYxYUluS3ZCaWpvVWVhb3dYa1RWa3lJYzl5cWM5SC13WjROMTBObHpBVndYX2tkTVFjRzk5enQ3blFJV0NKU09DNEx0VjBvbFRoZkIwM3FyUU1RbTE4cHd6MUVuOG5NZ0dTWnZkdDJJOGZjQ0JCWkZ0aHh3YVdIc2NCeEdIcDVo?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-17T11:30:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/QU4TXKCGERGTRMRYTDNT7ZCUC4.jpg?auth=eb4dacf73d0585fb4cbcd1455d1361eae1935c56994689ef8e54207745069125&width=893&height=670&quality=75&smart=true"
   },
   {
    "titulo": "Lluvias en Guayaquil y la Costa: 61 puntos anegados, 13 ríos desbordados y alerta hasta el sábado",
@@ -422,6 +359,69 @@
    "medio": "PortalPortuario",
    "fecha": "2026-12-16T22:00:32+00:00",
    "imagen": "https://portalportuario.cl/wp-content/uploads/2026/12/contecon-guayaquil.png"
+  },
+  {
+   "titulo": "Guayaquil registra 992 rescates de fauna silvestre en 2026: caimanes, boas y zarigüeyas entre los más hallados​​​​​",
+   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUTRJRHZQb2htY1Y4NzhpcjcwVm53RVdCWThwTUQ1U0xlWXROQ3JCdm5WdDA1TDVhRVYzM2JUQzltdE9oMjhSSEdVVE4yZWVHVmNVZ05kdVdHMC1YeEtPMHlsWFdJNlZmei0wWFdRWlE5ZDRKdEI2aS1fandpWXJSZ3lZbVlQbmp6aTBwRng2VDhEcmdMSUJqUjNOSmNLUXhPbVNyazM1STJZRXJwQngySzZicEpOUnlWdU1CaUxtZVptbWRUNWhrR1BLdzgwMVc4UHVTal9QaDNPWS1yV2dKZUpDUU5yN2RYUWt4cmZZbW16UdIB9wFBVV95cUxPWWVMR0lhSGVpNHd0UzZvUVkyOWxsZGF6QVBWWnI0QWptQUNqaTkybTZvME9aWlpBMXFtUE5tRmhhcWNXMUFFMVRxQk9MVGExT2xhYi1JRjVJNjhfemN2MzFBRFhETkpzU3BiTWVEN1N5ZXBPWHZvcUxTdGY2NEtRNTFuekZjcnFaSDNDYkJVYXhmZTRqdkJmVGhoUDkzLVZmNkpzMDNuQmszZW9YbGZoN0xrdHhZMV9jTExDc0VEWFAySDQ5aFF4RTZ2QWVSQzFNN2lKZlJQdWZlRTEtWUxEcmRST3JNczRfN01XTjBSY2xyZFA5Smpn?oc=5",
+   "medio": "Vistazo",
+   "fecha": "2026-12-16T21:47:00+00:00",
+   "imagen": "https://www.vistazo.com/binrepository/752x562/102c0/600d600/none/12727/OMID/rescates-de-fauna-silvestre-2790222-2790222_2790222_20261216153855.jpg"
+  },
+  {
+   "titulo": "Guayaquil, Samborondón y Durán tendrán clases no presenciales este jueves 17 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaVFmdW9BRk13WnhXVE43RmxvZTBTeFlFRTR5YklOUThhSHB1VGNVNWljOWxFYzhoOWZub20wYlhMSFpDVDNnTmFwNnFPRTBZMExsaThHd19QR2xfR2ZBVXFkOHpFMUxTR1diUmxYVUxjUmxGdVdqOHVmVm5ySUlNWXJkQUtKSHU5TE9kSExTYktoUm81cVRJU0dWUE93TFRIZk5qQUtvN3NyUW85ckk3VDZ5bGowcUNtSUkxQjRZMDg1dm1kTnfSAcsBQVVfeXFMUHdLT2xZeGNxWlFCTE5jd3dXQzgwS2tELWpUd3d6UEphR25CbVYyM1cxZnZmaER1U05uVUxQZ1ppaXBEd2FENWhPenMxZlYyM3pHdnFocldYM1hoVUl0R09kejNNNy1WUkQ5NUdKSEloUnVaR3lFZERDZ0lkVmZsaDRVd1NTUXA0REJQbWRqbmJNZDBUM1VQTXAyQ0dqR055N01kcUhUejN0YUpjUnZJMzg4LTZjckxIMzlFeUZ3enVLbHpuSjVOTFVwaTQ?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2026-12-16T21:42:11+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/04/6b133ce64564c.jpeg"
+  },
+  {
+   "titulo": "Lluvias en Guayaquil: alrededor de 70 sectores anegados por el aguacero de este 16 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSWlzZE9Yc1Y0X01VLWZRRnhQdXBvRU1IUDU2RmZyZWw4eTJsYTNxaGp0bDBZQk9UQUR3RUMwWU12WDZ1czI0VUZhVjUwTmdvSkl0UVZfQlFmMVd1RkJTWUF0RWJSRldwSXgtTEM3dnQxU0NxSGJoWjFOelpydXRXSUhiUjVWZHBUcFVucHM2T191VTFBcGdoVzdJcTZBRDZhOC1LZWduMDBDT3hRMHA2QUplWkJaWGh6cXl1NXhtYkItbVZIb1BSSnB3bGNTbFpzSE80YVJGdThqbzBSUkNwRHUtQQ?oc=5",
+   "medio": "El Telégrafo (por eliminar)",
+   "fecha": "2026-12-16T19:16:50+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Tormenta en Guayaquil causa novedades en 61 calles e inundaciones en tres barrios de Posorja",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM0hPVks4WFk4cTVyLVpzcDNVTnN2Y1lDMTBWUE93enVWTVZXRmRIUURaMC1MNjA3SkNXR2dLUEFqWERYUWd1S0lrWW9kUDUwbmZKWk9yY1FVSm1RZTd1Yk56QzNMM0NlaURWX3pKOWRFMGRJOTFjNmZ4Yjk0TWNCZDBxb0s3enh0ZnRRbVlodV9LX1F2dW1vU1FiUHpnZDhGY1NkU25sZU1QdG5PRHZBZU5kUmxyMzB0NDQzSnhZbDdWaHBaMkJVWVNYekpEaXBnZnk4ZURQTWgzTjh3QmfSAfIBQVVfeXFMTkN0MnIwT08wamNtc05Cb2UwUnpEM25NR2N5S3JWWE1PYTZFb2NvOU5RZTZTYVZDdWVCcDNnNElvLUJDZmljN2Foa2dZZnpvb3B2M0c4NzdXeXhRQmVhTHBGdlZXWnBMX25jekw5MUlQMDQzVE4zZnN4dHpCUEZFV2VmTl9hLUR4elMtSkZycjlaLTM0Y2hqMkxtSnM1SllVaG9NT0hrelpjN20zMnVNc1VRcWtDTHAxNnhWSnFNN1F1bkljWnlfUi01LW16bTBnLUxtUWtZcFl6Z2lBRFFDWHEySkhhaEE1SFB5SEhpMzJ5Q3c?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-16T15:41:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/YEBV5YYYZFCZ5OKQGW3JQGWFOM.jpg?auth=0633449093c79884bfcbb2f29c197d7eeb2469bd3f65fc419d1e90a5c09e7a67&width=893&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Tormenta eléctrica y fuerte lluvia en Guayaquil este miércoles, 16 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbjBlMmNUdnAwMDZfOElGSGV0b2dVZzBfX2MwY0lfWUprYTk3WW11TU5IbHJ4bGtRSnk2bEhIVUFaRmNqT19xdDc1bmF4eFI1MDdLRXh3VjBPVXZYMHBtem5vbTV3UUd1eFVOM2l2eGk5QmJZMHdRczBXNmcyRndpLW9DbVBvanBnX2N4VGlCaS1qUDdQdk5keDZpSDRKcURGZzMxQ19UODFBQWltY09pLUkyMkFnSDBERDJRX0VmX2pWWTZiek42aUNZRdIB3wFBVV95cUxQeU5POUc2TGpROXNuWGRSZkhGeXR0S0ZlbERqaHJ4QjlkcnZrdFNVUHZNQUdWUkp5OVA4NmppbHpxWFh6ZC1jdTRQdXlSR3pBOGdXQ0VyM2ZTYlpnRnFEdHItWV9oNWU3MThJUUZJd3cybjNlNVZrck82M09NNlZxUWpaY28tOC1UeXZTMXRlclJOQXR1RVI4VV94Qm8yRG5ieW9sNkVFZ3Q2YW9DSXdteTQ5U3pFX3dSNXdFbThSam5jdlFfcUZHaHB6Y2tycEpkRVYxVTJZZ1NzU3hHWVlr?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-16T14:51:36+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/R46LTGLQ65GAHL4T5YFL3UQ3CU.jpeg?auth=7b1b668068262853f771c45b8e5b628eea48dbfd88a72f5b07574e02337209f9&width=754&height=430&quality=75&smart=true"
+  },
+  {
+   "titulo": "Tormenta eléctrica provoca congestión vehicular de hasta 40 minutos en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaUpOWmtwREJlZU5uUVFUY21WRUo4Tmx2MlVKLTlGN21wdF9RUFkzMzdSWHY1VHlTalBNVzEwaVctZ0VYWXV0WUFtVEFjR0RjRHRDUVM5RVZTb0NOU05lUWRUd2VSZVpMZnZ3NGxFS3RSRUl2Y3JOc1QtY1ZLZGplX1BnRUJQYzkwY3JXcTZjQ3JvZnJLWW5WRE1aanh4MmNHTi01OVFRNWJHNmNpUUtjdmI4UUZFZXYxRFRpX0tudFBWblVVQjg3N1laenRKUdIB4gFBVV95cUxPV1RaaUxxdURMUTFTZUtzN2RYUEMwdGVBNmx2Rm16YW1FVlJ5WVBzMDFrNy12NWY3R3B0TU12RUxPMk9LUzVqb0ZSMzdraW5Ic0JGTWFYMzluNjFkQVppWnBGWEMtRWF5b1Q4UHBZaFlGQnB6U2FadTh0V3BpR093NE9PUE5lcWQzeEgwcTBsQndHRXJiTTNkZXJUVTludnQtdEMtTFJVS2QtZnhjRnpzRHVHQ1NPQ29ySDVMUkVrQ1RkdzVsTDY1SjRLMGdZSEY4ZnZqakpKYW0xUjRaemFQbmR3?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-16T14:27:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/676AOMD33VGCLKVE7EV3SBODSE.jpg?auth=56c9be6b930933834a1fd72526d69d2cfba72a7d6a71f5cbc8c6b11a83a3abbe&width=893&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "La Iglesia en Guayaquil moviliza a sus parroquias tras inundaciones que dejan más de 60 muertos",
+   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZENIR01uNVBRVWw3cXFNaHdsb2hNLW1sYU5vZHhnMl9GMzZ3b2pObDNFT00yWXNySnR1aW9qbEZoVVpUWlYtdkZlMUdTeGZMTkl2amdVVnBHQV9JSXBWY05SeFBRLWswM2hDWG52VmJVQlItNDd2QzBFc3E2QjhRbGhtcjJ2YUlsMS0wbUFB?oc=5",
+   "medio": "EWTN News",
+   "fecha": "2026-12-16T14:05:00+00:00",
+   "imagen": "https://cdn.ewtn.com/v1/dac13f0d-8156-4c50-ab9d-06b34828efad?f=auto"
+  },
+  {
+   "titulo": "Videos: Así amaneció Guayaquil tras las fuertes lluvias de este 16 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYUwydzNpV2dpV1FvejRuYmt4MkVWcnY5REVZcGxQZkZRX0JFLW5IYWFmVUdRY3JhdGpsT2FyMVlvd0lNaFhzZDQ3VWowdXRwTWUzTDZzNHdOS0RETFlNUDVyb3hpVlZ4eVpIbjJod0xfQkMwMUUzRHk3aGxOS3k1TG1uME5fT3NZbERURzV4VWRMamFVM0tJT2xNcWtvY2VLWmQzaVBSVEJwenhITFlYUlpOY2Z6UzBab2l1dDZwY0x5NzTSAcgBQVVfeXFMTW51alpCa184MXhDd1k0RTl0QzRjd3NOYXF0c19DYlY1UFRWLUU1cW5oMmQtdDNNTGltUFJxODRNMnVmT2JyRUN3d0FyaGdxeEF6VllvM1M3cmVscHpuZ1hEVFhhaHZIbEJCT25qbEFmOFNOUE8zYTVEU3k0Q2R2NnlEUE1FNk13RjNFQlRDcFpfYmNYeXpXdnY1S3FHSjkzd3d2clV3dmRMV0tsWkZrMXA1amEtSTNQRUM2bXNXNzRHRjZRbnMtOXY?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2026-12-16T13:49:47+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/files/fp/uploads/2026/12/16/6b2296dd58433.r_d.684-619-9375.jpeg"
+  },
+  {
+   "titulo": "El ‘Milagro de la Navidad’ congregará a niños de Guayaquil y Durán",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONUJyX0JxeUtPaVVhU1pSVmJEWlR4cUE2b1NxQkx0VDI0a2Vjakhxby00RmJlN1AxRmcxajhhb25xYlEzMVNQX1JNeV81eTU0d1hITVJYZEFvSVBpanFhbmV6QU1OMHVOc0pJSFZCdGRVLWRaRmhBWDFoSGRoalpKT0RqRkRwelNqeFNjU0E2UXhpWWNhN0QwUUpNRGJlY1VNNEpsQUQyQkVZM281ODhCTVlhN0V2YzFW0gHMAUFVX3lxTE95TlJJYVdrM2JYZTgtU0E1cC1wbUtwLTV4Q1ZkRkRlaVdheG9MSm9DRkpnTHhsM1cyX2Frd1VQXzl5WUh2Y3l6RWcwcmJYMmlLbTRzMXlDNE9aNjdwZmRFdDFqWk1EVXRnanFMdVRiMk1xOGtHa3dmdnRqYjVudmFrbXRHTTNLRVlQdk1NVmxObGhzTXY4UVpnU2htQlRzUWVxc0ZldElUSFVMSzd0Y21fMENiaHZpY0JhaUtkekVDcjZwUkhsZUdlcnpCZg?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-16T13:30:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/HYUTCLHQHRGDZM734UQRHUZEGA.jpg?auth=9f25540caab0231245ebe209bd098a15ca609fc02bd0b85caef12a25b2fb2888&width=893&height=670&quality=75&smart=true"
   }
  ]
 }
