@@ -1,8 +1,197 @@
 {
  "zona": "ecuador",
  "nombre": "Ecuador",
- "actualizado": "2026-12-19T09:41:53+00:00",
+ "actualizado": "2026-12-19T15:13:59+00:00",
  "noticias": [
+  {
+   "titulo": "Sucesos: Intensas lluvias en la costa de Ecuador causan al menos doce muertos",
+   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQUUtNTc4SDFPTEtfdkVzV3gwcnhYNm5URGI4amFDYkVjVElrd1NjZmcxanAwSUhvS1BHdDVXNk1HN0NwZ0h4aFNhaUI5R3I4blYwTFczaVI4R25fVDY5TUVLbW9xdGVrNVQ1VmpISVkycjlvRWZIaHNtd3NNZU5yQXY2MlgtMGZUTGlkX2EzMHg2NjQ?oc=5",
+   "medio": "La Región",
+   "fecha": "2026-12-19T15:07:00+00:00",
+   "imagen": "https://static.laregion.es/clip/f28ecfbe-8248-47f0-a9a6-3b1a44b57e0a_facebook-aspect-ratio_default_0.jpg"
+  },
+  {
+   "titulo": "Estado de las vías en Ecuador este 19 de diciembre: cierres y restricciones por las lluvias asociadas a El Niño",
+   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNTJYSWFFblpDQ2hwMGxIcFM5NVY2VHZmLW9uMWRtZHJfOTdlaE5ydXhGY1JhcHZLc0liT1ZDbkd4TjNPQUhzckY2QTBTaDVxV1NvY3NFbHpJb3dMa0I5WENWd0Y1TUZTbmFXWHdXektDWXN2V3pWaWUxQmdtaHZxaVY1ei1pV1d0dzJKSGVrb25GYWNnc0FOS1g3X01BX0VrRHZRQkZsYkR2V09rbk9QdVNaSk5NSUdBVEFEdDhEMDJrUmVpbmtJXzRoLU9KYXV5RXBGLWQ5SVh3bTZJY0N1SEdDWERyeVhJdTBITWtJeFZZWjFBX3c?oc=5",
+   "medio": "Metro Ecuador",
+   "fecha": "2026-12-19T14:44:16+00:00",
+   "imagen": "https://www.metroecuador.com.ec/resizer/v2/HTAI3PTEFFAELMLZ6Z7QFCNGFY.jpg?smart=true&auth=339a78ceefa1d411dfba0554de1a7f8479757a2a63ae767562ab734afa091a3d&width=1200&height=630"
+  },
+  {
+   "titulo": "Las inundaciones en Ecuador dejaron dos niños muertos y obligaron a declarar la emergencia nacional",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0h2SmFyUmUwS05rcDBLbjJFYk5WRXJyRTRYRFdfTkE3YjNCcTJ2a0YyZ0E1cWZNZUNDaDRiYlJ2M2dCOUJlX1FsMUlwZFU2eVRMM041dllSX0RQc0ZFMHhRUGRLSTMxNE5VR1JOM1EyZlFBUEh2ZE0yb2dyQkNnQlRBUVZnTUY2NnBpUWp6T3hZVG9vUHh1dUNKNVlFVU52MFRpXzV4SGRVUFNaWDlwVmx3OGdWbEpMRWtZeUhKQXpkWXRkQkRaQw?oc=5",
+   "medio": "Clarin.com",
+   "fecha": "2026-12-19T14:43:15+00:00",
+   "imagen": "https://cdn.jwplayer.com/v2/media/mi1a8FfT/poster.jpg?width=320"
+  },
+  {
+   "titulo": "Fiscalía de Ecuador pide prisión preventiva y ficha roja de Interpol contra alcalde de Cuenca por enriquecimiento ilícito; se encuentra prófugo en México",
+   "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZFpvNUdxd0sxeUxCUmJyanByS2ludHd4X1hWMVJ6NGw3SzB6WE9tOFZkQWVXTUhQR25KRHU0dVhHWER1SDZ2ZEtTVkk2XzJ0aFlXdGxnRGpRaV9IWGpTMUxZcmJ1S2xDUnNxTmJSZ2dRTFBfME1DOU9XSkEwU3NDQVNkTE9HVW9sSTFHYVVWSzBEZWZRU20xNzI0cFdDVEhzQXFCY3NZdnVsOFRPaVRJb19iTTYxMXE3SkV0aE1jYXJDeTFiOV9DYm5qRTduY0ZlUHBHM1hMbW5tSnAxOTYyMGFySVc3b1A1WjRwR0t2YjI4TElRVDBidmVaZk1HVUpmVWxrNUpBMlpBUQ?oc=5",
+   "medio": "LatinUS",
+   "fecha": "2026-12-19T14:42:33+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Cuencana reúne las tradiciones del Ecuador en nacimiento navideño",
+   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYW9aNkw3U0ZuVVFwdmFzdng4R3FyWlJDd0lxZGFjUnRLajRHTGRrS2VOaURIOVVvdm00SmRFa2lzMHFkS0JDWFBaeVdXcjAtdjlJV3A4S3A0LTBCNkExRHlJYU04MDdxaXE5dUYxVTdEZmRmRGc5aVZaTFY1RXJ1SFdlaUp5QlR6MzhuMWdRcnE4Y21KTFE?oc=5",
+   "medio": "El Mercurio",
+   "fecha": "2026-12-19T14:38:51+00:00",
+   "imagen": "https://elmercurio.com.ec/wp-content/uploads/2026/12/Nacimiento-navideno-de-la-familia-Coronel-Galan-en-Cuenca.jpeg"
+  },
+  {
+   "titulo": "Al menos 11 muertos y 12 desaparecidos en Ecuador por las intensas lluvias asociadas a El Niño",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ0Z3dTJfYzhoUGVKUDZnbkVQX3VZVlpVTUVld0lTdEtPZU5iMFltbDh0M3Fqb2s5OWpGcS1OaGExd2ZLS082bU5IbEJRTGMya1hLYWJONXhUaUhyMjVYZTl2N2diVF9VMTR3azZPZDlNaGtBNFV5aEtrek93TGROU0l5SnFhY0Z1eWU3NGpud2NjUzAzdHN5Rjl0ZmU2dUI3dVdjdTNGUEw4WG9ETTQwNHROd0Q4ejRMWnduMjNyWGJkaFg0a29aVkN3?oc=5",
+   "medio": "QZ | Noticias",
+   "fecha": "2026-12-19T14:38:27+00:00",
+   "imagen": "https://n2.cdnartic.ar/4A2GwRFEsWhXETFSMCsG9cCrJQs=/1200x630/smart/filters:format(jpeg):quality(70)/https://qznoticias.cdnartic.ar/media/2026/12/ecuador_el_nino.webp"
+  },
+  {
+   "titulo": "Ecuador y EU decomisan 2.35 toneladas de cocaína en Galápagos; detienen a 13 personas",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPazEzZl84NWljVUZSSDdPeWhyenFNSS1WMlc3RFhUbWdmcHo1bTAtYS1lUWhUb25kQW1JNWNnR1Q4bm5oa3hEc21oY01EY3d1amlSMExyWFNDVmtzZVRaaTZZVk44QWIwa2xHYm0xSU9jZHBQWk1MelQ4cmZPejAzRk9nVVhoWmlGcURGcnhlNGRJbVBaSU5sN2Y0aEY5ZDhkZWtSUWRfOXlhblVGUUtwUlJXUU5abzVIbVJaUDNn0gHSAUFVX3lxTE5VVGpyM0VfZmR1emZ2Wm5FT2pjQ0RqQTBERG5FQmxtOThIVF9jcF9VTmFiemEzR0tHSHAxTjhFY0ZPUEtycjZHdzdVQ0JiS1lpNXB6YVhyQmVhVy1RRTBhNDkzU01TTUJKNWdBbE03T25LblV2bmxHb25hcTZoYUZ6Vi00X1c4NmYxYnBjZlVQSEFIbVM0QmFwVjVVX19zV21qRktsWm01eFUyM0tOM1c5VUhIMWNtY2RwWkFVbjV5MmdOcXlCZjdCVnh3T2U3b3dUUQ?oc=5",
+   "medio": "El Universal",
+   "fecha": "2026-12-19T14:36:08+00:00",
+   "imagen": "https://www.eluniversal.com.mx/resizer/v2/75P4LFBQ2BEUTCHXWJJPRB3J3I.jpg?auth=a986f03fd6a52506bbe5c7666bc6a941364afb9f3f48973054cd9e21eebcfa77"
+  },
+  {
+   "titulo": "Navidad en Ecuador: una mesa donde conviven el pavo, el cerdo y los sabores de cada región",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWdjV3ZPSHhrbDhJVDhyaTJPQnBPZ3huMXpiM1BlV05RZDdOV3I4OFBVdUJNNW5XUGdidVhEaDViQjFCM0FaVm1WUF85dUxrZ1FZNkdkVTBkUzgwWDhTRV9kUDF0R2MxQVBGX1pINURac3U5a3VwcUp1ZGpjZUlSdXVFZmRvTnZrbTA5UHdCcWx2THdjQjB1ZUxLTjNjRXBWSzNHT2x3X0dCUi1vaGt6eTdmUkNxRWgxQVMtdWxQaXNFelJkTjdWSA?oc=5",
+   "medio": "Nota al Pie",
+   "fecha": "2026-12-19T14:31:44+00:00",
+   "imagen": "https://www.notaalpie.com.ar/wp-content/uploads/2026/12/relleno-de-pavo-ecuador.webp"
+  },
+  {
+   "titulo": "Ecuador y Chile refuerzan la cooperación sanitaria para impulsar el comercio agrícola",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTnVTWFdtdUkzUVpfemRZQjhQTFBzN0N2VF94dWp6QnRmYWM4a0xBRnJ4dHN2cllfdDhJS2YtMnBrSmZQZ2dHd1U0SkNUYThRVnI2QnM4amZJVExfOWdwb29IZW9WTTNoS0xMa0hLWnJMWUFzSzBzWDI5X3FybEs1OS1naVhvVUJZZ0MzTVV1RnFoYll6aTZDN19RVU43LUoyRGJxSlpKMXlWMzF0SjAyYzZHX0FYenNqRVdjNEFmVHRXTHh5OTJJQ9IB3AFBVV95cUxOc1NITjdZQW43S1NSUWN3a2VTN3dsOVhYMk0xQktIU3gwcVBEa0pzc3o2dWpTTkJBRnV0a1dNeWZYQTh4eUgzT3VwU05mRUtqbVg0dzdhTEgzOXJ3VmY4ajVpYjQtTDBySlpZblZCemRKWGdTVFNWdTJDSzVJSFNyS0hRZjhpeXVVMzZObXF0SjlHV1N2dV9mM0tYN3JabWw2NzV4dnZScmZOYzlDLW0wMnFxaVFvNmpqRG5sM0Z1dGM5UFBsb2pCQThJcW95cWNpMUhPREdUTjZUaWlJ?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-19T14:00:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/4AWCPTMOGNGVFN35LXEPMVP3W4.JPG?auth=6f1c1164f28a42e232b6717015f4afca237ca01680e8317f6e88e79d13954359&width=1005&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "El Niño en Ecuador: Noboa anuncia bono de contingencia para más de 57.000 familias",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdmJxWFBOOENRb0JBbnF1bldmSFAxUUkya3RPeXpjWG1LZ0o5WW1NTnp6b2xFUEdoNjRCeGE0UUx6TnFWUXN0b2xDVmh6TXBfZ0JpY05la2hTenJRcV9HdlRKRVgwQi1McWxSX3FsQTZTemZMYUlycmZVWnFfTW54VUFzTUV3VVRtWDZYOUEyM001RnFaMkZjVVZLa0NDd1A1WFU3VlNaM1VyUGJXcEE?oc=5",
+   "medio": "El Telégrafo (por eliminar)",
+   "fecha": "2026-12-19T13:58:52+00:00",
+   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/49169964e90212834ed1afe69f99a752_L.webp?t=d3525d696c05"
+  },
+  {
+   "titulo": "Inundaciones por El Niño dejan 11 muertos y 12 desaparecidos en Ecuador este viernes",
+   "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8wTzR4eC1jVG1aSzAtNTByOEpwNzkyWHZSZjhxNy1wQmxBSUJhN0szWEFQT2JEbTlLbVBV?oc=5",
+   "medio": "Howl.link",
+   "fecha": "2026-12-19T13:55:26+00:00",
+   "imagen": "https://www.metrolibre.com/binrepository/512x341/0c0/1200d630/none/83989904/GERS/5bd9aff515c67b8c53a5018d5c8090496aeaed96_101-15301904_20261219031020.jpg"
+  },
+  {
+   "titulo": "Al menos doce muertos y 14 desaparecidos por las intensas lluvias en el centro de la costa de Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUUR1NEdPX0pwRGJQSFp6QmkxTlN0RFo4RmZRLUMzUWZvc3prQlFBekF0MG1jQ3RqY0R5NEl2cXByUzlYYU51S1B5QUYtSnVObERuVGFlcnI2NWFsUlNucWQ4RUVQcHg2a204Q1Y0WjdkdjhUdDdUQzZycDU2NTlIX0gxUl9uVW02UW1pUHVYNDM0Q29iNVZicmJnMXloLWxuQlA5OHNRTkR4Y2dpQl9VMFJ1R3N3MTlXSThXWF9JY0tjd2Z5a1F3eURnb0Mxb1hobWhKS2t1YVBqTTZnNzhhejlGRQ?oc=5",
+   "medio": "Notimérica",
+   "fecha": "2026-12-19T13:55:25+00:00",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261219145525_1200.jpg"
+  },
+  {
+   "titulo": "Ecuador decomisa 2,35 toneladas de cocaína en Galápagos con apoyo de Estados Unidos",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRC1PRk42NG82dVNRcGZJMFpUV0dFMFFSS21Vb3NLV2RmZGlicG9KVk9qMEFjLVE5MF85dEE4SExxSTk3R2FhSnE5Q2lrMVVabFBtb3dyWjJYVlU4dkxpbTNMLTNhOHR6UEJPaTNvXzBqRjIzNmI0SHUzelZhZ3hrLXV0OWV1Q0VaUU5uNlZFbTlvaENDeGthVmVMVnJUbmJUZ1FSQnY3QlpVa0ZNc094OEJ1em9IQXRvNDE2dW9oTkhKZDdQSHVINU1CbnA0ZEVY?oc=5",
+   "medio": "AlbertoNews",
+   "fecha": "2026-12-19T13:49:34+00:00",
+   "imagen": "https://cdn.albertonews.com/wp-content/uploads/2025/07/droga.jpg"
+  },
+  {
+   "titulo": "Ecuador: las inundaciones dejaron 11 muertos y 12 personas siguen desaparecidas",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNekxDN05jTkFTVkRaemJ2REhkS21zb0VGWDBoZ1RsR1ZscjN3OFJzZ3RraGR0Vi10SWxveWt3SE12TWZjUnpUMEtvc3dTbWJleG1qX2h0ZnhhYjgtM19WNGdSS0RtMTJPbzhNN21MM3lBcjBHVVVQdzQ0WXAyTmotV241RGVaSklYcDl2TTFIaXAtYzMwU05ZT000Vm5HaTlaemR5QmdwZGlwNzVnaTlyNzdWM20ybG4wTzI2bktkWUxDU2puTFRaVVZOUHIzNWlJcU1IeGhvX1c5bGVFSDNXanZ4MA?oc=5",
+   "medio": "El Litoral",
+   "fecha": "2026-12-19T13:43:59+00:00",
+   "imagen": "https://www.ellitoral.com/images/2026/12/11/kIYK_zDFT_1300x655__1.jpg"
+  },
+  {
+   "titulo": "Molestia en Ecuador: Gustavo Álvarez presenta su renuncia en Liga de Quito y se acerca a Independiente",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdEFpOEhpb2F0akZrRmYwTU9pUWVWRlg3bGxhSU5nQUZLWnU5ZldXdmdMVU1Qb2gwZGRfaWJSSDBWZkN1MXJiTzNuM2xRT0xSbGJ3MDZBS0VhWHh3S2RtOUVoaV9TVVNwOHVhMTJ1dm1VV2gzWG5CNGxZUVdmZnZ5QVpPNk5tNjh4Yjh2WVgwY2ttZ2V0d05zQlhGamNSMS1oN0Fzdm01aW5JWW1TWDdXNjNwUE9vU1FWWXFTN1RHekhFUU5iQ282bUpJMkxQSUJjTkp5S1I3VHdRRWlNQnVPZmZUNNIBhAJBVV95cUxOd1hDZ0FkSUVxc0JNaGNTc0RKa2VXazEwMVo0N3kxNnozVTU0V2ktWGw2ZFlPZzdWRHphd0V3OEZLX1ExQWxBTUlnNnU0OFpyaTZpZUtWeFp5VVBITUtJLXNPU2tRSWRGVHNCcGl0RXdYWlVXcXVJaHJGRTV6elFCTVhMUkZqRnM0ZzR1ZFJKNXFxaEhaRHYtekNPdUlmVGhXZVRyY2tuS290VHQxYS1DNDhtMlNwTUVUQlVjeFFLbHVBRkVDNG1FcnU3MFRkX0t2b3dfNjNfUlZKS2MtalJ4X3BQaUdzMWYtTXpjSnYzZkxGYXF1amNtT3B3QVFIOVh0NjE3Sg?oc=5",
+   "medio": "La Tercera",
+   "fecha": "2026-12-19T13:42:44+00:00",
+   "imagen": "https://www.latercera.com/resizer/v2/TJJQBMJ4KRCOFDSUNEYUACIQCM.jpg?auth=bbc0db5ec89940d0cce137fd435d85c90aca64a5c2d5bd8f0d25e05597502323&height=630&width=1200&smart=true"
+  },
+  {
+   "titulo": "Al menos 11 muertos y 12 desaparecidos en Ecuador por lluvias asociadas a El Niño",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMHcwWXhadjlkUko0T21UNHRHemF4S1NobzY5LXFqRnA4TFdydTQyQUNVUHpPdWpZMzJoOUdxOHZtRDlxU20ySkhDYTFZVUVyQmh4MjlBUXFyR19lRUFpUDI3Qk5Gdko4NDJCWXQ4R1hPR0xPdndPaXJiVWtwNlFlQUl6RWJNenp2UDk1OHR6a1VoMlJTWGhNNG1xNVVBNEJpV1dCSktUU2xEVk1wN2ZSazg1YVU3b09TeWZNdDNaUllaTzcyTkh6ZUhaV3Iwandq0gHQAUFVX3lxTFAwdzBZeFp2OWRSSjRPbVQ0dEd6YXhLU2hvNjktcWpGcDhMV3J1NDJBQ1VQek91alkzMmg5R3E4dm1EOXFTbTJKSENhMVlVRXJCaHgyOUFRcXJHX2VFQWlQMjdCTkZ2Sjg0MkJZdDhHWE9HTE92d09pcmJVa3A2UWVBSXpFYk16enZQOTU4dHprVWgyUlNYaE00bXE1VUE0QmlXV0JKS1RTbERWTXA3ZlJrODVhVTdvT1N5Zk10M1pSWVpPNzJOSHplSFpXcjBqd2o?oc=5",
+   "medio": "El Chorrillero",
+   "fecha": "2026-12-19T12:22:37+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ascendieron a 12 los muertos por las fuertes lluvias de El Niño en la costa de Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcVNETFF0X2E3Z21kcFNoMmlKamRuUXdJZ2ZwdGZ0ZnhNcE9JRHVLdGRYd1lwU3VXRE1nNUFESzZrenU5WFpiNDA3N1NCWktLZFdVZVkxSTdzSHFDaTV4UTV5X2djRzRQVDBWcUZaUjhwNnFfNFBRVHE3ZUhva2Yxb1hDN0tXN3VSTm5wMkxteVlmX2t3VUlZUlpaWmZjMlNSc1A1V3k5TFVtMHR4bTh6M0pnZDlORzJ6a0phS0JScF82UmgzUEE?oc=5",
+   "medio": "AlbertoNews",
+   "fecha": "2026-12-19T12:19:34+00:00",
+   "imagen": "https://albertonews.com/wp-content/uploads/2026/12/agua-y_872267_20230324075648.jpg"
+  },
+  {
+   "titulo": "ECUADOR: Tribunal exige a la cárcel de Santa Elena las…",
+   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWVFOZXBTOG1CX0o3THRxREpQaDhvQkVnMlNLbWZMS1JIOG5xRFU3aDhCV1kxYjY3U3ozaUFEVHluQ2hHaHJWTlZ1cGpXZTVSZ2dHdml5RjUwUkF2emU4Z1AweUc3NEpNTVA3cFVNQlhvdTNzdTFOdkpfYnVXTFVQNl9XTzBaOTVjWG5SWEJ1NzhoMm1nMTNkdmlNbHpveTJtV01SWHE0b2VMb0I1eDl4SkNuaHRqQ01kY0hWdDlvblpNYUthb1ZSSC1mTGVLUkNlRDZ0ejBNOTY5WWExNkh2ZFlncTA1Q1c3?oc=5",
+   "medio": "Prensa Mercosur",
+   "fecha": "2026-12-19T12:17:40+00:00",
+   "imagen": "https://www.larepublica.ec/wp-content/uploads/2026/12/HZICNmCXYAA3BwB.jpeg"
+  },
+  {
+   "titulo": "Al menos 12 muertos en Ecuador por fuertes lluvias asociadas a El Niño",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSlRWemtCMWRIdk1NcE01NG02bmtpd1NRazBjSjRCLTJaX0lOTFFFVEU3YUtkUVhNU0x2VmtPZEJBU3NCbTNMRktlZEQwWWFuaFRTZ1RVcjQ3eDRWaVJOWXd1Q0pQSC1nMlR4QjFJQ19JX2wwRjhjOGJ0SFlaN0ZLZjQ4VDZ2bFNmOHMxWXpoWTdqVEJ6d0xadnVoR0RNbk5yd3lCSXE1d3oxRGZv?oc=5",
+   "medio": "Diario Versión Final",
+   "fecha": "2026-12-19T12:13:52+00:00",
+   "imagen": "https://media.diarioversionfinal.com/wp-content/uploads/2026/12/94nJ6W5G-image.jpg"
+  },
+  {
+   "titulo": "El Niño recrudece en Ecuador: cifra de fallecidos sube a 74 y hay más de 70.000 viviendas afectadas",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxON0xZZWdMV3VvdkVVQzI5X1ZCQV9seG9lYTc4TldETmpEVGVPdWZzMmFqWEpidk1scU8xandrYkZMZEhoNk9SV29ZWlpobFEtejZLeUFiTWc1bXljeUVER3dQeGUzc0VMOUxnZEZNY2R4R1lRZ3l4bzNMeHFnZ0tDMjdES1JGU0REQUtwSG1jQ3A5ZmRPZzVtUFdvWWJONzdqOTdrNndqN3RhVV9TTVAtMWhoQ3BXMmVmSGprSzJSNk9WOWpsTDZPRHlDOXk5amVkcG11OVhLN09LMThKTVpyUVhB0gH2AUFVX3lxTE82YkVkajA5QVBZS09WcjFyMTJfZ25oOEdWcGxwdlU0cUhDbS0zQTRGc3I3N1NaOTBBVjRzemtZaFRWbUxCbFFvaFg2WXZhbFJkWjlpVlZXYUw3TnY5bE9EZHEzLVo5RXdIenBMY0dlUHNldHNhdk1rWGlMZnRRWEFYLUxiQXFhZU00cXBJMEE0UFZxWlVoRkU1LTFqcERJS2Zha2RmSjVQTkdHMVVpVGd3U1ZURUh2VnBZWUt4elVlOWtKUDRfTlhEb1F0dVd5dmpIRmx2aERZYV9xZkU2UkF6ejB5LW9ZV1FRclN6SzdxV1FpRzAwQQ?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-19T12:05:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/XFTDQJE25REFZMMSWMDXZYFKP4.jpg?auth=3188e3d169983c55b43022354a0ff14119a11ed70078a8c6b72d5d7571de5a24&width=1005&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Exportaciones de Ecuador a la Unión Europea han crecido un 143 % desde la entrada en vigor del acuerdo comercial",
+   "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNU2xySkxTZGFPeXdIdzF2T1BDdTRmR1h4N0d3MHh0VmFuSmYxbU04S3pjbTVCdm40dHJpUnYtSjlyT3F0VjJNcUc5UzNBUXhubUNmY1diLTFxZGx6X0NkLVI2U0xfd3pET0VqcTRpLXJjcHY3UFdwYU5RcGszTWJwMGdTMXJHSXE5RFJ2blk4YnlnZVNiaXJ3REhIdmJPcGdWYkVHVjllcnpsVkFPWW5ZMTh5MG5QeUlfOXJVYWRIMkcxaTdQMFBMWjdyTWxWOUhwWkhVV3o0NTJ1Z1M3QWxGTU1VY3ZHM21WUThobjB1WTBEUmlSaXpmZk5YeDRDS1BsNENkdUl30gGaAkFVX3lxTE5WRVZiVGM4RTgxZlR0OHlVaWxjQ29xcUY3NlpRd3FKaUQ3NEdJNl9jT2FlTHRqWDA5d2tDYnB0Qm9PWU5pRXVrb3BlMVpaMHlHNnR6SWtkc3hia2lhVm9QTi1IZTd6SGNHV0J0R3kydDV5V1pnM2kwVUU3cGpuNVR1MjZpaW4xckU2cC1tMnZxRFZUZFd3aV9sb21YMXYzUkRZS09SUjhRSnA3ZlZqeF9XTTFtc0VacGRWQU1JSHFBcVJRZUJIWUxiNnVjREt1X0dJNWJkN1R5a1ZHYzIzUUVWMDhlNjFNb1pYbVMyS1dKakJZMnd0MEV5ckR0U2xBWnR4RnZEOVByMGpxdnAyRGU2RHZ5alpldXhYZw?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-19T12:00:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/FKMCAHHBQFE3FHL5FLPANVQQ4Y.jpg?auth=0fc2638edf7f8be8244731dafb9538ca8a2d606f405361b57a4394688682a3d2&width=1005&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Rafael Correa a DW: \"¡Cómo quisiera poder retirarme!\"",
+   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaUZlY1Jzd0lPTTRpblFfRkprYTV4US1HbU15N1d6bmRyRm1sUzU3VUlYdFI2cVNlN3didmNXNHNlQm5JQk04Y2hiNjRRYTF0OWI1SDYzcy1qMGhqSE05R3d2aUJmM3o3cmlLTTh0ZTFnZV9xXzhBZm5kd1pCaGtRRnJwVDNyZG84UzRlbWtvVms0Qk1LWjF0MXl30gGaAUFVX3lxTFBuYkExWGtlaXlSQ3hqeHVnVW5DOWdRaHVxSW00d3NGVWVDMFBIZXlvRHhocTRzUTRnSjJ6SEFTdnIzR2ZkTDBId2M2LXpSLWFtZjhSY0hUOUd4OWxNamFaZGtoeGN5Y3N4S0ZOU09pQnRpcjUzMGxLdk1ZMVVKOERPRlFCdWlBOXhNQUJHTjBqbW50azlIUUR6YWc?oc=5",
+   "medio": "DW.com",
+   "fecha": "2026-12-19T11:46:19+00:00",
+   "imagen": "https://static.dw.com/image/80261867_6.jpg"
+  },
+  {
+   "titulo": "Gobierno distribuye alimentos a afectados por inundaciones en Manta",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS0wzME5acElkMlF3NTNLTjJJQ0UzRS1KMVcyMjdPSngzQzQ2SzZrRkJSdHdPSlNiMXZGZEpKYW1DX2NSMS1zRlBlVFdiS3k4Xzcwdm13OVNBZmFKUl81eG9hcDRpY1hJNmp0dmxSSklMam1FdnVQRExBX3FKMmhTQW1UcTZSUVhsQmxHQVpLV01FZTN4S1RFbVpPMlZpektKb2FfTV9tSXFORGxnby01WVg5MWVmOWtpVWfSAc4BQVVfeXFMTzY4TEJhWW02UnYzX3N2U2x1aWtBaG1mcVRhR3UtclBjN0pqQXhUVTIxdXZJTmh6LUw0MVNEZjFMUnRmUWdsNzdLVzJ2S0MxZFNFSXFud19rdEZ1bmdFcEJEbnFRbFVDRTRrTXhWMzJraWtOMl80ZnJSVV9yOC1yeWNJeUlIS0tKNmppeWJsd3JZSFlrZFRoc1B0cHN2ZllMaWF5bVFVSkZfaXp0Q09ZbldGMmc0dUFVSFJiZGlEUTRfb3R3UDVWM1UyUk5xOGc?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-19T11:39:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/YOSXBIV3XZFQTOESNJFQENTNRA.jpg?auth=7888f7049092111d7ebbceb700871dbc395be6a44dc9818e8313e626b998b146&width=1118&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Intensas lluvias dejan once muertos en Ecuador y agravan emergencia por inundaciones en Paraguay",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZkpJSGJOYVViZmRTSzNrM0p1QzBEYkNHMVR4MmVfZTBjZGFReXJiLVBaejFSUUdPQkM3Tl9qTkNSRlhiemUwVDlfUmFBT2p3anVuT3BTM1NxUExFUS0yQmExMG9LaThMV0dRdWFBWThaUDNYLWNLNnFPOFh5c1RwSDhfazlmU0RSSTJOdGhydy1DVXFreUVscTNkT1FOZzZJaFFLS0VfcFFZczRsWUZ3V1NIY3Z6czB5Q21yZnA2TVZPNy1jRzhSMzhXaEljX3E50gHyAUFVX3lxTE9FeFNnS2hPaEhrV2hLQVFwLVVRLXJQa3lmY0tzLWJFQlBONkFwSWpsTUpISVZQQmlqcXA3bDVJaGJwbEtsc2h2RjVSVzRVbGVtemFDY1ZTSENOTUNLdW5lQUxmcFVRMkdKNTIzc3hqYjhSSzRENzZiSkZLQlpQSm1LT1U4TXJZX0I3ZXFjQlduQl9rV2JTVTFVUXRkMUVlVlhkeTk1RWRtenpnaVBEWGQyWE5sWDNDZFFPczdaUGo4bUxrQWpaUGlBNEFFZFZoY2lnVHV2ZXFISl92cnlSS3V4YnBlZnF3OEJRZWxWOUNsbjln?oc=5",
+   "medio": "La Tercera",
+   "fecha": "2026-12-19T11:29:04+00:00",
+   "imagen": "https://www.latercera.com/resizer/v2/AGAPCMQ23ZA4JE5KMTMBMD7OLA.png?auth=e047f9af1f388b3420ae29bb8e1d5613c52353dee52db33430ecdbd564e1d42e&height=630&width=1200&smart=true"
+  },
+  {
+   "titulo": "El Ejército de Ecuador adiestra a sus militares en el uso de radios tácticas Falcon III de L3Harris",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcVV5a0tUSUtJS0FlYUk3UV9RSG5kS0NCbEsxQm8xaUtySE1FeG9HN2pXVDJUOEhwXzhSVWwyb0h1SExRb2ZPeXFkTnBoLUU2d1V2TnBKSjhZcktqQUFiTHhQcm50aG1qZVFTS2RZb1ktZ3FPTWZfbjBRanctN1ptLXYtcnlKOElMaXh2OUoxb2h1SzFFeUVaNUpHclZTVzBjV0RFbjNyRDJtZVVCU2NuLUNQRGdMYmZXcWdWdjZZWndNREJyakp3?oc=5",
+   "medio": "Infodefensa",
+   "fecha": "2026-12-19T11:03:45+00:00",
+   "imagen": "https://www.infodefensa.com/images/showid/8276620"
+  },
+  {
+   "titulo": "Ecuador: Amnistía denuncia el abandono de las mujeres que buscan familiares desaparecidos",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUkYtM2g4Rm1KN2F5X2xJMFdFOHFNVXpZa3RqaXBYd0RVMUZTYXNjdVdPQVlFTWZvc3BCS2phMmNCRzd1YU10STd0ME5YNG4wa2FyNzBncUpNSVlwWW1SamFKREkxSWwxMWVNWFNYWGRheFRKNlY0VVZuT3ZjTElSaHJvWWJsZ1U1UWRFcHlvdHFCRFZhVW1IMEYzRllINnNObGtaQ3o0dzVtV2NFVVE?oc=5",
+   "medio": "Aquí Madrid",
+   "fecha": "2026-12-19T10:15:00+00:00",
+   "imagen": "https://aqui.madrid/wp-content/uploads/2026/12/Ecuador-mujeres-reclaman-desaparecidos-©Billy-NavarreteCDH-Guayaquil-e1797674514712.jpg"
+  },
+  {
+   "titulo": "Universidad Católica (Ecuador) vs Deportivo Recoleta",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVkdCb1JqRlo5WmJ3TUdVX2ZlbmpDUy1YMGZlMHY0NnlMYWNzV1JJTFVEZ0dtd1VUSk9sM19SUHRmQ2J4dW1pT0htU3BFQUZJbUpmbWZoWXZJTHVtejZXV1ZLVS1WcWxhMUtrQ3lycHI3MGdfOTUwUFVRQ0tsVFE2bVQ4TkU5YWdVcHlNRjFkT0tIWGkwc3d2RkJsdi1LWlRmeXJWRk1VRkxpenBvYzllS3l2dU51cnA5djd5bnhUYnd0N0U?oc=5",
+   "medio": "TUDN",
+   "fecha": "2026-12-19T10:06:55+00:00",
+   "imagen": "https://www.tudn.com/api/image/og/us/futbol/copa-libertadores/universidad-catolica-ecuador-vs-deportivo-recoleta-copa-libertadores-2027-02-10"
+  },
   {
    "titulo": "El Niño provoca tragedia en Ecuador: lluvias dejan 11 muertos y 12 desaparecidos",
    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWld3N2hQWXQxdmQtTlZzVXEwQ211M0kyX24ydkVqcHp5NXFSSkh6elBBcnpGNWkyNEpVV1VteGU4MWpKcTg2eTI3cnltcGl3MUVzZExOSkJQRVFKSHc0cGY1YmgzNl9fMVVPX3h4cEZaUHNXRnc5OGxHbWRnZXI0dHg4WUJ0dVhKM2V1b3F5RXRNTWE4Nm5FVWpOT0RwRVoyY3A2ZDBFa3pTTnZLbFoyYUFLWkVwal8xSG9ibXVfOHZtU1hVYlNOUWVNdEV6MEEwaUpOclJDckljczFI?oc=5",
@@ -25,11 +214,11 @@
    "imagen": "https://sana.sy/es/wp-content/uploads/2026/12/12-muertos-por-inundaciones-y-fuertes-lluvias-en-Ecuador.jpg"
   },
   {
-   "titulo": "Las inundaciones provocadas por El Niño dejan 11 muertos y 12 desaparecidos en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbGtNQVA4dlBPWkpoaC1NTV9JN09EaTZsNEpqb2RkS0U3anpucGxxdlN5LWZlQ2RtTklGaTA0N2xMZzlpeWZzY0xaT0NZLXhsOFQ3Nk5uV3pOcWJSWVNYaGtXNzE1UktmOXRLU3JlRnV1d0J4YzlQMG03TVJabkhIdFQzMUJ5RE1GazhyN3lESGw4UF94cGVvZ1FkNjhPVWpkaFlYdEFndVFMQkQ2Q2VBNjl4ODF6YjBCOXdLdWNYdDJidWPSAcMBQVVfeXFMUGxrTUFQOHZQT1pKaGgtTU1fSTdPRGk2bDRKam9kZEtFN2p6bnBscXZTeS1mZUNkbU5JRmkwNDdsTGc5aXlmc2NMWk9DWS14bDhUNzZObld6TnFiUllTWGhrVzcxNVJLZjl0S1NyZUZ1dXdCeGM5UDBtN01SWm5ISHRUMzFCeURNRms4cjd5REhsOFBfeHBlb2dRZDY4T1VqZGhZWHRBZ3VRTEJENkNlQTY5eDgxemIwQjl3S3VjWHQyYnVj?oc=5",
-   "medio": "Acento",
-   "fecha": "2026-12-19T06:05:04+00:00",
-   "imagen": "https://media.acento.com.do/media/storage02/uploads/2026/12/AP26323797555844-OG.jpg"
+   "titulo": "Al menos 11 muertos dejan inundaciones asociadas al fenómeno de El Niño en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0tGUDBkWl9KM2ZUSjdZQ2RzTFpXTS1hNG52UHYzUmdveXV0QVZEaUprbTl6b1hSVGdMeGJIekVyaWNqWXFIZjI0Y3JyejN4SGRYeS16SWJCUmowVzlkQzhHbUtod0tIQmdmQkJ4M1hYS3U4bzBkSWJ1YndHeHpHcmh2bkNMNGNqVVRUZVQzNDJoMV9RTjdiWERUYWw5WUlsZWZOSi03YW1ESE3SAasBQVVfeXFMT1JhT0VrN3RTTmxtOXlTUDlBdmtJWUtfWWE4clIzT243QkcwWm5TdjRxWTdFYnhpU3R1Y2FydjRweDFSNm9NSWNNRUVhTldPV011SHFTNnlqM2kzQk9HdnZzX2ZkWHdaX1ZvLUIxZFlEMFlnUWZ5Rk1pVlBnUXJWRzNVM3ZXeWdjQk5PWXpfaEVOSDJ0Zmt1ZnlSZ0lBT2xnS3JpbWVEYmZMMDRz?oc=5",
+   "medio": "DW.com",
+   "fecha": "2026-12-19T05:46:18+00:00",
+   "imagen": "https://static.dw.com/image/80220747_6.jpg"
   },
   {
    "titulo": "Ecuador: en Nueva York, la misa a la Virgen de la Nube cumple 33 años de tradición entre migrantes",
@@ -41,9 +230,16 @@
   {
    "titulo": "Informe expone la crisis de derechos humanos en Ecuador",
    "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdUZfbk1LNnVtdTBHNVVjdnk0ZmFFd2xwaEdtbXpMc3Y1TkVjTkdrOUthalZrS05mNS1EckFTRFlaMTBEcjJicWRwdmY4M3BaOTJTZHIxaTRmWThnQUF2SWppTjhKN1A0aktwem5JQXo5RlFHOEdFRTRGcUZTRFNVMHFZZw?oc=5",
-   "medio": "Rebelion",
+   "medio": "Rebelión",
    "fecha": "2026-12-19T05:12:27+00:00",
    "imagen": null
+  },
+  {
+   "titulo": "Justicia de Ecuador pide prisión preventiva y captura de alcalde acusado de corrupción",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaEhtS0pEeHZ3TENKbW9SaEJocmF1bXdBQUk3SXRlWjdsemg1MEhaT19QQXhzSkhDSDdBUHBhc2tZcFFQVkVsblhVUDgwamZqSzAzbld1bWZkdWFIcU82WENUa3EzSjlXUVhuRFNFMHZNT09ibUExZl9UMVpDMnFmNGl6akNmYmczZWRsNzdUaE5hOUF4dWdmNXdNbnVESUxmMkstRG5Jak5SMmRiSU5rdTJB0gGyAUFVX3lxTE9vMU82QXdEaDk5MnRwdmFLZjZWWWgzN2VTMFpiR2hGTEduQWJmX0dPbC1jMWdQOHpOQVFXcFJwTDVNTFpBNlpUbEkzWi1hdGNJcEI3LWpFMFdKdHVNb2xraENrUXRSc3FlOUd5ek9PZFhmWEloV2FZM2tXUkRLVHF0MFEwN2YxWV8tTGhmcXMxSWotMFNrbEFKeUlERUJRRnk4ZG95ckV1QjR4Wjc2dDBEYlE?oc=5",
+   "medio": "DW.com",
+   "fecha": "2026-12-19T05:08:58+00:00",
+   "imagen": "https://static.dw.com/image/74128163_6.jpg"
   },
   {
    "titulo": "ECUADOR.- Al menos doce muertos y 14 personas desaparecidas por lluvias intensas en la costa central de Ecuador",
@@ -56,15 +252,8 @@
    "titulo": "Ecuador — Ecuador: Libertad recibirá a Liga de Quito en Cuenca por la Sudamericana 2027",
    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeUNlMExpZ2pxblJUajdjcV9tVmJVOXQyVmZHNmpvTGFoUFFSbF9MdlBYRjBJQ29JZnc3LTBTMlducGxwckQzcDM4X3lKOHU2ZFY2Tm90dFdLc2VwOG1ZZ3lVVFczbWh6SmJfdkdrMGF5RWx3eHI3S20waTlMNHAzX3ZXb3dhOE5ZV2NHRWo5SWlFN1p6RWdITGQ4VkhLLU8xVmdoNG9OYWZzWWN3YUFRQzNTSktnZXFMTmJQU2ZIWkE?oc=5",
    "medio": "Prensa Mercosur",
-   "fecha": "2026-12-19T04:41:15+00:00",
+   "fecha": "2026-12-19T04:42:39+00:00",
    "imagen": "https://elmercurio.com.ec/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-1.13.14-PM.jpeg"
-  },
-  {
-   "titulo": "Italia — Ecuador: Tonali elige a Moisés Caicedo como su rival más difícil en la Premier League",
-   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSGZkSjVSNmxQUTYtV2FxZV9OUl9SUFhjOURKZzNlakwyc1lIdGx6VERDcG9WMExsVWV1WUhHcTM5ZFRrMHlCY0tkWkoxblZyRHVGZ2czb0U4TjRKNW5zOWs3Z3JCZXp5V2FfQ044SXFlcUJURHdMVTZjY0NodEVPTnFaalRsYnVyazRwVmJ6TUU5UGc3M3oxbUtsdV91NEwtZ25Ga0c0VUExNXQ3WTFobVRvTTJyTEJMcXZrQVBuZVNoZWV6Nk1PSTdR?oc=5",
-   "medio": "Prensa Mercosur",
-   "fecha": "2026-12-19T04:05:35+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/moises-caicedo-chelsea-5.jpg"
   },
   {
    "titulo": "Ecuador — Ecuador: cierre total de la E40 en Zapotal por desborde de un río y agua sobre la calzada",
@@ -75,10 +264,10 @@
   },
   {
    "titulo": "Inundaciones por El Niño dejan 9 muertos y 12 desaparecidos en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTZINXlleDVwYXFYblhnOUVFTTIwdVI4LWZYbmhBNDNpMHl5RkF5WFI5UDRwSVc4YUdHalNZdEx6ZmFqUXJLeXBWMjBxMVd2UzZZWk5ObWo1VWkzX1kycFhvX1RyTUlmc0NTc29aS0htYlJwc1FQS1Zla3oySndqeVlkbk9xa1JxaG1Dd0c2bw?oc=5",
-   "medio": "Yahoo",
-   "fecha": "2026-12-19T03:34:00+00:00",
-   "imagen": "https://s.yimg.com/lo/mysterio/api/7e7ff09b2f2aba517bffb5f1676db2cb481f4fdc0615fea23b8ed9280c0908db/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fel_economista_434%2F732535dc8025544d055a4db0cce4e063.jpg"
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRjV1d0pXeEhfek4yY25VaGt6a2Y1NnhlZ0RoaXppeGRzZ1BhLUlkcjJzaENRWndlUmI4czNOdlpja2lUQmF1X2NKcGRBU2RhY3hFYmpPaXd3TzVyMEFuci1hcnk5TnA1UUZMM29ORVBBR2E0U2hWQWFfLXdCVlozYmx6QW5kdUItU2tGWURwbW1HbjBHa3ZTMzN1WDFHbVh2bFBEWnlqUjkzVUw4Smt3bFUwZUJKSjEyNzNMMTZmSGZHbzNfUVHSAcsBQVVfeXFMTTJRMEZHay1PNTB5NFU3QjhocDhLdExQeTNTbDNWWFJpRWNaQlR6ZDNZMEFoSncxaG5GVzc5TlhoZXJyb19tamxHZGZQazVoZVREZkhyYVNDNHNseHhTMHIwc0RNZFNHTlNGeXpJREJnTmp3cWxHaUVlNzZkc0RaWkJ5RDE1ajAzeW9oQ21mcVBTUFdqaGJYMXpRTlN2eU1HOE5PdXl4S2JGRUZxdjFwbFVVTkM0VjBCdDhTdUJIcUZ5eWg0aWVLVGN0emc?oc=5",
+   "medio": "El Economista",
+   "fecha": "2026-12-19T03:34:35+00:00",
+   "imagen": "https://imagenes.eleconomista.com.mx/files/image_1200_600/uploads/2026/12/18/6b25f9de82c8a.jpeg"
   },
   {
    "titulo": "Ecuador: Barcelona SC estrena tres camisetas para 2027 con el escudo otra vez rodeado por 16 estrellas",
@@ -130,27 +319,6 @@
    "imagen": "https://www.univision.com/api/image/og/us/shows/noticiero-univision/este-domingo-esta-semana-con-ilia-calderon-presenta-una-entrevista-con-john-reimberg-ministro-del-interior-de-ecuador-video"
   },
   {
-   "titulo": "México — Ecuador: dictan prisión preventiva contra el…",
-   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUklYQmN5NzF0X1pzSUN4b1RSVEJnSmgyaDdIaUpnYl9xbjJEeFlTQ0Q4ZXRmZ0JyLWhCUkJaNno4X1NQT2JNalZmWEFwd3FHWnp4c3A1ZlpITHB4S0pza0I1REU1RlF2VFZ1dTZaUFhjYnNpSVBlTlNSa2NxT0dNMDd5dzVHZTI4S0U0U2tfa1lJa25fanJ0Tm1yR1hPbE9RalFkTFM3aDVtNEl6cWplTnFfTmF2ckdqeVlmazFNeWxaSHQtbld5a2JnMGVKRXBjTkpGcGNtZDdMdWtiUThKTXYwXzFabnRVanplTWFYZEZoVHc?oc=5",
-   "medio": "Prensa Mercosur",
-   "fecha": "2026-12-19T00:33:46+00:00",
-   "imagen": "https://www.larepublica.ec/wp-content/uploads/2026/12/FB_IMG_1797632484329.jpg"
-  },
-  {
-   "titulo": "Ecuador: Galo Lara vuelve a la gobernación de Los Ríos por decreto presidencial",
-   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU1k1ZU5XVGYxRzV4VmFZVFVNQVBjX2FHbzhKaHdIX1hpdGQ5VFJMUEowcm0zdEY5MXNFSWxuUGNVZDExQ3NsZU1WOVA4cFliVHJEQ05lNkhjWFdlOEV1VEN0Q0ctWHJUbUdickVSRDItOWRlQlhjcFZOS21hbnBRdjNkMWF2c0xmU2haYzB4NHpvZTAxTk9xX1RXRmlPNVZfNXJqSk0zWGE0Tmcwd0VnVm5WNGpmaXQ2?oc=5",
-   "medio": "Prensa Mercosur",
-   "fecha": "2026-12-19T00:33:46+00:00",
-   "imagen": "https://www.larepublica.ec/wp-content/uploads/2026/12/HEGCPS5XQAA2nzc_edit_1217697939458764.jpg"
-  },
-  {
-   "titulo": "Dictan prisión preventiva contra alcalde de Ecuador y piden notificación roja de Interpol",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbzVLRVdMSzZBYnZZTnIzeFBIWjBVVVlvOEY5bTN4bDZiMGdiYnVKaTNDbVJvV0dzVDZ3Njl2UEVrU1FKUEJ2bDVmdmVaNTBnVXZDbkJfcl8wbGg2bXY1ZVhHQWphb3MxRU4xeHZxSGtKcjhfZmpUYVNvNTNoQ2hobF9udXh1NDFRVHd5NGlzdlprT250dFMyTVJEOWF6bE42aUt0Y25XeUQ5MmVTT1QwOFlVbFdXU2VjMExVODl4dkUxRkVWQ0RHOWN2M0ZXZXhxLTFLbEFjbzlMd9IB9AFBVV95cUxQYnpIV0EtMXZURk9sZ21tQm9NNW5BcWZrNXZuam44bUx2TzVVaWFVOEZiVmpIX2dJcTFJdEQtQ1lhX1VDRVBDclFhZVBxOGxyczNfd2VTN3g1bC1Vci1FZjM3UzVjdWVrb2dld09VWGVHZnVmOUhrdEY3WEliT1FPeTd6U0tWRlhCUXMxeWRORDlNUnRSb0NhNkluOEs1REVhV3ZhMl82RUlGbHg3WTc4MEdsd3B1bXZrdUZ0MlE4Q3g4ckNYLTVBZk9vZFVIdFdyaHJlT3RyS3JCbzdlbnB2VjBVUHp3cndVSmptNkg1cFM5TkRl?oc=5",
-   "medio": "Infobae",
-   "fecha": "2026-12-19T00:15:00+00:00",
-   "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png"
-  },
-  {
    "titulo": "Siete muertos y 14 desaparecidos por inundaciones en San Vicente, Ecuador",
    "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOFB2S3VPVkkxeGZfZFc5UlRvTGlyUWI1allLazBvNTFSR25ZWTRpeG55VlpIdU5FZjVBcXVKLWRjM1Nyd0hUVGROM1o1RDZ2Z3YtN1NyZW5BSE03UWFLUEg2amlEZml4UkdUbklEM2RrVG1EaHhaSHJhSTRxSWx6MWhLaS1IejNrUnfSAY8BQVVfeXFMTlIyU1FFNEoyR19JOFpmSVVHT2VQN0N4bEVmWUpfYVEzTlAtLVh0YVhiUjRHMlc4ZjdDcWsxRWllMEZ3QkF6UV84clFQUXBSM3NyWm9nTHRiS3dDYVBqWXdSZE4yb0VYcWE5QlNfaDNjZW55dFNRRlotcDh2V25YSGVvVHA2bnc3RzdaZVg1eWc?oc=5",
    "medio": "América Económica",
@@ -172,6 +340,13 @@
    "imagen": "https://elmercurio.com.ec/wp-content/uploads/2026/12/consulado-e1797632674459.jpg"
   },
   {
+   "titulo": "Feriados 2027 en Ecuador: cuántos son, cuándo caen y cómo se pagan",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWNhZUR0YkNpR0VERG9KcUNXMHhHSXJWLTRsd0Noek1qa3g0R24ySHRiUzgwUG5WQUZad1dlSXpvdEY5cGZpdEtQOUQ0NVVkU2EwRmxSTWR3a0l1bHUxUlRZU2dBZTFTLXQwUXF0RGg1cm1pYXQwcFpxbGotcGxULWpWRGV3Vk5CZ2xreC1pcXludGJIQ05hOUFDMTRNdWRFRXlmc2g0elFEQ3QzNlZ3OVNfUnlHd1BnZ1HSAc4BQVVfeXFMTTNCZ0RORVFuTzhnWUFuV2tVYlY5Ml9DeGVkckFNNWF6eFZ1WDZva2pORzZzUkdxUWNRZ0VsZWF4Z05yUlQtNWNGSmZVYXduZVY5aDhyTkp6SmhiWXhCZU9nbm50bVIxd2lrZVlYSmZhLXpuSjZtY1lKOEtSYWplSFNJS0w4UWlNZmliNDhhWWhwSW5YTXpSOFFZbFFuTFNHS0tGajZ3Y3pSc1hKMXN3MXpjcEtnQm5MQUFNTTAtSFBia3oyS0xSWHBRQWdpanc?oc=5",
+   "medio": "Bloomberg Línea",
+   "fecha": "2026-12-18T22:55:28+00:00",
+   "imagen": "https://www.bloomberglinea.com/resizer/v2/MNSLM2XW3FHXVAGOSJQUJ2XHK4.jpg?auth=73bd2d9e6ea44c29c0816174ccfd9071db2c16ef9edf450d42fffd3f9302465a&width=1200&height=675&quality=80&smart=true"
+  },
+  {
    "titulo": "Ecuador cambia las reglas para portar armas en 2027: requisitos, permisos, plazos y sanciones",
    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZFFSc3ZkZEEtdF9oYURjMTNPZjZNUjZDN1dLeW9nZ1pDRWtIM2tQRFFMUWYzREFNRGh6LU85THc1N2NXM1V6ZnVjdGhqeHo2NXJuVnQ0eVh4RXUtYnk4bTZDaGtYblFKUnhUV2F3QnZhTHFzUFRHeHJFUGR6OUo4RlotdFgtTERLSWZGLXNRMUctQ01DMjhFVmlNa1M2eFpUMEkxMF9iOVZJbUtQUnBiS0hPdlNmU2dkQ3NsS054UDhWYW9LUGFfbUszS1FDQWpUX0g2eUJVdmcxZnBn0gHwAUFVX3lxTE04bEpidnBVZ0tuNWRGYlNERFpHUHE2MEZhQVlIVVdRdzFRZVJxVHdFZ0hKMkxDb2stSXVUM3VsbFJSOEFsWTd5dTNld01CM2Fwclgya3lPZ05GTXNDbDA5N0l2Y3R2dlpwdk85OWMwT29BYWJQa1p1SEh3UGc3N05VeDNoUlE1VUNXMnFzUUlzNkZXMlVPWWljQmFfX1dJSFVtZXYyUWMxYU5MS3VxX3VmWHlabnNzUEpHMkI2UGVucHVhc3NJRDduYkJJRjZLNkJPdU9yVjhoendlNXJxaGR1OFhzLVdkSUMyVTBDa19LVA?oc=5",
    "medio": "Bloomberg Línea",
@@ -179,11 +354,11 @@
    "imagen": "https://www.bloomberglinea.com/resizer/v2/W2RFKIEI6JBO7JLZSEPIPGWU5Y.jpg?auth=0d2c2502f7b47e6c5ecb25e0a49884471c8084643aed04a318f1c25d78740702&width=1200&height=675&quality=80&smart=true"
   },
   {
-   "titulo": "Rafael Correa a DW: \"¡Cómo quisiera poder retirarme!\"",
-   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaUZlY1Jzd0lPTTRpblFfRkprYTV4US1HbU15N1d6bmRyRm1sUzU3VUlYdFI2cVNlN3didmNXNHNlQm5JQk04Y2hiNjRRYTF0OWI1SDYzcy1qMGhqSE05R3d2aUJmM3o3cmlLTTh0ZTFnZV9xXzhBZm5kd1pCaGtRRnJwVDNyZG84UzRlbWtvVms0Qk1LWjF0MXl30gGaAUFVX3lxTFBuYkExWGtlaXlSQ3hqeHVnVW5DOWdRaHVxSW00d3NGVWVDMFBIZXlvRHhocTRzUTRnSjJ6SEFTdnIzR2ZkTDBId2M2LXpSLWFtZjhSY0hUOUd4OWxNamFaZGtoeGN5Y3N4S0ZOU09pQnRpcjUzMGxLdk1ZMVVKOERPRlFCdWlBOXhNQUJHTjBqbW50azlIUUR6YWc?oc=5",
-   "medio": "DW.com",
-   "fecha": "2026-12-18T22:36:31+00:00",
-   "imagen": "https://static.dw.com/image/80261867_6.jpg"
+   "titulo": "Lluvias en Ecuador dejan 63 fallecidos y más de 263.000 personas damnificadas",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMDZxbVpZbGVYZDlxWnVkLVVKN3hpcEFWcFNqWndoNWx4NllEajhwT2xKMTY1dUNuandpcUkyMW1rNVdrdGpNRlV2NzNCdTBOYThHNXYwZ2RBUDA2OVJERExwLWlTZC1RWTREU0FPU2kyblpWaDJmaEJFZGprSFpXZWNkeWE1cVJsSENlVXA1Y2RWQUtrZ3VXck8xZEVlWnN1WUstQ1RlQWNMX0gybWc?oc=5",
+   "medio": "Noticia al Dia",
+   "fecha": "2026-12-18T22:49:15+00:00",
+   "imagen": "https://www.noticialdia.com/wp-content/firewall/uploads/2026/12/v-efe-3-4.webp"
   },
   {
    "titulo": "Ecuador e Israel prevén firmar en febrero un acuerdo contra el lavado de dinero",
@@ -228,13 +403,6 @@
    "imagen": "https://elcomercio.pe/resizer/v2/P7ZXNANFP5HDTE4WLPEZNKXO4M.jpg?auth=56fa83cff08eed714e9a4b6e2b62491578fc67869d5c78cd8ae6635f2ba44219&width=980&height=528&quality=75&smart=true"
   },
   {
-   "titulo": "Asamblea Nacional del Ecuador distingue a la presidente ejecutiva de la Cámara de Comercio Panameña - Ecuatoriana",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdmUtczZwblF1X1F3d0oyallnZnM5d0RJTnBmaWlCdEZQOFNNM01QZks0ZmhhYm5uS2pteFN2QVFtSHQ5VFdSbktYQXh6Y1FlZFI0bFlzTTFJTnJYU3REUDJiSDROajRPS0JXcGVNSHhXWWxnbzdMQnp2elVoQTRoMV9sS2RldHZ2em1GdHl6alM1SWJETmlWTnlVWE9FRWZZRUpXZ1RhMzJzQjBTR0FFem9sV3VLNkVxajlNZUJvaUdCSW5ONmtONzRRVXphZGpjNl9V?oc=5",
-   "medio": "Revista SUMMA",
-   "fecha": "2026-12-18T20:07:16+00:00",
-   "imagen": "https://revistasumma.com/wp-content/uploads/2026/12/ecuador-panama.jpg"
-  },
-  {
    "titulo": "Ecuador integra IA y robótica a su hoja de ruta educativa hacia 2030",
    "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZeU1ia0JaV0xBNXFFR0JzTWFoSS00cGdIXzZqdzkxM2RDVjNwTXNVMjM0THBpYk9tMG10SFhkaHZoZmtqN01YZEpnZTg2bFRUamVuMm5RaGVYNlZGWGVYZ2FhSFd5VUFMWHdHZnBybTlzLXR2U2wtNnc1MA?oc=5",
    "medio": "DPL News",
@@ -249,179 +417,11 @@
    "imagen": "https://media.bolavip.com/wp-content/uploads/sites/26/2026/12/18145324/FrancoPosse-1200x740.webp"
   },
   {
-   "titulo": "Las pérdidas por créditos incobrables en Ecuador se triplican desde 2017",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNFozRzktZzQ0RWw3NllyWWk2bW1vZHNvdTBxS0RydUgzeVBHRU5EZFRJbUU2bDVmM25jM0pVM2wxeWUwMFVkSV93aHBVQ2EzeDVFRDJRMjU0dFUyMHlDZ1hOQ3RLemFtcVJQQmRxc0syRXVDbVhiSTJueFAtVlJqdGh0QUt3dlVNRWIweG9HOGhmdDhYLVNNWDZ2Qk5NMGo1N2tsaEt4bjB3bE5WUkFib3VMOFJJRFBYazktS09pTDZtYnPSAd4BQVVfeXFMT3VmWUJnZHZ4bU5icUtuTEJDMFJiQkp1ZjY2eDhLdm5lay1WeWxSU1ppUTkyX2pvcVdsOFZFTzVKUi03dEtvbF9ZeTZReGtwSXg0OE5BYUxnbjFNSTRFUGkybU8xNlZtX2pRRnlmTDJyMkVkOFAzUXhEOUhUMmFvUXNkUUtDUk92QllaZDUzS1huVnk5dUFqLWVLMDFxb3VDYUp6UkEzVlY1ajdDdTFfYnNCbllDVlgzTGJDNVhvZldnSVd5ZjlVUl90RVExUnhMVW1hQy15RVVVWi0tdnhR?oc=5",
-   "medio": "Infobae",
-   "fecha": "2026-12-18T16:16:00+00:00",
-   "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png"
-  },
-  {
-   "titulo": "Ecuador agiliza la incorporación de 320,99 MW privados a corto, mediano y largo plazo",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdTlNcy0zQVRUN0IwRVd4dmg5SHlIRHkxRXE1NWRqQWRQUFB6NFVTcE9fY1VGVE5NeldIQXB5bUlyRV93amZJYW9fWUwwSHFPZ2dkdk8xeVhQc293eVFZaFhzaGcxbTBIRkdOMU9zU3ZTWjl2ZG9hSWJCbUZzdmRpaVMzaFhrbzdJVkFvYjQzeW55N3Z2bmlSdlhaT19XMzhPQjR1Mnk2VEpiZ2lWT2tOWGdZaW91a0JQYXNRX2s5dw?oc=5",
-   "medio": "BNamericas",
-   "fecha": "2026-12-18T16:07:40+00:00",
-   "imagen": "https://cdnimg.bnamericas.com/IJNJtwzRGSaxEHPfsMSLBLEAvyxpOXPyHbbCHAAPpEBUeLYUWBIokWCtYXydBUOH.jpg"
-  },
-  {
-   "titulo": "Ecuador atiende y soluciona más de 124 incid...",
-   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOazlpWl8zLVNRS01VUEFBSjZua2k0X0RaMk5PeFh6RndmTXhUTktlVTRJaks2RXhaOGgxQWphR0JVM3paMWEyMzdvZm4xWHBXZi0tai1Wd0laTkFoLXFDQ0p4bTZ3Wk1VVEZoWFBRMTZuZXIyaXF6dnd2bVB2ZEJub1A1MkxhRVZvTTJ4anphU01mXzd0S1I3cmswWkNQMFFiRF9HNGFNQXdaSlo5WU84T3p0VXZIZWdGZ2ViTnUxSVFEVHJZTWlHSUptQWE5QlhUOGtKQ0VSS1Fwc24tXzR0T21mR1lrQ0o1T0FVc1dpYw?oc=5",
-   "medio": "BNamericas",
-   "fecha": "2026-12-18T16:07:40+00:00",
-   "imagen": "https://cdnimg.bnamericas.com/PxwqWJlMlnRukVvcFchgDYEggVRNoiVoRnRqNwRSclYOCzyieLglZdUGMsZinPzi.jpg"
-  },
-  {
-   "titulo": "Tres años después de asesinar a su pareja embarazada, uno de los prófugos más buscados de Ecuador cayó en Nueva York",
-   "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQTFFRWU5jcG0yaEE0VDVKazMxckJweWwzQnZOYVlIVGNUUXlEVTJQQjhXajFlcWduNWhHZzEzaVBjb1R3OTlIQ3VodUF5aWNEY0dqUjZPY2FCT1h6bjRodE9EMW5Ca1ZRaEFsMDAwRjA5N0lxQXdQSEJvX0VlVXFCbnVXNlA2YWhRSGxaRUppeXpyZ1kwWTRaZVdXY0M4aDBwTldVYzU4ZWVGS2hpbUs0V3pEZ2pha1pab1Y3QmlCdXZpNnZwZzlSUXpEQmZDMnk1dHI4VTVncWswM016ZzE1NEdsSngtX282ZzB4VENwNlZpejlFQlVhZEJFMzRoaVRvMGFhMdIBnwJBVV95cUxPajhfTlJSb2Y0bENDVTBhdlNTSkZZMVA1N3B1aXR4WDVIZ1JuQTBTUjYxT2ZubktyeDhfajMzZE1DZEs5TWNsZkZHQzNrU0xBVXpOQm5wWXVSZ0MtejJmQ0tUVTRSdlFWRDd5WDhWVWJibk5DM2EtaEsxclJ4ek9pNDMyQXlIc3ZPS1hvVnltdzFTd0V2YXFhdldWbXg5Mmh0U01NRjlEc2FXYUtGRUpvTVNJUGwwM3RFaDJKOVdZX3ZiM09sTXZ3ZWotSjBnYlFNVENvekdxT25kZlFNMWo2NmF4dGw0cHFzTEV5ZnJWUE9PUkk2MXpfX0xtU1ExaVdfeVpEQ0xfMy1qeVlYN1pXSE1BVUh6MS1VSFg4LTV3aw?oc=5",
-   "medio": "Infobae",
-   "fecha": "2026-12-18T15:32:00+00:00",
-   "imagen": "https://www.infobae.com/resizer/v2/42PIPHQKRZCM3PGFEQWP3NDUAA.png?auth=256e309b543fc5b1b892b72728a890ee0a4a039da7449a5d82bd479b4d686dfb&smart=true&width=1024&height=512&quality=85"
-  },
-  {
-   "titulo": "Capturan en Estados Unidos al vigésimo más buscado de Ecuador por femicidio",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU3dmeVNFRUwxNjRxaUVDbld1S2xiYWl0VjQwQnRzTWdkaTFPRV9fak9zbHhxd0k3WVlzbUg4U3J0d3E0dTBBV0dWU1ZnMlNiT1hZTkJ3NVkxV1c0NUo2ekpJQjFJMDlGbHhDcE1sNGhUcWo3YmtpWE9kWHhxRWVMcHV1czZCQlpzaVpOTkVRVTlGWjFnclVERnN1WE84SHd1Z0ZUa21BOEJDdTMzMkFV?oc=5",
-   "medio": "El Telégrafo (por eliminar)",
-   "fecha": "2026-12-18T15:11:32+00:00",
-   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/287f867d512c262299fdf164e99355c7_L.webp?t=211d2953b4ae"
-  },
-  {
-   "titulo": "Ecuador y Estados Unidos ampliarán cooperación contra el narcoterrorismo",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdmJYVzkwV0ZUVkROUi10V3V2T0hfT0ZvajVKT3g5endaa2czSXhKZzVzWHRmWjRCbVR5T3BDVmFjeXZCb0M0dlBtYnNsV3ljeVpkcnJqa0hmQWdBN1ItZmc2Mlg0aE1Zek5rZXJzOFRQX0NRRVBEY1NlZHNpM1VKdGctMnJLUmZaYU51QVRuNTZXMEY0U3BKRFNhY2x1alhCUl91cnRaYUZPUQ?oc=5",
-   "medio": "Lexis Ecuador",
-   "fecha": "2026-12-18T14:37:11+00:00",
-   "imagen": "https://strapi.lexis.com.ec/uploads/72_1_1_3c5f1b49cc.jpg"
-  },
-  {
-   "titulo": "Ecuador afronta una creciente incertidumbre sobre la producción de plátano verde ante la intensificación de las lluvias",
-   "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOLWx3Wm1GSVJRQ2txUjRKRDZFcTFIS0pkRGFrV29SVDNvY2h2c005WGVOeExINUxuYjJMbUplcHNfY1VLS3NwZC1MZVVsQkEwaFVILUJGSEtoT1JaeVVYcHBCaEp4STVvWDREYV9leURWZFI3T0Q5RVZSbDRoODZEa1RWSjdRekt1WElad0lGWEtpemVGU19kV2N0VjU2azZCZHFMeXhsMEZYWDVmWV82eUJ6dEE4ZC1La0w4OXl5c0pxRGtaMnJUc0NrSExydWpyR3Uzcnl2bnhoZmdkQ0hOSVlmNlpqTlFNb2ZWVjJYWEZ6Qjg3TWx5Q3YtVEI?oc=5",
-   "medio": "FreshPlaza",
-   "fecha": "2026-12-18T14:35:00+00:00",
-   "imagen": "https://www.freshplaza.es/remote/https/agfstorage.blob.core.windows.net/misc/FP_es/2026/12/17/Refin-platano1.jpg?preset=OgImage"
-  },
-  {
-   "titulo": "La UE asigna 1 millón de euros en fondos de emergencia para responder a las inundaciones en Ecuador ante el aumento de los impactos de El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOME9JOTRNWHZtOE5oT1FocndTWmhReHo0T0FhdEh5UFptNkNPS1dONHp6amdYdEptcmlSTzI5YjVhSHNDcE5GX1FvX2tScXA1RjdHb21FRGM4cVpXNVRhblVLbDJtRDhodnBxVlFRWkV3YXRNMVVtRWlCR3pOUUJLRTlnWk1BZXcybkR6SVBQUTZxOWNTOXgwSjZhYU50UFV5VV9YVm1FNkRnc3NTdk5zVkcxQWV6anJZejlZSXNnX2EzWXFBaHVXRnhUVmhYN0t0TFdEa084UU1NbXVyZFBkbVphREtVWElt?oc=5",
-   "medio": "EEAS",
-   "fecha": "2026-12-18T13:44:16+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Bruno Caicedo busca un lugar en la selección de Ecuador y sueña con ser campeón de la MLS",
-   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUExDU2FnMVEtcnVGMTJQeUFNcWFYSUEwN1JLMUo0YWpWbEg4cnVtb0NSRGlBZXZuZWxXNk9Tc2s3eHUtTVNqYVBodV9fdUhWT1VKcFIteTZ5WWVaWlJWRllIeVBDbk5uTUctQVAxaWtFTHhGNDU4RHpMLUVtSHZhYVdtZWN5R3BfZ2NxclpybjJ6R0ZIT0FkSkRXTnNPaWF2ZGZwNDNDdlpxcDhuYS02QU5NUVBRM1NWdjRzYjAxZ0hFUnF0OEt2UnNUeVNKdWxuZ3dkStIB6AFBVV95cUxQcU1uRUdVMUxqQXhHNkREQ2tJcTlRR3pnOHY4LTQtNE51ZXBLWjhNVFBPSVBkT1BoaUJXNG9JQlRZOWRQVGpUQjhmS3ViZkhGQ1VLOWVsWk5iRkpQVFVQRExTanZRSkxENGxaQkNnM0xJbmkxTDk4N2xLRUo0OEZ4dnUxNU5nT1ptZVJHRkxtNzIwT0RLM1lyWEU1R0I0NXBQa3o2a2R5ZTl6cU9DNVIyTlBMekJYNVhsRlJkZFd3WUdza0FKRGcteHYyQzR6YkhELUNPQ2NvTEsxRVg5SjRwRXpwd0ZyVERk?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-18T13:00:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/WVXE7NV35FAXRFWOC5IFO4PZE4.jpg?auth=39d5267171c989a42b7d2fab64e0f91585ef5a86e848d2f85f17f457eb4c8a30&width=1084&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Ecuador: una estrategia multinivel para combatir el tráfico internacional de cocaína en los puertos",
-   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOW1GVktVeE1rNVJrMU04V3NRMmtldC0weXFWV09yVV95NTlQRGd5Z3Nib3V1SUFEaXhQVGE4WXNQbi1Kc3VqcjVfUUtyQk1HSFptc1pPWEFvSGF2X0ZyUnQ4UWlkSzcwNnpFc192Ym1Ta3hZM0h4dXFPQlp3clpoUldhdlFUejN3WUFtNEcydTlDYXJEcUhCUE84TzRGdFd6S1Y3OU9wMV9OempSWHZaU28tWmZVTGlqcWVaTEthRTBHY21CblZiNFI2emNSZGpGdmE2dHRzdw?oc=5",
-   "medio": "Diálogo Américas",
-   "fecha": "2026-12-18T11:30:04+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Ecuador, a días de un acuerdo con Corea del Sur que promete impulsar sus exportaciones",
-   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTVk0OWxrbktjNUFhQjhXVXFaZkhLbnJjQk1PY3dVa2JyLWNMa1QzOHZvbEFOTGc4MllxTzB3dmxjS3pwSFFwNEUza04xTTdhN1ktOWVydVp2R2lEejlPM1AwaFRZNV9aMUc2U3hRTzh4M3dVOXJ3aTVQV3h6NUFTWVFlY3oyM2NBR3g1WXhYdl8zNmxlQkcyVF9jMmdXeHluTl8zcEZSTF9LWnV3aGNkMU9IQlpkU24xZThSa003SDNGUkxoZ3FMSQ?oc=5",
-   "medio": "AgroLatam",
-   "fecha": "2026-12-18T11:14:59+00:00",
-   "imagen": "https://www.agrolatam.com/files/image/85/85807/6b2514d4ce475_600_315!.png?s=f5164fba7e16df23ab07bb9dae2d4497&d=1797592486"
-  },
-  {
-   "titulo": "Estos son los 10 puntos del acuerdo con Estados Unidos que deben modificarse, tras decisión de la Corte de Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLVRGVTNzNzZaWXNPNmRSM202cEpNTlR5YmlaT1o4d0xNLUo3ZmhsNFpkUHdxcm1USHkyWEZKdHBJa1IzRndvOU1oYjNORFR4anhkaXVmRWVrZnJZSExvZGxJVDBfRGpEaHd6ZGVhVnloZXpEYVloVTBnMEdST0tZTlhTc29zZERGWUFFVUtEalI1eUU1emtPdG1VOUhvaUhtVjhUb21xaVhNdw?oc=5",
-   "medio": "Primicias",
-   "fecha": "2026-12-18T10:55:00+00:00",
-   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/12/17/6b2456b6eafe0.jpeg"
-  },
-  {
-   "titulo": "Ecuador suspende las clases en 15 provincias por fuertes lluvias provocadas por El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0x0a2NPX1F6ZnFvNldSYzJMcDM5bHFUZEpQbjJIbWxBTzJhcS1WekNzcUpJbDNrZjNCR2R0VHdmdmFpcVU4RUtzaG9MU3dTaWNMQUNsWGlzOXN2cEU0MjgybnZqQUNPREx0SE1FeVdqd0J3YnRhU3BUU2Z0VjhYdERMcmR4REg5RWlod1hRZjAyUUo5MVhjeTBDRXpudG1rQ3NEcG9ieFVNbW8?oc=5",
-   "medio": "Midland Daily News",
-   "fecha": "2026-12-18T07:54:08+00:00",
-   "imagen": "https://s.hdnux.com/photos/01/70/15/15/31511360/6/rawImage.jpg"
-  },
-  {
-   "titulo": "Suzuki Anunciante del Año en 2026 a nivel Iberoamérica y Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZFBiSTVjOU5vdGR5Sy04OHYtVkxtMF9iOHc3eXBKWDVBdmw4RDZ5Rm1sOEp6VTZQS1RYN0ZMcU9ITi1VQXlUNUQ2RlNKSlBPa2NrYTZ2NnZlanc0NWhseFpKM0hwUUpSYTlkeVBaMXdLVS01ZFRMX1NrXy05QU0tZWdGTzlSakg0VWlkMkg4RzMwaURRX0R1RHB1TkRZMmJTZGk3VnFB?oc=5",
-   "medio": "LatinSpots.com",
-   "fecha": "2026-12-18T07:01:08+00:00",
-   "imagen": "https://static.latinspots.com/notas/nota_99688.jpg?timestamp=1797513017"
-  },
-  {
-   "titulo": "Capturan en EEUU a uno de los hombres más buscados en Ecuador por feminicidio de su pareja",
-   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaURBcm1vMDdvazlqSXM1LWVMTzRUWEpXRDRmZzNBV1UydGxTNjRUSXhtdE5WU3puS1RqUFEtQjhxWmZSVGlWUTRzd0dBMTlWMWhMUmM3NHNUM0NWV3IwcjBXYm9xV2xqZklVbjFiN3lZbnp6UUN5azdfcHI1U3Atb29VOXl1djJSaldvVlFaS3ZjSkJCWF9VaDB2aklkZFRLZ3daU3d2VzE2eHVTczBxbGpNZG1yTmYyTEtKNUFIenctcmliWWc2bnFHOThVd0kzMXNySmlGNFlyM03SAfYBQVVfeXFMTzFFZkVtS1B2Ry1jMmh2ZGxFU3NvYVhldm5rdm9WX1ZDYXFsM2ZJOGYxTXU0T3FfOUJNYVBKZTdvbEV2UXlDaFFjalJVelVRTTc0YzFNMVNFbHkyYlktMHlGQTJOV3NseUlPOUcwaXpiZDJ3UU1yZnR0ZVVtLUJKVkFPbGl2UDZhRERYeVRKaHBPNnhBTmN2SkE2a2NUdVdLdDFYcEJ3RGFLbDZQZ29UN2VERmF0dDYyd3ZEZ0dsNnFzNkF0bjZUVC1hSXRxYWFPWjBRcE5QRDFMZWd4RjlSYkFCcmZ5bkJPZmpBWjN1Y0F5dFp1MGVn?oc=5",
-   "medio": "Infobae",
-   "fecha": "2026-12-18T03:31:00+00:00",
-   "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png"
-  },
-  {
-   "titulo": "Noboa cambia reglas para porte y tenencia de armas civiles en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYk84eGdES0dra1RpT3otQk1sTVpXcGlPcFlTT3lXeUJzODJEbVA3ZTVyZG5GME1PVnYzMDBMbUphOFFmTW9KbkwwdUFsY1lTdWgwM0RzcmV1V1RvRkR0NVBjQjQ2TGkyM0ZYQW9wdEJCWVlfVXJ5akdXN2kzVHpoTm9mUDlUMy1FVXo0VXhQNDRFbjliZ2o3NV90R2luZnA1RE9uOHR5MTNzWVFWOEU3UGN5SnBaZw?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2026-12-18T02:42:28+00:00",
-   "imagen": "https://www.elcomercio.com/wp-content/uploads/2023/04/armas.png"
-  },
-  {
-   "titulo": "Ecuador: Mujeres buscadoras de personas desaparecidas se enfrentan a abandono estatal",
-   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZW1JRzVDTzZNY1VwVlB5c2p6OUxIdkFRQ29NRG4wRndGRGZJODRSakVfek9tZFNxR25zb3pidWNiek16RWpiZnVEUDZmbVRjT0lxa2xfWUhpWTB1aERtYl8xUzRqTGlSMHcwaXVKWXYwdlFNRkozWTktdG5BaU5lVnZiTEQybFl3VDVtdTJ5MVF3Mk5HOW9uU05QZ3UxUG1RUDNqTVFvQXMyb1VIeE5HUUNBb0x0X0VEOTNYeHB2Y3YzRDRYSEhBRzMxUng?oc=5",
-   "medio": "Amnesty International",
-   "fecha": "2026-12-18T01:54:00+00:00",
-   "imagen": "https://www.amnesty.org/es/wp-content/uploads/sites/4/2026/12/IMG_4147.jpg"
-  },
-  {
-   "titulo": "Capturan en Nueva York a uno de los más buscados de Ecuador por femicidio",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbGc2dVFoWmkzc2szWjViNFhfRzlHSllDSDhDeVotbGZDVlJDOE1Qek5fckV6c3N4elRSVUppTnAtdV8ySmNTWHpOTlppbnpaZEF1QkgxeFp3YTVSUE5JdmxVM0l0QTVlM0RzcHFEUnVkVVdyNnJUOGxhRjRERW5RMV82cWhPMTBVTTJHelhOWjJ0ei10cm5zWk9EWm44YmtZQ0I5TUdjWF9mMGtud0wzSjUwQThmY2xablBETHB0a2FNQjDSAdcBQVVfeXFMTXRMVUNqUXVzY2lMaUE4Y09IUmRORDJ4ZTBIVU1GUkp6enh3NVFJTVA2VVUxY2ZYWmdFSkJ6Rkwxa09HTWVja0pxTkYwQjZua1NCYS13NVRRVWI4RDhIUmhFc0NFTUZKc2VTZmx5NjFQcXE2bUQzcldkRVFBQXRYcl9RSGdfb3FmLVhuQmRRMDFFSGFla2RiaE9OQ0g1bUFlTWJkOGU2ZmJsQlA3cC05VlNnS2p3MEVMaWpzN0k4YnN0VVZRNFk1T1ltOGRwOUZrOVpfblNfV2s?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-18T01:12:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/WVP7IGQZQFB7PNPMYDXR5QBY3A.jpg?auth=f84cb1f0cc5e9511b24f882589e971a508926ecdddd1201eb4e94c1dcbe87a89&width=314&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "El Parlamento de Ecuador aprueba aumentar las penas para delitos relacionados al crimen organizado",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRzhvUnhRSExHZ0VPU2R4RUFhY3RMUXU5U1FKN1U0WHRrd05pRUhGS2U3Sks4UE5GQXJmM3FKLWdYa09XQ1VRT3U4N0FxeXNfS3kzdHF5TjZGc0w3aXhRZTBPZGpreldDU0FhS3RVWVdTeXpyS0staDJobnFKSlltNjZqM2x6cVZOc2lGaUFEOXlNU1JyN0d0aXlEZlRTX2hxUkl30gGjAUFVX3lxTE9lcmw5STNsSFJLQkI4MXNybGVoOGUtT0dPS2NrSXB5TGg4SVJlQVpFS3F4X21jNjFpeUJ1T0d1Qng2T2ttRmIwRkRmSWd2TmVUazBHd010U2dqSFdnX084d1RaZFRPNDhHZzNMYnRxcGFnS3h3TmY1ajd6bWI2ZTNuXzRVZGlldVhON3BZWmoycXFVaS1YM2hiZnNLalhZOGhfQWc?oc=5",
-   "medio": "DW.com",
-   "fecha": "2026-12-18T00:53:30+00:00",
-   "imagen": "https://static.dw.com/image/75742180_6.jpg"
-  },
-  {
-   "titulo": "La Asamblea cambia las sanciones por conducir bajo efectos del alcohol en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUFVJblFheUpWX3A3RE54czNJQnNqaUR1NTU1MUkwdUpTYkxKaldxcjRlQjhvZExFZ0p6UmowdlRlMzV1RG9UWUd3NWxIVHJGR1k2VFpqbkc0aWhfRzViNEFGUEpvbWJuOEVsaDY0ZGZjaUhKODdOeHNFN09GTkp0NEhMd2t6YWpXczFnY0hJWHdySDQ1VDRVb0dSYklGR1JCU2xlamhfQ2dkMFE?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2026-12-17T21:02:44+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/sanciones-conducir-alcohol-Quito-1.jpg"
-  },
-  {
-   "titulo": "Ecuador: Reforzar las garantías y aplicar eficazmente la normativa son medidas clave para proteger el derecho a la privacidad, afirma una experta de la ONU",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWmpoMktzZkx5YldNUXVTMi00TlRvWklPUTdZTnpwRUdLZU5HckJHV2lPVm5XaW9hbkJaclBrYkZyVkJvVUpyVU5UVHRZZEFxTjk1TVhFMjJOd3VPQWlGajF6UVBjRGNZQlBtMk9sX19pZW96NlZBOEdwS2YwYlQ3bU1xeXhCaEFOZF9jVkpZYUpFZ2wzOS1iM0RZbGtHN1JVeWJGWl9nSmtzWUhWc1ZVeklacDNleWZwX2RxOVBRUQ?oc=5",
-   "medio": "ohchr",
-   "fecha": "2026-12-17T18:50:42+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Rana Jambato, una especie endémica de Ecuador en peligro crítico de extinción",
-   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3JKei00Wjd5YjcyVEhtUWtUQkpFczloMjlPVHJ4VFhaQm1DTUFkVm5PWG5hQURaaGZmNndwWUJjMGZVeVdONWdHbGhVNDM3b2RtLWNGcDlZWkZrUU0xbzAyUmhJTlE0R29MTXFwb1ZrZkpVZ0ZlSGJTd0huREg4UHNvNA?oc=5",
-   "medio": "Xinhua Español",
-   "fecha": "2026-12-17T02:42:43+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Diego Martínez presenta su primera convocatoria para la selección de Ecuador sub-20",
-   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVJJTnhiUDVrMDdNRkNpalg5Z2Q0aUkxWGUzeXUwOEVTTkZYRHF5aHRWb2Z5YmlvSUhFbjRGZ2Z1bFU5ZjNFV3lKZE9QdWxaTWZkZlFIcUtyOEVIaUo5a1pBYWk2VlhRWlc2b2JwZ1hGMUNUZ2s1aXQ0NS1QT1laMDB4VlFveGlBWVV0a0RWbFR1X3RnX0hFVWtKMlVyUFU5LTQzamxDRWJTeW13aVJ2Vmg0QzRhUi12WVUwRVdZX2NZMUxJOUNfWnpEWjTSAeABQVVfeXFMT1pWMFhKUDdwdDdnX0JBN0FQLWt0SHdTa1kxRTVlOThSUy0ySER6Tm9MbnZzaWJOQTRjck9XN3czaDdCenNSVGVMdFE5Rjd4eFFVejFrLXBWYXNUclpSM2pvQzMwMUczeDhWOV8xU2l6SlFiSWpoVTVmMzVoT0ZFdzNveEZ4ODQ1ZDdBQm9EZWgzTWdzTl9BajhkemVFcUVST0t3N3lnNE5lTE5peWRNV1VCVURTZWtTcUpEcnpRWkxmamV5Y21tS3FHSmpQSTg1bDBRZ0E3ZDZXTTQzV1BIMks?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-16T16:28:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/Z2HLCZLPKJANNHAHOTQLUWKFQI.jpeg?auth=57d43e438b3b71cd736af7fb8ec9a34fceecbc556de35adcb1c74e0dbf17cac5&width=893&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Colombia busca reubicar al menos una decena de hipopótamos en Ecuador y Venezuela",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcFdvclRTbldwdV84WXJFeGdjekJlWUlaTUd5VS1FZzhmaTlaQ3J4Y3cyY1NiZGNRYUZxS2ltQzI4NlVrMUFEWmVlRnRCTFJNOURuMHNqOHNqOVZKbmhvNDBHQ3ZfbkRwWnZPajF0WGFRaEJkS2dnbDNPVDRjS0JQekpVM3o1OHpLendKbGZmSmpmUmNfdWcySHFiQUFTRC1Ed3RoeGtfeXU1aHZaRE5fQ09feEVsV2tsNHFLWmtoVTk4S2RVRUVqb3ZiQdIB3wFBVV95cUxPVklZQXB2RXl4bzFrbm56bWViUVloY2ZmcExzVGhSNFl5TlBJZk9sY2o0RHhtMFlkTUpKNFUzQ05aX084MUdZcnJzVWhsSWRRS2l1TzQxbVMwT0VleHZ1T0RoWDBxUFdCRWVhZWZLbEthb2x4a0pHd1lGSUo5MjAtMHE3TUdYT09rNm11N1A1R0JabDdTVjl0VTdRYjNybW9QdEhGWlNpWWJOOHNEUGhfeFltNGh1ZXU2NmdCcTl1UWdzaE1fUjZSLU9HeHhhUXhtWDdJeC1ZVDRYNUZjbzB3?oc=5",
-   "medio": "EL PAÍS",
-   "fecha": "2026-12-16T09:30:00+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Ecuador declara emergencia nacional tras más de 60 muertes en lluvias impulsadas por El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLU9XZmwtZUtZT1ZsbXBWTFJmYXpRMzV4OGRQeFVNdGNTTjc2c2hDaHdMeU03dXVESWZBNzhmZWN2bXppcHpqWXk3ckVydHEwUUVRcElkdmE3enNCQ1Ayay1uZ21XT3A1VnNFSXQ3a0JYdV8zWUpVd0ZnMHBIOERUOWRfNHNrRUFWZ0R2VGt3UVNIRnpIU2N3TGFTMXRGTDA?oc=5",
-   "medio": "AP News",
-   "fecha": "2026-12-14T05:14:00+00:00",
-   "imagen": null
+   "titulo": "Mujeres encaran el desdén oficial por los desaparecidos en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZkhSVjVPM0Z1S2hrWDUzOE9qTGZRczBXZG1aWVA3WjBpYmQ4VzRrck56eEk3V0E5aWs5MEJHT1JwMXVXNUJyNDQzT2lqNXFsSFFUdVB1c0tVcmNvbEpRYndGc0FyVlpBekl6TmVCTjVEdk5iQ21FcWxXX0t3ZG55aDdaaTFQTUtRQ1NUNUVoaFZIdU1UUy04VWU1NExVQzFw?oc=5",
+   "medio": "IPS Agencia de Noticias",
+   "fecha": "2026-12-18T17:41:08+00:00",
+   "imagen": "https://ipsnoticias.net/wp-content/uploads/2026/12/Desaparecidos-Ecuador-manif-Billy-Navarrete-CDH-Guayaquil.jpg"
   }
  ]
 }
