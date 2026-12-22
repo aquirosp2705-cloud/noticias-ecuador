@@ -1,28 +1,238 @@
 {
  "zona": "guayaquil",
  "nombre": "Guayaquil",
- "actualizado": "2026-12-22T04:32:17+00:00",
+ "actualizado": "2026-12-22T19:42:17+00:00",
  "noticias": [
+  {
+   "titulo": "Detectan casi 5.000 celulares en dos cargas llegadas de Miami a Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa2lNZ2RUQ3lNX3UyYThOTHVYeDJxb2RvSUdMNkFyUjJHRmRVVWg1QmxWZHBpbl9HZ1ZXV3Z3TmZiZXlZSTBZajUxMDZvdTAyYm5INFRVSUxRUUlzQ3AzWUlvNUE3ZVBvM3UxNVR4dlRDX2ZIUUpLWWVDWHFOU3JpeEdwRXlkNzBTZW5JWW1pRXM0REw4Yklna3ltRERsX21ES1JiMWpfaVozalpwcTdkcFVNRWpUem1lWnhVNmhDb1JzZnM?oc=5",
+   "medio": "Metro Ecuador",
+   "fecha": "2026-12-22T19:34:01+00:00",
+   "imagen": "https://www.metroecuador.com.ec/resizer/v2/UOGY2TSETVAMRLVZNNZJJYVXQU.jpeg?smart=true&auth=42205433da95ff2f524223a10ad7c11c6349b1b47fabaf159e9e249bdd1c3e1f&width=1200&height=630"
+  },
+  {
+   "titulo": "Noticia Banco Guayaquil: Emelec anuncia oficialmente la llegada de Jordan Mohor para la temporada 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORGtnVDRQc002a08zUnQ2b19CUUFldDlTQW1NQmVhcEZaUS02M05na3J1UjFmR3V2WTEzNDJBMWloS2tpcDRyUHNBOE1FX2dIbWdKR2lfWGhaZE1zbnBheC1CR050cnpVenhtbGVSQ1hRWXIzSWg5QkxXT2lPRGdOV215RWxaczgxd1FhMDNGMjNnQVZpM2pvMzBmQlRMV1VVUm1BNjhaRTAzVDJ4b1BoSDUxcXZ5RVhkZlk5SnZfd2wwNGF5MFVMLTF0R1JZV1V2WFlQVi1BU08?oc=5",
+   "medio": "Studiofutbol",
+   "fecha": "2026-12-22T19:21:50+00:00",
+   "imagen": "https://studiofutbol.com.ec/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-2.15.11-PM-1024x850.jpeg"
+  },
+  {
+   "titulo": "Guayaquil: el cuerpo de un hombre decapitado e incinerado fue hallado detrás de una escuela",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNXy1TcU12cTVuN25WRGItTkVGelVZZ3JacXFncU9tQkxGRFV2bnNjNFpVaEVPNE5jeHFRd2FFMlI0bDgwOUZuUnM5UnE1akdoa3c5Sl9SbVNCYWR1NXJ1VG9oVV9sUV9weXo1T3JRaEhOYUdKMy04NFduR1hrbHY0aG4wUE90N01pRWFxbDE0N0NDTGtkbWZ4S2ZHZktWb1HSAaQBQVVfeXFMT2hnQ1F5eHlUUkRLNmVobDZuQ3R6UzVvaHljeXcwbm5rWFYtQnJqMURwZi0xSGthYVAycDBJUU41Qkx2OVBNa05md3VBd1dlLWdWYTBlVW5PYm5vUl8yYkx5ODIwS2xwdTdSVll1TGhrbVdyM0l5UDNuX3k1SGxmMXg4akpNZ3BHUWVjZnB5blQtSHM4Ni05YTZOMl9zSDZmenE3ZDI?oc=5",
+   "medio": "Ecuavisa",
+   "fecha": "2026-12-22T19:08:01+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "El vuelo de ICE que salió mal: argentinos deportados saltaron del avión en una escala imprevista en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMkZZbk5TYnQ5VUJBSGxnSFlDNS1xUTdpWUx6MHBMVUMzQ3d4S3dzX0todkdlZzNTbUotdmgxa0lMcVJRQ0xjS1BVbks5ZF9xRWdBY3pUbFpQWWRqZlF6M3lEVnBMWTVsSk82TWhDWnIzVzJvY0liRzZwQjNqYnByZWVzWl9OMzNLa3RPSFVPa1lvVmFtdFpDd3VrdXdoY2dkdEotZHExVnhJbmtSaklxbDBfaWNNckFBeF93TDFzTUxLQUZS?oc=5",
+   "medio": "Primicias",
+   "fecha": "2026-12-22T18:38:42+00:00",
+   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/12/22/6b2ac269af62d.jpeg"
+  },
+  {
+   "titulo": "Decomisan 80 kilos de cocaína ocultos en parlantes de un contenedor en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd3NrRUN3Y0VoVW4ySXE1UnRBMWx4cEFfd2twZE55R3hvdmtWRUpuRS12MW8yVmJLSU10MEZnVnBZZDRQWThKYi0yTmFxc01NTEt1b1Roa2lVZVNLeExDeHNUWkxXQlB1cV9ab2xBbkdtT0dBYmRpYkt2R3JYZkxDQkFKUFJISnNzNjM2bXJJdEpWVHVyS0I2S1EyUEgySkc3ZG9aLWEzN2R4d0xENzhMaWx2UThoekRaUlRVVjZucGgyYzZQT1ZDOUdTZnDSAeABQVVfeXFMTldHRjlDdTQxaUhlNXFfRXh5bGl6S2VPNjdhQnZFR3dCT1R2d2hRRFRGSjNZOGVWcWVKTlFwSnh2M00xeGpUTjFSYnRlUFVDVTdqMmhxLUdKQ014TlhQb1hMeHpwZ3NSQUZENUpKb0FEYzNtbkpEM1ZGbzlhRkpLUEZpV2lSX1FyRFFHcjRnTGlGRU94Z1VBMUdfb1NCc2tiUkhYZ2k1aEFGam0wOEctQ1JtRnQ5RWhmNmtUUlZwaWRSWmhpT19VbGVjd1c0eFFseWRnci1tMzlyVXVEa3Q3QzQ?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-22T18:23:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/QVSQT4HIM5DE3C5MIVY2P3USWU.jpeg?auth=9f205b76fc32ffa0b4768b09babea3b9e1e1b0bf87f9bf1054c104eba0401247&width=873&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Lluvias en Guayaquil provocan acumulación de agua en varios sectores este 22 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQzJBZU5zcGlualluem9NdTU2dTNFVlRTMnVscGhBT2lmRmluSTNkOURyMmdVQ1FjN0tUS19CX2QzUEFEWkFKLU54Qnl0b3N2aEdOZWxDaUY0djE5M1JWRGNEU192ZkFmQmFTUEl4MGtsdXEyZ0dMYl9hR2JOelNDSGF4SGJ4dUtTZHRGTll4aWNUd1RQSjhvRzdnY016bm9PcHMwZk5OcFA?oc=5",
+   "medio": "El Comercio",
+   "fecha": "2026-12-22T18:10:15+00:00",
+   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/image-53.png"
+  },
+  {
+   "titulo": "Concejo de Guayaquil analiza ordenanza para demoler y subastar el edificio Multicomercio",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTnc3Y3Y4Y2xkNGNEMFpxdTZ3ZTc0dWFqUzVsa2dHaWhyLVBGajZLOWFraFlFUlRwRndkYWRobWlNTVlHSnBEXzcwcVJES3A1bkJPZUVaeVJ4UXlES1FPRzdhbFRHeFNydndXOXdQa3ptQlZTaHlnbU9uUVdaU0lQcl9pTndWNTdQYVg0cmt2THR6QVFtVnVBMGp1VFhZNmdSYjV6aVQ1anVsUGhqLWNPLUk3UXhfdkU?oc=5",
+   "medio": "Teleamazonas",
+   "fecha": "2026-12-22T18:04:55+00:00",
+   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/22/6b2abb9831226.jpeg"
+  },
+  {
+   "titulo": "Decomisan 80 kilos de marihuana ocultos en un contenedor en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOek9IODhFQXJwWFRRM013WmV3X3VvR1RLU1gyMElvdHFTcjg3QVhpRFhtVG1OSGMwekRaSTdBcGMtdTRMczBNV0FMbUNBZld6U2hHenBuVjBuYkFFOWxyREl3SThvaXk3dTNBY1R2Sjh2eTNlY1JhSHFwaTM2OWNSeWk2V0RUS3pMZU8zS3Rsd051YWNiZldMWjF2VVRuMnphQ19pQTVDeEJXVmx0MWQxa3JnMXltYjJoNGFzVExTeFJWZw?oc=5",
+   "medio": "Teleamazonas",
+   "fecha": "2026-12-22T18:04:30+00:00",
+   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/22/6b2ab8c98d13b.jpeg"
+  },
+  {
+   "titulo": "Encuentran cuerpo de hombre con quemaduras detrás de una unidad educativa en Mapasingue Este",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ1VyU3F0b0VTaDdILXJId3FWeF8tQThRQllwdUo2eldVbVMxRlFNT1A4QThYcVQwNnlHNUJyQWJTX1hnVlQ5ZENiUFNrWWpYemZPU3Q1NTVBS2gwWjhPTy13dlB0TW5ieVBMZjNsRXRMVmxyY1pkU054OFBlckVmWmVqaDR3WHBhWVFPOVJPNHhJaVVUZVVScFFwek5oazBMRC1hYVJ5UFV3QUJGQkZzRVBZNFJtYVdnWWdoc0930gHDAUFVX3lxTE80UDZvRm1KZTRUUTNiOGJNb2VLYU51aXNtbGl5d0VteGNaLWRiYXAxWGstd25YOXQ3bzlCcjhXWERCdm4yS0JEWjFJZmNONklPSmM3em1XMExOaUdtd0RnV00ybDVGTUdIVWlzNEVCRWI5STVfN3hlNU14OTg3SjYzb2s1NEJ1OXFVdVUyVDlSZzNYN2xUZWQzS2d2TlZvbk9oUEJmbUluUUp0UXdnT3hYY3ZXSUVHOVdYclNMUW14bDdrNA?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2026-12-22T17:34:19+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/22/6b2ab3a12bc1b.png"
+  },
+  {
+   "titulo": "Lluvia cae sobre Guayaquil y genera congestionamiento vehicular en varios sectores",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOelk3Qm1OSmVNMS1qVFdRc3FsT2k4dldGS2N2UENubjJNVWpSVWJ5SDVnV3hjY25ueEMtQ3hoc3VQbFpuT0xuUW9SMlExOVA5cU5SZnZoMHc3Rll1RVlBX2hvMDhLbFZaU0ZrMjB4VTJwd2laSzNKTFRjUzhDWFo0S0pWYm1OTVA2SS1wMnFfZGlzNWp2N1lfN1plVjByYmRMRHBoRGJQVkpVM1huMS00Rmp1ODFkalo0eS15Mlh1end1dDQ1RHdtOGk4VVhEdXJa0gHkAUFVX3lxTE5XVnVNWnR0UWl6ZWdwNV82eVlObElDR3g1XzdUVHNHanFrdzZMMmFPdmwydWpEU1BVSmtoWDhSQW9QeUsyRTc2U281RmdIUnNLdHdiNDhuNHB2RnJRUHhCdU1WYXMxNzBMWkJVSHRNYTJJd055b0lMN2RsMEdsckg0d0pyVl9LRWluZURyUlctS3kycnVBakZXU001dUN3THBPN3p4ZENZVnJ3RzRJdEpCSnNIcUxVT0tCM3JUTWtFME1GX25fbUwtMF9rT3Y1dXlYNktvNWhSaDZkY0NXNHdtcUVaWA?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-22T17:31:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/55E36NADDZCPFESY3TQGOOB4AI.jpeg?auth=d1933c453526d66077e35556617f2e75c7c0851227a64963917e590cd4658221&width=893&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "80 kilos de marihuana fueron decomisados en Guayaquil: así ocultaban la droga en un contenedor",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbWl3S0hlVE5sUUtodnY4alRaQk91cEZtYThvSDFTV0VLLTZuOEt3N2dqV0otLWdETURDQU04ekpsajFhcXFFZlY2cUhsNC1UNXV0eW9WLXBtUWFQWkZRckd2dmhlX3h5dTR5R0lMTThGLXpQYmR2VExmTkhNb2dVd2F4Vzd3TXA1Zlh1VjFrdXpacTNRUmtrcGxtLUZPVGxJOEJpOFduQnFtS19lay1Fc0VBLUhqY3NvMWhhWEtsN0FKUC1EdTZ5SlBEeEZETXRxVTU4cV9RUnNFaHd4aFctelVR?oc=5",
+   "medio": "El Telégrafo (por eliminar)",
+   "fecha": "2026-12-22T17:14:14+00:00",
+   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/03c17dc9bea81bed51531e0f8421739a_L.webp?t=10040b355cfa"
+  },
+  {
+   "titulo": "Alerta en Guayaquil por lluvias y marea alta este 22 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzdCN2g5TUlSOWhIcU5McFZfUzlPRjRUMF80VTFmY2VCa3MxZnpjTkd2LUdfc1gtNGlSLXVFd0xWVFZ6VmlfYVppa2F6dkpHbzlpZldMUDRBR0VXZFI5M1d1V014MDhMU0QwUGVEdTlNSEdibUVHNnpNWlF1VmN5QU9zUkhoenIxa2RjRjNtcWJrZlI2Nm1jR2ZJXzJlVVVJcmxjag?oc=5",
+   "medio": "Primicias",
+   "fecha": "2026-12-22T17:08:24+00:00",
+   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/12/22/6b2ab1459f55e.png"
+  },
+  {
+   "titulo": "Aguaje en Guayaquil por Navidad: las horas de mayor riesgo de inundaciones",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkxfVTRxV0ZjOGJlQ2F0SC15UDc0dDNySnhTUC02LU1kcFg0Rl9ieGtTSzhNbHpLT3RDOU9Zb1FwVnNlV1kyNXFvRHFhSFJ6My16WXpaOWotcUhXNE9oVUVYSkRacmRxMVJmbERxTGRFc01jWnhKdjdxajI5N2x2OUdvSUhvNmlzMkFmQkNQQk0tZlhIQ0tGWFBPc2doUUpHV3ZUMGZwLWJoeknSAbABQVVfeXFMUEpLbHZhUU03S0ZfZ1NvWElvU0tMLTdNZnVRU0VwdWpPQ0UzOEpJRGVlZjBpZUZRVTBUSU4xLWlfd0w3MEtKeVp3bUtqWEU3a2xicmZIZzlYVk0tY3dRd204NnJBTmxvdmt1YkxHUjAwWGR6NmowdThFc0dmSS1LS1UzWEY1aVU0Mks2WUp2RlpkWmx1OHpxekZvdWUtVG50U3JpSjNRMWI3MElVY3JkZ3U?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2026-12-22T16:58:14+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/11/27/6b0990dae7833.jpeg"
+  },
+  {
+   "titulo": "Joven de 21 años perdió la vida durante un partido de fútbol barrial en Puerto Lisa, Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNekQ1TEstRGQ3enN5RVVYNElhWmRqbkFUZm9BbzNXSlR0VldnRVpOdkswRTEwZEdZcTMtcWYwMEd3ZVU2WVFrcldybi11dHY2ZEF6YTBEbC1CallrUlJZaFZNTEpHNlZBOWhYTUtobERYZXZwZVo0VjFxb0t1VXN2OFVWXzJ5aTY5dkxWbjdadm9jSEhuRE9TazM4bnRja2NaRG5ib2VkS3dvOU1uUFlmWVJHUHlOMERYY1M4YTJn0gHDAUFVX3lxTFBfYUFPUGRMb2RjbWN6cGtKOS1uYVNoNnFRZU14TnQtemVvVlU4NmlpN1dsRHZPdURSc0tiSGRfT2lpYWp4RjNkLTVZQnBQVk5WNTNFejBQMHVpZnlkMllIWlFIMG5sdkc0dEFqTXFJbWt2dzJ4N0M1cUh2cDI0aEdsZmtnMGw2N0oxdUxMZnl0ZHp5OE9vUll4R2JqSkNZV2t5N3R3R25ic0tNSWo1WmJrc0JyOHVSbHhwdm1ld01Mb0FPVQ?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2026-12-22T16:47:56+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/22/6b2aa9367ae7b.png"
+  },
+  {
+   "titulo": "Pacientes trasplantados denuncian falta de medicamentos en el hospital Abel Gilbert Pontón en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVWVhRHRsRjdrZDZRZTV3Ulk0OGRxTVV3UXJ0bzUxUlhKekZXM0hyYUFKNjJGdTl0NmNHOVR0QjVVdXJNREcxdmd4ejRua1RyWTNKOFdkSnhXbllIbmhKSk5BbjllaFF4dzdUWGxxSWVnVzQ1WHRmcUhQUy1JUVExN21iRTlpNGpUd1BFTW9EaVgyUDZIbC1yZHJmekxUbjlyMlljZlBNbS03al9pQnB0ZXRtVWRQSlJTRUHSAb8BQVVfeXFMUHpFVC1VYXN1VVRCWnR5M0xPamRXSDNZR3NMdk91dEt0RkZwYXJ0TGNnZUZVOGtkQ2ctZTZOUzBUT0xnZTM1ZXlydVJRUVY3RU56ZjN0QVJRYXVpNWR3UHJzYWNISzJISW9kLTQwbXBRZklhajc3ZV8xOXc5NFFmb1NiMTY3QldiMmtPbXlXckpnSXJCajJWLXJ3d0p4cWdXT1E2dzZ1dXJNV1J0elVUYUFQOXdkUWJTM3U3RWh5VDA?oc=5",
+   "medio": "Ecuavisa",
+   "fecha": "2026-12-22T16:43:56+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Decomisan 80 kilos de marihuana ocultos en un contenedor en Montebello, Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ2kwWG8teXFsX2w4Nk9pSmZKek40dUt6eUM4QVFrYTNmb3I5TzJRb3BFdzgyUmNfTVJUYUpOdTAyOXBNb0NMWWRVU05pU01XUWM0R1V6Z3VvTk5XcmFqVkt4eDNsdkVrTTlnOHdnd1kyMlBEMUkwRXhrelZBWjVDdm1SdkpfNFVJOG1zVGIyLWlwaEhZdlRDZ2xoZVdCTFJ3?oc=5",
+   "medio": "El Comercio",
+   "fecha": "2026-12-22T16:43:45+00:00",
+   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/Fotos-web-6.png"
+  },
+  {
+   "titulo": "Ministerio inició los trabajos de bacheo en el complejo de puentes de la Unidad Nacional",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZXNKbzBfb0h3RUJtalRGT0RVYl9DZURBMThjQmdyQzFpODBlTmU4MVlscDg3RFA3Qm1UQjI3U1ZleTNobTl0N0d6bFo1dGl2TXRqVzE2NnZDbnZMQmh0TTR2SzBUODREckVtS0FJdnVMM3ppV2pXeUhobXJGRVZxM0w3cFpkRktXeF9YQTYydTNSbU9ZS1EtMm02QVpGQ1dCcENrSmotbE1kbmFRWjZhWmFVTXVsbmpVWkhaN3puYU8tZG9UZzd6SzVma3FFOEQ0ZUZOeGxGTk_SAewBQVVfeXFMT2ozRFlWbTM0T2dfZl9aV0UtRlJ5UXMxcy1rd1M5N1B3TmpCYk9OVUJxZjRFQTlfLWtYSWlVOUo3OTBjUmd5SWlnUHJleGh0dGdPTlNxUmlPM0Y0YU10VlhWV095dHQtWVRwNkF2Z0k4UDZNZTBZM2tDQjNjMV9sUGdFTHBoSk5XRjVUZS01QzI3a2hmMWI5UkJDMmV5M182d0JVXzI4azdmSEdmR1BYd2FsX25MX3RVOFpUQXVadVFxX2NtWXh0N2Y3dmhFdFkyaVNCS2pnaGhmX2VoZHhnOEw3M0dOVVViYkFjQUY?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-22T16:43:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/N4HYPBYR4NGONPKMISUY3K7WI4.jpg?auth=cea19da1c255f5c832358b3155a8d36b8a137b0b792466b8c8fa653b330772b1&width=885&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Guayaquil en emergencia por El Niño: qué implica la medida de 90 días",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ2dVdXJlV0NTUkZzUWVzRWQxLWIzdG9BZ0ZhNjBzR1ZnckRKWXRMWGdvNllNMHVSUlZscVp0NWRQdnJIenFrQWxfRFJycUlYVV9mMmlKZm1ZSkFkS29MMklHNkFBRHNyTl9PNC0tRkZ2XzJYOUEtSVB2NW43bXQ5X0ZLX1pFUllkZHphbk16TE4tUXNGc0oxX1BzQ3VVeVUt0gGmAUFVX3lxTE9HOVdzVElSd2FmZE1RcGpmU0FRUjhtWWxFR2luOTRoVDdtWkwydC1sWDRzalJnbGZDckdIb3NHc3Rva0ZNTVRUMUV4TjdfQU4tV1loa25GMk5CQVZ0UnZyYW03SzlsXzVzT1ZHU1kxalhHaUFWRHNLY1JoVHFtVmhnMDNFYk80NmlJdlJsbUdFd1pQNjcxa1BCY2NpMjh6dDRQdHNENWc?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2026-12-22T16:40:59+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/22/6b2aa398811f9.png"
+  },
+  {
+   "titulo": "Norte de Guayaquil: conductor fue baleado en la av. las Américas",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMV9mUmY3TTdMM2NvaVhJa1ZsVlNpRVliaHpYazN4NXVqQUphdmU5cm80QktFcFR1WXZOWlJCMUhVSmJPdEdRazhBR3J3MV9QdzBKSXpYYjlNQVdVU0JwUVlXak94SUpkNlFtYmI5NFpCWVMzUXJCa29ibWxOb0NOZkFKY1VrcjJyeHZxMk9hbXRvLW9PczBHT0FoQWJQVUx0bGlIT2F0M09DSmdranA3a0VDLWE?oc=5",
+   "medio": "Ecuavisa",
+   "fecha": "2026-12-22T16:20:30+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Guayaquil prepara emergencia por 90 días ante El Niño",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV2xZRE1HSE5mQ21oNjFQRVBpMDl3ZEZoMHRMQVpGT3VwSEpyQVM1MWRQUDNBTkZlekR1QzZnT2Vld1d0dnRkLWlla2luR0ZldWZmMHpaeXJBWGNpdVlQVS1Va0xpOEpidUpZNWhNOEVaN056OXZEUDVrWGtpUzNybEdUU3BPTFdTRkhLbnQ4QXJFU09JbmQ0dkZzaHMtUQ?oc=5",
+   "medio": "La República EC",
+   "fecha": "2026-12-22T16:06:05+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Desfile “Guayaquil brilla en Navidad” congregó a 1.700 participantes",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVE9PTDVqeG5VVHNzLWJReVJmWFlKVnc5dzFINkhaQXdGYVFaZW1KS2F3ZGwwQkVnSEVSQVVfUGJpVTQwLTRtNl8xTmRxWEJiYV8xUjJZVFl4WHpkQlVVLWtCdkRBNHhQQ0N5YXZXYVdhcHdWN3VoemRXMVl2dThjc2g4cE12M0V6cTBwdmlxN3NTbUpjaDBwNA?oc=5",
+   "medio": "Ecuador 221",
+   "fecha": "2026-12-22T15:54:00+00:00",
+   "imagen": "https://cdn.ecuador221.com.ec/uploads/2026/12/desfile-guayaquil-brilla-en-navidad-congrego-a-1700-participantes-ecuador221.com_.ec_.jpg"
+  },
+  {
+   "titulo": "INOCAR pronostica marea alta en Guayaquil y Guayas - RTS siempre contigo",
+   "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBabjk5bnBhYVVTdTM2N0dSQ0pFUkJucXc2R1h1QnB5Mzg0eGpHTWVTSl9zVFlmMHFxUmg0?oc=5",
+   "medio": "Howl.link",
+   "fecha": "2026-12-22T15:32:33+00:00",
+   "imagen": "https://alba-ec-rts.cdn.mediatiquepress.com/wp-content/uploads/2026/12/marea-alta-guayaquil-guayas.jpg"
+  },
+  {
+   "titulo": "Conductor fue baleado en la avenida de Las Américas, en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNXQ1ektjUWkyMGhNWkVyZkZLWm5wNXVIWXhJREFmMFNMTUVWdWtwUS1OdDZKT2haZ0FSZHRSRnVnUERKb2RBTjg4LWd4TFFmYlNuU0dhSHpfR0E2bGl6dlhSYVNFbFlpejNNay1DZ01yWnZ2YUgxenY3aW5NWGxobTk1TXdsX0lSblVyWnRCTU5fUWIwY3hQMUhhem9UQQ?oc=5",
+   "medio": "El Comercio",
+   "fecha": "2026-12-22T15:11:49+00:00",
+   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/image-51.png"
+  },
+  {
+   "titulo": "El dengue repunta en Guayaquil y no es la única enfermedad que preocupa por las lluvias",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVzQyN3cweG10cDJVTmNfQ3VFNUhEWTFRaGdyZGVWLXNUYWZJdlJjVWtBZDl1cExGR2FBV0ZsbmNxTWVvd3FsWEJyN2QwZFZ3VmhmRjZTQWpnUjJwMWdzbGxvaGN6Z1FGWko3QWdBWG5CcjVmWm02OGhWYzFpWmJaRE1qRFBrQklOSlBIMHlkVkoxbk80R3NqejZib3d3UG56OVdSNV9lM2pESDVoVkRuellFTjhXcFNvOHc?oc=5",
+   "medio": "Portal Extra",
+   "fecha": "2026-12-22T14:48:20+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/files/fp/uploads/2026/09/30/6abd89726084e.r_d.659-533-12121.jpeg"
+  },
+  {
+   "titulo": "Noticias, martes 22 de diciembre del 2026 | Segunda Emisión Guayaquil | TANoticias",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeVlzNVp6Nk80UzRLekdhOEV4N01jMG5oemRYZ2p2VDZwT18xeGNTbEx1TDhjMVBtRnFPNUxvdXZPNEU1WGVGSXotNm9odk9NZld1OUx6bnBXZFdVakx6XzZRMHdhdlZBV2psTGxDU3AtamY1TlZQMk0xSGNPclI1eUNJOTNYV0V0Sm8tS29FRm04cWdVTi1wdVI2SEctRnBWZ195eEdtS1JMV3A3Q01FbFJGY2sxdVJ0NUppQjN6WWNoQ21Mc3RFNWlJQkNZMlFzYmc?oc=5",
+   "medio": "Teleamazonas",
+   "fecha": "2026-12-22T14:39:16+00:00",
+   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/22/6b2a8b4aaf50c.png"
+  },
+  {
+   "titulo": "Guayaquil: investigan el fallecimiento de un hombre en el sector Eloy Alfaro",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVlIzMGVaRDJUUW1yWC0zc0RkbWswdDh3RzFOTzR3eGYzdU5lRXVkZ2FsTU9Sa0k4bldBLVl2b3JxeDVuempQWm9Lb2hzdE5PT2dERVNPRlRVbFRoZVJpSXozNGRJcGwyakFFOGZnNVBlcHB4MGF6QzFzUGpfendNOTJQMTNhSG44U3dGRk1nSjY2NzMtdmxmZTZjWm41REJWTkE0U3E1amFyTGg1Sk9NMtIBtgFBVV95cUxNa3hldXJiTkxIZmNWWU5SY3pJUm0wU1owbnQtT1JUdDY1MjNZbk4waW9oRzJXM2t4bnlFeTJTdDlxTjhFU3VFN25SaXg2S0hHQ3hiRVlJTGI2UlVNVndGNkJhZlc1STRrNVpWbGdvZUluWEJwMTBURWhRSG9NUW1nUGxHcFZROHR5bHQ0bXBkT3ZEX19tVS1wbjhDb3lSN0FIdmN2YUluRGlobnZGNWhxSVdEeVgzQQ?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2026-12-22T14:38:59+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/22/6b2a8a5402018.jpeg"
+  },
+  {
+   "titulo": "Sargento de la FAE muere electrocutado al intentar recoger mangos en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOE1LQmJ4N1NuQjNfRVFBUXEzay1LNzlhQ2pQeXFwZUFKUEZGb1dYZHB5WWhGYUIxN09nVGowSnJ1S1N1QldTSGE4S2RGZUliOGlNbi1XalBwUFhkQy1aeHBKNXgwVWFzSXY0Q2NGZ1pXX2lsRjFhT0FpSWdPbERSd0t6LXVhbUVETTVleHdxY0ZFbUZaazhqTktfdjRTdGc?oc=5",
+   "medio": "El Comercio",
+   "fecha": "2026-12-22T14:16:13+00:00",
+   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/Mangos-verdes-y-cableado-electrico-1024x683.png"
+  },
+  {
+   "titulo": "Cenas navideñas en hoteles de Guayaquil: opciones buenas, bonitas y baratas",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdWt1XzBXeVJnSGJaNkVPdFB5ODQ5c3RnaUJUbFl3eTY3YWROZnVGZGpsc0NHaTlGbUtuS052dXFPeF96bU13SVlxOXJOaDR5SWV6VEtPMUxvVEozQU5DUk9kd2Q0LVZrazE1dTZOOE1SUjBULTBHVzZuZDNBdXREY1d6V19yNGVpTmZZZGNKU0VwejRIM0ZEZ2dxVnJSbUlHNGpxdWNmRklMSFlheDB6QVdWN1ZfUdIBuwFBVV95cUxOeGp0clFnNUVudENCbWlYM3poODc0TlExZTJaZkJ5Um5ORnJELU9MUEg3cEJNd2tFbFV4cUVpN2JiT3J0c29xYjc2a2NBT2lCa2dLaWhfRC1QZU5SeU41UFVaT1VYM1VON3Npb1JVUzNjUXJPNUNzWHUtWnJSNTRvVUc4UlcxV1ZnSGl1MlNhcUdSVFQ4U21kYzFEd2NkUEhoRkx6ZmhHd29hNFMxWnVoLTJOR3l1Ml9FR2lF?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2026-12-22T13:50:21+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/22/6b2a7fb066540.png"
+  },
+  {
+   "titulo": "Noticias martes 22 de diciembre del 2026 | Primera Emisión Guayaquil | TANoticias",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSXF2U29oSW40TmxMRjN5b1VQQV9ZdWtWYnFjX010ME95Tk1qOHl3LWdhR2M2aldXUGRveVdKYUVtZTlhM1BVY0R0OUNVQnhTZGhTRjIwN2oyb3hiV2QyZE1wVlpoY2xmdEVWaGVhZGVnMzFkRFhhZFFqOUNEdDMxd0xWU2dzTVI2UHNwOHFmMlUxY2YyY1UwVFd3T3JIU09xLUhaSW1BbmFscW0tZWhyMFlfbUhlbjhPaEVhc0N6MTl5SGV3M0x3Y1BjX0l5SXdFRGc?oc=5",
+   "medio": "Teleamazonas",
+   "fecha": "2026-12-22T12:22:29+00:00",
+   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/22/6b2a77cccf662.png"
+  },
+  {
+   "titulo": "Pronóstico del clima en Guayaquil hoy, 22 de diciembre: siga en vivo cómo avanza para la tarde y noche",
+   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVnJQWmpKd243UzdYN0E0dU9tU3EtbktvNGZPUjdGa1NENTVhWUlYZVEwNGJ1ZmlNemx3M1ZDWDlmU2lHVWtpcjUydVRYUzJlNVppamQ1Vld5b3puZng3T1p6Umg0X0FsSlVRdTJXUTNqN1FBdElKUnpENnc0R0NQYkxLUWJiekdRc2FnaEV4UTZ5MktxZkxMQUxpTHh4aENkVlJyRmZpSGRnMkh5eG5mblc5M0JQeHNqMXNUWmducDFERTI5aWZXMjJkemtZZE5iNEtaWjZodmhYdmFOQXdoWVJzUlNfeERt0gH8AUFVX3lxTE1WelhLdWltYTc0TDVEck5KdE1BVGJIbFRYVGFXUkU4Tm9MV2s5VXBpaVRCeTdvWmk1RjBFdU5YamRkd3dqb1FwWHFXWlc4YXlpQzdwWG1vUEVFd2tCUEdMbWFuem9IeWV3bmIyLXpZUWdaeE5CbElHWS1mQTZPQlBPeld3ZUhTU3lWZGYxd2VwLXVrVW4tcy1uTDZVWTNrYjVQTHkyTzN2ZHpJeVFmMGJtYVFOYmdpeFY4Tnh0MDl6SzBWY3RtQkZ5QnVOMmg0NzBqR200LVphMEZJWVVpZmFTYkw2cWVkeHFzOXJKWklLZzBYUlZqU1pPczJaZg?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-22T12:21:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/ZG5UXT35LJEHJEANYA234IP3ZM.jpg?auth=b093dbf47dd1ea2838e67a30a59caf52c548951bf250c9f3c716e773b1c94b2b&width=893&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Entre tintes, mechas y cambios de ‘look’: salones de belleza de Guayaquil empiezan a llenar sus agendas por Navidad y Fin de Año",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbG52N05sUG95NE1BbUVjTTRQcmtJRzVPN0dPSDc2azRlcGhNM3ItbnFvdUZkdjl0cGJOTUh4a0RvcDg4ZzF0Zk9leW05eDh0TUdjdmYtcW5PUURVUlp4VW1DbXlUZUM0SFhPWU5FSWZOblRRdnFJTGE4Uy1kRGNRUUlaVFhJWFBoZURnQkFZcElCR0k5MGphYngzOXNKY08tRWFJZW1OUnNLOGFsMFluakdlVkJCeS1mRTd5NHJpMHVJdlJjRVg3VnBGRHhTMjdoU1g2bUI1THpTUXczWHdxUkU3enNIeXN5UHNjemJvNFB5Z0RhRGd0aEZ0MC02Q3V3Q3FnOXBJVmLSAZwCQVVfeXFMTUVlZkVUZXFIUFVsZlo1dGRFT19iZ3ZtOW5jTjF2N1JXUG5VR0tPU1E3X2VjMlczd2prNk16aS1SVVBKSXZSaEwyWGIyQjkweGpJSklGcHpPYVdidlZxclZRNXl5WkUyMTlMLVFURjZHMHBWNjUtT0M4dnRHc2ZfUF9xT3h3cUdtUFFjMy15TVpNRVktbjEzbWtUSUh3aHJWRmMwUVdkdV9KRmdBWHVCVm1ldXgwNk9JV3dYdU5uQWNaSmNOS1htUXdXQmR3STB4eHZVVlljNEw3eG1fOUxkNnd3TWNXSkhnZmFjVVdLUWQwTlNDcTRaUDFuTXNXZ3ZBX2pWa2VXLVVVZ1BFcWd0OTVCLS03VU9QdVU4U00?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-12-22T12:14:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/DL7FIWHWPBCMFIPWILJLXSXYYY.jpg?auth=14fe74c5921aec60f4ac7ab0e24d86880724ad70962ea7808aa6e8d3b79fe77a&width=1005&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Jenae Johnson, es la nueva cónsul general de EEUU en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU0EyVFEyMjdYZjRNM1JEdWxxLV96R2tTZVA4b3ZkUkJDclM0UVhFMGN5UkFuR21FSVFtYUFTLWo0YWZQX1RKY0xJX0laZHRPV1ptM2xJWXpfSzlFQTAwNU5UY2VaUlRpa0l6ZE52Y1M5b0RZd0Y4VF9pWjRFeXlBTklTMVlxb1JBSkczN09aRjd6Zw?oc=5",
+   "medio": "Ecuador 221",
+   "fecha": "2026-12-22T11:06:00+00:00",
+   "imagen": "https://cdn.ecuador221.com.ec/uploads/2026/12/jenae-johnson-es-la-nueva-consul-general-de-eeuu-en-guayaquil-ecuador221.com_.ec_.jpg"
+  },
   {
    "titulo": "Guayaquil se prepara para los meses más intensos de El Niño: COE pide declarar emergencia por 90 días",
    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONWdYajJ3UXNvZUw5djQ0RTZzRXVhSzR0SC1yaElCUS1xTlpnWUZtRk4tSWEtVnA3YUZuUHgwWVcyU1NDMUlsOWhyXzdob0g5dlpWZFpaTlNpdkhwMlZEM29uY3NaYjVqSmFtS1lnUXZENTY0bWdrcWZZdWk3bFU1V0FzSERkaExsWk9wWFFyR0NXWG1ZX0s5VnZVY1dJRFpjOTRabDh3NEI0V1ZMUkkwTmRUcHdPR2NUOXBtMllOV05mV0MwYmZWSEVYMnpMeF91dmthX0x0alg4SkVn?oc=5",
    "medio": "El Diario Ecuador",
    "fecha": "2026-12-22T03:18:27+00:00",
    "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D17170F56534945771F13161852424676121E-2000x1125.jpg"
-  },
-  {
-   "titulo": "Ecuador desarrolla protocolos de seguridad para sus exportaciones con apoyo de la UE",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX0oxSElnMUJSQjg0TW9YdDZEd1dvanlOem02Y1hhMWhuOWY4OW10YTBNNXVlellXY2ZaVEtPN2tmSjJfb21jUGU1QWVEbFNucWgzUWx6MW9QQ05zNDF2R3dNajQ3MzhtZHV2aUdwN2QxYlJYSXZkYk5QTENrVkwyNDl6OFV5XzVHYkR4cHZ6aHhNb0lIaDRKc3g5ei00VVYxdWFFYldqQk9QSUJ1THl5MzMySThQc1VsOWNsQ05qQVJsNFFxdUNWQVhFLWc1eHM5ZVN30gHuAUFVX3lxTFBMNGZmSWtYZk1UYTJnMVZZMl9lLVN4ejd0NnZxaDFTcDZTa3hkWUxscURzRWVIOUo4cmZLRVFHQ1ZDRU95VkRZSG8tSnppcHh4NEQwTHkwODNLRWUzTHN4RnprWXZkakRjOVBOS193VHM5Y2xGb0JYWUR6cXIxOWZxUjRiUk1LSWpacU9ZWTlHaTZSYUkySkU3ckkyNnBnUFBNZFNqdFV6eVNVSjZESEpTaFZiNnV4WUFZV2Jib2I4bmhHbjJoUTI5VUI2aTZXUVBXb1dmeHJ0YjRmeGl5OWlEUS15dlJkamFhZEZ3b3c?oc=5",
-   "medio": "Infobae",
-   "fecha": "2026-12-22T02:45:00+00:00",
-   "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png"
-  },
-  {
-   "titulo": "COE cantonal acoge recomendación de emergencia por 90 días en Guayaquil ante El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPekhDZVEtSDhSLVA2X2t0VGUyQkVJeXp5UllEYjREdUwwcG5aOFhaUDVzOHI4QW1jSXRCWC1nOEdTdEZ3aWZFa0JKZmIzLS10Tm8waENjT0ZqR2x6NG5HaGwxME9sd3ZUaFdwdVR2bHMzMkc1YW00ZEdZLWx4U0F1VngwVUhwRzBCeG9RZ2lPd0FLNzcwWUhEQ1Jrc1M?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-22T02:30:08+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/21/6b29e07309289.jpeg"
   },
   {
    "titulo": "Un militar muere electrocutado mientras intentaba agarrar mangos en Guayaquil",
@@ -32,53 +242,11 @@
    "imagen": null
   },
   {
-   "titulo": "“Hay que aprovechar”: guayaquileños utilizan los días libres entre semana para completar sus compras navideñas",
-   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYlhLOGM2Nkk1bUNTUWF0ajYyVTNXVHNyNE4td0dDUFBQSHZWUE00RExzY3pZZl94T2Yyc3FtYjlvYl9YdXJvNEdFdkR5SUdlQk82dWhjaGZQd1VOQmt6cDROSnhNenNZSkJyV3MzYzlyOWdKU3d4SmR0cmE3MF9oUElTbkJsd2QwaGdEQVNXal9oRnFOaGlHVXVBemVXcnJpTnk3enNkWnhmTXkwQ0RKeldxYlNhU2IyNUVzQXdUczVla0J0WGdmbll5aHFUSzdhS05wMzM5WWlWUnpyVjUtNEgzd3pmZzJidTRfdDJjaWREd9IBhgJBVV95cUxNQmw3Skd4VFRrTHlMM1pjbU1ENU9NalVyQ0tsOWI5TThfMnZzekJiME5YOVRuUk5ld015MDBvUHY1WlFST2VPYWhfZlNMQ1JTa0I1TmRhR3VUUzhVSW13S2RvaUVCdlJncGxlMnFFNTU1TFhQVDFlQnd6elo2RzZUeVl2YktlSUZPREhua2FlLW9pVVJ4TUJtdjVZMGJVdkRRXzJvcTM1Vnk3NUZyeGFqQmtqVERsc2FxTHNoQUFFbmdiQUxSc2xfalpfMEgxem5jb1hrM2FGN3hsU2lFWE5oeHhwNi1NeVdaajlMR0VDQmxIZlNWVUJJS2E5cDZOY1M1TVluSTZB?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-22T01:28:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/MHIMOPZPRNEAZOND4BXVZG6CZE.jpg?auth=2e07063572de30f9c08b632641de7b1904c713d32e72e838a932859027f696d9&width=1005&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Vicentinos rinden homenaje a los mejores docentes de este colegio guayaquileño desde 1985",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRHNVV1ZsdmxfajBhODZGalVfeE1XWnR2Y2pQeDlKTXFOV1RxMDhpS21UcXJCVWpwWUNDN0ZaQ2xBSTBnaC1HSzlxR083WUJuQXNuNjRrS2QwUHB5dHpvS3hpcjBYcmRpakw5am9EZzlXZlBzUkV3bUtnbWVhTUVFYnY4Vmx1Uk1yZWN0R2M5TmlHZEl3R1duUDlLY0NKeVJLV0hxcUpJS0FHNFdYckt0QV80R29HdkpWOTBDNjBxMmZFTWNNYzl4R0NNX1ZjQmdjWDExd1c2SzJsd9IB7gFBVV95cUxQNXBOcURvN2pXLVZxaE00MjFWYWprM2V5YVVGaExBSTRyM3oxZ05GY28zM2NQdUlQVXpxV0I0NGJvUko0dkszTkNhRUpKbUc3NU1UMFd4a1M2SnRrZUk5ckNBSzNzWFozUkNYZDdEQXJ6MndCWVRLTUFWZXBYOWF3dVhDSTAzcWxqaFo4amg4YUhSdnZJLWMzSUwyTTZfNF80YWUtRHZ4Q0pnWVRmVkFNQ2ptUGRScC1iY2F6ZWhQdTFnQmZNbVlYZkpRZzY2TkFtUUNuaFdDT0trZThFZERXczM3eDlKc2FZeTl0akdn?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-22T00:10:04+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/NWYRK2GAXZEJDBGBBU5XVYNUI4.jpeg?auth=2d275d789258f6f93fd79e02cae6c1e45952ae07a9b16efacb2d9022da54dd35&width=893&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Seis siniestros viales en menos de cuatro horas por velocidad en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUm1WOXZRdm5CUFJQd3ZVeTFkYlFPM3ZzNVp5eHZ0a1NwaFktbWE2dzhTNDQtX1J1ZWx6TF9ZZHVRXy1ZOWZxT2otOFNhbWJKLVlEczBLaTdKREloSGJpSmZsc052cDcwVUZzcFVmeDM5am5DcTQ1VUdpbm5NZUp0SlJ1b2YybUx4M3RBODJXVFdBU3RlMW0tbzh1ZFRwb2Zq?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-21T23:53:06+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/21/6b29bbbdb62ea.jpeg"
-  },
-  {
-   "titulo": "Guayaquil inaugura la Ruta de los Monigotes Gigantes con 19 figuras en el suburbio",
-   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM0RBQURIZTVFNFJWQ1hnaWZHUkVQZm1GOWFTcUFheDZIRVJEU1o4MFB4cFNMbGgtTFBqNUZETkM1WDVsUnViLUdyNHlxOElLZ19lX3Y0b25xeEZhVWpMRXRCQTd3U2w5cHpZRXdtS3lqTWE2blZvTUpvV29MYnBnWkpGYW41Rmk2X0NscHRwSzQzS1ZtVFdFTklOUzBJcllSTndNWEtVcmUtaDhxR1FkckFLRXJzTjRkTk1qd1JyZWxSUXBDeFdoWA?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-21T23:35:45+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/21/6b29b6ef3c8dc.jpeg"
-  },
-  {
    "titulo": "Pronóstico del clima en Guayaquil para este martes 22 de diciembre: lluvias y altas temperaturas",
    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeGRNekVOYnJXbVNlMTRkSEtIWmRGZUNLOGlnRERabzF5RDkxQUY5eHZFd1hfaERTT04zQ1RPZW9ySG9td1lYNXEwWmZ2TEQ4V2c3TW03SnpUN3R6ZGtNclc5LXdwSWNjOHlGa2l1U1pxekd4WTRZM01ob0F3MWxoT1I4SXhfZEhuX0lKUjBVVUNxaVB0OVI5SDNXQWV6a2dpT3Bfam54YWhpQXU4ck5IVjkxZ2ZwY1Q4cTE0RHVaT0hxcWlfNFVrS1VCLWxXZl9X0gHWAUFVX3lxTE5RQURQWldaZkZaWExrZDlucEwzeTFvZWZzYlowT19tZzhhUjI2WkQ5QWhSUXNpVzUweUZhNFdqQmxPQ21HanBkdlBpS21YYlZNZHp1Q0VWWnY5VGhXR29neGVtWExxTlpFdVVxRDNqdGZVMTJ4cnkyX1E5OEl1WUhqZDRubXQ2UEFTU1g4Z0FPMmdfOE9YZ3VkYmpuTWlLTFg1Y2dJSmZBYUI4OVoxTFN0TkVHRlpNZ2p4YU1nVThFeGhIQlQ4b2xjOG9NZXVYcEozeHhoT1E?oc=5",
    "medio": "Diario Extra",
    "fecha": "2026-12-21T22:58:56+00:00",
    "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/21/6b29ae35230d9.png"
-  },
-  {
-   "titulo": "Clases no presenciales se mantienen este martes 22 de diciembre en sectores de siete provincias de Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZDY3NDRKQlBLSTBJaTBfV1U0Y04tLTJ5LUhWOXBZZTBNcE9URzQ3Qld4eWVpTmVVTUN6ZHY4VExRcXZXbmJsYlBzZWdrRFFaLVNYRWpieERyZi1rSE9laThUMEoyV3RRNzYwYzZjRnFLeHVqVVM0dTh2RkgxbEpSYUhkUzkxTl8yRDlXZnVxZUt1TWlFN3UwU3ZCRFExZXl6ZDRHLXhkakszc2lxNkY3cnJ5VTNOemR5TDBVTnF0bzFhWFpjUDRUZ04zSy1ReGo1ZV8yUm8yVnVhMzM5YlNaWUE5cHExRGNtNlZxd1Bn0gGCAkFVX3lxTE9vbzBUam9GWjhMSFY2T1d1N2ZxX084dHRiMXM5M0ZyaWtQMGtwa3oyTnNtQWZBazh4aDZ2WjhIcGtCRmhMTTdhemNsY0hJNy1GempLNVQ0VEJUSU1qUEI0dGVqYkZnOXcxcDZxcUVNRkdob3ZTbkRFeXVGRFh2TmJISFoyTzF0ZEJaQlM1bEtQdmF3Z0RUbVVDTURtQlVqanBsc0t5MExTR2JBdWlpQkc2MWJObnJqOU5mMEFpNmdDOFRUNWpHYzNVR2c0ZmcwWGlfN1RxM3J4RW51ckh2VkFiazdrTlpzUGRiNHF2aEthcWFrUmVxYmVZWnBZcTRXSjF3dw?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-21T21:45:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/NZQWYBWETREGVNRKV2AHNFMSVU.jpg?auth=950ab7da65b83926984b717777fc317fba6e4ec7eec718470eee9f5f98d412a7&width=1005&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Noticias, lunes 21 de diciembre del 2026| TA Noticias | Guayaquil | Central",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVVNueUJHRmFLbnM2V29WcmZyaC1ueDRpRU5HQ2h1MTU4LWNFWnEwODFfX2R2dnpLNUpCN055SzRMcXhmclpuOG9KakQ2Wl9UQnp5YWJyWFV6amJQQkVVWks3M0JNTXhSaHJOTHRwcFhDMGJpOVRjdWdjT05xZkNnRjNxNU56TmdUXzg2emktcGsxbG1Lb2hVRUtBdXhiV3lOV0hyejlxYnpHaEFVTjhTX3hNS3NLSWh3MnFUa0RRN1NPNndQT044?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-21T21:07:43+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/21/6b2994f37762d.png"
   },
   {
    "titulo": "Guayaquil declarada en emergencia durante 90 días por fenómeno de El Niño",
@@ -88,46 +256,11 @@
    "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/86bd6213362cc28277d0e1c06547c1bb_L.webp?t=eedd99098e9f"
   },
   {
-   "titulo": "Niña de dos años y una mujer mueren en un siniestro de moto en la Perimetral de Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMkNodWRaekRwblJjdE1faS15a1ljY3RvY05LVVU3dXN0SG5iRThiZjR5Q1BWVUxXZW5rQTdwVVV4WWthQzBleEo5SVlaY3RLcDB3TWtOdkk4NVNPZkhPWTI5bkNXYXhsLXdKNnRvNHRBSjZUZ2xJNjQ4TWpWZUhtbG4zZDYxX25ZMTVDTE1XMjlIUThVY0VMT1pvM21wbFJ1WHl2WjVjZjVTUdIBrwFBVV95cUxQVEZBeGk0UWUtb0hRcG4zbGtTdURkMnBQbHRFRlowblMtUmxuVTh4a3V3QmJ0SkdWSnlnMV9FaEFhSWtEcTBMNkJZaC1QN0llTEFOdnhmZUN2TFc4NTY1MUJ1c0tVdEtnb09TMGtWckJsVEZuX1BLamxyb1hUeW4tX0Z6Y19QNkJZVzZubHVGVHktS1BWUWVxTElvWmhpT3lBbV9NNWZaSnBMZnJKa09v?oc=5",
-   "medio": "Ecuavisa",
-   "fecha": "2026-12-21T20:35:20+00:00",
-   "imagen": null
-  },
-  {
    "titulo": "Asesinan a un joven de 21 años mientras caminaba por el suroeste de Guayaquil",
    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX3B6Z0RGMHJRYUhBdE84VmRQMW16cVBrZzZMNi1HSVdDZXN0cV96VmZHM184dFJNQ3VndTB0aXlvbEliZlBhTFBDNE5xa1ctajFVTVg2U1ZoQ3NKT2FzN1ZTNWQzdzVXdUlZOTBzRkhOc0dLa1NCUURPRENmQ1hvWWpRa2FYZGczSktJUEVOQ2UzclM2Wm1GYWhSVndMU1dibFFZ0gGoAUFVX3lxTE5QbXNXLUhfelpkaG1UbjIwcTlwc09FNGlRSXBiRVh3SXFhZUFtbW9DY3Y3emVoX0M4a09Dcnk5MVVTZkRCMFh4eUhiNlduWGx1bUYxbHFqMHVQb2lsRkViS0JiZGhnaXdBNTFQTWtDSmFidGZQdFpZdEw5dlI4TUg1YVhuOFhQa3FDX3VkblBvZmNzSWVmTnRJd0xPTktGZkFBN0l0M3ZaQQ?oc=5",
    "medio": "Diario Extra",
    "fecha": "2026-12-21T20:28:22+00:00",
    "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/21/6b298bc8cee7b.png"
-  },
-  {
-   "titulo": "COE cantonal acoge pedido para declarar en emergencia a Guayaquil por las lluvias",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNFNsZ2xfM2lSQUh2ZmEyTkVGVUstRXg1Y1V2T2ZiYXRhb19ZMktMV0taSFo2TFJUSXdKUTlNXzE5NjRUOXN0dUlSRzI4ZE5iSUNQUkQwMk5EdU90MjVSaGs4NnBEaUN6bVZFWGR2WmQ5QUxaR2VtblhSZTdtSjYxRlIySmk3d3IwZlEzLUpEZ1FNWmxXZklPOW1BOGJjUGVSb3QwcFlvTjNKQW1UMjh6Vk05TWszdGR2RGowbG5B?oc=5",
-   "medio": "Studiofutbol",
-   "fecha": "2026-12-21T20:18:35+00:00",
-   "imagen": "https://studiofutbol.com.ec/wp-content/uploads/2026/12/6b2296dd58433.r_d.684-619-9375.jpeg"
-  },
-  {
-   "titulo": "Guayaquil entrará en emergencia por 90 días por las fuertes lluvias",
-   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdDJqb20tNlFaejNUcERTMVhVdUhUSFhyZEZNbmpBUG1Ob3FFT0l1b05hWGtvZmt4MmJ3aHpxWDdBVUhOZGEzekVHaHJsSWw4UTV2U201Y3RvT2VwZzM0RnNzQjVjNjlrcFRtS2VMYXpuVEJweEw1MUpRa3RGNDdVU3RlbWVwdnZlU1dqMGp3T1VzNDhMUkVTQTZn?oc=5",
-   "medio": "Ecuador 221",
-   "fecha": "2026-12-21T19:49:15+00:00",
-   "imagen": "https://cdn.ecuador221.com.ec/uploads/2026/12/guayaquil-entrara-en-emergencia-por-90-dias-por-las-fuertes-lluvias-ecuador221.com_.ec_.jpg"
-  },
-  {
-   "titulo": "Un hombre muere electrocutado en un poste del suburbio de Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcFFCVGtJam1wa0h6bUhVSG1IY2Y1T0JfNnFQZWlmWkxiMy1lVzJTbl83aVppZXBDb056aTVXa0pHUEZqZEpqVmdSeEhnZkt1eFEtdDllMFFKWnR0TDR4WTc5QXRwTEtSci16eUhFckVfRkhKOFFyX3JRQ0lUWENaLW1PTUdrRTlfVUZPaTVGQXpCbFRXZDhYY2pxd9IBoAFBVV95cUxQR1BSQmxnWTZlM3cwdG9TT2dlUUgxVFpoZ1BVZ3JMdnUzazNFSHJuZ0JOOXRRMXJHMV8tOWEyZlY4WnVrRTJ3M3p4LTRZLXFteEJ0TTV0dmNNVEVNdGNXaGstQ0hiOGtjb3dRdlA5b3hfaGVVTVBET3hwemppY2xvamV6ZlZjRnpzbDJ6M1NoNEdDNVFzRHVQVHdPY0g3ZHR3?oc=5",
-   "medio": "Ecuavisa",
-   "fecha": "2026-12-21T19:48:02+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "“Viví para contarlo”: Emerson Morocho relata cómo logró desatarse tras la agresión en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZVpyWjkyWkdOeXRxWXNiLV9sZVFwa2hzUTFOTzFwdWF5ejFRcUlxQXdEOXlsZE9uYmdLdTJxblVnbjJ5U18tVHJQVFN1Mkcyc3BHTVJDOFFOQXVJMktGR3J4SzgwMHRkalByNjliaEJNTTd4aVcwUThoajc1UVlJQW45QUxYZHc2U3VkbUkzQVN0bUJWOUNaZkdneUEzanNzRDBOSElqR19FSXNuX0dzTjlWSjNra2ZTT1RMWTdSZ29oczZCQzdrbmhrMU5kWm5SLWlmYk5WYWJNMk5CSnc?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-21T19:40:58+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/R24W3N3M3RHY7KS6RFH55SC264.jpeg?smart=true&auth=5d2c6ffe5ebe105843862c144820ab135cfdf7993a5bc464b2f5f380c843f293&width=1200&height=630"
   },
   {
    "titulo": "Guayaquil se prepara para declarar la emergencia por 90 días ante la temporada de lluvias",
@@ -144,20 +277,6 @@
    "imagen": "https://www.eluniverso.com/resizer/v2/FDX6NMLY6JG33PFFMTZTZZ7Z4U.jpg?auth=071e3dd17b3ec4a0a4817c959c6e2d85e1b8a757f0c0aadbe817dd8a0b5c03cb&width=946&height=670&quality=75&smart=true"
   },
   {
-   "titulo": "Pirotecnia para fin de año en Guayaquil: la feria del Estadio Monumental abre hoy",
-   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjlrczlLdlowbktsQkdXaGdJaFNvNHJHSVVSZUdUWFJhaW9tZXFmOXBMUTdIVW5zaS13a01NVUtvTmk0TTNsUmsyM3Z0WVZ1dnZIQVltV2pEY1otbEZTMEd2VTZURVNxQm85Sm04QktUcG9qcTNBU1FXb0lXME9wT0MySXIxT2NPQ3VxTEJCdDBRWW5Ec0o4UUQwYVZHd1VObXFlZ19uVXZ3amvSAbABQVVfeXFMT0ZDN05INDE3U1VQcmZOQVNweWhzTXFxNWJCOGU2bW9qM2tHQl82czhwY01Xai1JTTFLWS1xZGlKbEpJcnVJbHpYZGpKU09xVi1lempsODhiN2dsOXBQSm1YSElwMFFvSUVEbklURjR3aEZyTVdldUNUVktYbUpFTHRNVnROZHQ1dG1ZcDlIaWhaVzJqREZLb2xWSE5yOXlNcWlNZlRsQThvQzRISno1OFE?oc=5",
-   "medio": "Ecuavisa",
-   "fecha": "2026-12-21T18:54:55+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Impuesto predial en Guayaquil: requisitos y pasos para que adultos mayores accedan a la exoneración del tributo",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUmc1bC1CTHVFSFRvOFB6cEVrMGxZUjZBcmRmMXNIM0J2SmEzYlctaWROMVNET2dndVRSUzJUUldKUHV6ZFliNE4tVzQ0YTBCSktLMHVUdTZwbU5TcHVZT0M0dkMySmdxd282Q0loUWZDSnVCWU1hWVhta09ndUpvcGkwdGJSdHJ6c1FFQU0td1VuZm1SNlp4YjFDN2c0MUE?oc=5",
-   "medio": "Primicias",
-   "fecha": "2026-12-21T18:54:29+00:00",
-   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/12/21/6b29749aee330.jpeg"
-  },
-  {
    "titulo": "Guayaquil declarará 90 días de emergencia por las fuertes lluvias de El Niño",
    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY0k2b3V2dXJZcTFIQl84eFhNOFk2YnJldzdiSk13U2NLRl9MOVVmYTAyMVY2WVVQRWl1eU9Na2s2TEhjcmQxbWN4R1NDbmNSak9BaDNyZ0hnMEJ2STYtbHhnNnAwNS1XLUhKYnRsaWJwanBtd3RudksyanVFUXozYV9EZEowc2dSeHJkN1dRS0JiWktXRjVna0cxTW9TMXFLTFZ6cEM1cW1DcjNzWW1vUDRhS25OQWV6bDRn0gHAAUFVX3lxTE91aXZEMlEzNmhvUUZmcVdLaWVtZ3pyZFhBXzNFaTZDN3FwY0xoQktkZ21wbDNYRkJDNzFLM1UtYmRZcUoteUZNSGxRc3ZNdkhuMjFRVS11ZkZEcWVMVFdnRThCZ05vZ081bDRtNy0yUmlhREpDUHktT2MtT3JiMmZzbTJXQWJfbWxkVFZLcjYtLXgzZUVYR3NCME5kMnhpNklGTldxcExncFB4dFVoV082WV9TRUFTaksxVnZIQ19mcg?oc=5",
    "medio": "Vistazo",
@@ -172,46 +291,11 @@
    "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/guayaquil.jpg"
   },
   {
-   "titulo": "Lluvias intensas llegarán a Quevedo, Guayaquil y Esmeraldas durante la semana de Navidad",
-   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORE9tb0ZwLXlrbjlmaU91SVBKbjFJLWN5cHR6TjY1SElYVm1SMlZhYVVmT3R4aGJRYzRqYUlzNVBYZ2dqZzFCMXZ1aFlzamtjbTVuTkE5dzZ0MVJyaUk4aGFwQW9Obm9xTFh5MXBHM3RNd0F2SU5OdTk5eEU5SElYT1FFTld0US1NTTFuSTJqOEdQcW1MbmxOUDlhSFVEQzYtTHl3djI1RzdsUExNczRRVmxTaTJ3dnhuOHlsZ1E2QUlTcFZ4ZmhEQnBtYWozYnkydzBnMHRMdDE?oc=5",
-   "medio": "Diario La Hora",
-   "fecha": "2026-12-21T17:31:45+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Noroeste de Guayaquil: niña y mujer fallecieron en siniestro en la Vía Perimetral",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOamJsbkNjSU4zbExjYnRYcml5bXE4UnVrUDNFenVrSkE2YTZnVHNvWHN0V3Jjb19taE5zQnduc29rOHZ2LTlFWDM3dkZJcjF5NTMydElqdy1JS0U5aUdOZU1sM254cjFVOHgybDBsbGl1bXFwVTZpNmhjaWEzWURkZm5CMlVsM0ZFT3JNSVZXcEdxeGhQMUdraTYyWUxkMmw0dWxmRHFLaDBDMmVJT0gtSUR2MHdudTRsOHJuVjBsMi14S1laRURpZXRQQQ?oc=5",
-   "medio": "Ecuavisa",
-   "fecha": "2026-12-21T17:19:18+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Guayaquil declarará emergencia por 90 días ante El Niño, ¿qué implica esta medida?",
-   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMS1FV0VSbE5xUDhiUXpudXpXekp5WWNjR1BfamgtZDItUl9nSEZ1Mnp2RFBHVjktNTBSZTBUNFo1eTJnekhjbHFCbmtOZm5UTHRCZExYZEJBOG91U3dpUDFVczJjQXBHTVB0dmJYRXF5NUdIS1dwQ3FUbzdUdUJwVzdVa3hTaWpLSEFpcDNBbU81eTB1MEZkRDRRMnhGTWItWVdaSEFqeXYwZ2lrMlI2cEg2NldZZHd4ZmJ6VkRrc3lOV3JORUlZbEpsMUVyTHlUQXc?oc=5",
-   "medio": "Primicias",
-   "fecha": "2026-12-21T17:13:20+00:00",
-   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/11/26/6b0901249bd29.jpeg"
-  },
-  {
-   "titulo": "Cuatro siniestros de tránsito se registraron en una hora en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVUhKZVJLNlRZYjhpc1hvVUxoWjBXbWxnMjNzZlZMbDBTd1J6UFhvS3lnQ3RuTm5acjFGamdaSjhrdmRsMGhFUUpoZUxZNDV4elg0NG04ejlrajZ5aGJMX3B1X1FxUkl4NjZvU25mWF9CLUVwa25wQmZVZ214UFhGZXZ2U2VFakR3dmdTa1FCeWo5Ry1uRGJZRldqUF8?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-21T17:12:31+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/21/6b295dd426081.jpeg"
-  },
-  {
    "titulo": "Ataque armado en el Suburbio de Guayaquil deja dos hombres fallecidos",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTkFvbDVNTnpPZnQ3T2VnempLb2gxMUJ1YUxodW8yVldQeml4dkx3dnc0SUpwTllxXzdtbVVLbWpHcGVtZ2dRRVl4V25CUklRaFU5OVVlaDd6WlBmMHZGdGZ2T3h5MS1iZWpHTVYxQ0RjTERsaVhzZzB1TVllTWUzUnJpa2lxTzJLbWstOGpZSDdhRGRwM195V1V6RkJXWmlPZEMyLVNYS3dkX0RxTjRLM9IBtgFBVV95cUxQT2d5MG9ZWlFRTzN1aHhfVHdtbHBVOFFuNHAzX2NlSWRwb2N6SWJaREdjWFV2Q0x6eWFtQnZLX2IxU3Z6bElnSEZFcEtpaERtV0hMTGdZbnRKQkpJbTlzX252NkFxdkR4Q1Z0Umw5Wi1RMlhXVE8wNXdRdUZ4aEYyY1lhdENfa29sSG4wQ3FXblRJSE9JNDJ4RUlydjFBZ01fRmUxZFl5QnZnQ0VpRjRTVVF1V1hMdw?oc=5",
    "medio": "Diario Extra",
    "fecha": "2026-12-21T17:06:10+00:00",
    "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/21/6b295c41f40a2.jpeg"
-  },
-  {
-   "titulo": "COE acoge pedido para declarar a Guayaquil en emergencia ante las lluvias por El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR1BzMWxEVVIwX1pXQ2ItN3JHMzNCal84NWxhT1ZIX0xsSWhtdFJWVXpnQlpUS0c1cDdMZWRtQnBCeDRDcGtVcEktRkpJVUl6UjBkLTAzdWxLcV95N21XaGZlWG9pWlBEWF91dUNCckdyZHdmd20xQjBtb1Q5SUVKMmZnVDViMy1rbDFhd1ZtNDhzTENZbUtQWXFxT0l1dEl6bHp6bnZsa0lEbU9tYzNYOG5RRENmcUk0VXcyQWxLUzJRLTd4?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-21T17:01:15+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/21/6b295652b3141.jpeg"
   },
   {
    "titulo": "Guayaquil tendrá 90 días de emergencia por las lluvias de El Niño",
@@ -235,25 +319,11 @@
    "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/11/HX-PQdQX0AA_BL9.jpg"
   },
   {
-   "titulo": "(VIDEO) Atlético FC analiza jugar en un estadio de Guayaquil en su estreno en Serie A",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjhVbHpTNGptWVVvc2JET0dQVTAtR3VkTGJ2a3hXQ1pUQ0xCdF9FbGxvWDNBbkEzVlp5bmIzNmFNak90UnFzblREZ2xFLU5RbEdvS3hpM0ZVa0tMQk82VXhHbGZ2RTdTeUJSM3dQWW1CTHR5Q0JjcGhGTm4xa2QxV3dqcGpPV0Z5VHphSzZ4YkFLQkZ2OEE5aXpkTE80NW01cGtmZlp5bnFhMTdoRnAxZjJHTzZzMVgxdm1ZZUNTMmw?oc=5",
-   "medio": "Studiofutbol",
-   "fecha": "2026-12-21T16:04:41+00:00",
-   "imagen": "https://studiofutbol.com.ec/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-21-105549.png"
-  },
-  {
    "titulo": "Fenómeno de El Niño: ¿dónde donar en Quito y Guayaquil a damnificados por las lluvias?",
    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZDZ3VWNnOFltdFYyYkpUbDg4a1RBMUdqS0k4aWMteVYzd1dLR1lXVWdTT3Z6ODFRQk95eFltTndYcWhFdFROdjNMWDU3NlVIVVpib1plNEk0RXlkMk5YTEFBN25kUDZtcV96bWlmS1VsdjRfOUJoVFV5RUtzS0dTc2hwc0ViYVhBRUUxbXF4azVYdmpSUVl0SkJIeEREdVhrVzhrU1FSRknSAa4BQVVfeXFMTVNnTThqUG9GZGpSd2FEOGNzUWNnY0gwVGhSWHJBMGh0ajFlR2hXOUJmcmtkdzY4RG9TS0lBSGMyYlBlOFRnUUlIUXBsdnFiV0tlYWxtWFh4S08yNU0wZ2VVYUhWUlh3Y3pULU5EbjhRemFUSm9GdkNJcm8zclJ6M05iX3d0YnFGRTlWck5fbjJOY3JSRkduZkJkNTVRdFNfUUl2dlBvTTA5LWtzY0lB?oc=5",
    "medio": "Diario Extra",
    "fecha": "2026-12-21T16:03:20+00:00",
    "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/21/6b294b9b5c70e.png"
-  },
-  {
-   "titulo": "Jornada de fútbol barrial terminó con el asesinato de un hombre en el Suburbio de Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWEF3VU5xOHRyVnJGQno1M0pHWG5RT09SQ1NsWlZzN3BlRkk0QmdFTXdzZE5kU0JYdFRKTHhkUkpXY09aTHFrQUVDNDZ0a3JvTWFlcVZyWGJyeGJ5VkhqM29xclEwQ0NRS1VnY0J4VEcxU2ZCTE5fc1ZCREhlb0stQUtScVpiT2NKbmUtVVdlRTVMQ1FUbVBCdTlNTU9EMF8yTkh0MV9FVmxldGZtU3hhOTh3NnBBc0NZ0gG-AUFVX3lxTE9CXzZmeWdEeERTMW0wTHpHaVlRTFdTd1RDTlVaWlRoX2N3ZW5MckxHdnQ0RUhiVy1KckROV2luQ2d4aXFydzY5YzZpcXlELXpjLUtRZG5xWG5aVnlPb3FfUzlTM01wd1FTZGlxdTE5UHlwT3ZHV002UzBINEk1T2RRQlRUNmlzUUtFQXBwMU04cTBMcS1zSEctRGEta0pIdFR6aFJpQVdXQVdndkY3VF9EWVhpQ2JoX1Z0OTc2TXc?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-21T16:02:09+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/21/6b2990d463927.png"
   },
   {
    "titulo": "Rescatan en la Bahía de Guayaquil a cuatro cachorros que eran vendidos de forma ambulante",
@@ -263,32 +333,11 @@
    "imagen": "https://www.vistazo.com/binrepository/1148x601/0c0/600d600/none/12727/WQGM/rescate-animal-guayaquil-2792477-2792477_2792477_20261221105512.jpg"
   },
   {
-   "titulo": "Noticias, lunes 21 de diciembre del 2026 | Segunda Emisión Guayaquil | TANoticias",
-   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ2NGMTRiMEdwek5jR1AxQzFQcU84S0dObW5XTTFjU3R0R0hZWkxUTHlPaWloVTV6VnVjamJ0NGViSFRtT1RVOHZld2ZQS1FTNVBsRHkyZ1FtaUJpZmdIWlMwVnJvbHp3aTcxRzZVOEItSnJGMTZnTmlsMlUwS3ItSXE4SXl4dTRwNmlyS3pXV2x1TFdtQkI3UUlqRWI5R1FiQUFzQXVSSjV1aW1SMk5qWjNIQzJFbElqazZuQ1hmUnlOYThVTFE4MGRQUjc4WkdO?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-21T15:15:25+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/21/6b2941fe74378.png"
-  },
-  {
-   "titulo": "Noticia Banco Guayaquil // Emelec oficializó el regreso de Ángel Mena",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONE02RF80ZThmWHl3LXI2VXBRallnc29MdzhhSjV0UVI0akM1SUVtS04tS0pmSkhvd1h1c2Rjd3Nldm9tVDZOWm5LMjdTWGFucm9FWi14UV95VEVTc3Rib2h4emVXamMwVFdnSks5ZFY0cFI5ZEZySnlrU2M5TGtlM3ozWk5iams2R1J2NENUOC1kMF90M0VyODREZ2tkT0lJMjZJTEVINWp1UQ?oc=5",
-   "medio": "Studiofutbol",
-   "fecha": "2026-12-21T14:59:40+00:00",
-   "imagen": "https://studiofutbol.com.ec/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-9.59.35-AM-1024x846.jpeg"
-  },
-  {
    "titulo": "Guayaquil podría enfrentar una de las semanas más críticas por El Niño, advierte Segura EP",
    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWGNnOTNZRjVSbXZMTEFaRmdUYjdsaldJRDZ4UXdvcUFKaXprUzVkdUpIS2VlbThMZmtINjZ3Q1ZPRkctdnRfOG5PWmlOdzVOX1ViTWphTkotSEJpVTJyaml4WGkya3lOckhacmZQVnRlYW1oRUpHNHZ6UTNzblA4UklmYjBCQURYMEhXaVJnRW9PaGRJajFPejR5QmhJRGpwX3lz?oc=5",
    "medio": "El Comercio",
    "fecha": "2026-12-21T14:36:45+00:00",
    "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/IMG_1482-scaled.jpg"
-  },
-  {
-   "titulo": "¿Dónde y a qué hora será el funeral de Daniel Betancourth? Esto se conoce sobre su despedida",
-   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdU0ycjFRR2RDV2g1Z1EtRE1qZXdrcWsxNGp5ZGFobFRQTXRTZ0lfRUgwdjRiTGI2Nm9fSE95QjFtamNxMGpYdjRQd3ZEeXVpdWs5Mjh4MUI5TXplb1dDd2l1YXlYNzMwWDJaQXJUemRFVHRhUjVmbm9KMWhpWGFLa0J4Wi00dkZBMDF4aVRkV1hpNGZDU19HaGNTa1pud2Y0ei1KU3pLdzNMOG5UOXlGUnhNRjVBV3RyOUVrQzJzWkNZNEctMnNDZkNNS2hRRWJKYWfSAdcBQVVfeXFMUENDX1BDb05VSm4wb3k1TjJhUzJIOFl4bkdHX29ZVk85aVdndkhCOXVXdElsVnF5TGkxamh0U1VkcVVNQ2p6UWItTm1raTBOX1JDRkp4d2hCVlZseUxxQ0p4MUlycUZkWjZYUVdfazJ3QjdzN1RZbDhRWHJKejh0VDNEREt4LTdObDNHZWRqS25DeUtzQlVkN3ZnYXJseWhVSWpWX2JaRks1UmlKN1hLbEt5cmJsZ1ZaU2Z4b29PdlhYYXZnZFg2TzVnQ09QOE1yc1BLaWttZ1E?oc=5",
-   "medio": "Vistazo",
-   "fecha": "2026-12-21T14:26:52+00:00",
-   "imagen": "https://www.vistazo.com/binrepository/1148x601/224c0/600d600/none/12727/RBXR/portadas-web-2026-12-21t092221_2792391_20261221092324.jpg"
   },
   {
    "titulo": "Alerta de lluvias y tormentas en Guayaquil y toda la Costa hasta Navidad, según el Inamhi",
@@ -303,13 +352,6 @@
    "medio": "El Universo",
    "fecha": "2026-12-21T12:13:00+00:00",
    "imagen": "https://www.eluniverso.com/resizer/v2/YF4YNARJRNHTHLVC2K7ULZD5AE.jpg?auth=b722450f13b0505045c80a42567338c45bb310ca9087ed2127565e420532e7e8&width=967&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Génesis protegió a su hijo de un año y ahora necesita ayuda para sobrevivir en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVnB3UUpfTzA3VTkzbllxb0I1NFVIOTc1NkkyUjA0UWJDMFNCMzVURUFQZzhMT29DUGx5Nk5vcDFBbWx5SDRZbGZEUXFYQmNtUDdpZzJiM2tUWXhTMnJzaVN1Y1dNNV9fdV94YV96eUFWTkFKWktfeDlTUm5OME8teU9ZZlJPZXVWYnRVeF81cG1OSGhzbEpMNnprVG9zYlg1emYtLUFPc3YtSW1DZENsZ2RR0gG3AUFVX3lxTE1DOFpVV0RLQ1ZaanZsbW5pVVVOTmFkMEN3bi1salB0REhUX2JZUFdYNFRXNXNTVGFuUXZwRDYxVnc0eTBndzJIOV82eVNEUTh6MmhtV1pJMmwzdGVLeFlIcUt5b1AzMElwQkxZTXZpMDdaeWdXdF9tZjdneXlvbVNiS0JlQ2tlSnE1TXRCYUhDam1xQTB0UGNrRDNKdHRPUjBranJoazJjVGFacFg2YVZMMXBKbTlCSQ?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-21T12:00:00+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/20/6b283b18936eb.jpeg"
   },
   {
    "titulo": "Ecuador: Patria de Guayaquil regresa a la Serie B después de 56 años",
@@ -347,18 +389,25 @@
    "imagen": "https://intn24.lalr.co/cms/2026/12/20114400/27e2e3e65b65fda2xxx690209994c2478a3eb2970cb.jpg?w=1280"
   },
   {
-   "titulo": "Tragedia en la 15 y la P, en Guayaquil: ciudadano murió mientras trabajaba en un poste",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSk84Q0RQM0FsU0JLU0lKWDE0aTh5SWw4TDd1S2tQVERRQy0zclBkd2NqbzBRMV91SlRkTU5scVRnV245dno2T0NnV3JYTVk4dVk3dHBmNmRIWkIxT2JUVHlCcTRDdzFUcEpyTV92Rk1sWS1GalBId2xEUnFzTGs5LU1ERXl2T3h4WjBNV01kd1pEMTRhODFNM081Uk9vLVpubXUzRW81MXJxZ9IBrwFBVV95cUxPSHVmaXAtWWlINkZ6LXRKV2FTX2tNUlAxcE9JRlBGMmcyemJxZDNIX3F6NnhtTDVvUUtmaFN4SUcydkZzeEFsSy1wakNoMWJvU1cwMmVJdDJ2Y0pNbERrSVZ4Mm1NTHY3VFlHdUdva1prYXN4NWdUR24wVW1ESWZpYzBBa05EaTZSanliajNReklUTFNOWWNDbFJNQUl3Z1haS21kZVhZYkh6cnpVYWgw?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-20T16:10:55+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/20/6b27fd409ee32.jpeg"
-  },
-  {
    "titulo": "Nuevos horarios de centros comerciales de Guayaquil para Navidad y Fin de Año",
    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWc1Y01ZUG5jeHNCSmo3ajdENFVTMjFMVDFaTUFWczZ2clRpb2R3SE9iVUFnS0Ztam9aSjBYbkZWNEpUY2kzdEM1aDd1blFrQk03RlZoS1F6QUg2dlo4T21Jb1dNMDg3c3lsT2Z3TDhaMFdSQ0daYXgtWkQ0Rk9sNlRRazQ0WERvcXdoR3ktXzlJUHNGNmhNa1Q3ZTUzZjVwRUJMYjVRV0JqazVTenE1Q3pvaU5YcEdNY2fSAc4BQVVfeXFMTnNSMXF5NXlfQXVUWGlBaHVUbDZSWjFUNnFMd1RhM1lQenlUZF9RUXZ4T0VIT1FOVVJlRlo3WmxGRDdxOVRfMG1BSDJEcEp1cWhSNjdCOVpzTThEQmdSZ1lIbThXaHMzOVJGTnFJSU9sNzVOdjl3RVppVlFabmVNWEZkNnp5VkhDS1Z3cmdtUXFTZXBJdjVMQVdEalV6c0dLcDFpZW1URnMzNVBxOGFicURzU3VtUzIweThCeEQteVdNRkhwc2M3WWlGVmZseXc?oc=5",
    "medio": "El Universo",
    "fecha": "2026-12-20T14:40:00+00:00",
    "imagen": "https://www.eluniverso.com/resizer/v2/AIFJMS3GWVGPTAUHI4CVYGIJHY.jpg?auth=cd0cabe2dfdbb7a5b504e67182a115e9d39ccc87b07262f73727693bce1f89f0&width=504&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Campaña solidaria en el sur de Guayaquil envía insumos a Manta y San Vicente por El Niño",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlCNFFUVHgyVlRyWFhTZnNwNE5tVzI2bkdoOTg2b0dMbWlRcVMzcFhFNU1CTHctTXVuLVJILUdVX3ZqQzRhZ05sbUJnUmlmVkw0ZFFGTmszclRJeFcwbGdneXBXRUVTU3d5ZGw2X1JxZEN3ZUNVWkh0dlQ0OE5yTWdDMzlKUFhEZzlSZHIyMkJUbkRBcC1xT0pmbHZVeTRMSnZhS3lUeWNZUU9MQzhMellQbnpiZ9IBuwFBVV95cUxPd1ZxS3ZKOTZHWjhMWHhJZzlTLXlnenYyZFJwRnJGWFZFZkhsSEdkTERWSENBSnRUT25GMzR2cWpUY3RYekdVa3p3VW1pTTBhR01WSWszZzZzTXFZMk94dnZvN254dW1DVEhxWjByVjFCRE5hSzktYWRydENKdk05VW03bGczWGljckV3ZVBJM1l5RkxkdnhsVVl2bElfOEhxMHhpX3ZVLTlKcC1JeDRKSl9ubS05QTFDTEpF?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2026-12-20T13:27:38+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/20/6b27d589564b7.jpeg"
+  },
+  {
+   "titulo": "Patria, de Guayaquil, vuelve a la Serie B del Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM3BoTWw4amdTVmpVOC1zbTZPNExYdjYwMG9pY1BaMlZmb3pKVTd5QjQ1eVdvUE5xeUtpeDYwcTdpeGlkQ1l1N1Y4SnIyWlJWNkh2ZHBPSW1PazZ3cFo2cDRjNUtzb2I5QWJhaW5uX25jWUJyS2pmaE1hbldUdlhXWERUNk92QQ?oc=5",
+   "medio": "El Mercurio",
+   "fecha": "2026-12-20T13:02:26+00:00",
+   "imagen": "https://elmercurio.com.ec/wp-content/uploads/2026/12/patria-5.png"
   },
   {
    "titulo": "Pavo para Nochebuena y chancho para despedir el año: así van los pedidos en Guayaquil",
@@ -373,55 +422,6 @@
    "medio": "El Universo",
    "fecha": "2026-12-20T12:18:00+00:00",
    "imagen": "https://www.eluniverso.com/resizer/v2/4C5Z3GZPAFCHJMSUP5FM3GGHOI.jpg?auth=c36e5687ef5e39a15917e8f93eaf38dffeb64457e0883023cd4619603515b385&width=893&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Auto termina con las llantas hacia arriba en medio de una jornada de siniestros de tránsito en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWngxMm0xeWs5cUg5MkdBbThpaGM2cmJ4NWpjeWxNaVVfbjMzS0lkcW1wMS1NckJxNVZEbjRxOG0yR3dLVUstYVhWaV9XLVp2bWE2alNmd3RrMXA5cmF2WXhpYnVsMzEta0g0RFFmMmdtWXFjWXBaQ21CWUxNcXdhVWhsWkNtb0NsZ01TS1dUa2tSVmhubl9qRDBDa1Vqblh4UjVjRG1Qbnk4dHZmLTZSWmh5NWRWRVFKSVczSmlzOS1UYnNkRXRDaHM2X2tEVVFHZU5jdTd1S1NMQUlRVjdGa3AyWHFIV0Q1czlzdTJB0gGCAkFVX3lxTFByZFNsekVHYVBUODdrRktzZWR0N2l0SDBRb3NFSWVqZUVZcktpeDJwc0daRjFQMVBlQ2hFYmVMTG5XcDU5NVNuOXRuSVpxeVNKbU9MUjRIS1NGd3QyWjlJZ0ZsQTF2XzMtb3V1WDRUenhiaHZ0RXQ5NnRFYmk1aGpfdDJVNk52SU42cFMwMHd6clgwODQyOWc0OGs1WGVBZmlZb3BDNXRtUHJReXZEWVcxbWFKRk12aGpBSzBLRV9kRlFVSEZHVzdJSkotMm5ZckFOYW5tWXhsX0xjTHZYRC1Id3VDa0R5QWRUX0RMU2hLOEx4WWdic0NFVHoyWmIxNElrQQ?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-20T11:56:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/E5FVB27FMFGXJFTL7IF7OK7CHA.jpg?auth=cc9423a483c8f64300146c99310d9e04c703b7b770cc6c8014a90165aa787cde&width=1191&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Guayaquil y los solares vacíos",
-   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONjRxN3E0YXVLYTVQeThsRER0X0VzMkFpcE1QTzR0UE1NSVRKdlJLV1dmZUpESkhBbTBJaFhMUHpKcmxRSXV2X2FnWTVFV2xXNE5HMnNmUmotYW9aX09pQW1yR0s2MVFaLWdqVGZHV2Z4QTRaNHp4VUotUktpMEpzZkozR0thbE0wTlFR0gGfAUFVX3lxTE01dHZUX2FoNjZfWTYwTjBRcWJzZnd5a1czdktSdllwcnBFSmlWY1lxMS1rS1BJMjRwNmNjaVpJYjRUbWN1a0xub092LTg3SEhNb3V0REpyRkFYWVFwSkg4ZmNwbDVXdkJFYWp5bzN5V1o0QmRDVFhmaFVRalFtNFJKZDdnVURkUU5keGNjZFFoOWNZcWxYOFV6c0dCNGN6NA?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-20T11:30:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/IAD4XUB73JHXTJAX6U4PKC7QWM.jpg?auth=82cd894284b15a7419eabe99bcada396f8dd56a1f798d846d5615107f2852627&width=893&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Murió el cantante Daniel Betancourth a los 46 años en Guayaquil, Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTndHVmduWWRFWXFlOFpJdk1VVVNRRFFVbGtDdFZTT3Exd1J3RTFxa3J6RjktR25OalEwTThDU2h5TFlxNWh1UDZ4WWpJNXNkMHBhMjJsY2IyQ09BNWtRTzZyaUkyVFhmQUxFanBDMmJpY1BvVWNHMHFTYjBlMGxCWURzQzR2d3djVWhLS3ZXZEJOV2JXdDc1OXA5VWdKcTUwQmMw0gGoAUFVX3lxTE5UYktlTm1LeXZUOVViRlhBTVl5UDF4YkxCdXJGLXo0QWZ0WWdwQ1RqN3IwUEgzRk01WXBCaXBrOGx5VUFZT2wyYjVQQ3hvZmE0R0lmWm5CdldNVy1qRWVPOFNZNUxmbFVmTzUtNGN6bkRaMFlveXA5d3dLM3pTWFBGV3NMMTkwVjFaVFJwTk93UXZ5SWFxa0hUaV9aTFR2VWFJZVhlR0NOTQ?oc=5",
-   "medio": "Excélsior",
-   "fecha": "2026-12-20T03:33:35+00:00",
-   "imagen": "https://imagenes.excelsior.com.mx/files/og_thumbnail/uploads/2026/12/19/6b274b3614a54.jpeg"
-  },
-  {
-   "titulo": "Daniel Betancourth fallece en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2VOMlc1ZXRuMzB5eUZFbVRiVi02d3NkWWY4cDFMenhwMnVPOWRiOVg3SWFCNlhnT1ViY3gweXJwMnhnVmpraThJdTdOOVc0NUdDMkVjS3JiaXp0d2VBc21McVp6QnJxclZYWlFteXNscDJmcUtLbm5PTnlMVTJyU1VUVHlhR0NTUUlROUlsR0V1LUNESTZaNDlR0gGuAUFVX3lxTE1KamhyY19kYkFvVUNLbzhUczBVOVh6MGFUT0oxWHAxdnZkd2NZMHNVZi1TenAxeVFMSHZSN1ozbnhxSUVRSlNXaGxjT0hBbXBIU0tNVVNNZEFEaWVLbVp2cWdWX2E5VkQ2QnRKNU9rMDFTcGQxRHJtZ1AyLTF4bFFDd1FDSG5IdDh5WEg4Q0pscXNkbEppOGl5MjJiN0NOVGFSM1M1OG0yM2d2VUZjdw?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-19T23:26:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/5ICYCNZZ3NEIDICCZG45LI44PQ.jpg?auth=2f3c126414786d71061e444a31762c0ea95db6fb4fc8e7acd54351c1d3c46402&width=893&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Daniel Betancourth, reconocido cantautor ecuatoriano falleció en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWEhJSjdUY0VmMmpBM3pYaHM0TnVBWDczLW5UUURZY0JyMEFEMmxhUmdLOVl2T1gzcWlLVnhJREE3SmpzZHZjc1I5UXZab2ozMy15QUR2UlYzc0Z5bU9YNDgyakg1cTdOTUZodkVvQ0kxWXdZMDk2cmpSRTF3NURkc0lZYUlHVnJWRk5NMV9LdEZMandaS1JqVGVOSjJ0M3FFZERZRi0xendyc0h1OGt6SjdDNWswaWQ2RjlobHJjYjRUUUlBNnBvVjZRT1RaaDJvZnFr?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2026-12-19T23:23:00+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D141F0F55594946701F151818524246741C12-2000x1125.jpg"
-  },
-  {
-   "titulo": "Gobierno, bomberos y organizaciones habilitan centros de acopio en Guayaquil para ayudar a afectados por el fenómeno de El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOekhZc2c4WmtKN2NxZm1fLXFGWGJpb3ZaakxTblNzaGJtY00zcE5GVExwS2ZVbGpCT09JLXJYZ21BNy1Ddng0X2FwT1drR2dQQ3U2NUdvZ0FBUGxBYTA1TmViT1lPMkY0SmtQbmJSOWdaNWN5SG9DV1JuMVR0eDRMeWZ4X1Z0eXZodklDa3JJMEVHN1RoX2xDamJkbXJHN2l5Ylc3U3BPaWR0a0MxY29ZVVZIc09JWmx1NU1CclEwdUdZcjQyVF9Od3I5ZlgyZE1ITFBpcEtSeDM3b1oxVU1zaEdHbmI5TktvWURveDdtNFpwblZueFBGa2VxQ0ZqZ1BOamxzX2plM1hzSEHSAZ8CQVVfeXFMTU1fY1RFS2traVlKaS1tMUFURUVPTkdhQzlUNGxpTGR1NlVtQmFpYUJscEZuM3R3WXJnLU1DX014OGFnZXNiekxBRThuV1QzclVqNG9jZEJvODg0Wkg5cnpGejhiUm5LSEJIUndXd1A0eWFDTTNmZlJLT0k2YVMtamRNdVNWTmgzMGVCZkFZNjNkRGNKczU2ZG01RG1VVHhYTnZxd0VNckNvVlFIc2ZKQ1h3VEkxN1BSVWpyTWxuNEJacWRPSnhsTE1QSHUxRWRwc0pqdkVtTF9vZnFvTTg1eFpFanRhN1daV040UWJJXzB3aFRCRjlNSnFwMkxNSzRWYlVGV3FGOGphcXJxY2lJbmg2emRFWkhYbHh5Q1NMR2M?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-19T19:51:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/PNS53L3QBFFJTEFCVV7SF63B5Q.jpg?auth=5b043e9ae53cf7eb791d9499f4bfa78444e50f92e394007fc41871e22ff81da1&width=1005&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Policía reforzará patrullajes en Guayaquil, Durán y Samborondón por Navidad y fin de año",
-   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYmd4NGFEMnAyMzMwR28tOXZQQk5MdWs2YW5odWR0U0lrZXFFZkhWWmc1OXVCOFllWFRDTTZ4aDB1dm92cHRvdnZtRDBWd2xWY19SZTFkSmZZTF9vNmZlWWZZTVdmbk14aVYzMHlVbWRBTGM2WVFGeGQ0cTRGaFRRRWx0S3dJSVhZR2ZBRzdHUUhzNk54VjFsZldqREJ4V251bnF3NEhNT2l3SWJoUnQtQ2lGS2NDRkt6SjFqTktMWlJpZWdBd3BrT0c0WVVDbzFOdUdFSmJ30gHqAUFVX3lxTE1JSFZmb3RtaXZXM3J5ZWtpNVplTWdONTdqQVE4VE9wTHhVY1dTMlljakdhSkdFRDItS1ZOVk5SMWZ6Q1hNOVFITmRkalRBUGs2aHM0TXpxbnJ6czFScmIyek0zOFB3Ml9LSTVGWGtDRDZaWDdqR1ZyQV8zNVNsMENFbnN4WTlnLVFiZlJZNVlUN2lDVVJBZnNIY0xHcWJLdFZ1SHRPRVhvZ05HM0xOQ09HaDBqVjdTcjhFTTdTT3pudXN2YTlWYXFkQlM2Zm5QZ1VESzhVMEVYODNsVkNEdE1FUVAwRDFvSmFLQQ?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-19T14:01:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/WATIDBWIBFHR7EH4ATEP53XOIY.jpg?auth=be6a0874cd36093560bc342960bffaff17fe244c85fba96762bc397453321add&width=997&height=670&quality=75&smart=true"
   }
  ]
 }
