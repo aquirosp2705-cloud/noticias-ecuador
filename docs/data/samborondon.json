@@ -1,7 +1,7 @@
 {
  "zona": "samborondon",
  "nombre": "Samborondón",
- "actualizado": "2026-12-23T04:50:54+00:00",
+ "actualizado": "2026-12-23T11:54:12+00:00",
  "noticias": [
   {
    "titulo": "Calles anegadas y trabajos de drenaje por las lluvias en Guayaquil, Durán y Samborondón",
@@ -30,6 +30,13 @@
    "medio": "Metro Ecuador",
    "fecha": "2026-12-22T16:16:43+00:00",
    "imagen": "https://www.metroecuador.com.ec/resizer/v2/LMFY2Q6NSRBQXF2OGB44ZZ6FVI.png?smart=true&auth=d860f3bf4b87f88eb2a6c37e63dfbdccad950cd590de72715e00af9dd8436f44&width=1200&height=630"
+  },
+  {
+   "titulo": "Lluvias y desbordamientos golpean a Santa Elena, Guayas y Bolívar; Samborondón declara emergencia",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMXE0czlRX05Tdlg2R09GTVlmUnJMWTdXRHM2cC1rd1JsOG9sbjV1Q2djcWZscXc1X0UtZWpzODU3dl9TRXQxZjhlc29obGxLdW91bHU0VWl6S1M5VndzZkFwcmlPN0dzd2czbXFKeFpkQ0c4US1IY0gzd0YxLVdFQ1NsT1Z6SzlwOEZETEN0VHVORExpUWJpMHBnOGxhdmdaNWFF?oc=5",
+   "medio": "Teleamazonas",
+   "fecha": "2026-12-20T02:18:18+00:00",
+   "imagen": null
   },
   {
    "titulo": "Policía reforzará patrullajes en Guayaquil, Durán y Samborondón por Navidad y fin de año",
@@ -165,32 +172,11 @@
    "imagen": null
   },
   {
-   "titulo": "Juez de Samborondón frena renovación parcial del CNE y ordena reiniciar el proceso",
-   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZk9ESmVITnBNcGEtWFcwZVhlRk1FQi1GbnEyZll5ZVEwUW1nUUxsZGFabVpsSXR6SEFyZlZpNDdRVlB3cmg1TFg5OEVqcFM5dThBYjQ2Z0lYN2xqSUtFbzdYZERjZ1c5RTdUbllOVnVuZ0JZRTk3Um5LVlpUZGZjYU5wTm1KMG5wUHZuODBpMGVBeFNuZFMxNGI4cDktMUdDTlpYcjZmdk1RVWE4RmJIZlJvSWF4dHVH?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-15T23:16:34+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/15/6b21ca142ef23.jpeg"
-  },
-  {
    "titulo": "Guayaquil, Samborondón y Durán regresan a clases presenciales este lunes 14 de diciembre",
    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMHNLWmZKX3Z0dVJDV2cxU0VSZ1lGejVsZjRHWHNlal9TNy1oSGQyLXMyZGRCT1VLMDh2TFJwdzZ4VzUwdUVWZmxTcUZrcWZmTklnOWw2cWFXdm1WdFVuLWt5VXBvYmwyMlRXaU83SU1fMlh6QUtWU2pzZDdQLUZkZ0Q4ZHdPUHAyZXZSVzhhVW5tSzlwMGZwOTBTNVREanJDeDV5UTdZMGJveWhieVg3eEViQ2NUQWxZc0hobWJWNDdKZzVFU3I3cC1aTDAtbmRWX2gyNXItQXJOZ2oxZjNPQTI2YTV6b1c0V1pHWXln0gHzAUFVX3lxTE1LWU5rMTNIQTFJS1phRXhxMGZxMEJaZlVUVkxxTUJHQTBzZmFDaDFlQ1JDZTdtTi1jXzdXQnNKa3FoSTFDTVlWQmktbFUtZ1lieEloblhXYm5GT19KVXFJVEs4R1lPQVgzOU16UDU1blFWZlhXVm1nN0hHT2MwUnFqRHQ4VmdxUXdCUXdPSURHSmg0dG5oVFBWb1dZeVN1RWxMVnMtS0I5UE5BX2hJMXRycjllVWpYQ0t0RnpmUi1XUWJsT0IwQk5nY3oyRkNGSTc5MzFHaktFM1BteHVGTWNrMUZBT3pUb0RQZklBRV83c2s3MA?oc=5",
    "medio": "Vistazo",
    "fecha": "2026-12-14T08:00:00+00:00",
    "imagen": "https://www.vistazo.com/binrepository/941x600/171c0/600d600/none/12727/ICJB/clases-presenciales-ecuador-duran-gua_2788045_20261213171538.jpg"
-  },
-  {
-   "titulo": "Guayaquil, Durán y Samborondón retomarán las clases presenciales este lunes 14 de diciembre",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTm5pTzRXckM4UjhPN0xYblhMZm91Rm11NGxxbmh2dFZKdUxJMDlWdF9BN0E4bVNXbnJrTG5CUERRU1gwZ0VldDEzazZvaFFfX0NCcHUxbGJvRDhZZGZTMUU0R0tYaERLbWR3MzlCOG9PWG0tMk85R05IeDc0S3BTQ3RCRFFLVmtmZ1FFbElzVldiLUIzSkcxLUZoZFFjakdNZGZhTnZVakdPR0Y1UlVOVFpWa3hUT0ItV2dESw?oc=5",
-   "medio": "Primicias",
-   "fecha": "2026-12-13T21:52:21+00:00",
-   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/10/19/6ad6c2c3b7587.jpeg"
-  },
-  {
-   "titulo": "¿Habrá clases presenciales en Guayaquil, Durán y Samborondón este lunes 14 de diciembre?",
-   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhaZU1Fcm1KcGE2TEpzeHdtTW9ienBDeVc1VUpreXFtb1dmaXdYZmJnRzJWbms0bXhiSkdPb3FpNDRSbXJjd2dCZWsxdmlrVE1hU1h6VVk4aFZMVXhscDhNTjVFTTZZQk9CQldmazFCakhNeWlhYjR6UFdrODBHdFNWcEJmbzZmOWI4QVM5Nkx5VlQ1bUR5ZVdwSFdYazB3eE5oRlYtS1dOTTDSAbABQVVfeXFMTUtnb3dIeU5nNkxseU9TWWVXMnJOQkhXWWN4NUM4VnNsSWJuM1FPTlVPNFpuT0hkMXFpZ0REbkZvTHc2RUlkNVJDa0d2eU56RmNlM2pXVjQ5cWhIazdHV1R6bVRyb0JfZERTc19MaW9IbnBfSDhfaDE3TTdmQ2o4UktaMUJwUzRsVURNTW80MEFOVjRHU29oeW80UW9GcW1udVk1N1k4THlvNUw1OFI3S1E?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-13T21:10:56+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/10/26/6adf617303f10.jpeg"
   },
   {
    "titulo": "Guayaquil, Durán y Samborondón retoman las clases presenciales este lunes, 14 de diciembre",
@@ -207,6 +193,13 @@
    "imagen": "https://www.elcomercio.com/wp-content/uploads/2023/05/1-59-700x391-1.jpg"
   },
   {
+   "titulo": "¿Habrá clases presenciales en Guayaquil, Durán y Samborondón este lunes 14 de diciembre?",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhaZU1Fcm1KcGE2TEpzeHdtTW9ienBDeVc1VUpreXFtb1dmaXdYZmJnRzJWbms0bXhiSkdPb3FpNDRSbXJjd2dCZWsxdmlrVE1hU1h6VVk4aFZMVXhscDhNTjVFTTZZQk9CQldmazFCakhNeWlhYjR6UFdrODBHdFNWcEJmbzZmOWI4QVM5Nkx5VlQ1bUR5ZVdwSFdYazB3eE5oRlYtS1dOTTDSAbABQVVfeXFMTUtnb3dIeU5nNkxseU9TWWVXMnJOQkhXWWN4NUM4VnNsSWJuM1FPTlVPNFpuT0hkMXFpZ0REbkZvTHc2RUlkNVJDa0d2eU56RmNlM2pXVjQ5cWhIazdHV1R6bVRyb0JfZERTc19MaW9IbnBfSDhfaDE3TTdmQ2o4UktaMUJwUzRsVURNTW80MEFOVjRHU29oeW80UW9GcW1udVk1N1k4THlvNUw1OFI3S1E?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2026-12-13T08:00:00+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/10/26/6adf617303f10.jpeg"
+  },
+  {
    "titulo": "Guayaquil, Durán y Samborondón regresarán a las clases presenciales",
    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQngzOVNRdTFuX29XLXo0ZGN3WTBvZEg1UHJEemswNkw0LTR5M2s2eVJISmVYM1QtZnlhREZxaktFTnM3anQwXzNCV2FIc0ZUOVN4V1oxczZtcWl2N1pKSk1uNS1LWTdjUDRjSEdKaEthWE1PMWxkUG9yVTBtUW1uYnIzWThkUk9QbTQtM2JLNURnWjFodVZ1MjE5R2x6cVZRR2Z1bkMyX19LZExFNzRZ0gG0AUFVX3lxTFBsMXptTDE0aF9iMTNWMlhhM0FCOUhEVGladzdINXpXQmc0c0swVUlWbDFrel9ORi1jMS16RFgxbTRvV3o1Nzhydm9HTFg0ZHo5Sl9TS3JPS1Vpbkt5MlgyWTVRRWFHdmNhVUhMMDZFTk5lTklZSTNxUURxYk1JMExyMmVQV1NoMXpHLVFBTlNBeDRLR1BIei02aHlSTkJMTE5xM2RqWU83YzlCcXJPYXh1WGhhOQ?oc=5",
    "medio": "Ecuavisa",
@@ -214,25 +207,11 @@
    "imagen": null
   },
   {
-   "titulo": "Guayaquil, Samborondón y Durán retomarán las clases presenciales el 14 de diciembre",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSGJUTUNMby1hekRGa2RyQ2xhS3MzY2htU0twdGZ6eExNN1JUWVQ3SkJ0emg1ODVIQXpVREpQR2FMV2RLelRacDFvUXBNUFZMMXo5QjQtZ1RKbXpzMF9UNDNaRF9EXy1TUUJ0NEFCTENMVUo3YWhRRldoMGVUdzV2NFotVDRRME1hRGpyaVhvWHBaUW1hYzlMekl3U25wcmtjd2lSX0d4bGdOdzZGNnFkbWZvcjNWdUUxNUdkVzBTR2dxQ3Js?oc=5",
-   "medio": "Teleamazonas",
+   "titulo": "Guayaquil, Durán y Samborondón retomarán las clases presenciales este lunes 14 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTm5pTzRXckM4UjhPN0xYblhMZm91Rm11NGxxbmh2dFZKdUxJMDlWdF9BN0E4bVNXbnJrTG5CUERRU1gwZ0VldDEzazZvaFFfX0NCcHUxbGJvRDhZZGZTMUU0R0tYaERLbWR3MzlCOG9PWG0tMk85R05IeDc0S3BTQ3RCRFFLVmtmZ1FFbElzVldiLUIzSkcxLUZoZFFjakdNZGZhTnZVakdPR0Y1UlVOVFpWa3hUT0ItV2dESw?oc=5",
+   "medio": "Primicias",
    "fecha": "2026-12-13T08:00:00+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2025/05/17/6828bdb782101.webp"
-  },
-  {
-   "titulo": "Clases presenciales se reanudan este 14 de diciembre en Guayaquil, Durán y Samborondón",
-   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDhwMjZFQV9pOWtWbUk3WnNkWmdrUW9SM2hEOEwtM29mYi1rdDNpa1l2OWZKVG1ldVpmSURXaThsMmRrb3dDRWhkSEVvX1BTeWxKaUdZYjRwaFE0anlxam5hQUVrcENsaGRGeVotSmtRaEJXV2xteEJUeElWVUF5X21YREVOYzFYeHRnMzRRcnVRZ0Fud2lUd3hnNnQ3d2J3SXpWeHY1VjdYeEdBTFZHRXgtaVM2V29s0gG-AUFVX3lxTE5JbllITVNDbzFCbXFVc3JzSU45N0xiNUhlTjFlU3otRTUtZkx6OXRNVGl5U2V2TnBmRmlyaTN4bEdGdmZwWENGcGU3emVaUzMxSG1MVjA0MW9YSTdiYjF1bFJtMDZlZWxLbUtmWGlGRlJObW9paDB5ZnZUU0NodzBJb0hDR1pIejZFWVdXLVlUNkNZUTJmeUNQcGRxSGRQUmtKdFlnbUNlN2JGc2UwWUJxN2tlS09JUlpaWUxNSlE?oc=5",
-   "medio": "FM Mundo",
-   "fecha": "2026-12-13T08:00:00+00:00",
-   "imagen": "https://statics.fmmundo.com/2026/12/6b1f0f8db1adb.jpg"
-  },
-  {
-   "titulo": "17 detenidos dejan operativos policiales en Guayaquil, Durán y Samborondón.",
-   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVG5FX3VwUW1kd3FxNXBRUW1Ra0RpM3VXckNITVRsVWlQNm4wdFJSX3E2RUZnNDBPWVZTNDVUR1Y1NTlsenhZekcxNXh1cUhKLXE0NjFTZXM0TzVYOTdXbkJRMkJSaVJUR3hWS0dzZTBsN2tuVnkzRnd3MWlCZl96NGpHeU5UWmtnQ2Jzd3R6MTE5NEs2aFRuX3ROSkFmRERoMDQzb2dNVGpGOTVCQnJWVkxFdlVMVDDSAbwBQVVfeXFMT3FQM0d2M3JaWkoyajVNb2dKdzNua1dodVhWbmlMcVdVSGo0Vm9ZYVRYWk1pWVFnMFg5X2g2VTF2ZWEtZEdQRDd3ekR5dWdaM29PQVZnbGVEczNCTURUVXdtQzV4T1pieF9jOFRCR1RnV1ZERUlJNWxDMThDZXZRbkpVRGJicWJNdzhMaFl1ZUNwdXBPN01GaDZadnF1aHhxaTBmN19SQXBpeEVETklaMS1SNFd3dlBzci1OV2o?oc=5",
-   "medio": "FM Mundo",
-   "fecha": "2026-12-11T16:25:00+00:00",
-   "imagen": "https://statics.fmmundo.com/2026/12/6b1c247ee0859.jpeg"
+   "imagen": "https://imagenes.primicias.ec/files/og_thumbnail/uploads/2026/10/19/6ad6c2c3b7587.jpeg"
   },
   {
    "titulo": "Colegios fiscales de Guayaquil, Durán y Samborondón no tendrán clases presenciales hoy",
@@ -270,11 +249,11 @@
    "imagen": "https://www.metroecuador.com.ec/resizer/v2/PFWIXBBGTVFNRFPUGOGHL34SMI.jpeg?smart=true&auth=a01e09df53015427251cfc7840ead12ee05f1c9cf900609bf4109fb7328491ed&width=1200&height=630"
   },
   {
-   "titulo": "Operativo Apolo 43 deja 17 aprehendidos en Guayaquil, Durán y Samborondón",
-   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdGVjZ2VZTW9TQkFTVWhKVmNhazhPaEQtN1JiWFo2dGNuWElJMllmYTlGdFpjSGVibWxnTEdROTNULW1CcXEybllGQjBoOVQ3aTVOT3lpTkN5YndULUtQSUduTDV3bUR0dWJiYmNKMEcyQV96d2Q2Z1BtSWhDaUFMYjJNV0p4UHh4ampwZTRpbEJOaDhUQml0cDFXZ295R1BVX2Y4eWR6OGtpc3VpcmFDTm5vWEhVZGRTVzJLemZIMXd6YnlNNncxaXpQQ21vQQ?oc=5",
-   "medio": "Teleamazonas",
+   "titulo": "17 detenidos dejan operativos policiales en Guayaquil, Durán y Samborondón.",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVG5FX3VwUW1kd3FxNXBRUW1Ra0RpM3VXckNITVRsVWlQNm4wdFJSX3E2RUZnNDBPWVZTNDVUR1Y1NTlsenhZekcxNXh1cUhKLXE0NjFTZXM0TzVYOTdXbkJRMkJSaVJUR3hWS0dzZTBsN2tuVnkzRnd3MWlCZl96NGpHeU5UWmtnQ2Jzd3R6MTE5NEs2aFRuX3ROSkFmRERoMDQzb2dNVGpGOTVCQnJWVkxFdlVMVDDSAbwBQVVfeXFMT3FQM0d2M3JaWkoyajVNb2dKdzNua1dodVhWbmlMcVdVSGo0Vm9ZYVRYWk1pWVFnMFg5X2g2VTF2ZWEtZEdQRDd3ekR5dWdaM29PQVZnbGVEczNCTURUVXdtQzV4T1pieF9jOFRCR1RnV1ZERUlJNWxDMThDZXZRbkpVRGJicWJNdzhMaFl1ZUNwdXBPN01GaDZadnF1aHhxaTBmN19SQXBpeEVETklaMS1SNFd3dlBzci1OV2o?oc=5",
+   "medio": "FM Mundo",
    "fecha": "2026-12-11T08:00:00+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/11/6b1c0978e33b9.jpeg"
+   "imagen": "https://statics.fmmundo.com/2026/12/6b1c247ee0859.jpeg"
   },
   {
    "titulo": "Vialidad de Samborondón",
@@ -319,13 +298,6 @@
    "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/06/c02c99e6a453bb1d978245f0f6592360.jpg"
   },
   {
-   "titulo": "Guayaquil, Durán y Samborondón tendrán clases no presenciales este viernes 11 de diciembre",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdm9xNG9wb2RzRnlsN1RiY3JRdTYtNlFiaEdHUVh0VzVjbFZfR3RvU1JtdHNxd3JEeDUzcXVDYXkzbjNzNFdHR3lFWl9CTzFXSm0ySTd5WUlIdW5xUk5Va1ZwRFROMWZrbVZCekN2cmFpU2kxOXoyMW1rYWpnSGdRVFBoamJXbDBOMkpQQTg3cHA1Y3VoVFY0c0VMczdma01JdFNVQ01fVG9aN0F2WnFIZlN6Q2d4UkVtcExJU1ZRZVYwcXF6QTljWjZ2VVR0el9NR2JLYjNHXzYzdw?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-10T08:00:00+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/2Y4LTWDHXRFBTKGIS3SNPZ3Q5Y.jpg?smart=true&auth=3f909ad60b0d7c94f4008927f88fecca04c5dbea0f92b5f37532aadc0fc2b70f&width=1200&height=630"
-  },
-  {
    "titulo": "Johan García y Luis Fragozo jugaron en un torneo benéfico en Samborondón",
    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3M3Mkk0ckl1ZS1vRURsZWMzU2xtbTZfb0xXZGRlVHpmMFBqRGdUOFBvZmpMekxzb1pLNFNCRzNkT0VJWlprSzJodGxjc3prZ3YxMlhDZHNzekFuTTBreXBfQ3hLNlZEeVhMSUNDZGRuaUNWZnotbzM0NW1uU1JVQlBRV0h0VkRIbm16SEVYZ2tLR1dRenE5cDRjMlBMVjhwSzl4ZC1GOTVaSHRqT3FPMkxkeFlmOGl1VkVTR2pB0gHDAUFVX3lxTFBrYzVfX0xwUDU1SEg5eVB5MHZrOXk1NUtyNEVkSzNlOE9UUHFOZmF0M01NdE1lM1RFb3Q3SjhRdTAtMWF6ejFYd1BFcnI5NThqTjhObVdwZElrdTBzeWZmSThRcHU5UnFWQ056U2FjOFVhRWpVMUVCUVJqYjdocktEaDRnWkxwMmJ6SnZ5bWxxZEFlRzdmcVZYejVoU084VHo4RWlOaHZ6SUl1YWt6RjZ6aWswSV9PMV9leUtLMlJ5eWxVZw?oc=5",
    "medio": "Ecuavisa",
@@ -354,46 +326,11 @@
    "imagen": "https://statics.fmmundo.com/2020/08/4f785f2af310a5c8d22c54fc2fbae03d.jpg"
   },
   {
-   "titulo": "Lluvias obligan a suspender las clases presenciales en Guayaquil, Durán y Samborondón",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRFcxdzN6MU9ESG9PWDE1N3RfQk54MVJSMWJ3UzZESEI3aFRWSmMwN0x0OHpyM1ZObVgzVWZVMXZuY1U2WmJaZDZCRlpnNU52NXZVQVZIZ3BmWWdsTFFITkpYdkZpNnFwOERfR1ZCZFJXRUtBWHhoNkFSVEpQdk1fMGFFLVpZLUZ2dFkzemtqSFdYLWNZeTFBTVdKckJzMHlMQTFqVzBZc0RIeTlpV3BZZEhQY1dyaDV4Q0hMUDNlT3I?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2026-12-09T08:00:00+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/11/image-32-13-1024x576.png"
-  },
-  {
-   "titulo": "Clases no presenciales en Guayaquil, Durán y Samborondón este jueves 10 de diciembre",
-   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdDAyeTBKSnhyN2haeHNVRENieVcyaHFCcHIxaExfZGZOOWlrNmtHcG00RTMxLVZlVW5QZUtTRFF4ZjBKU0dTaTFiVVlYWXRVa1FMZkFGTUlZdk9QbHk5WHhOUW5oN1RHVGlBZkxrbHk5bHNfa1REdEtpcUc2NUdUMUU5bXIxVFF6MGJfMTRJeDJ2YWd2bWh0RlJVaVN5c2FqQ0JGQzNvczVnbGp4TWVDNGQ4ZHAxdXROYU1uaWhkZGRma3pGRXFhbFhLRUxjRWoyT2c?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-09T08:00:00+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/CDDSEMVVVBHY5KV2Z3GBMSXSJQ.jpg?smart=true&auth=942c8442d84de0d0085ffd4c2e0a931e6ea72bf4f5420d00da80def0909dbf16&width=1200&height=630"
-  },
-  {
-   "titulo": "Tormenta eléctrica y lluvias afectan a diversos puntos de Guayaquil y Samborondón",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWJ6Sm43RG4zZWpaMTJqWHlQbkxyaUZSaDFlOUVVWlZObnRfMzdNNkhMRWlCVzJpRG9NeE95SVZzcnZETnh0TmcwYUNyblYzenRIX3hTUjNmZjYzNnJEMDJxRTAtR25yN0U5ZnlHeXIzMTl5ek5sQlpDLWRabVRLcnFiN09SaklFbUJUY0RDbzFlYU8wS3NxWllQdk51aDZKaDBiOEROQzlCWDZjQUcyNEI4OHVrU1p0THRwZHpR?oc=5",
-   "medio": "Studiofutbol",
-   "fecha": "2026-12-09T08:00:00+00:00",
-   "imagen": "https://studiofutbol.com.ec/wp-content/uploads/2026/09/Captura-de-pantalla-2026-09-15-094919.png"
-  },
-  {
-   "titulo": "Clases no presenciales rigen en Guayaquil, Durán y Samborondón este jueves 10 de diciembre",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd2JfNnA5TWRTbVJHWFdnX2tmOElVdGI2MVhvUkEzNkdrVnJFdjZibG9IUmZNUHdBd1FrNWl2eVllSjE2eXpjUndnSjV0Q1pOaUI5WWk4ZG1EZnBZemtMXzhkMFZnZXg1VHE0M0RVN1dickl2ZThMbmpEdUFMREViVV92V3FDNS1NdHBnTHJETzBIMzF5WFc4SVRYNnIyQmRUb1dfeUphUjMwNjFrZ0s1YVEzaGxBdkZMdDFOdUFuQzQwTTJvOFVkYmhGLXQ4Ni15LTdKZVpzVTVoUQ?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-09T08:00:00+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/09/6b19ec7047448.jpeg"
-  },
-  {
    "titulo": "Samborondón eligió el cambio… ¿O solo cambiamos de apellido?",
    "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONl9pRE1YdXNGcjduM1BoMURkOUlBLVFta1RDeWdGWVdMdlRrSGxVSmJSR2tNYnBXNG9QMTZmZlo4cXhlYVNwUThNaTRMVHNWcmFqLThVZ1NaMURIMkJuc0FKMEo0cmdtOXAyNThiZl91eFFhNGZwVnJqTGdvTTV1RUFnanAyZDZuZXNLQ0tsaW9zWGd3ekJ1OGxBUllRTm1IUmc?oc=5",
    "medio": "La República EC",
    "fecha": "2026-12-04T08:00:00+00:00",
    "imagen": "https://www.larepublica.ec/wp-content/uploads/2026/12/olsen-alcalde-e1796416096705.png"
-  },
-  {
-   "titulo": "Corte de agua en Samborondón y Daule este viernes 4 de diciembre afectará a 46 sectores",
-   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaFdwNmJpTzZkZVNkcjFHY0loN21HVDNyYWdKUFFOaThnVlpxRG1KaFNsVjY2MmM2Qllyak9RaUdRNHpqZXNxY2w4Z1RqQUY5Sm9sUHRFc0cwZWlxUVVnUUZtY2NyeGJBYjVuOEJSdXNJNzluRi0wSkVpRmpEVS1YUFE0c3FEUmFEQm5JQjhlQXlGTmtKWS14REJ1SmxxY2FRRVZNWlB6M3FoZjNQSlFZQ1JxWWxKRUhrb0RrZmhFN05YazNVOTRwdmZfeEdnUC1rbXp1QXM3aw?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-03T22:24:33+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/VINZVRNIPNEPHKXZREAS35UQQE.jpg?smart=true&auth=40c51d1ab1f2e812d40ff09bfd9790d971a7d85acb885e18a36cbf10086d8dd2&width=1200&height=630"
   },
   {
    "titulo": "Así quedaron las alcaldías de Durán, Daule y Samborondón tras el procesamiento total de actas",
@@ -422,6 +359,69 @@
    "medio": "Diario Extra",
    "fecha": "2026-12-02T08:00:00+00:00",
    "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/02/6b103758b5af8.png"
+  },
+  {
+   "titulo": "Hundimiento parcial de puente en Samborondón obliga a restringir el paso de vehículos pesados",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ3V3aWRVamtGNU9fOXZNbGNQX0t6dVY5anVDUG9kTlNMZE9zcWx0V0FxNm5WTVA4UExzT3FFQ3JrMzBtaGJ2LVhRVE1mdVVNNHo2N3FaUjJmWlBwUDlpaWhiNGFOTm9VZzNqR0VrWXpnbU1EYnRMaEhwUk1aM3RhLVl6aDdNSUdNZUpLNUxvUkc0bWNnTmstUWdOYzlzeDc3UkVXc19xZW43MnItQkw4M0N3?oc=5",
+   "medio": "El Comercio",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Corte de agua en Samborondón y Daule este 4 de diciembre: 46 sectores estarán sin servicio",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHIwSHdrczcxWUhDRWRDQU5BMnhLSF9MY05GampQSXZxNHVsUGZ4MThwU3ZHTm9POVNvZDBQejlrSFJvRjhhb2NIN0ZtS05RTVliNFF0Nmx0ai04aWZqNUpoY2hONDlfMThEOEduVVdoZWFOZmlaVy1sNUVvaE54Skg3bGJZT3QwTER3Q2hrZzZnNzlwamN1M0NrUEtMMHVMNGRXNUxVeVRkTEdMc292UElrY0NKSTB3OUNadHZrZmlRQdIBxwFBVV95cUxPa3hhNExpUzN5cEo4c3J0bTJ3bTBvSEVSTXBMT1JKOG05NW53eGpZdTJnVlBKdEZ2NVNmbGh5OW15eXlpTEg0bkItNlZzWEpzVXdUSUhuT0ZIMHZxS0xhWGZnVjVYc21nUDZaRnRFZE85RjhRdUxtclI4VkNHOHhHWXlqbkp6SWpLVFdTUVJmbC1MN0p0QXpWeW1wSDFBSU5PcnBGMU9sQldnVUJUMkw5ckhPVkN4dVc1YkFUa0phUFE4RXpiTFRV?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2026-12-02T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Juan José Yúnez se pronuncia ante triunfo en las urnas de Niels Olsen: esto fue lo que advirtió",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcm1KTHpPMlJQbmdwc2tfMFZLNjhpSHFzaFBHQTFFOU9XNWtLd0tVeHdYd3p0eS1SUjJyQlFmQjlTb05PcHBZSGRoaVlxRjRMWjlLUWJvd2NZeFRpaUpDUE0yTEJQX29TQ2VULU1tRmhIbE9pNDVuSVIwZ2FFNTFMaUNBcGtqM1RqTUtuM1BSSkR2cEpDREVjdGdlMHZYLWZLUkNYU0QzdWIyUEV3elJaUUJjOXVNV0dKU3lOYUEzbG1BdTBlZlFRMVZrN0IwVGpnVXJ0SlpqQVlEZGRTblVz?oc=5",
+   "medio": "El Telégrafo (por eliminar)",
+   "fecha": "2026-12-01T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Niels Olsen gana la Alcaldía de Samborondón y pone fin a 30 años de hegemonía del PSC",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVzBuZ09EbnBZaXVydHcwNzlsOXJYZjU5S0ZyVERtdGhObVRxWU9kSEV0UmJ5eGx0WWpjQjNLM18yRzVjbUR2WWFjVk9xaGFpRXpYNTBscG9JWHRsR2swUFp6OHZTb0ZycjBNdFBJcHQzenk0V3kzRkZaenJ1T0J4bTc3NEp5bDU4YV8wdGxMZEFXT081QUpNbGpaWU5rNGNOX3hyTVZ0OFBmQS1qck1WYXluOFQ5U1pSOF9uN1pXaFFuQlFyZ3c?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2026-11-30T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Niels Olsen, virtual alcalde de Samborondón y anuncia: “Comienza una nueva historia”",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcC0xZHgxV3MzN2hKMGhMYVJsLTVReXFjQ2hkYTJUS211S0FxQnRrMWQ5RHA3UjBzVEZMV2p6dUhGSllMd0xjYk9lcGRnOUR6TmZwcy1TLW9hd2FPUjhkU2wySm8wYzl2MW5uMl9nS2E4YmN0SVViN0UxOXNQQ0czeXQxM3BlZmQ2Wml0N2pMOGdzdG1WeFhPcW11MUo3N1VfMVQxZUtsYU9zNEM4WTV4aDJjQ2o4YnA5czBsLU9ENGNvbkw2VndaU9IBzgFBVV95cUxPallqbURYenFoeVdGb1VHQjBvWFdzS0dqaVNTUndRSHFFa0RqXzZtVVJRQ3VYOU1Yc0ZBdFdkV0dqbjVVNUtONXBUaERNUUhqZTBkSF9qdlZCeGdhRVUxYXBzVGpuSGRBamNITUE3VXh1ZmJab1RsdmxqVTByN204UzJHZlQyY0doTV9Ed2g0UkxtNFZNcENhQ1ZSUzV4cjZTcU55ckI0Mk56ZXZVLXNHWmREbHVwRGlhSklsMDQ4R0ptR0RHZ3h2c0pFVWVDdw?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2026-11-30T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Niels Olsen se perfila como nuevo alcalde de Samborondón con más del 68 % de los votos",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMzBDaThCTVRWWWtJSDNZTnNSTG01V01hV2FPWHpqdURtZEZqZHRPb0JnUE5jZUtWcGgwNl9DXzFhY1hPT3E5TmhGenFKc2hVOXVQdVVETWhlaDBjZEVzWmc2T1ZtYjFHOXZoOTkyclpEeUswUm1iN1NKZWl0N0t5cTltWlVEY1B1MjZ5QWo2VWpuUEZIc2hxeTRmaw?oc=5",
+   "medio": "El Comercio",
+   "fecha": "2026-11-30T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Resultados en Samborondón y Daule: Quiénes ganaron las alcaldías en la conurbación del Guayas",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1Mwb1JjcTlqR1dGS1Z4dzlZb3k5ME9rYW5KMDhTTlphQ18yQXA5YlJZbzdOdjg5aVRVOU9pdkR4SDY5TzB4V3dnVjREYXRnXzJlMVoyTGRXWmpYMlo4TEpVbldMNGRCY21TeVNMT0M0Zk5DM3VnUDdiRFpUQUxyandlVTllVWJTMUs4QURueEpINkhPSFhKSHJNbmxwbE04VURXeEtFTEprX094WTk1U2p6UDRXelA0RmJJeDE5Z9IBxAFBVV95cUxPM0RTcjE2ZkxwOGQ4VE5ueXdhMWh4dlNTdVF0ZVZsQ1QxLTJQZWVmcXAzdFR1VnFDWG5hRmRQeTNFS0Z3cTQ3dDZBWmo0c1ZVQmtOWFoyOHg3M1dmYnR2emVWVWNoSV9ZWEhoT2FLR05lUkFBMEVlaHRSQ1U0cUpCY2RaZUhtZy1oc09zYnlOeWJFVWVpU1dDODcwRlVsMnlZUUdlcGdZLUhpcDBmaTZNVS1yZ3VKTTJiMkZHbTdNRDZld2hS?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2026-11-30T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Niels Olsen se perfila como nuevo alcalde de Samborondón tras 30 años de hegemonía de la familia Yúnez",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVXhzQnVEN3dxaFctM1d4T3d3UHRTSXFQWDhncDU1eEdBcXp5a2dLdDNsTHNxOEhFZG04QVVlQXk3UnFNWVBjbjZfWF9UT1lXTFZwaV9mYzNYSjRzeWc1Ymc0ak5ld2FyNjMzMjhEcVluNXEwdV83dTl1VmNpTG9Fa2xVbUw2M1VGYk1GVnJXYWNYaVBjWFpYMFJoZHFYUVB6d0ROTS16UHNldFdtYzU4V1BuUUNGM0xNOWZxekNucFQyR2hBNHlzdVM5bjBwa0NaQnNEdzNjb3hUX25VM1NGV3FR?oc=5",
+   "medio": "Primicias",
+   "fecha": "2026-11-30T08:00:00+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Resultados elecciones Ecuador 2026: Así avanzan los resultados para la Alcaldía de Samborondón",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd0NoeUdJQjBFWDJsTDJXSkpTc2dJWmdTXzk5S3hmNU1qLU0yZDV5WkVDZUt3bENHU0xTOWN4MmwwRmRqbDV6NHJwNllPYjFqQXNZNGo1RnZ4Z2Y4Vk40bTB2VjN0RnJ0S1NoVUNaVnQ5cGxoV3hwd0lSbUVaRkFkYmV6c3o0WjIwVDctbDdWSDJOMWtTdnBJckdhYWdwNXVSbDhBTzFjLXpudXM2V2V4MXNhZFF0T0ZqZG4xdzhQcFFfeEM0YUJuX1V3?oc=5",
+   "medio": "Metro Ecuador",
+   "fecha": "2026-11-30T08:00:00+00:00",
+   "imagen": null
   }
  ]
 }
