@@ -1,15 +1,8 @@
 {
  "zona": "samborondon",
  "nombre": "Samborondón",
- "actualizado": "2027-01-01T02:16:11+00:00",
+ "actualizado": "2027-01-01T10:22:43+00:00",
  "noticias": [
-  {
-   "titulo": "Operativo Apolo 47: doce detenidos y 17 armas de fuego incautadas en Guayaquil, Durán y Samborondón",
-   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYTMydW5NLW1uTkFOSU0tWFJLaDhlMnZrNTJ3eUtPSE9BcWdJc1pVOWRxOEVCTy0yMmV2bjQ1RzRrdk5tMGtXNWNwdjNDMmVJN1AyS3hEZVRDZ3hfZ2MxSkc5dW9pV2hzeF9IdzBWLVlfTlRMeWlkOWVhM0g0Nk9XanF0R3daZXRvZWc3T3F3VjByN2YwS3F4RzJueEdsUHB0MzNlYjlad0pic1hScHRYeEhKWWhabGlUQmRBYWN2SGUyd2NrVkttUV9Db2Z6bzZDQTYyMWtkdlpJTld3b2U4Xy1ITdIB9wFBVV95cUxPOFIteW9OaVctYklfVjFGWTJ5eHZEUU9CYzQ2TkVYMmJuYXZxQkNCUmloSXdKOHB0czFxS3k2ZVJsWXhIU2NqZXFrRGFNM01ONEM4RFl4QUdwclpUVFMxX3d2bXhfdUVRc3FOWEk0Q0tLNnd1SWtiUkxJbkxyTTItb1Vpc2pYeGNmandXUWxRclA1UU52TDB0THRfOUd4ZnNEeWpQUDFQQlBOZG1rVDl4cFQyeDNJaWVseVNZRmVzOUVnMURjaUYzSGtKTGZaN0ozNVJiRDhXRkJvLUR5dVE0MFBrZDhMMXZFTFJ3MjhmdFdPTXVfMjYw?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-31T03:39:46+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/CHOYO55XCZAWPLMSVUZD2PWYEE.jpg?auth=bde32bdc0284aa25d09b47f67178724523ce19eb818356c54c8f1ac53bc96b1f&width=1191&height=670&quality=75&smart=true"
-  },
   {
    "titulo": "El Niño pega duro en Samborondón: 81 días de lluvia y 14.000 personas reciben ayuda",
    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNUtaR0NocE8yRno3bE1SMFA2ZXoxbUZwX1NxaEZQVDc4V2MxNmxxQmV6cTF5SXVBLVB4RGdPb2lqVGo5Yk9nMmFONF9HU2piQWhuVUMyVjlFeDVfZks3V29FZXFDM0RwbVBiR25CcVFiUnNYdXR3SWpfTVNuTHQwNGZ1d0lKTzExSDFlRU14VzFIa0FleWtvUHh4Uk1oUHFMeTRHcWYtUXhKcUI1NkhxRDZlMlc2VXpOb1hfLUdSRdIBxAFBVV95cUxOT2IyaDlzUVg5RmR4UGswa2szcGtKU09obnF6akNXd0l5TE5GQlI0UHFzUk9SdjlLLXNaSFN3ZkgySkZmcGNqNmdwRXN5aHpPREd0T1BhZC03X3IxaGRaVjJBWUVtaVdDWDZPdGF3NDZTR216d01WVUJmQjNKYXhIVkZqQUdqOEUwRVoyTWMzclhDTU1KODIwYzc3cDFXc3ZaMkY0YmVWVko5WFRaX0NKM3diWW45SjVJVEhKTkQyVW9qejFw?oc=5",
@@ -23,20 +16,6 @@
    "medio": "Vistazo",
    "fecha": "2026-12-29T20:49:00+00:00",
    "imagen": "https://www.vistazo.com/binrepository/1148x601/548c0/600d600/none/12727/NSDX/download-2_2796539_20261229154439.jpg"
-  },
-  {
-   "titulo": "Lluvias en Guayaquil causan tres deslizamientos y al menos 31 sectores anegados",
-   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaFdLeVA5aWdRQ09DQVVmclNiQmVnck82LUQtS3lVZ0lUMWJTa2NBTGVkOHJJMno0eXV5dmJFN09mVERjelczQmJTdlN5RHFfTlY4QWpUNkhzZjZtOEIwaWpWMWNLZHJjR1M5RzdZSzRmV2RhZThzTDRWcEdGamtVTkRDamhaejlUM3AwOWJ4aWdEUkE3QXAxSHJFSTZ5NFBuSVRSWjdyeW1ZbkxKZ3lhM0h6OUhKUWtxY3ZGUVlRUTNfZ2R5Y0RWZ2R3OXPSAeABQVVfeXFMT2k2WlhLTWx3UjlFVlVuOUFacjNuTks2TURRSGxTckVjYV9wMWI1UDVjSzh0X1o5SVdVR01HYUdrb2VURnRJdFZkVGNsdU9oN0V2cFZwUllGcHRMejAtS3lPcXIwMU5DVm02aC1MdEVBYWhqdjZvQjJ2WVZ5ZUNfbWd0cTFRbWJUd3B4X0FUSXlzM29haHVIelc4d2ItTFZ5bjhjVjZLdVBSdi1QRFhXQ01iOHJ2dWgtQ01rWHYtdy12V2lPOF9XNk9DUHBuRG56WFdSNHZYaXZYVUpHXzdTcDI?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-29T19:16:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/K36BICIIVBCNPFIATJYCHZ2LWM.jpg?auth=e9274c3da485f59e74aeda13d3e0f74422f1936dc74623fe61b78494acca4700&width=680&height=363&quality=75&smart=true"
-  },
-  {
-   "titulo": "El costoso daños de un Mustang verde que se estrelló en la vía a Samborondón",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTHRuUmQtMXF6WHNrVTVGN3lFM2p4dHJ1dTdfakJaVkwtb2FjUDNfOE9hVmhhNDFpbmk1WVlXR2VTejhNSklNek9NcXZwWGVacjVMb3k5bUV5dzU0MjZ1RktIUjRYcVRSd3hwRnpGbC05dXNneWpLdllsbld1eGVwM2RJaFB4enpPMUVudWNpdENMWnpUVTAtYl95YUh1TXQ5TGpRZ21n0gGrAUFVX3lxTE1pY3g4aEVDNW9LTTQycTRhekFqUjd6ZnRsdEpqWUM5NVAycUZza3JrRXg2MmFwMEtBMklNSXBFUkpkem8zOXNqN1F3dEtmVmhfOFpkejhiV0JRa3NTMFJjMWhsVU5NQmR2dXcxWTNrdmZYZnFCVl9JUmlrTWxxeUZ6NWxJNjNOc3ZydzhpUXBKdnRCRzZnaUZ6dUFFamxSQjl5RmZwcDd6cWw2UQ?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-29T13:47:30+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/29/6b33b9c6a3c6e.png"
   },
   {
    "titulo": "Cortes de luz en Samborondón y Daule este 29 de diciembre: horarios y sectores afectados",
@@ -170,13 +149,6 @@
    "medio": "SpaceRef",
    "fecha": "2026-12-15T08:58:50+00:00",
    "imagen": null
-  },
-  {
-   "titulo": "Juez de Samborondón frena renovación parcial del CNE y ordena reiniciar el proceso",
-   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZk9ESmVITnBNcGEtWFcwZVhlRk1FQi1GbnEyZll5ZVEwUW1nUUxsZGFabVpsSXR6SEFyZlZpNDdRVlB3cmg1TFg5OEVqcFM5dThBYjQ2Z0lYN2xqSUtFbzdYZERjZ1c5RTdUbllOVnVuZ0JZRTk3Um5LVlpUZGZjYU5wTm1KMG5wUHZuODBpMGVBeFNuZFMxNGI4cDktMUdDTlpYcjZmdk1RVWE4RmJIZlJvSWF4dHVH?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-15T08:00:00+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/15/6b21ca142ef23.jpeg"
   },
   {
    "titulo": "Juez de Samborondón obliga al Cpccs a rehacer el concurso para renovar el CNE",
@@ -403,6 +375,13 @@
    "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/11/27/6b09810ebde96.jpeg"
   },
   {
+   "titulo": "Fiscalía allana cinco inmuebles en Guayaquil y Samborondón en vísperas de las elecciones; Roche denuncia persecución",
+   "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcC1kaUdsdjR6bVBHRUZPXzhFb1U3NUZQUHhGaDI1a2tvRTcxNlBtaUpROGtYSmJTbnYxUjRmWlJZdFVtdHlSTjdoU1hSMzYxQWx3amY3VVBleGV5ZFpqdUFFdzcyc3YtekVleWxDMHNUcEx6ci1na3FMRS1ldlBhLVRhVUtJUkpFNFZrSFc1Tm1fWXJTaVQzaERBSm9qR19uZ0dua3VnRzNkUTdmcHcyRFNnMkFhMHBSLU1iTFBVOXRCcjVveWxqQ2xBcUxST0ZGWkVhbm5RRXM3ejc0MVVxNjd3TXB4dVE0ZHZQMWMtd1VtWktzNG5CQW1B?oc=5",
+   "medio": "La República EC",
+   "fecha": "2026-11-27T08:00:00+00:00",
+   "imagen": "https://www.larepublica.ec/wp-content/uploads/2026/11/HYIbpaDWUAAU7fY.jpeg"
+  },
+  {
    "titulo": "De Urdesa a Samborondón: la cocina de Quino llega a Plaza Navona",
    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckd3Zzhvb0VUWGZwQlVHbW1Nd0NQd3RvNENLRzNGRlBNdFZmSXZOTGNBRk9xRGpadVlUV0NhWVZrWHplN0xmOWNiLVdyd0pRVmlwUFAxeUE1MkZPWWFYQkczVzdyUnVCRkhJdzBfLUpObUxFTmdVeTBWWm9yN1FxZHZfcVRTckpHWGJaNTVlQzg1MVBtZm9EekptbFhseVFsdzBrWUdsZFZwMnBJN2hELTkyc1BHZkNoWlNDNEtLUmx0d9IB1gFBVV95cUxPNGhYM0NEekZrMXlfNFQ4aU1pdVA3ZklpZzhqZk9QRFI4aUJUeWhaVm9jUVl0LXVyUkhxMHpXUmtfV0tJX3FFOGg4dUtJTmJMQ0JxbXR5aGV6N2Z5TTVkb0ZNZThQbXJyNEZCVmE0Zks1dWRxRHhNVzRGRG11c1FvMDFPVE9jZjV6akt4WS1EOEFCdzVxajZaa2tYUFJoRUZkcmQ1NXFVUDI1bWJkaUQ5OGRKOFRvRV9ReklEclExejB0Q1RweDBBV19xV3BFM0NaQ0NGM0ln?oc=5",
    "medio": "El Universo",
@@ -422,6 +401,27 @@
    "medio": "Forbes Ecuador",
    "fecha": "2026-11-21T08:00:00+00:00",
    "imagen": "https://statics.forbes.com.ec/2026/11/6aff018f1b69e.jpg"
+  },
+  {
+   "titulo": "Fiscalía realiza allanamientos en Samborondón por presunto lavado de activos en caso relacionado con Xavier Jordán",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbVhYRnlqV2NiYTM5VUJSaGZmUzdMcHdDdXZ4UVFsM05KT3BNN2FzU01YLTZRaV9nNGVlNEdwUEhiQ09FOV9Yc0I1bFdFUU5nNUg2aDNHTk8tVGRGaGNsLTVnTWZSVkZEMmtnVjV3NWE2U3VjR1ZMelZlUlQ4dmtBTHB5UUZRU05VOERFY2RyRnVneGVZMzZ3UGxQME03eGUxc0Foc2tnR0U3WjRxZkhMUjQxYjg2Y3F5UGRjSjZfcndDT01EenNzQ3h1SS1kU3huRVY0NHlqeEdDNFUwdE5zcDBR0gH2AUFVX3lxTE9XNkFDVW1fbUJBVDBnamt2bFg3bEtkYkF1dV9JM3pXSUZhTE43MjlFMC0yalNQS2pNdHBxN3JRdkNpZkhsYl96RWl6dVFsNFFlTFgtX1Fwa2VQaVBPcjBBZEU3Y2xMNzQ5U0M2TWpWbTNkYmRtR2YwSWtkeERaeEhpV2Q2RDBUNkt2LURsRC1IR3lfTFEzTldnX0Jpa3VIeWhoZmhBSE9WTWw5XzF4R2hVV252Y1YwYktVWnd6b2RiaGtWV2wwRy1LWlBGM2xQX1B0ejhaWEhhQ2dvb1ZzZjY4SGlZdkx6MmZNSzFEWTVmdURZeFFqQQ?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-11-19T08:00:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/D3EJQXNO6RC75JVN4FRDK4M3IE.jpeg?auth=0765b58b29a9347ae22b8098a32da6af003910f64fdf0eefb1dbaead0bf993e7&width=1056&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Corte de agua en Samborondón: 51 sectores resultarán afectados desde la tarde de este miércoles, 18 de noviembre",
+   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcEtnRUFwWE9ZaHVJSGphcVE1Zkk5aHp0ajQ5ZjN4amtONGhBcFc0bEFMZTBQeUh4S00zNS04anJCeGRUbzVBa01OTW12Y2lBVDFrU3JaRUpKRUpldXUzQ0dEc0NuTkh5eEp1QTdwRzF2ZjEwM3BEQzhKQTE2NVJzZW8tOFFCLXRmbEtpTGlxWHk3OGE0alJwS0dkOXdKbjd5b2kxNzBac09wbk4tTjFIR1RtYnRRSnNpZGtWMHlkUDZEaFB2aFItdmx2VE1WMTVfR1g3TlUzYmtOUTE3WlZwWFlUTUZSMEYwTC1mNTlBdkl1VVpNNkHSAYoCQVVfeXFMTzZiRVBmMm9POVQ4Ti1QRW4wa2dqMVNjakpuc3EzZ3VfMWk5WjVLUm9mdHhsNjBjM0VOTV83QktBa3dSbFNkVmV5YUsybDdhQUR3VlVYNV9Wa19yVGx5a2VCUUh6WUxwY0dBQkx0QUwxTHY0RDdtZzI3Q2MycERZVExHSlV5dTFCNzdpWWpYRGpSMGpVbWpBZGpaTTJlTUN2SEswYm5uNE5XV3dZMGhVOW5JeENCcFBJcV84ZDJJa1ZVOUtibmV2bko5Tk9sclJ6SUt0aXY2WUNrRlB0eGVXb252RU8taDJMQXV1QWlJNHVjTjR2WTNBY2VPajRldEdPX2Q0MUZNZmgtMmc?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-11-18T08:00:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/PAXAR4TA3VDNBNEZG26RWOUXMQ.jpeg?auth=a72be394ad1b9a08ded89c94537b1a8472771af07286f091114c6b44b7481d48&width=893&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Lluvia provoca anegaciones y congestión vehicular en sectores de Guayaquil y Samborondón",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeXJRaEdwSXVyUV9mM2w0VGhJbXdoOTZ3WjB0WGNjc1ZqajFpaHNLRzJVdjF1MlhvY1M5VS0xb2VTcXRkNUt3Qmk0dDVoRXhxVDZWRmlOeWVfTGkwX2dfMi1MSnN2VGdlUVZvam1sY1RBUkUxVV9WbEdWYlRjRms3XzFZcWJjYVhkVmV1OG9sWGFRTFZQQUJUZmp0SnEwalFsVmZjd3gyNlRNaTBVM0kzVU95N0FTV01DVVlhdFJnWEpRRmxWakFVTVg1TTA1STM5OVI4YmR4ckjSAewBQVVfeXFMT1hLWTV1cmVtSzRVUUhBb2g4YW9NeExLajVzdi1tVFNfbWZEemJEYV9DbndBdUtSWmd2RVJTS3VtcXI1Nnp5dmh3SjlKRG9wa2NzX3otRU44VmNXQW1xelpoM0xGUUJRdlQwSmswUU1ldHlYYXNsN3d1OFlCMUg0LWZkYWlZRHF4ck5zZS0wODAzeFJxa202S192MW9ENmU2Wkt6MkVaRHI0WmdrTk1UVmFpLWh1cURMWGNLY004X0pCYmdDSTl2bXZDR3ZKVDYyaWNzMXhtMHUyQ0sxRm5pLThNMm1kZmFaZ1pzcXE?oc=5",
+   "medio": "El Universo",
+   "fecha": "2026-11-18T08:00:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/WTZQNWEOUZBJ7AXTL6SSRFUH7Q.jpg?auth=82c3924a3ebbe6d387e46915cc8e9ecfc2d2d0c4d0c2b998dd1707fc2a4e23ba&width=893&height=670&quality=75&smart=true"
   }
  ]
 }
