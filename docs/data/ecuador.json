@@ -1,21 +1,280 @@
 {
  "zona": "ecuador",
  "nombre": "Ecuador",
- "actualizado": "2027-01-01T10:22:43+00:00",
+ "actualizado": "2027-01-01T18:36:27+00:00",
  "noticias": [
   {
-   "titulo": "El Niño golpeó a Ecuador en el 2026: pérdidas millonarias y escasez de alimentos",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYW02aHY3QzBmenZrdzcyNlgwWXN2MVc5V3VIWmU1RDNIMWxPbzRjY3lLWEZxWDJOQ29nNnI5SVVzWkx0TUl6MUFDdjlJZDQ3ejMwdDZZb1prWEd3SFkwRzhZVXFTT212Rm1ScWhmZ1otX0laNzJadExPOWVNMndXTzF4dFBVT1BJTzYzTDdBMXp4NFVrajZWY2k5R2NQTGJiaF9zNEllOXBmS0pNU0JyWXNvNlVJOWNOeXRhNkNQcF9Oa3pzTUk4?oc=5",
-   "medio": "El Mercurio",
-   "fecha": "2027-01-01T10:04:16+00:00",
-   "imagen": "https://elmercurio.com.ec/wp-content/uploads/2026/12/PIE-1.jpg"
+   "titulo": "Fenómeno de El Niño provoca 114 fallecimientos en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWENFS2RNdFF2ZUJ6SXZ3VzNXaHI0WDAxMmZCWG0zN1BPYVJfbnhXd3JwY0FUdDAta2xOc2JJWlU2d1ZBNmV1bXRMZXZ1cWp2RUxBbXdQV1VOVHdIT1RXNlZkZmNlQzBvOWNVblE1RXd1WGZNaTVqbU4wVmx6RGdYUVdmVUxLU2s2NVktNjhpV3RGYlo1WEJEZExyc3Q?oc=5",
+   "medio": "www.superregional.com",
+   "fecha": "2027-01-01T18:00:12+00:00",
+   "imagen": "https://www.superregional.com/assets/img/noticias/news_6b37e9acf124f.webp"
   },
   {
-   "titulo": "Mas Ecuador en el mundo Nuestra legion brilla con luz propia en Europa e impone respeto en America",
-   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVR3WTlfM3FJOEtjTWFZZkZlZGpBODhmRDNyVFV2bEc0WFd2czBFSUxTaXB4TGlicjVEd3o5ajVxbmJfMkVjQzVCWkx2bFVWbkdkVTFvR1p0eW82VmN2ZEYxNFh2ZG14c0VDUTAtM0JUaU5SQTdfc2JOUWRwMUJnWGQwa3E0dkNSUmxfSTQ5ang5a1psc3VLME1wR2xsR3pSdXJmU2RWYUFPU0cxcW9MZHNIVHV3M3k3OUVydW0xa1pWUVhEOWZCMUdWdEw2WDQwVU1oUnBqUko4ODVXS0pmS2tR?oc=5",
-   "medio": "futbolecuador.com",
-   "fecha": "2027-01-01T07:18:11+00:00",
-   "imagen": "https://www.futbolecuador.com/imagenes/images/thumb640/f22ac15a21b97820fa75f25155ef277c.jpg"
+   "titulo": "El Niño deja 114 muertos y más de 400.000 afectados en Ecuador en apenas cuatro meses",
+   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGRUNU1zREZfQUZEWTFyY2pJSlNfbXNpMFdGSmp2T0VOSnBTVU5wbkRGb0Izdlpyam02bmZ3SVFwbGUwc1U4cHlmcUhpWkxQeExQeUpScDJWalpYU3VSX0dxc19fcF9nZktrUUVlWnN5eGlnVDQxM0lfU29kUDEzekc5YmFpbWh1YmlLbnpn0gGTAUFVX3lxTE1sQ2tpR093bjhYcjdSYzFIU0ZfT1h4YzhjVU1CdjVpdldNQlFPVzM0eXBiT1Y1THhvVDZZa3lrb3lrX1NpWENuOXZSRXZTMlhPWTRLRm5ya25RN1hmSzF3ZGpPSU5Sc0ZsbFVXSm9ldVRKSW5jVFBnWVJTVURKOTQ3cEVRM1JaTWRMODdheWNNUG5JOA?oc=5",
+   "medio": "América Económica",
+   "fecha": "2027-01-01T17:46:34+00:00",
+   "imagen": "https://americaeconomica.com/wp-content/uploads/2026/12/policias-rescatistas-entre-barro-y-escombros.jpg"
+  },
+  {
+   "titulo": "El Niño deja 114 muertos y más de 403,000 personas afectadas en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQXNmWlVlZmpmSVhTQ1czN2hsbVBocHR6clUtWV9vQmhCeTIwNkp0UUlqRmdGR1ZNT2pweFVpa3dQZ2xsOUpDME5raFdicmVyVHZ0VnVaWVhiQURkZnNrLV9JQkRuNFFXU1YtaHQ4cVhDVnhMaW9uajB0a19fbERaSGtqUQ?oc=5",
+   "medio": "N Digital",
+   "fecha": "2027-01-01T17:42:31+00:00",
+   "imagen": "https://n.com.do/wp-content/uploads/2027/01/El-Nino-deja-114-muertos-y-mas-de-403000-personas-afectadas-en-Ecuador.webp"
+  },
+  {
+   "titulo": "Un mes después de las inundaciones en Ecuador, algunos habitantes de San Vicente siguen buscando a sus seres queridos",
+   "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZEJBMlBSRUtEZENaV19zRF9fRDQ5RDRxeVpueEpYTl8tLTk0R3ZselhUZk5kenRSMFY1TGJTNGotcDhfTXZOR3FiRldwa1BmcktPVmJHQVIxc3RTaHExd1dtYjRZdDE2YmU4NWhZWUwxWFBsZ3JKZ1hVajJuNDQ4UC1VSG1HcFg5d0xKeXduTk4?oc=5",
+   "medio": "Yahoo",
+   "fecha": "2027-01-01T17:36:37+00:00",
+   "imagen": "https://s.yimg.com/lo/mysterio/api/e18d3ff923782f5490e852265ab95ffdd499bc3cb777848d0155d6e0da228f39/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fcf-images.us-east-1.prod.boltdns.net%2Fv1%2Fjit%2F6415665815001%2Ff78ac47b-68c0-4e6f-b592-6bea4ae51744%2Fmain%2F1280x720%2F50s816ms%2Fmatch%2Fimage.jpg"
+  },
+  {
+   "titulo": "Nuevas tarifas del Impuesto a la Salida de Divisas en Ecuador encarecen repatriar beneficios",
+   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS2FNQzlySFhkSEt0a01LZGVqUTZkMURzdjRDVG9ycmRpVFdnYmc1ZHBWSC1IZUxyWUdIN1g2ZExWNlpZdnlmRUNXQUJhN3ppSFhUelFSNTFsa2dqSHpMVGp1S193UE1HN1BfQmZyVWw2ZWtQN0ozZEhUYURaMEJEeQ?oc=5",
+   "medio": "MONCLOA.COM",
+   "fecha": "2027-01-01T17:35:09+00:00",
+   "imagen": "https://static.moncloa.com/wp-content/uploads/2027/01/impuesto-salida-divisas-ecuador-portada-1920x1441.webp"
+  },
+  {
+   "titulo": "Corte IDH pide a Ecuador no trasladar al exvicepresidente Glas del hospital, dice abogada",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM0xsaTdsZmlGUXRsckU5cjdCQ2NaN1VMbnpRQWdGM1dZSlk3S1g1UFo1enRZMEZFVExJSGJGTUpoT0RuZGdRNVc5d3JyWTFHMHZKd2lXUjhWMXJhWmN4N2hxX05kai1yc0lpUXNGLW5lS2U0WWtPdXZpZHY0SEJfNWpCNUtlcG5VeE5tRG5ST1lBSURObXdOV29veFV5RmVrV09pU1lGOVFGeGdzcWd0NmVJY2txZVhCWHZ4YVN3TUZlUmNZMHJJdg?oc=5",
+   "medio": "AlbertoNews",
+   "fecha": "2027-01-01T17:23:36+00:00",
+   "imagen": "https://albertonews.com/wp-content/uploads/2027/01/image-2027-01-01T132127.182.jpg"
+  },
+  {
+   "titulo": "SE REUNEN PRESIDENTES DE ECUADOR Y REPUBLICA DOMINICANA",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNlhwaml1VDl3NUVXRW9HdVlmbWhNMUhZVWFEX0FQTFRnLUE0NXROOTAyNDBSV0s2QVQwY04xaFNXNnZyREFxN0JCNXJvM0FEV0NvZllTdWtEVThDU1VlRm1Da3pfTFM3Qm1XcXZjZzRKekV3MVpSbkllcC1ZOHdyaUtaSlhkR21nQzVZ?oc=5",
+   "medio": "radioequinoccio.com",
+   "fecha": "2027-01-01T17:20:50+00:00",
+   "imagen": "https://radioequinoccio.com/uploads/20270101-121707-53f47a4a.jpg"
+  },
+  {
+   "titulo": "El Niño deja 114 fallecidos y 403 325 afectados en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeDhEQWtaazNFdFg5LWpqQlRTeU1iTTNlellkNzNKamtWU0ZudTRQbklTVmJlREZwcUlYbVJxSDdyY1FQWWVKUFRpTXhoU01hMDd2TVpDQ1pjdC1IcklYcm1jMWpaSDJMbWNoanphOGhpRGpzeW04OFdXRlVEX3VHV1pXY0RrM0ltOEtVRXRfRVkxcTFzRjhOUWZLLTJ6cEMzNlJqOG9jRmU?oc=5",
+   "medio": "El Comercio",
+   "fecha": "2027-01-01T17:14:32+00:00",
+   "imagen": "https://media.elcomercio.com/wp-content/uploads/2027/01/Fenomeno-de-El-Nino.jpg"
+  },
+  {
+   "titulo": "¡A correr en tacones! Ecuador despidió el 2026 con las divertidas carreras de las \"viudas del año viejo\"",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdVVlM1NIbWdYbjdjWW9GdEJXSFd6SFhPcWdLeThQQVV3TUx6bXN4UWNNTGVEa3hDSl96VnFTcHdDNG5BbUlsLTNUQ2ZRZ1NzcEU1X1RwNkVyYnc3N3dFREotNGlKb0tmV3hfNjJRaEI1WHJ6dUx5QWZ0bVp1Zm9vNGQ2RjFGdFd1SEZ4U2JJUGdyeklvaU95bjlHNTRiUkE0YXgwR1BNT3lkRlZhbndOaFpROWw4X1NEajhqT0otYWdsVnpxV2p4U1lRUXdrQ1hTaVcwWUViWlk4dkZJUVFORGw5VllYdw?oc=5",
+   "medio": "Debate",
+   "fecha": "2027-01-01T17:14:16+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "ECUADOR: EN SERVICIO KING AIR PARA EVACUACIONES MEDICAS",
+   "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMm5jR05rWUVPQkttWVFtMk5BcWxfbVdyekxKQkktODU0MGt5dm9FdWg3SUVkRnd1SEhvZVJCWFR1WDFDSW1UVHY2by03ckEzWDhzTGxMQUZuNmNnN1hiRnl3ZUNVbzdtb1huVTQ3MUhjcm1FU1lBenRHOFlLSHBEYS1tX0ZiTDZNbVE?oc=5",
+   "medio": "Radioequinoccio.com",
+   "fecha": "2027-01-01T17:05:43+00:00",
+   "imagen": "https://radioequinoccio.com/uploads/20270101-120107-f360de6a.png"
+  },
+  {
+   "titulo": "Estos son los días de feriados del 2027 para Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVlk4dmlWd1A0S1FTT1d4akxZYXRJTWRud3Z2TVF5bkxtb1hxcDBOemFmSmtvZ21MaFNrTlgtV1QyR0pxZ2QtalJGdmpHaF83QW1kWjcwUXU4XzRneDZpSkFNT2UybjNEdUItTV9CNkRtS1BjSzJWSndMQ2FYLU1TU0x6a1VOQzJFWjZGNHNiYzhtWVRZWVJQWC05Q2FwOFpzOEZxMFFB0gG6AUFVX3lxTFBkeGJDTkkyMHhXS1MtS3lDeXhqT0ZNaFhnejVLOVhCQlJtT1N2UjhYUXh6aXp6TW5RNi1TbTB2MUV4bWRjY2I5T3pDaW9YSTBqMUxxeEtKY0pmRWMyUkdhTzRtTEZDTEVkRjhKMzNJVjQ4VXUydXMtdGtMMVJOU3EwZnlLS1JGclh1OVc3M0pPMFZFMTFoWjlOdUEtbDRNNHVHTnVQbGlIVVNPcFBGeTlrYThPYTY0dXQ2dw?oc=5",
+   "medio": "El Universo",
+   "fecha": "2027-01-01T17:03:19+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/IJFOIK6W3VAV7DBFPJREG5J7T4.jpg?auth=39c52d27acc7a4f73064f51c4e14edc339a3dbd72a550993425608cbb2dd8ca1&width=1005&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Toque de queda en Ecuador: Daniel Noboa firma decreto que oficializa la restricción de movilidad",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEMxZ05vWFdmSFhNc2xsQzFiaUhDalpLRENlRjhkdWV6VXNheDJpeThiWDdwTmdjLU1zZGZraWtVd3ppRzJSaWlEZ0lTNnRhRHFucnBFQWRqaHZVZk0tQjR6aGtlNHI3V2JkU1c4S1lPU3N5b1d4SkM3cVphUmp5OEV0eWkxcGh4clVmRmEwWlFnUUNBb3pGNi12WVlKTDJPX2ozZzhUYnBGNnVMMjdZdGxaWXBydHZ4TzR5Z1dya1dDS2RBbGlJ0gHMAUFVX3lxTE9EejdIWlJmU29PbFltd3hwRHh4OWlRR1BVT1NieDR5T2ZRMlNCSlhjZkhKRXp6ZHNKRTEwVlE0bnFtNEUxc0R3RXJ6UDItOXBzMnlvcFdaX3ladE9TdUV2ek5adG9VeVA3elNhZThoUUlFemVhTEJvbmpaaGNuVVRWbzVyLXdRV2hDR2d2b0t6bENVSkJQNjhlMG5HbEdsend6VHFHXzB1NFFEcllNMnNDZnJSQlNnSFpSVEl2dnB1TkRKNjdNdC1QeU9qQQ?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2027-01-01T16:58:24+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/30/6b351b2369bc6.jpeg"
+  },
+  {
+   "titulo": "Ecuador cerró 2026 con ocho obras de transmisión eléctrica por $ 110,3 millones",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVmdHWlYxbWE5bU9FaEotZ0JSbHFQSTFUbGxkMEUwMVpkUnJLbTJtOHFFZjNmNlVfR05GLTNGMzVKUmdkaDFIa1J0NVFrT3pwNDRVQk1CdExjLW50eTgxVHo5Z0VRUUw5NjRjUjluLWdpcWtwTWpWWTdQbFVhczNDbXVIY1NwQ0Y1aERhX2w5ZnEyMnBKMDduNThnMDZMa2FjdXdocFI5Nk81ZjlyMmh4TW9HX08ycGRvMmFVbjFEQkVGRGEzOXZ5eXQ3VWFQTWozb0RYVzlPSlfSAewBQVVfeXFMT2lvX0NKU1hwd3FhcXpMMGgzRWJEbTh5ajE2WGkzNV9zNjRSTEdDeVkzOWVPclRWS2x3eGFKek9sR2pIazlKZVM1SUxBcTV3dXlpUTFQVkVvSTBHcUZ1eVBRemVNRUpjR1g3bFlKZzVYZmQ4RGQzMTdvUzBEQVZ1SUhscHdobWxxSm5ZeFRxSC1VMW5KdlgwTDJSeUJJYkpQMHFBYXBhS0JPNU8tTS1famhJMmpoaXloRGlEei1kc25xVHp6X05KZmc5UEZvaFg0QkFULXpzelA4c3l1NFdKTzhCSzd6emF4VkZycnM?oc=5",
+   "medio": "El Universo",
+   "fecha": "2027-01-01T16:56:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/QMAWMKPKRNCUVKFTKWI6WW5HGM.jpg?auth=d0f5081f82e748ece575ebadcb830ed49ee97e5da31021f612c74d5893bc28c4&width=1191&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Conciertos en Ecuador 2027: presupuestos y precios reales para ver a Karol G, Blaze Bayley y eventos de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYVNXNWNmZHptQjNsTkRFOUdYZ0hLMWRhYmU3U2ZRQ1NNMUJNMFhZNmRiOEZEUHRtNkFFSHctZGlVOXBfNjRLOC1CbXBiQnloajdJMUtSOVFnMGw0UDRmbTd4ekx0QWtPZElLVUpNdnhUTzloWFRldS15RTFXLXk1NXdiVDg3RU4tYmwzVGpDYVA5U3RLZ0stem9MNzNSTFQ1T1ZldVlDdzdXbzh1LVpFTmt6RnNXSjIyczB0ZngtekpxY0hlY000SjFWdHFfZ2VEeDBuSTJNc1RYTXItem9fVlI2ekM0NmItZlE?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2027-01-01T16:54:33+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2027/01/17161D534C43456D15170F55504941741F171E18524247751315-2000x1125.jpg"
+  },
+  {
+   "titulo": "Corte Interamericana de Derechos Humanos ordena a Ecuador abstenerse de trasladar a Jorge Glas",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa25wbF9uSnA0Q2dKMEEyRGJyeHJheFlsclZteUFNc0lvVUNUNkhtZ3dMRjJtaHhNQS1UdUJBc3pONjZOZW9iMWNMVnhtMFNPVFZ2aEU4c0ZqYW9iWHNsMDItV2FYZVRUSlAwbVVRZnhpWUFFY2NNRXk2Q25lc182TVA0R3ZYTC1XZXd6T0U5clZDa3JhaWlUNXROYU8wZmfSAaQBQVVfeXFMTXVjUkk2WkpUWDllY3dsZHlZMmRkQlU4dTQ0R3B1YUpDeEtmWlJ2WUpyYTY0RGVLTTByd1cyZF9ya3p2c0RZd2pGdXlGUkhwNEJIbktXeUNEOEdRWW1CRGRoN3pOLUlGaFRjSTRKd0cteV9ESUlRREdNaVA1QkdKY0xwY0pUSXZhZHdhQ2FJaGVrUGlhY1ROYUVWRVZTaWhYTkp1WHY?oc=5",
+   "medio": "Ecuavisa",
+   "fecha": "2027-01-01T16:44:12+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Sin apoyo de México, Ecuador presidirá el Consejo de Derechos Humanos de la ONU en 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcVd0Qk91VHdpR01SSVlhcUwzOVVqd1ZDZVFTbTMwckJTbVUySGl3UEs2MDNDQ1d5Z3RnVzJ1eHotb0ZCVjdrVnFYOEZrV2tfSVF2UnVsUHZIVUlkRFA0bExYWHZ0VDQ2eVYxNWtZQzUzc2U1bGgwQmlXWlAxVHFHUnVFeUxVWk9qUXJCSW9KZE1Ya3NNQ29oaXVteFRKb3dGWFBMaEN4UUMwTF9wOXR2dVgzQ3g?oc=5",
+   "medio": "La Jornada de Oriente",
+   "fecha": "2027-01-01T16:26:49+00:00",
+   "imagen": "https://www.lajornadadeoriente.com.mx/wp-content/uploads/2027/01/676376700_highres.jpg"
+  },
+  {
+   "titulo": "Ecuador tuvo más de 260 buenas noticias en 2026: estas fueron las más destacadas",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOFY2bF9LUGlhU1JMdDNqbEZ4MFZQWXUyeGFzNGZXU0ZEd1RRajVndUtNQThpanZRcVR0ZkpmWkNpUDlNTDNUQzNVZHE0U2V4eFQ2Um5Yc1drQmhhYlhUYURxYWU3UXdqb2N4UmVkTVFlenEzREJOeFpkYXlGLWY3bmdzLVdVSU5XbWpLaEdHYkR6VEFjRkVYeWVoc09waDJYb0ZGNllnSy0wRFlaQ0xUZ0xDWUJHZmJENzNzVXEzaU80VUpheDNqWkIwZ0bSAdIBQVVfeXFMTUd4OG1EQTNrN2E0enZ5YXhHckpTNVJWQWQwSWFXTzc0N3kwOFJ2dWZRaHlTQlBwdmxhWTRhRUd0X2hkeWdCc25MbFpQOUdza2cwV3pqczZLY1ZzMVQ3NFJ3UmdJcmhXdWZQQTZ4X2dMVW9UZllKUkF1VzdKWl9hTGFuOVBKZk9lTXR1N1lMRDFtM1NKMUtpSjdwTFJQSmtRcF90dkFfTkF1b3Zpb2VfQkdhbnM1dzlXR1Y0alVCSmZncWl0QWdrV0VqLXVmaEdPRUJ3?oc=5",
+   "medio": "Ecuavisa",
+   "fecha": "2027-01-01T16:20:02+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Ecuador: el salario básico de 500 dólares se oficializa para 2027 sin consenso en el Consejo de Trabajo",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTlFTbkVfVjE4NFA5aDVtQ3c2S25SUEV4dmxZNTljY1NaR2xia1ZhWVQwaDlTQlNONWtpMF8wNDVlRE9BN1M1b0lKUmdYd21KdkxjemUtd0daemJmUHg3eHFtX0t4Z0dmeXYtMFUzZ0dGQVRFSm5IN0JOX2pqZGthUV9PSzhrOUtMTG1xakcyMG4zbWlud0ZGcWFBTlZBelBRRjhjVF8zdDEwV29qRnE5dHJHNEhNTDdFU2w3OVJDMnlnRlpIVm53WkVMeUJCNDdfS2t3QkZjMEY?oc=5",
+   "medio": "Prensa Mercosur",
+   "fecha": "2027-01-01T16:17:19+00:00",
+   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/trabajadores.jpg"
+  },
+  {
+   "titulo": "Lluvias por El Niño dejan 114 muertos y más de 400 mil afectados en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdkZqVnppOGVtcHlSUUZ1cUFsXzZGRXJRMGNldEVOVWVNckhBWW82Y3pWS2VHcHNnWmljRloyYVBHc0MzVEVUX3JlYjNUZ1dteEdNUzFSMDR1QTRXOEoyZlltSXhaYnA0emNNbFVxRVdSZktLWU9jSXpsU1VlbmVkQnlyZEFJRjJOMVZsLWZ0eVg4SnVTU3J6MHN0dDBiZEd0MXk2UtIBqgFBVV95cUxNeXlSZ3ZjcjNIR2tqdU9CRXdxTWxkSVFPd0kyY0FCU3NFTHFYQW04T1RodXpwUUhKcDBJeHBNQk1tbUFrSFp2b3lMc1FzazRnWkY5MDN0TlNYUUJVVGJCMnViZ2FTMmJoUHJRanNNbS1ZNFVqc2FwWUxnLVNXT1ZpSjNmQVUteDRvU3FEcS1DemdKcTNGaWl3V1RCb3B5MFJJMHh1S2o5MFVKZw?oc=5",
+   "medio": "Por Esto!",
+   "fecha": "2027-01-01T16:13:17+00:00",
+   "imagen": "https://www.poresto.com/crop/0-2-1200-678O1F0x0D1200x675Ccfc3b4f1fa7a168c3c15148df2e36065/media/2027/1/1/lluvias-nino-dejan-muertos-mil-afectados-ecuador_MASTER.jpg@.webp"
+  },
+  {
+   "titulo": "El 70% del comercio de Ecuador ya tiene beneficios arancelarios en 2027: ¿qué pasa con EE. UU. y Canadá?",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQVNwY0Z6enpXb2FPeGk5RXpGQWZoQU1MZWZLQUlEeWR1bkh5V1A4VTEyMm96Mzk3U3MzV2dtUFdFaTgxcHdxLU5BZEJmSXZac01kSTJaSkg1OGhyRnpaU2szME9YTGRVbnJ0RnZ2c1lNSDRva1FoZnd2dnI3MFpMNE1PYjVTTVBNWjFFWTIyU0hSdElfWWp5Q3ZJNEdhQjhHMHlkNzVRVVhYMENWRFZyR3BHaGZyN2dieS1IZFRadWtmRHJlVFctRFBBV3F6Y2IzekdRdk9WVQ?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2027-01-01T16:10:34+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2027/01/17161D534C43456D15170F55504944791F131B18524247751316-2000x1125.jpg"
+  },
+  {
+   "titulo": "Cinco eclipses marcarán el 2027: las fechas clave y lo que debes saber para seguirlos desde Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONU9qY3JFc3BIOF9IcGVTb0R3U21sbkdjaWRGdVhfX3dqb0tkMjJxSlAtVDBGTl9JZm51NDJEUDc1Z0RPaGdwNENEMHB6MGI2d0FYNWQxVUNpamJMWXJTVVU1WEJKdU1aWDJoYU1iV3gwODNqVFowcFgtQmc0YXI0V25NR2toSWItVzV3QjlEOXRoa2dGcm5XQmZYTE84M2gzcW1TU0RXRVRlZmtEc3VxUklMQS1Uc1VFbTJxb1gzSk5IREFUc3FHUEVqWTdOSW9vaW9wZUpUSQ?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2027-01-01T15:43:09+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2027/01/17161D534C43456D15170F55514940721F131F1852424775101E-2000x1125.jpg"
+  },
+  {
+   "titulo": "Asciende a 114 el número de fallecidos por el fenómeno de El Niño en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNWhTS1ZpSlRnRVFycHk2TW1IejNaWDQ0bTBDeGd1Qm1HNTc2NGFDam8wb2ZCdGNqR2Q3MkhSS0pwUGhaZUwzR250NXBtUC1VM29BcVN6N2Eyek9SQlhaZnh2ZVFTaGxJMHJuVGVoTGR4OXpCZDltYkN2U1J0aGZuYVRSenFTcHdINExfLVJ1YkRNV0NHR0FpSFN0NUlwak05U3ZBLXJmeUl4VkxvMzRxSll5R0FKWDTSAb8BQVVfeXFMTmJDSDVhT2JCTGVZLWlVcmc2V2tURVJfaF9kZzJYcXZKWlIxbUMzVG9uekhKVFFtRFN3Unk1bWNwWUFqWGNpU1puT192dncxSkFqOTl0RzVwcUlrR1dyX2lycE9pMC1lY3d0TU44c3c2YXBrd1FESTFVYjVLY0hDbVJzRFhSSmpYeDdPeDZsTHhSTEhvY3piOS11QzlCLXZWeFJYQS1ERTZodTROdVg4VnZfMkpKVTBINEczLWVYQ3M?oc=5",
+   "medio": "Noticias SIN",
+   "fecha": "2027-01-01T14:50:44+00:00",
+   "imagen": "https://multimedia.noticiassin.com/wp-content/uploads/2026/11/un-fallecido-en-guayaquil-por-inundaciones-derivadas-de-las-lluvias-de-el-nino-e-20261102-213126-2nP8-1200x675.jpg"
+  },
+  {
+   "titulo": "Ecuador arranca 2027 en alerta máxima por Fenómeno del Niño: Dengue récord, falta de arroz y escuelas al límite",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOUxVNVo5X3FWM045YmhUcC0tX3BqS2VvTlZrNFdVcUsydTlST1BfeUtaR1Q3V1U1YlFza09Gd1V5ZjJaN2xJRFMzbXQzVnZ3aDF1ci1IbWF6Q2dRUUtqazdCRU9KZmZ1QUpLVkh3NVhtNGVXT1F2SGhfSGxJQ3ktWlQ0ODBTWERRNmtQVG5ZbnVxXy1DVVItV2NqaUpqSHhMTE9JbE1nNm5DODFlSlRVLVZVSldfNHl6TmtiRTF4V25iZVpxVHFzUmtPdkVTc0Z4ZzJ2MUZFV1lCNU95Tzl1OHIwaVZZUQ?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2027-01-01T14:50:00+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2027/01/17161D534C43456D15170F54584940791F151C18524247751012-2000x1125.jpg"
+  },
+  {
+   "titulo": "Estos son todos los feriados nacionales de Ecuador en 2027: habrá dos puentes de cuatro días",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2hkV2w2SEFidEY1My1YcTU0ZUxnWjByNkZHRkxOeFVVX1pUYnp5b3lxZkVUdFhsU0hiQktTX2xDVHdQZTUyRHJ0Wm9GR1M3Y3VFME1NZWJXWk92Nkp2LURlLWFyWVZZcTlkeDlRY1VZOG9ORlR0VnIyZkdySGIyUnY5TnAxc2h2dFJiN0pRWGJaaGVSUi11X0xRY3N1MTEydW50b2VuT0tHSEItOEZHeG0yNEVKRy1IUFVIWHphYw?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2027-01-01T14:45:00+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2027/01/17161D534C43456D15170F54584940741F131718524247751015-2000x1125.jpg"
+  },
+  {
+   "titulo": "Año Nuevo con lluvias en Ecuador: así amaneció este 1 de enero de 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzlKV0JERWtrWGlPV2tmZXpaUnFRZ3lja0JYd2dHQmxWckVPd29WSWFjSWpjOXZvOFhwd0V1dWVreHJyWUxMQkpjcEhSZWJKVHZhamFxM0g2a0JaQUc0WmYtVzJOMGxadl8yWFNWODV3clIyeGJvdEZLNE5ZdW5USm83V1l0ZzlMZXR4MldGMlZoa2U2Nng2dDZUQ19aTWk1Q1VhRFhQVUF5QV9pSGF2aEJyTk9xR1BYQzFFcXdiYmoxdw?oc=5",
+   "medio": "El Telégrafo (por eliminar)",
+   "fecha": "2027-01-01T14:38:08+00:00",
+   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/3cae4ad5329b32cb75926eeec63e918b_L.webp?t=bb24a0d25632"
+  },
+  {
+   "titulo": "2027 encuentra a Ecuador con 114 muertos por el Niño y 2.922 personas en albergues",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTGs1UURMM1FXYjlfcllBWWtnLWt5NjdkV1BzRlB1akdwaVNHdmFuVk85VU5IWEEzNmhiTDVDaG9wVXdRT3F3eTFWT0ZYTWlWY0NVNEpQR1J3VkZJWmVUbDFUMnVjZk5kRzRDWXZGWlJsWm9SbFg5M0F1ZmFqczFjbENWN2Zxa3ducXVsZEhFNW5TeDgyVVdfMTZZME9GSm8tMEpRUDdGQjdGOW9NUnp4X2dPY2RPNVQycHExNkktdmhTa0F5?oc=5",
+   "medio": "La República EC",
+   "fecha": "2027-01-01T14:20:56+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "El Niño en Ecuador: 114 fallecidos y más de 403.000 personas afectadas hasta el cierre de 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQVJ5MDl5cGV6VDdwM1huSHlKcWJRWno1WmxGV0JUUlBZNWg5aFVhZ0lES0hLV2o0Ylhtd3JVTmU1ZnFpN0FnMXphVEVOTXRHTXU1MHFtbVUxQkRaX0NyclQ3VmJpR0ROaVZFNHZJMW9xTFRPeGtZYUZUWU9QeEVMM3F3aFQ4b3BZX2pXMTJPS0F5OUp0ZG5GSEhwSndXV1otRmJ5aWc2bHYtRnJURENUOUt5Q1Qxd9IBuwFBVV95cUxNdzVxZV9RTjFDMU9TZHRnLU5KZ3lRZEpRRmdRaDVJTUZnS1F4UkJYSndzdmI2bTI4elNTVzdDaHRadW1yQVlHdHZMUzhlbmV0b1YtckVzS1pPczZmQ01rZHlyOUszSkxEX0Uwa2ltS1FEcEUycFFXaHpscE1yNzRObVQ2ZkxUSHZZVzVvRnB4dUphcGNJMzNPN0RvNjFzTWdBNWJrb1BQNXhUbUlBcXVVQlJJcmF0b2tRdFJz?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2027-01-01T13:57:26+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2027/01/01/6b37ae679a9ad.jpeg"
+  },
+  {
+   "titulo": "Alimentos y transición nutricional en escolares de Ecuador: situaci...",
+   "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fdE5mekpaRTctYjNnOFh2Nm1GekVfWVRUNG5PeWZ0Z2gtTHRMUlVtSlVIQjVHNDEyYXlZWlFOLVhlekhuRDhrWGRXUjRaWGJlUU9CUVI1c2xJOVBGUm1j?oc=5",
+   "medio": "OpenEdition Journals",
+   "fecha": "2027-01-01T13:51:34+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Toque de queda en Ecuador: Noboa restringe seis provincias",
+   "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9yQllOa0swbHBFLXE4c1JGQVRsSUE1WE1OTGg5NmJ6SUhoSjVTNE10WmxKVi1PNncweFZB?oc=5",
+   "medio": "Howl.Link",
+   "fecha": "2027-01-01T13:30:00+00:00",
+   "imagen": "https://i0.wp.com/escena.news/wp-content/uploads/2026/12/escena.news-ecuador-impone-toque-de-queda-1.jpg?fit=1200%2C630&ssl=1"
+  },
+  {
+   "titulo": "Noboa firma el toque de queda en seis provincias de Ecuador y protege las evacuaciones por El Niño",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRk1WT1BUM3VQclhZNXB5WlRkNHpXZXJPR0ltM21ScEtfM3loTTNjOVVjNno2b25pOUtBZTY0elRQQ3pydU1JY3BuNUpycEttUTgzV2Y5YzNoS1RERGE1OW5GRXNjT1YxNzNxUFo0Z2JOSEtiOHdOOTV5dlpMRkdUc3Vta0NzZkpKbGFTUlFhWFQxd1gwWnpQRlBDNElwdS1BZzJrdE53?oc=5",
+   "medio": "www.razonysaber.com",
+   "fecha": "2027-01-01T13:23:57+00:00",
+   "imagen": "https://www.razonysaber.com/fotos/mesa-es-20270101-0800-ecuador-archivo-bf673453.jpg"
+  },
+  {
+   "titulo": "Ecuador preside el Consejo de Derechos Humanos de la ONU desde este 1 de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTGQzM0hicGk0Zm5CUUhnWC16QlFGaEtPZHBPYjhFNGdWTF9XZXNpY2Fwa1lqUUZTODZELWNFVktETHRKWllfNFd4UzdHRjN4QjRmam9RSXNDRVdMa3dZZDFRbk50c0Vhbk54akNFMmJhQVY3bVEtWUl0NC1HYzY3S2kxbXRqczBhSzVNUmk5ZXpNNGFKU3llSGdualN0TlQxcUtWUWJCR0pGTFNtMGlJYUlzSU1oNnUyZ3V2aXJma2FTTWhEOWxyM2tn0gHeAUFVX3lxTE9PWHU0VmNWSVVsY0RPc21sM3NmMGh0MWRvMDlnYmc0Ynd1SWFmVUJLZmpjTEszWTBWbmh6SmQ5YUQ0Tk1nVExJQWtrMGg5SnFWejNPTW5QUW0xZFhzc3d4RGxTY3ZMb3JidUFOUUd6YTk5RUd5YkdidlpUcFVlZWRiQVNGWUFHY1pmZm5mcEFtOTRxSW51U0pwZ3owdW9xNUZpSmZvaW1ZUHQtSmJpS1o4MDZkY3VoS0hUNkpXM2dFc19TS1JIQkN6UVJVSmdZUW9zRGFUQmE1Sy1tZ2lidw?oc=5",
+   "medio": "El Universo",
+   "fecha": "2027-01-01T13:20:51+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/BFGMBIK4UNCUHEZT3KGMXPTWSY.jpg?auth=3c65016ff7ffa34ff8398cfa0a501c11d3a66bf8e26ea4793577451bec67bb1f&width=1005&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "El 2027 inicia con un sismo de 3,8 grados en la frontera de Ecuador y Colombia",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORTQ4UnRkT2tTNDZMQVQ5Tk1BZVRzOHhHWXRpWi1xQWFkRDdWMEx3allLeTFmYWhhYnNyTzVQcjJzM3k4b1RMY2lpc2ZrbmdQY2F4OVkzT1NDdVUyVU44R0UtQThFSi1yUXM1TDNfOXFxeTlfS2NuZVhINjhlWXZRaWlsYjVnWkh4aThITmFNd25UbnRKc2VnbjhtdlJuMHZmRG9FaVAwSEl4VzYyaEkzallvRVNIOGZTbTdVbA?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2027-01-01T13:06:00+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2027/01/17161D534C43456D15170F54594944751F16171852424775111F-2000x1125.jpg"
+  },
+  {
+   "titulo": "Ecuador declara toque de queda durante 7 dias en enero",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVUNMU0ZveVpoYmFXdEVpMzVlVmVIZXJ0UWNSRUdBYzRSc3VHcVRmVGJjWVhXaHJDbmtIam5KTVItMGtXeHlMbUZNOTBNMk51cUtrMDdMSXJCVWZqamRMdExyYjRMMnZUQ3R6V3owR3h4ZWNsWkN6TUxOd2Z6QjIyemJRTjhVaVJqUVpWTjlvNGFWcEFaTkc0NlFBblM?oc=5",
+   "medio": "radioamerica.com.ve",
+   "fecha": "2027-01-01T13:05:26+00:00",
+   "imagen": "https://radioamerica.com.ve/wp-content/uploads/2027/01/Proyecto-nuevo-70-1068x601-1.jpg"
+  },
+  {
+   "titulo": "El culto a la Santa Muerte aparece en seis de cada diez operativos contra bandas criminales en Ecuador",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa2dHbzAwQzNLLTh2SjE4X3B5RTJ4R2NJRl9BeFgzbVFBdEI5NmdhVEhtaDZSdjB3ZTV4Yld3V3B6Q3hhY0EyV0QzcjgxVHh4Tld1blJtQWQtS2QtU0lWbzNmanFZN1F2WlNGT0hNd0VtT2ZxbEg1UlN0MnNpblN4QjlVVC0xMmotUHRLUFZGbExOM1JudlJpMTJPMVdqbEU2NENpUEZUVW5JNzBSUnY0NEl4UlU5azY4T01kTTAyYTZxMC0tSUQwSHN0VFA0bFNRcU81eWxWa1o3RVNJR2x3?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2027-01-01T12:30:00+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D16170F55504946771F131A18524247751417-2000x1125.jpg"
+  },
+  {
+   "titulo": "El nuevo Salario Básico Unificado de Ecuador impacta en multas y otros pagos",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdkdnaWwxM0dkbkx0N1pZMlFsT1ZBUXBZRHlHcEMySGtBaTNES3M0MDF0Y0VRV2pQd2I3SkduVGVQY0VOandCakdxSkNHT0FnaHdlWjR0SjlwbWI4TEhhSTVYVVpMOHhQX3VpUVJTZWxIUThSMlZPaXRsUFd4czVodWxhblMyazY5RHRLOE1YeXFtbk1OUk4yN1h1cjFBQmE1MS1YTmdjVnpFeXcyV1hWdVZ4QmZmci03bWc?oc=5",
+   "medio": "El Diario Ecuador",
+   "fecha": "2027-01-01T12:00:00+00:00",
+   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D171E0F55564946741F131618524247711D1F-2000x1125.jpg"
+  },
+  {
+   "titulo": "Como el año viejo de Ecuador, pero en marzo: las Fallas de Valencia, patrimonio de la Unesco, queman sus muñecos gigantes el viernes 19",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeV9ZcTJ4N1BNUzBGWVBQXzVlaGhJa2V4bXZneHRON3pKSXdYTEtDSEVsYkt6UGZQeU5nV0lkRzBKNzIxR0RZdndmMU1Ub2dIN24tX0hoeDhHdDFMTkpoWnkzU29hbkRnbW41QjhEQ0Z5WVNJcHhFdFpFcF9qeFZscEVmTEVFM0YtbkNkSlc3X2FzR1FrWHZycnFEc09oS0V3UmJRNFR4anJFMlVsRHo1a19oSFdFeVZ3M3MxUmFoeDfSAdQBQVVfeXFMUFdfMWwya0J6OUIzMXNQQXlNNTc5bUlfX19Qc045S3pySGpLRUFSOGdOUXJiY3RlbVM1Q1NPNnVncGozQkpRV1MtRzNKU0F0dlNNT2FKVWdTc2E1M3BXTmZqOF95eTNiVVl2YVVMUWN0MkRoZGhSZ2xjREVoTk1fcUxzRjZqMV9TTG9YeEtTdUtTMDQzTEdUSk9KZm5qNll6TWtxUFlNai1ERWJLY3NwbjB1QzlkZjdoNzZ1ZFdqX3VFVjgwUENoYktPNS0ycGNDaTBObjA?oc=5",
+   "medio": "El Universo",
+   "fecha": "2027-01-01T11:21:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/LWK4Q5F3OFEA7RZRITI5QB4IXE.jpg?auth=2041b8543408352c38de97df83dcc69b9ed0a9bae355f8a4caff8dc8423e7f3a&width=1005&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Ecuador: Macará venció 1-0 a Orense y logra por primera vez la fase de grupos de la Copa Sudamericana",
+   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON21TdlNLeGkzOV8zN1p2TjQweV9qYVJzeW9paFI1RTdGUEJqYkJUVDJmV1RwaW1qTE9DbVZXUHgtZ3hKbFdLT0l1Wm82VHBIUFZaUFBUZV9IaTZrWE1vU045ZzVIT1RTLUhoVzY0eHJFTWQ4TUl3U2FyRm91YkZYTndGWDJoOWx1cmNWVDFrMFBDUjNDOXVxM1drbmctc00yVXhLNVBTNWlZZE43bEJsVXJ4bC1Kdzg1WlViY3ZmY2lWalVGbWVsbGRUODZDcUswN1lnZnhB?oc=5",
+   "medio": "Prensa Mercosur",
+   "fecha": "2027-01-01T10:46:11+00:00",
+   "imagen": "https://www.elheraldo.com.ec/wp-content/uploads/2026/12/FOTO-002-14-1024x832.jpg"
+  },
+  {
+   "titulo": "Ecuador: Macará termina segundo en la Liga Pro 2026 y se…",
+   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRFRpWFVyS05nUERVSmpTeUQ4Y3RScWkyYWIzdHlLMzdEdlNrSHlCLTlGZmliRW5UQ3VYMzhXb2IwMU4yUzRaY3FQWnFWbVNIYmZ5c0p0dUlHUWVmVXItRmEtWlpDdXJsTFBLMWVlOUNJZndibzlNb1hWbXVSVVNHUUFEVU41MVl1d2MtLXdLYmdPS0xsM0hfaTVPaUtHR05sTlJXanBSaWJBN3oyWll2ejBZMW1kU21qaHJBVGwwakNYXzZ1UGk3LWRJblhPQ04xR1NNUFJ6a2xHTDRVeUFJaFhFMFVZZ3NSQ1k0TkVYa2g4UQ?oc=5",
+   "medio": "Prensa Mercosur",
+   "fecha": "2027-01-01T10:46:11+00:00",
+   "imagen": "https://www.elheraldo.com.ec/wp-content/uploads/2026/12/FOTO-003-14-1024x683.jpg"
+  },
+  {
+   "titulo": "Ecuador y sus elecciones permanentes, por César Ulloa",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX1RsNFl0LWV3REQyMS0wWnNnbmZOSm5oSklzMXVIdnBxbWwxNWhfS3NSOHRRbzEyVHhEX0tHWGkxUnJBMHJnaXAtdUtiRjBYc2JlMU5xcVl0SWxQYmVDZHY0RGlkU3Y1QS1DRmt6MDVyNm9rRTk4YTlCcHM1T0dtRzdpY2JtbzRhVlNWVXh5eUlyZw?oc=5",
+   "medio": "TalCual Digital",
+   "fecha": "2027-01-01T07:33:02+00:00",
+   "imagen": null
   },
   {
    "titulo": "La emergencia por El Niño en Ecuador activa una red empresarial de donaciones para las familias damnificadas",
@@ -23,13 +282,6 @@
    "medio": "Infobae",
    "fecha": "2027-01-01T06:45:00+00:00",
    "imagen": "https://www.infobae.com/resizer/v2/OSOSEQNF4REQPGTYJXMKXGMU74.JPG?auth=995f9bd3a7a23c8cd7743e54312e6721fafda85fddb15b4b2c753e6ffdc9af95&smart=true&width=1024&height=512&quality=85"
-  },
-  {
-   "titulo": "10 historias que dejaron huella en Ecuador durante 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSEF4RDY4ZzE3QXU2bWlTZWJiSmRDQVRyTnBUaGRhaXJENUpnR0hla2V4T210dHlLOHhoeE9KbF9yeWNIS1g5OHl4U1FnZDNVUEQzdnlsVDEyRWtFeVhXX3Q1UElrUjhDSjhmMTFpMmR4YjhPeG1UWUpXQlQ1U2t6UHVYNTVTRjhLeWVVWlJiQWE0VEVBSDY0N1RHU1d4ckZ5dHEwVkJQUHRPVjQ?oc=5",
-   "medio": "Diario La Hora",
-   "fecha": "2027-01-01T06:00:00+00:00",
-   "imagen": null
   },
   {
    "titulo": "Resaltan en Ecuador legado de esperanza de la Revolución Cubana",
@@ -49,21 +301,7 @@
    "titulo": "Situación política del Ecuador 2026",
    "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16bFY2LTR6V0w4WWNoYVhocXdVa0JlSWJ0OG1Db19HSy1DVXVfV3FWNzJTcjFReTdIeXE2Q293UEZ1X0xyUG1NMURxQ3ZYZmRLY1BGS0RGZ0JSUVUwTU50cDhVXy0xVjNX?oc=5",
    "medio": "Rebelion",
-   "fecha": "2027-01-01T05:03:45+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Ecuador decreta toque de queda nocturno durante siete días de enero",
-   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRExYcDY3WFMxN3BYR1EySUkyT3hOWlZNenl1NUZldUJ4MkNEUXRBel9jMTJyVEhuZ05XX0ZQOUJtTXZBNXRuRTZRQ2JPS2dxMXkzbEIyLVNmTlBzdFFMV1JySHlESHJsaHItdXI1TXllbmhGdFFvMmVkTEN5eDBrRzhQb284MS1CZFhQNU1iYU8zNHZBSnc?oc=5",
-   "medio": "Unionradio.net",
-   "fecha": "2027-01-01T04:45:33+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "El Niño deja 112 fallecidos y más de 57.000 hectáreas de cultivos comprometidas este 31 de Diciembre",
-   "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRk1qdEg2V0tVNUEtS3RnSFNBV3FrQ0c5b1JZbzlGYm9MYlBrSng3YVVXckppSmVGX29mY3J6amhrLXNKMjBFdUZuSjFEUUQzZV9XVWtDcTdLRktpZFZSZ1MxdjdqT2lNWjFQVWRiUXIzTzNqVmJteGdxYlNGZ2NNcmt0dGFuQWlVRFZnUDNvVVhxLVJhb3pzNi16YU1LR25CMXcwNUFyaWFqTGZldXhheHNKMjkyQ3FkWGtzWGJwaExqcEpYemdtTmJ5ekpGRU12WnMzc3owRzQxcVNmUWhQZzZqTjFIWjJPckpsSEV3OHk4UWlk?oc=5",
-   "medio": "La República EC",
-   "fecha": "2027-01-01T04:41:15+00:00",
+   "fecha": "2027-01-01T05:14:01+00:00",
    "imagen": null
   },
   {
@@ -81,67 +319,11 @@
    "imagen": "https://statics.forbes.com.ec/2027/01/6b3720b00d2bf.png"
   },
   {
-   "titulo": "Registro Civil reactiva sus servicios en Ecuador: estos son los trámites habilitados y los que siguen suspendidos",
-   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVlJEdEVpeDM3NnBWY1lJajhBVXZVaTZMZkFqN2w0ckpUZGREWFMzTmtldmFidXEzU2xyN1YtTHdDOVRWSmR4SDJ1azNBRjVPMlNzd3JZUHlNbDYxeXp2SGNWeF8tRlFpS25PY0J4OUluNHpKeU5aU3JNd2J5UV8zamRpUWc4dW9ISTNMRXM0VEtPSlFwUFoyNXU1RVVWeTZxX21VbU5ZV1JmTGVxOEVRMzJ2aGZwZkw5SmZGclZPeTNfSjU1MmRUMlpKc3pLN3B3M0E?oc=5",
-   "medio": "Confirmado.net",
-   "fecha": "2027-01-01T03:06:02+00:00",
-   "imagen": "https://confirmado.net/wp-content/uploads/2026/12/registro-civil.png"
-  },
-  {
-   "titulo": "Ecuador: Cuenca Juniors cierra el fichaje de Eber Caicedo por una temporada",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGwwZ1VjRWtXVUppeVFzcHpURUhabFhJcUR4cTRZb2h5bHF4eUFGZnBZMFpPajZGdFhJbXRZVWY0RTE3UTNocDdQOE5CeG9OWTNiZWNHcW9DUklFcENULXAyOUNLMjdjYWs5Sy1US1F0MFE5b3RRUURBVTZQT3RTZDRnbk9hYWROT1owd2VReFJjVUFGLVB3ZTZXcmN3dnZLQ2pQUlM0VjZnS3dQV25qS1pqWQ?oc=5",
-   "medio": "Prensa Mercosur",
-   "fecha": "2027-01-01T02:28:39+00:00",
-   "imagen": "https://elmercurio.com.ec/wp-content/uploads/2026/12/cuenca-juniors-1-e1798723950119.jpeg"
-  },
-  {
-   "titulo": "Limpias de fin de año, una tradición para renovar energías que se mantiene viva en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFFfdzVjdkYxZ05uUHFsLThiTjRWcE81dXlHNm1qNjFmU2VrRGZqbUItdGFuRlgtWWFuZUNpLWd5VmpOMjdlXzBTWGZva0pZNF9tUFZ0N0dLYWdkbE4xRkRmY1Y4T1hISENQZTByNmlld210Q2ppSUhVcW9KQzlKdW5saDFaMnVraUhQN0h2c0czX051SzlwUDhtaEtnMjI2UWNrVElvWVJKdVM5TDd4aUNtcDY4b2RDTHhDVG9SYnNvZk9IYkhj?oc=5",
-   "medio": "López-Dóriga Digital",
-   "fecha": "2027-01-01T02:27:06+00:00",
-   "imagen": "https://lopezdoriga.com/wp-content/uploads/2026/12/50e8d45958d7814e41c2f547dabf3d0f535102d7.jpg"
-  },
-  {
    "titulo": "Aduana de Ecuador cierra 2026 con una recaudación récord de 5.127 millones de dólares",
    "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRlRDcU4yM25STFZBQjgtak15aDUyR3JpM0dpcEktamxncmlJdjhna3d1blNIeC1JaW96WGxadUtUSmVXZ3dBeTNYb2VweDlNQkRUUXJ2LURqWTlrRmpvcHVtU29WWl8teWhGYXNjc0YwZHJKWUc1cW56U0x1UnFadlRYbnZtNmE0NFd1cDQyYUJDM29ib25FdmF6U0pKdDhCdFFTZE9FMHJwZGNjVVZ1WlM4aTNyekNNZnZkZVpPbWY3bnZxeDBiTTlYU240bm1aRnJZ0gHuAUFVX3lxTFBFNFdQMzYtMmJZWTcxN3Q1UUVDdEw3Y1U2Y2ltX1MxVUFrYjhpWDNLUzV1OE9pUUdYQXhrZnJvUHk3Z0s0TF9yT1RVN3IxcEd0QUtIUllXX0R0WS1obGNiNzhKT2xOWGJscnBDSUtKSVZSRF9KdkxReUdCN1VFU0JmT2M4Q05nM1l0aERaT1J0MnFSS3JENkFHbmhvakpVa0dmWEs2ZnROS2w4TVdJWGc0YnRzVWJpd0RzQ25JejFvN1pjcktOc2ZOYUNpUjZacUNWY3RkYmJHNUVPTU5oZWhld1lVcFNLQVhRby15Qnc?oc=5",
    "medio": "Infobae",
    "fecha": "2027-01-01T02:15:00+00:00",
    "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png"
-  },
-  {
-   "titulo": "De Maduro a Cuba, el año que vivió Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObmNHcTBMaHZuNnlCM0FROXdJMk5NRnd6M0NZcUxJRFRETnhaODFodHlGUVl1ZE9xS1htcnNlVlNwcWdiUHlmYXB2TzJJZEtNbUJjNVFCSzJEZTV5RzFnQUVNbVBWcmxnOUFXV3pCdWNPVDR0Vy1aa0RrZlhqWG9HV2hZVQ?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2027-01-01T01:50:54+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/noticias-de-2026-ecuador-mundo.jpg"
-  },
-  {
-   "titulo": "Daniel Noboa oficializa el toque de queda en seis provincias de Ecuador del 4 al 10 de enero",
-   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYTdoUkJrcEZTeDlYSlZ5b0lDbHhwVnJaYWg0V1JYVExDRHNHWWx1MkRCWk9iQVpXdlBuVEVIUk9HMWMwdFc0UTdwX1Yzd21sTGxNRUNiSHlKczBVbkFwamRucEF0V2g3M05PYjZyMUVXT2t5WmthMENIT2M3eEFrRXNwZ3BXYURzUTMxTm40emw2ZUxPdnIwSzVqUUJqSElsRGswV2VFbXhNS0hra2VrRFRJZUxTM1dWdzB5b0ZyV2hjUdIBxwFBVV95cUxOMWR5dTVGbmtkOW9LUnpJMEQ1Q3lsTjNnQ1pnUWpMMnBwVU0zQ1ZMRGNtSkw0dUFCcWpMZDIwTlYyMHFYX1hiajRpVlBkMDVESzVNcmtyOWh3MDF5enZtbThNOWZqYlR1dWxTX1lmQ1BIUzBXanFnaGFrRGZWbWR6bVdTWnhxUEdxWmlWdDB6WnhkaXBfS0xPVmtnNjVadkUxR3gzMkF4allvc2hoOTZMTERQdTh5SkFVNXNNMnZVanFHclNiZW9v?oc=5",
-   "medio": "Vistazo",
-   "fecha": "2027-01-01T01:27:00+00:00",
-   "imagen": "https://www.vistazo.com/binrepository/900x600/150c0/600d600/none/12727/DIHV/afp-20260504-a9pf2mc-v1-highres_2797854_20261231201314.jpg"
-  },
-  {
-   "titulo": "El Gobierno de Ecuador anuncia plan para apoyar al sector turístico afectado por El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaHI4Y24wQVg1NVJRV2NuRm5YRkx1dUFuanFnSFgtS2RDZ0Z6N2RyQzV4NGRDQWhxYWdjTmtlVnpGcHdKZ29QUmdPT3IwUzJ1ZVBsa1lkakh3NUd6X0RMU21OVWVicExSdE80NGNEN3FHZHNZY21pdkxtWmwxV3Q2dk5NNWRwVnJnWE9YNTBjd2ZqbDFCaVZaSlM0VVBITkRTSl9lZlAtU050U2ctSGMzRTBDc1BEOE5sZ2hheG5Ia0pBUVBEUkJ0bjB4Y2ZLaGotcWFtNFNHTGnSAfMBQVVfeXFMTjIyOUVPVmk1cU5vUzZaT3FjSUVaeDZCVkJ2T3dodW5MNV8yRTBlNUlOOVRIdDY5X0RTdGhvUGdzdWNwUWFTb1ZzX1hFWDNWSjlKZ1JUZmNuZnFQV0lLQnBJclpsUXh5STZzLUdka0M4NXJSU2plR2VXbWJNZmlMTnpZeENxdEJXb002ZzNpMFBTUXdfVEdQT0hkbHlyRmFES2w5djRSbENidmV4WDlnSWEyTDB5aEJiSVBCSkdpSWt6V0lQRThVc1dvbWZyVGxVMHNNMFJSZDU5SzVBVGNpMjBzN3Z0bFFjNVUtcURWYUxSWktN?oc=5",
-   "medio": "Infobae",
-   "fecha": "2027-01-01T01:15:00+00:00",
-   "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png"
-  },
-  {
-   "titulo": "Asciende a 113 el número de fallecidos desde agosto por el fenómeno de El Niño en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWXFPbWtmRFRwd0owWEtBM3pOejBnNnBMTWpZMnVuX0tvUmtwdm5lVzJDX1Q3a0RiR2xnMURJcDFRRHpUdi1MYWpfRWpMREhjd19DQzNsWXByTEQ1bHhiWFh2R3UxMDM2d0MyUC1BMTVHZmNPeXFlTXpPUWJRT3FXNTFvd3kyQjVzaHpCYU0ySEZzOERJS2FGRUJ5dTJPcURoVGdZX2hxNkU2SWtxUHNicV9jTEh0bW4zcHZZUVFwUGkzN0xEcmRpbU5Canl0YUh1YS1pN0pEVHZRZ9IB9AFBVV95cUxNdHM4OXFpbUg1TmRoYldXX19hNTF0QmxydmZFQV95UkRLNjd4ZDI0UDU3MWNTRmtPTTE2ZEhXYloyUkwydW9PckpnZlJQcmFWZ1VsQmV6SkEzamVIWWZZVTZRMHdGS3lJU3RPOF82Y3d4bGt0dG1VSWR2RDl5SXc0S2tyZzQ5dzVwWFFQM1pjWUdvMUM0ZzRNcWNuSlVEcTJzcUZrbnhhTzl0SWhCSC1QWHRRNTNzWENTOXlQNE9Ld3Mxb3FYTWxzN0RTT3V6SnRLYUY2U3dQaHZkT0tqNGdZSnRjZVd5MFJ5OTd2M2lHVlZyM1U1?oc=5",
-   "medio": "Infobae",
-   "fecha": "2027-01-01T00:45:00+00:00",
-   "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png"
-  },
-  {
-   "titulo": "Sin apoyo de México, Ecuador presidirá el Consejo de Derechos Humanos de la ONU en 2027",
-   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUUNGcjNtYWhVQVN2a3ZTVXVvT3hKZkNJR2taV2RZODhlUUh6X1UyVi1wZWhDX21nbkNCNWFiZ2JSQU5XX1BLSWtHeVM0cWZQc1RNNGpWWTFwTVc3NTU1SnBWdjRSSE5BYlRqR05NbkxqbXdCdGIwZEN0NGhLYVI0Uk5aMUhJN3FCbnZZTjdLT1U3NHNER3k5ZmNnSUljcUpucXJRUmFFREplRWtFUlNsYk8zUHNvYzdRYjdB?oc=5",
-   "medio": "La Jornada San Luis",
-   "fecha": "2027-01-01T00:11:38+00:00",
-   "imagen": "https://lajornadasanluis.com.mx/wp-content/uploads/2026/12/onu-sesion.webp"
   },
   {
    "titulo": "Daniel Noboa oficializa toque de queda para seis provincias de Ecuador en medio de El Niño",
@@ -158,13 +340,6 @@
    "imagen": "https://s.yimg.com/lo/mysterio/api/319226e69d4f9497f952e596fecc78b8e21aa155f42fc885f255ea5bc2f8ca9b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffrance_24_videos_es_latam_956%2F01b9d59c884927c72042af03b036da05.jpg"
   },
   {
-   "titulo": "Abinader viajará a Brasil, Ecuador y Panamá en enero para cumplir agenda diplomática y regional",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRUE4Q205SERtODZFbWE5cl8wT2pBdnVNeHc0dFA0RFJEdE9VUWpTc3hnTnB5djRKNTZXb3RSWTREMWdyZTJqQ05NRmJyWUt3UjQwUDh2TXp4eTkxc21QZ3otWHlwc2IwcUo3TjBPcTF2X2dwUmNOZmFpeFRVX3BzUkdjRXRkZWQ1ZTQ3aEo2ODRWbE9zNjhJVURuUG9ybDhaWXpvVHBBRUFqaUxvZ203OWV5SFg4bUR3M09YLTh6UzdCNEk?oc=5",
-   "medio": "La Propuesta Digital",
-   "fecha": "2026-12-31T23:35:02+00:00",
-   "imagen": "https://vttbjffmigljojkllhfm.supabase.co/storage/v1/object/public/imagenes/admin-1798754180054-agenda-regional.jpeg"
-  },
-  {
    "titulo": "Ecuador decreta un toque de queda nocturno en seis provincias del 4 al 10 de enero",
    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMVVzX1IyOWZyQ2dULTg0Z2FKUDlXejhfUkpac0x4dktxSjlWN3hDMzlNN3JuNm9sTElOc2M3UkJuai1sUWtsLW1CWHhBaFR0dy1mSmR1LS1kRl9GOWRnNzJLNlE2blVGc1V0OVFDTDhSTnEyMGlzMF8xYWFmOVc0eFE0OFl4TXVNZGtrOWsxRmRTLVpBQkRVT3dFNlVxTFE1TFhsLUNEOG5NWFBh?oc=5",
    "medio": "RTVE.es",
@@ -179,25 +354,11 @@
    "imagen": "https://www.infobae.com/resizer/v2/F4R5FJEDMREMNEB2QXTRMJVUSY.JPG?auth=e6531c13e1e75bf2ec543f8d2e7e32f985eda3f1d546ec551f4db27c5ed5616a&smart=true&width=1024&height=512&quality=85"
   },
   {
-   "titulo": "¿Quién fue el ‘Pato’ Borja? La historia del locutor que revolucionó la radio ecuatoriana",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVFBDNDdJNG9FQnpjXzZmbklSMkFrM1kxV3N0eDFWM2JJZVJvbGtRUFNBTVJSSmd5VThOYks4S2tIOXc0a2RfQ0Vsa3RxN1d6NnR0NjNXLXNfbUNHUnY5anhuS2F3TmtDdF9uNWh1OV9ULUpwQkp5S2ZGVV9iUVBqTHRZdEdVUjhkMFMydDFJN3BfUUllTWc4NnRROV8zT1NPcjFrdDZ4d1ZHdFlrSXM1NUFPU09XT01ZNkZhbmVBeGZ2QlpDQWpTenp0NnRnTVlQQ1hz?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-31T23:20:56+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/YCW5JRGJYVDBFHPVRVLO6G2LJU.png?smart=true&auth=8f79c527b39985c6875492136be89ad4e4e0f18c219b4eb8c5bc7cfa2b2ba6b9&width=1200&height=630"
-  },
-  {
    "titulo": "Trágico accidente deja dos muertos en aeropuerto de Ecuador: avioneta se estrelló y explotó",
    "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTG5JaWgwbXVKMDR5RUk4Skk2Sk1tX1YyVHdTUmNoSWxQZGwwWHlKYWFjQUZSTWFxVkVSZXlMSTg4cHpSNzA3SndlcEZwNWROX2xyNFVIbzZxQmliVFl5U1pLMDExdEt5VHAwSFhhc2RMbjJWeTQ1UkdwWWRXZExPWVhNZU4wQ1dzeGJHdkdXQW92czhnS3dqRy1kZTdTdTM4YTd2cWlCRDJTbmM5eWxIazBob1pCZjhiNjIxWU9EYkpmT1RqTkdkYjdxMmhCSDZ2Zmw2MmdtNFhyUjjSAdsBQVVfeXFMTlRxNjItM19hd3pKNTA4Y0VuZU1wYUNRZ3FHMWRVUXo5Rld0T3ZwNi00Vld4Z2Y2WE9hNlBUaU00X2JyYk1sMzFOQU9VZk1OMWQ2V0hrbFRjcmprU1dSaDJtdDcxUnE5WjVQbm5hNjNwNm9lMEVlT0lObTB6YWtWVnNDMUdGM0l1RXFqQzA0YUdORHZDS2hoZktCLUc1Zlktc1UwU2g1cURiZVFYQjc5SW1tVXNuQ2hibS1oU2RLSE9GOFp1Mk5QeGtvcGh5T3FiNFh2NkVHVzFQcTc0?oc=5",
    "medio": "Noticias RCN",
    "fecha": "2026-12-31T23:19:32+00:00",
    "imagen": "https://imagenes.noticiasrcn.com/cms/2026/12/31181502/avioneta-choco-aeropuerto-cuenca-ecuador.webp?w=1280"
-  },
-  {
-   "titulo": "Ecuador cierra 2026 con un riesgo país bajo contenido en torno a los 554 puntos, resistiendo el embate del fenómeno de El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVHNsWXowcl9FWXowTkt4NzhDbTB2VFpnNkpLWDR3ckRvUTBVeGVQMVY0eDVMSzU4TExwamxsQ1pFaXZJZXhaa1pFbWFfR19FNm1kcHNVYW9NVXlMUldoMk1zV0M4X1FqMGN2UnVDZ1NUakFBX3RWNlpiMlgyWi1yWmpIdE1iQkc5TGg5MHJXMlFONXU4eXpROXR0NXdnaWFpanh4d3I3cktOcEcyWFZON1ZHdEFCNzBWTUQtT2ZSS1VpZjlyT1JtNmtianRwVXBDNXZiWGFZZXdReERtcDkxeUM4MGZCdV9lY1U0ckw0WUtzTkhFX2xsekQ0QldSZw?oc=5",
-   "medio": "La República EC",
-   "fecha": "2026-12-31T23:00:02+00:00",
-   "imagen": null
   },
   {
    "titulo": "Ecuador 2026: un balance necesario",
@@ -207,27 +368,6 @@
    "imagen": "https://www.pressenza.com/wp-content/uploads/2026/12/HCGY6162.jpg"
   },
   {
-   "titulo": "Ecuador se prepara para despedir el 2026 entre carreras de viudas en tacones, monigotes y operativos de control",
-   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVXR4dEstVmI1d20tX2pxOE5VNEU3V3JoWFBZZ2hkQnYtbDhZQ2dmaFNDS0Voc1lBa3dNWm5abjdrZWhPbG9ucGtCZzdLQzRwc1ZtZ1VZNzBlUk1aNXRWaWs3dHJpSEhfNkpKRGQtbHJES2FSY2h0RFRELUszTHZwbDdkaF9SZUl2RWpBWHhMcXJHOHY0T0ZBTGVobjI5RXZMQ3ZsSnhONGprWTl6U1dXZmExOWQ1eGlNZ3BMQ2ZOQ0NyamFtQll4NU9kVE4tMU9HWnJ3bWowN1Jha1JrOS1XZ2hpNURIdV8xTUE?oc=5",
-   "medio": "La República EC",
-   "fecha": "2026-12-31T22:47:22+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Un ciberataque a Ecuador genera temores de un futuro turbulento de hackeos",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ3cwYldLNGNyUUZWNVN3dFBGTktuYnhKNE80WVNPRmxvdlpyNUZTd0JkLVF6b3VCdDVVU1RaOXk3MGlDcnY3bmhmaVV1RlQwaFR6SUtOMjE3b0pTRFZFU0VyQWtrNmF3R1NxOE5nT29rbk9RY3NYWERWcnExRGlwZDZpTzJuVkIwRXJiR1NrLWxrMEZISEVNSVkteHViQ3NoZ0E2blZwbkpQblpWMFVsMEhhT1Nta01oeVHSAc4BQVVfeXFMTnUxT2ExOHdnTy1EVXBqV2p0a0tFclNkTGhUM3c3T1htd3h3WDZNVThyMUExWm9Cc3hkT004bGc3WVF2NnZPdHBQSVhTWmRtckd2WnVhWGFsZHJaWE4wSXJoX0x0N2J1dnZvOFh3bUF0ek43QVNnanZpZ2EtV0NKOWtDNE1uNDZCRDdJQnRfU0dwcGhvN0lELU1UNE9fcmxhWmNzMnFBYjcyTFAwa0xoa2QtYkZZZEEyRDYyVWpyOTU4TXJoNFRmcXFjem1nSHc?oc=5",
-   "medio": "El Espectador",
-   "fecha": "2026-12-31T22:40:28+00:00",
-   "imagen": "https://www.elespectador.com/wp-content/uploads/elespectador/6FPYNLXQCZCVZKVX4HKT7ZGEQ4.jpg?quality=60&w=1024&resize=1200,630"
-  },
-  {
-   "titulo": "Ecuador: cómo reconocer llamadas, correos y mensajes fraudulentos antes de caer en una estafa",
-   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSzMwbmpiZFVBY0hYVl9lUlpBWnFzMG81WVNMWHg0WWdfNGhYZ0hhN0VrLTQ4SE0tcko3SkJIbERhZkg0bGF0YXd6cnB3bkRaZWpTY2ZTbkhhYlVuRG5Vay1KM05JLTB4X0VYYUlVWTBsNG8xMThheVJDcGtGZWhYRWs3dzMxVVk5WDlPUWdIazE3SjdhQXUwdkhQOUVpS3pWczIxTUlBVFhZbjY1cHZCRnFrZHQ5TEY2Mm5jdUxQNXd5dG1EMUlHRzln?oc=5",
-   "medio": "Prensa Mercosur",
-   "fecha": "2026-12-31T22:21:09+00:00",
-   "imagen": "https://elmercurio.com.ec/wp-content/uploads/2026/12/Persona-utiliza-un-telefono-celular-para-revisar-mensajes-y-proteger-sus-cuentas-frente-a-posibles-estafas-digitales.jpeg"
-  },
-  {
    "titulo": "Ecuador: Más de 57 mil niños necesitan ayuda humanitaria por inundaciones mientras el dengue \"se ensaña\" con los más jóvenes",
    "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOam5OM2R2RUtHWHpfQzcwelNzN1pFRFZGbDBBeE1aUHUwNU1saGo3aS13TG94TjRLb1N4WjMwaGtWanJfZnNiRjZ2eWQwRWRaSUVVbXo3QXlPX1BVcURKb3lPeTdmWnhTVVdSNmNnT19JdU04RE1NYWx5UnpPWVJIRVhBNjJpYjNrSWpjSHJBR2NTOFhpX2lxV2FMcG10aS15ejRrVG43YXFJLXdXM1ZmSjBJWXpHTG9xaUNWR2lJZTJuSDFhZGM0SDF6Z2c5Q0hCaTRONUVwbXk4NUdURVcwLTBvTkppSWVqMlJrMUFWQ0FxcWNtTVlUSC02VHV4Wms?oc=5",
    "medio": "elciudadano.com",
@@ -235,25 +375,11 @@
    "imagen": "https://www.elciudadano.com/wp-content/uploads/2026/12/El-Nino-1-Balao-12-10-Ecuador.jpeg"
   },
   {
-   "titulo": "Declaran en emergencia a Manabí, Ecuador, tras 34 muertes por El Niño",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWVVTYTVpcEkzSnEwUzYzaWQwX3R5UGx5T1ZyMUtHYkVuUEJBR1BEMnd5ZlZOZzVSN3ZSNExrM3EwZlBfeVUtWFg3Y0p4QkhjMFBmWmUzQ2dmWml4WjlhR0xvbWRqSHpDWlA5VmxGRFJWbk1MU0oydGlLMnFiRlB3RjdBV0FheUZTbHA1djhnVGFQc3AtbkN0bDc4MUkwYU5VSEtnTmZiTjNycGs0SHNlZHk2aGtqa1h0dEdETQ?oc=5",
-   "medio": "MVS Noticias",
-   "fecha": "2026-12-31T22:05:00+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Ecuador despide el año entre tacones y pelucas en la carrera de las ‘viudas del año viejo’ (+Fotos)",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM0l1X1hFWThobGRVSmptTXNyMUR3ZXJSeGdLWVBqbFR4Ni1ySG1XcmVKZVBLWTBwVVpOTlFNc3R3dUV6OHVfOFRNS3RMZ25zU0E5YmkyVklvVGVtZzNFOVhRZUZSbV9RNXBGRHh1TXBKcC1QZU5DOGNOU2FOS1hzNlRjUGtUcmhCdVQzZlBDaW5IbnNzTHJuRDk0UzFNTXRJM2RROHhFbHlsUDQyOXBpbU14ZG5qWnEtVXNjQmRVSmpEMjN4?oc=5",
-   "medio": "Mundo UR",
-   "fecha": "2026-12-31T21:53:37+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Ecuador: el arquero Alexander Domínguez deja Liga de Quito y firma con Técnico Universitario",
-   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY2hkeHVlc3FmOC12akxJU1VKd3RTREdnZTE3MVNTelRFZnFqME16eDVjQkxKdkZEcExZd1p4Y3VWUTluNFNDX0d4NWNodmhQUWtXNHlRQk0ya3hrWElMdWhYY1ltdzl2aW5ldEc1LWdKeEJCRGhPc3h1dWZKcFVLeWJFTThFQUxGWXVUV013bS1wSmtkX25PdTdkclZOYWVwZEFQRDJSVWpfSk5MdUFOR29TcFRldi1iVEhkYkdtOG9CdUp4dklrTTlB?oc=5",
-   "medio": "Prensa Mercosur",
-   "fecha": "2026-12-31T21:47:42+00:00",
-   "imagen": "https://elmercurio.com.ec/wp-content/uploads/2026/12/Haz52DVXEAAZ_6J.jpg"
+   "titulo": "Ecuador despide el año entre tacones y pelucas en la carrera de las ‘viudas del año viejo’",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU3p3Q1pzZjNGN1F4MGdOUE5SNXRUTHkyaVVURHNmYUwxeUVHeVY5SjM4WXFUNzVnQUxUMGJyYlhQazgwSTVodDlfMFkzSUFTOG1GcjZDWHpDREl2QjJHZGp4eE5vWlpCemxMZlBLckZOVHdtOWlzcU44aUZlTjlfcTJOdzJHYW9PY1JCajdfbEJPQkQ4UnVNX19pNXdKTU8wcDV0S3dRVk9tWXFPd3MzbTlNVWszYzhjVWt0QmYwblh0bklTdUE?oc=5",
+   "medio": "López-Dóriga Digital",
+   "fecha": "2026-12-31T21:52:06+00:00",
+   "imagen": "https://lopezdoriga.com/wp-content/uploads/2026/12/c9020304211280537c53cf4a350994c1122aba6fw.jpg"
   },
   {
    "titulo": "Ecuador. Crece preocupación por la salud de exvicepresidente Jorge Glas",
@@ -263,67 +389,11 @@
    "imagen": "https://www.resumenlatinoamericano.org/wp-content/uploads/2026/12/ecuador-glas01-768x432.jpg.webp"
   },
   {
-   "titulo": "Con la carrera de las \"viudas del Año Viejo\", Ecuador despide el 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVlNNaEFmVjdqUWV6TC1XbkxyV21BYzVJNkJPYmxha1FVd3pRN3Z4UTYweEpkWTgyN0FqSnl6cUxDeUg1c1VBSkVjdzBnLVFySld3UUdOZHhvUE5GcjRGR0xPUnpQRExXRjlocm15LUxBcHh4WDNVNk90ZjJLMkRrNi1ROHlaeTZBMFJHOFl3?oc=5",
-   "medio": "Yahoo",
-   "fecha": "2026-12-31T21:19:14+00:00",
-   "imagen": "https://s.yimg.com/lo/mysterio/api/724f1111ac7f636d6a32ea901b9a788d81f4e5c09d70ed79ea200857e59c2ff7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fefe_latam_videos_321%2F66d776dce246cd7b7981293f43e0e7f0.jpg"
-  },
-  {
-   "titulo": "\"Viudas del año viejo\", la carrera con la que Ecuador despide el año que termina",
-   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTE52MllGaUdKWFBVaHdyejZsWWgzcWhTQmJjQ2hfa3dzcjVnRVZpaWpJV3F4Ml9IZUFvSWJ3WVY3M0NVenFsSXVxT0xUVTg4blJXbllvamhoZGxrZDhLdDI4U1NaVVJWYVptY2RoLURmcXgtWUYtalRSVVRnZ3gyTHByeUZXQkVQMFlodm9SZ2t6SW9lTkpqaXRMcDRsaElRa0ljQU5BVWJNMWRGWjVZUzF3?oc=5",
-   "medio": "ElHeraldo.hn",
-   "fecha": "2026-12-31T21:16:00+00:00",
-   "imagen": "https://www.elheraldo.hn/binrepository/1200x900/0c0/0d0/none/45933/TGAO/ecuador-celebra-fin-de-ano-con-viuda_16551016_20261231154019.jpg"
-  },
-  {
    "titulo": "Ecuador y sus elecciones permanentes",
    "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRDItdnlsSUM4SXlIampsMnpFT1NBSnJLMVByTXMwczc5NXhXZWY1Q1BLaks5VDJEOW43TGtBeDJoak9kSXFNVllpeWVoenhZZnYtVTA3d0d4eFdTVkZ5Z1N6VlliZ0w1czlvZmJWM1BqQ3JGU1liSC1YdWNuMGNmSWhaSjBrOXN4bEZVN0NTakrSAZYBQVVfeXFMTjlFeFZwSXY5ai01TnB5VkNZTWd5cl9SRnQtMGhwNUNTWEVrT2hOTUlMLVJNSFRQZjNZckZXTTJiTFExWjhjaU9NNENHcjVESHZTUGtQQUJ1MzhuNThieWR4aTg3QlhLaFE2aG9xQnpoeV85Qml0dkJrLWU3LTNtMVJEdmlwZTNZMFVwVWhtbThJS09KWlpB?oc=5",
    "medio": "Diario Las Américas",
    "fecha": "2026-12-31T21:15:00+00:00",
    "imagen": "https://media.diariolasamericas.com/p/9fe7722e3683a464483f1bdde51dd34a/adjuntos/216/imagenes/100/276/0100276276/latinoamerica21.jpg"
-  },
-  {
-   "titulo": "Accidente de avioneta militar en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMivwJBVV95cUxON1lsR1hnRG9TYTAyRDdXTlJ3RExEYmR3M05Gci1xemVrU2dnWm5WX3BSdWF0dE41a0szQW5mbjJDR0ZyQ3c2am1wN1ZsYTBXaDk4Z1BxanBYN29ISGNmMWJWZjllVG13c3NoQ2Z2MEl6VGlERFpncjFqRjM2OWdSN3JBdHNrNVBkY1hBMUZZXy1VbFVSUmRyUTgxcko1aGEtUmJMMzB0LURhcHoyQmRWWG1SdXBYMVg2VHZ6ZlFUb2I2c1NpaEN4RGlzeXppZVZvSU9Sa1NFeFZBNUNGWUNZaTF6MWxlSTVfZW9BMWNqZjZYc0FFSXZGZDZnSTZnc1VXR2ktcUdCUF9EUkFJWG1zZkVDa0g5dUE0S3N1bS1jMjBJRWdsVFFrd3dYc29jbk9uTHo3UnFxM3ZEQnBGUTR3?oc=5",
-   "medio": "Reforma",
-   "fecha": "2026-12-31T21:10:12+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Ecuador — Más de 5 000 agentes y 240 máquinas vigilan las rutas de Ecuador en el feriado",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPamFHcXJJLV9aRGpyY3FxVGhlTXF0TFgtUER3eloxeU1td2xmUWE5Sy15dTZja1FxYkZZOVktamRkWGlBTGVOa3ZlMExHSFFRNTMtQTNzdzBLdjhPa0o5d0pGbXJVZTgxNzdGZGIwaFl0d1dVYlh0M19xOWRzaHdXaDFsVGdrRUZZOWJVMFZuUzVtSk1mcmF0SXRISENWOVVZNmVqNU9ubWl4SVhiQzJuSXdKc2wyRTdkUnAtNDVTZWF3TDA?oc=5",
-   "medio": "Prensa Mercosur",
-   "fecha": "2026-12-31T20:55:21+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/seguridad-vial-en-ecuador-mit-vias-1.png"
-  },
-  {
-   "titulo": "Ecuador despide el año entre tacones y pelucas en la carrera de las \"viudas del Año Viejo\"",
-   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3FmUFNRdUJQWTlvbTl2R3RmRGJuejFiNG9HRWEyR2pVN2tTUE1Cc1N4UXZlMTF3MGFteHNwWFZtTkRYYUJWLW5QaVd4cmhjNnhNTDJ5TFI1MEhfanNXVGlrRXlNOHVWY01XMmc2TW00Nm56aVhnZ3FDb19aN0swN0QxYUpyVDctbWxyblNSUGtlUQ?oc=5",
-   "medio": "Yahoo",
-   "fecha": "2026-12-31T20:47:51+00:00",
-   "imagen": "https://s.yimg.com/lo/mysterio/api/a4246978ffbd1af60cdbbadeb92b3950b1e6e0faf3d3e180277e8e8c3197f45d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fefe_latam_videos_321%2F2eeb4d3c73af869c3fee05d649e25577.jpg"
-  },
-  {
-   "titulo": "Ecuador 2026: bajan los homicidios, pero ¿qué pasa con el poder de las bandas criminales?",
-   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTdZRVVGODFEdnFEd1JNT2EyZnByMkN0STlOV1M4WVVZUkg1OEVCME9obC1iVkZqNnUxZ01KbDY1TUZ2ZkFrWng3Z01HU3NrTm9kb3JyQ1pWLUhGclRGcF9qSURBVG8yVWNRb04yLTVVRWd3ZGh2cDJUdjQ2cTVRVVp4WmVBZHk5M2ljWUVFTEtPLW5rbHVxRUttWFVzWG5MUXF2StIBqgFBVV95cUxQWGY2c2hNOG9LSTNoSHloVHFwdTZ0M0JuSEVIQ3BYUGN6Y2p3SnNNSUM4YjR4MzNqSUI1VUNqT0kyWUZiVmZHZnQxTWZtX2R6OWFjZXdEdm8td0huTkFMbHp6TVhiUTdybTJYR0dvRDBmTU9qS2wtOEFtdzRwWEJGQ2E5NTJsWFEyanlfUUJ6dEVKdlNkQ19pZktCU3NxOVBOTEdzUmV4ckZ5UQ?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-31T20:04:40+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/31/6b36839443a9a.jpeg"
-  },
-  {
-   "titulo": "Supermaxi y Megamaxi: estos son los locales que abrirán el 1 de enero de 2027 en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVldyLUJuUXRpZWNrcTkzb2l3NHZ6eWo3ckQyM3NBTWJEazlGYTNGZGltX19QQmMyamNpUy1rRDIxUmNzMWMxVFpVclVEMlhPd0hEM0NoU2tETGNQRkptX2lJa24yazI1ZllIdkVwMnRySF93WXQwYmVBZTJ6cDVTaGtZUHdOZnFZenh3bkhaM3B3WTBDSTZ6S21PcU41UWpDQTFvQUJrQjV4V0xaSF9JSmkwd2xLbUxvLXhRM2tjVGpNblNxa0xXV05NOTBPN0NXdEpkaHNRUQ?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-31T20:02:03+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/7VUWXLETOVAJLA4UDBGB3EP2E4.jpeg?smart=true&auth=0e8dd2dc2e4dce3127178ce77299092dea7b3ba33290d65cadba404767a87bec&width=1200&height=630"
-  },
-  {
-   "titulo": "Isabel Díaz Ayuso llegó a Ecuador el 30 de diciembre en visita privada para Año Nuevo",
-   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORVlOa3ZGcmlRNVFZTEtiLW5COXk5VWptS1ZzNUliaVJ5QUpGdEwwNGNsVWNuOUFFWGdQd0NuNGt3U3k5Z1JUVThObHF4Z2hkMnZScnk4WFA3c0lUWTVCZWE5XzVNRGZpUjc5YkQ0SHdKSFpEZldCUEpYNGt4SDJYOFpGU1IwSGZoVnlwZGdWOW5DSHFFX0wzVk9UdXZyR1NINTJZTmZVM2RYZFMwRVZzMWVSQ1lhZ3d2WU9HVkhuQ2d0X3dmWHpFUEljNzNacVp1?oc=5",
-   "medio": "Teleamazonas",
-   "fecha": "2026-12-31T19:40:05+00:00",
-   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/31/6b36aef158615.png"
   },
   {
    "titulo": "La Selección de Ecuador en 2026: de una racha histórica al golpe del Mundial y el inicio de la era Gallardo",
@@ -337,7 +407,14 @@
    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY2JfMkVXLXBXdjktRmpIRUxKUHRPNVRHMzVPd3dwR09nUkZqWGt3MVJNVmpCc2lmdTY4VDRSenJIWEJvaDNRSGNmNEk0cVdaRXdzQzdETXl3ZDBoalUxS0VESGZzXzMxVXZtaVlZYWRDRXdiOEN1Q01wVmVyRW9wQmw5NnNwTl9TN3pDRWcwUUdHWkJzWkNkYUlINWdVejRZMWl2LUNqcVFOd9IBrwFBVV95cUxPTEdIM1prMldKOFQ1ai1wVElHVzlQT3dCVXZzeElacGgzbTF5M1E2QnBZeTFLbGI0LXdOOEQ3NzQ3N00wdHo3QVhRa2hMRllPckRKVlByZFJfTG1mNTJ1UjBYTWFrbDMwYUxhLXJEQWhnTW8tdnJId0llNTFsRUtIX205T3B5RkN5S1JiVkpBRXdGRDRwMkt5eGNRNmt4c19FMTRaYm1Jck5aSEZlU004?oc=5",
    "medio": "Bolavip",
    "fecha": "2026-12-31T18:47:44+00:00",
-   "imagen": null
+   "imagen": "https://media.bolavip.com/wp-content/uploads/sites/26/2026/12/31134421/America-de-Cali-Ecuador-1-1200x740.webp"
+  },
+  {
+   "titulo": "Se atribuye falsamente a Atacames, Ecuador, el video de un huaico grabado en Camaná, Perú",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZFd5NjNmdVZGVFBERmIwdl9OYWc0cWxUSU9HN0xOZENnWlA3b1BydVg0eEtjQThzNTJObnBFSmlCR3pzbUNtelB3TzluZms4LUNFYXNTZFVhZllNUGhVZjlkNVNVWndMd1htV25WbUhHeDAzM1NVeUEzN2NmZkpZVnZQaElqVU8tMDZZbE1McktlV2V4?oc=5",
+   "medio": "Yahoo",
+   "fecha": "2026-12-31T18:27:33+00:00",
+   "imagen": "https://s.yimg.com/lo/mysterio/api/0ad7f8bf4a7117dbfa9cd7c43746ad41adaef8a1951bb84c017c49306a6678a6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fla_republica_articles_761%2F381fed2223baba66f339bc0cef7446d4.jpg_up.jpg"
   },
   {
    "titulo": "Ayuso recibirá el 2027 en Ecuador",
@@ -345,83 +422,6 @@
    "medio": "ABC",
    "fecha": "2026-12-31T18:09:30+00:00",
    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/1522131640-kw6B--1200x630@diario_abc.jpg"
-  },
-  {
-   "titulo": "Isabel Díaz Ayuso pasará Fin de Año en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRXVJMVFYOHltOEVpRjdpbHVBbWtjb1JqNW9YcEFELVlYTmxTS1ZKYXlxbG9TWnVhLTFJTXhzcWdYVWNJSWREaDBNZlRnN3dRcmN1elZrUUwyb3RyYlZVbGRmcmJpZXI4MW9hM041YkxJaHhMZUwwV3NkQVdVTC14MWMyQlN4X0JNM09jVDlSdUZVNDdu?oc=5",
-   "medio": "La República EC",
-   "fecha": "2026-12-31T18:06:46+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "2026 fue el año que más se debatió la relación Ecuador-EE.UU",
-   "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbFBONi14Yy1yVWhPS3daVFhRcFBWNWJjVTJEVGFibWRtU0lQY1VUaTRBMGRZQXJfN29BWE10QXZMN0s4eWFiTXRnR0ZTNFpFNGlpRVZVUl9HdGplTEZ2Z3dLcjh5TmdIeURTeFJUWHJKakJCNW1fYXBiTk5qdTA2alZmZ3FuNThwNVR2YjZtUElGODZEWF9xSDhYYUdvR1VPaXlYT2NHUng1WDRRNmwyVmRzWWltbVM4QV9jZHo0elhjQU95eExoQzRTZzFwNHF0Nlh0TlpRQWNWUVRCLS1tMENEX0duQ09DbFZVaXZmLWdFNmxfVXlOWDRrblBGN3k0aHl5Mg?oc=5",
-   "medio": "La República EC",
-   "fecha": "2026-12-31T17:56:43+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Una avioneta se estrella en una zona urbana en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUlNiWEVIU3RyV21idVNaS2thc01jbzd1dUlUOE01dHM0Ums2Wlk1bTNvNEYxNzZYcXlleGFRVVU1MXdCaXdhN3RkVTFtU3g2bEpJQjJtajJUZ3Q3WXprbWZCX0VINl9NWjBoZjVpcElKSjZCZzVrNHRyaTRzbEVBR0d6Sjg4dmNHTHFSdWdlSW5mT3JOZ0p0a1dERHlyZDRZMjFHcjRlWQ?oc=5",
-   "medio": "Univision",
-   "fecha": "2026-12-31T16:35:00+00:00",
-   "imagen": "https://www.univision.com/api/image/og/us/noticias/una-avioneta-se-estrella-en-una-zona-urbana-en-ecuador-video-vertical"
-  },
-  {
-   "titulo": "Año Nuevo en Nueva York: a qué hora ver desde Ecuador la caída de la bola de Times Square",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZGNUbEdhb3RvTVZWY0xuZm9oVkk2TkxNT05jOVkyUFpYX0RwOElyWWk1UVVuYVlzZVIxRUdvTGx3bUdJZ21WY2RwazR6Q1hjRWpXcjYxMVdBUUtuZ3cxcWtsQm96RUpqYk9rOUpRblgxOWlCZHZoVW1KVkJXNC1oM2JSUUNwc1pUU19qRm02WHRpZG9ZUVpyVFpoWVViVkpZS0wtSDdDT3RaZ21N0gGyAUFVX3lxTE96ZTFqTFhIYWJTanVJNmpuWjhrSnFXSHNieFI2cXNCNVI1SExPWExpNEpya3dnbkR0ZFBvZFE5NVJVTjF1NEF6UGtZdmU5TE1ySnN0NnNIT1NSZGx3VVEzbVVwZTZYNHBsWXpEck5TbzgxUXBlM21sZUtmcFJhT1VoQjNENDJZcngtYk9HSGViNUdDb2tVRHdqa05kU0EwZlRxTHVVRmhoQ0FNaGI3cnN6V1E?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-31T16:21:08+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2022/12/30/63af3eb280866.jpeg"
-  },
-  {
-   "titulo": "Ecuador | 7 de cada 10 ecuatorianos han utilizado Inteligencia Artificial como apoyo emocional",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2x6Uzl0R2VUOUhFUERHT0pLd3NNMUJtekZtQXpVX3lBc09SNEk3MWxfdkx4R2Vpd3NfR1ZCQW9RYkhkZUVWWGp5cmZ3dkdNVFZQS3k2VXptd29uckZqZFd6T3JlcUhSTlV0OWpDYVQ0bGF2WnFncG5BY2RKSkd5cGk1X3pSSW5XTG83WFpETnlfTkRkYjRnRlZlZnh5TUx2c1VyZE9reTdGTXBIdFd2OElmaw?oc=5",
-   "medio": "DPL News",
-   "fecha": "2026-12-31T16:16:12+00:00",
-   "imagen": "https://dplnews.com/wp-content/uploads/2020/02/dplnews_IA_emociones_mc210220.jpg"
-  },
-  {
-   "titulo": "Extradiciones y deportaciones: los personajes que salieron y llegaron a Ecuador en 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMDJRNFNMS1REV2RBdEdxeHhUdkNKWGNHSkNDcS1zNnNHYURpU3BaRUxuZnlZUFV1bGFQbkRjbXVfYXlRRV9BMHRFUTVkM0otdnM1V0J1THFabTUxM3p4ak5LWEp4cWlsQlcxaElSa3FFOWI0akFOa1N2STR5YW83T3U3U3pBN2cxQ2ZHcVRteDJsT1VzOHV5Qjl5RWZOdVpOZGpsYnd3RDhsV1hIQzlRN1hobTlPaC05UGpXN1pZa1IwTXZwa0ZKLUxKTVVfSFpPaHkyWF85VWx5aWtYTFdWUE5KNGZXQQ?oc=5",
-   "medio": "El Telégrafo (por eliminar)",
-   "fecha": "2026-12-31T15:57:37+00:00",
-   "imagen": "https://www.eltelegrafo.com.ec/media/k2/items/cache/927eeab5ccafee56a41b7ea9a9fa51af_L.webp?t=079d113cba4a"
-  },
-  {
-   "titulo": "La falta de gasolina afecta a Quito y otras zonas de Ecuador previo al feriado",
-   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYzI4aVppSkRnMDFWWU5XdWYxVks4ckRlTlZSQzBOOWxUcGV5aUhqSE03WnhIbG9lWm80cWVTbFBqXzRSZFZPRG9SZlVTR1pGRmhZZ2pHNFM0cWpjNXVRSEZQaUs3ZThJTlBBYlR1bk1SMHlJSTlLVTVRS1dXVHRKUFRLck9sQzB6UW9VcQ?oc=5",
-   "medio": "El Comercio",
-   "fecha": "2026-12-31T15:49:17+00:00",
-   "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/gasolina-1.jpg"
-  },
-  {
-   "titulo": "El Niño en Ecuador: cronología de una emergencia que marcó el 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcy1ONDl0UWFjdWJOYkROaUhKUUxVN28yUEV5SDJKME50RHYzZUJVSDk0OHJVN2tBcG95QmFXQXFBcmI2NjBZUnc4RDdQaGdJUGFydG1aTUxOMVN0OFVxVURUZTJJSm9WWVN4TXdLR0E3cmFTazE3MUFuX3VEMnhnRHVleTMzTTBDS1BVNGdrTXJteXc4UEtKbTBB0gGfAUFVX3lxTE5qREVBcWRHYi0yM2lEZXBxQlFsd0hha0p4NjVWVjdLdGVQNFB2bl8wUlZsc1Nsd2ZDLXRQWkw2LXdNOWFwQ1Y1bTNUdzdULTNKTGZUakozOExyNHFpUEdFVWtNS0JKMmN6X2wtNkxUSUJ0ZFp1RWV2R2RJTEFBWlRCTTA4MFFvUmI1SjdIaUVEOEhtUzFQZWcxbG41TDducw?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-31T15:00:04+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/31/6b366c68c2895.jpeg"
-  },
-  {
-   "titulo": "Escasez de gasolina en 9 provincias de Ecuador: desde cuándo comenzó, dónde hay desabastecimiento y por qué persiste",
-   "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3BOeXdiVXBOQWNmRDdMMDFxMVZSVjk5Rkpwb0EtZ25LYWZ1YW9KTE1oNERGTGFqZXlUZWZ4MHhmLUJFQWdZSUhUaUdKV3lsajFEUFNHSGhmeGV1WVFLREljc0djcjAwd2swSVBQM3pna3NUaElwYnFsLXR4Ymd4ZWxfS0lnc1h3Qi1lWUpjMmRudXp3TmM4LVFMN3MzMDhjNDJOVXc5MWtFakVDSG9wSkhINGl6YXQ4SVVCNlNuMFo3eENyWWg4ejM2LUhvMnR3LXJZMFZnbUVtRHRfeVo5X2JIUktaV1ptMTFFODM5aVJ6NFh1aFZlMEFMMTI?oc=5",
-   "medio": "Diario La Hora",
-   "fecha": "2026-12-31T14:30:00+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Dos muertos en el accidente de un avión militar en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE92eG9SZXZyVk1CZ3BDMHJ0SjNJM3FQRjNyRXVMd2pGeHIzMTBxVm9qZlQxTVVtSGlZd29nX09KUkRybU0wWENuNg?oc=5",
-   "medio": "سانا",
-   "fecha": "2026-12-31T12:38:10+00:00",
-   "imagen": "https://sana.sy/es/wp-content/uploads/2026/12/Ecuador.jpg"
-  },
-  {
-   "titulo": "Avioneta militar se estrella contra edificios en Ecuador",
-   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTHB3QURIa3Iwb2xheU5WRjFWbXlrbkcwNHpLMzQwN2MxcG9EVFc0M3oydXhET184N1pxM00yUFJRQ2xKa0hYOGFiRmd5TEZoY1NFeXVwY3ZEd204SUNCTzk1UkJUWG9nU2FDYnB2a2hkaUFnSi1Mc3UxZGEzYjhzYzJsZksyX20tclFIR3BfZk40Yk9JeVNyeGh5TDRaeFJqbUVyZnh0eXJZV0hpXzA5ZDVqNzA1ZHVobEVFZlVlbGlVQ2xjTTZQbl9B?oc=5",
-   "medio": "Telemundo",
-   "fecha": "2026-12-31T11:59:43+00:00",
-   "imagen": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/telemundocms/MPX/image/NBCU_Telemundo/46/735/50579695874-hd12m.jpg"
   }
  ]
 }

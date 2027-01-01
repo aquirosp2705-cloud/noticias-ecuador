@@ -1,77 +1,385 @@
 {
  "zona": "internacional",
  "nombre": "Internacional",
- "actualizado": "2027-01-01T10:22:43+00:00",
+ "actualizado": "2027-01-01T18:36:27+00:00",
  "noticias": [
   {
-   "titulo": "¿Qué le depara al mundo en 2027 según The Economist?",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSUtLVFhJT09vMzlIUzMwek8tLWlDbUp4VlJfUF9mSDNDZUxiYjAzcldCVnhsWHRIanBzSlNubEdON05ZQm9nTnBlZ2x5a2NsQjg2WEJuV296VHROdEtjTUJNYWx4XzNLSXlxVWd3eE1XM2NNLS11ZVpBQTl4OWpIMGt5WGpUZjZPem52WnBYeFJxSE1seEJKM0ZVS3RVcDhxSDdocDhsOEVGTUNPU0hJ?oc=5",
-   "medio": "elsalvador.com",
-   "fecha": "2027-01-01T10:04:26+00:00",
-   "imagen": "https://cdn-pro.elsalvador.com/wp-content/uploads/2026/11/Portada-de-The-Economist-2027.jpg"
+   "titulo": "Los dos satoshis raros más antiguos del mundo pertenecen a Satoshi. En total tiene 22.467",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNajlldXVDUUZfSFVaa2J0aFpPc2hzb1BXVmRMRjNSNVplVTNhSG53MFVUYi1YU040Xzh0SGx6cGV6R1pJTEM2Zm9NZi0ycjlVNnByWkRmc19RY3R0WnJnSTgweTNJbHY5WWszMm04TTVDMDdITkJiVDRoQjliTW8zOS1SSlktazBNampRVllDNWpOWkRhREhZM3lmZzlEMGpxRDllQTdtYjRmaTdTZHBMUjI1WDJ0WXRiLWdfeXAzRVFrMFBkc05TOTM1OFlRNkloSzFmeHhLLXI2UQ?oc=5",
+   "medio": "WEEX",
+   "fecha": "2027-01-01T18:30:56+00:00",
+   "imagen": "https://media.weex.com/new_videos/RD/owen/open_graph.png"
   },
   {
-   "titulo": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
-   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1ZTFsUmZnbW1DSzlNUWp5NnpYODYzSlF5eGkxM0ZLQVg0MmZsTHpMVHR6bGkxVC1MY2dlRkNhZlRTdlU0SWlyeW1jRHM1bXFLOURVdlM3ZUZYSkF00gFiQVVfeXFMTkV4emg5QWt6TlI0UTFzZzV1aDZwWDl2OWlIaWFyQWg2YXZ4Nml6NUpUNnNfMXo1S29kUDBWWGlpZ1VNN2MxbkpTVmFVY3lRQjByYloxRkJRUjd0WlBVOV9qMWc?oc=5",
-   "medio": "BBC",
-   "fecha": "2027-01-01T09:20:15+00:00",
-   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/8518/live/eb05f590-05c1-11f2-a0fd-d55129ceb920.jpg"
+   "titulo": "Grandes momentos deportivos del 2026: Las Leonas, campeonas del mundo y la tercera estrella",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYVkwMlR0aFA1ZnRjNWtqMU1Ibk5iYWNRR1pmbndJTF9UbUpGWTI2MzlPTno1U2NWYUZKYnB4dEo4emJhdnBQekFGWWZlOHNVSDJXLTdNZzVaWk1zcmlNaFRRc09IWnJBTS1SeWVOYWRhYkd1eVVjaU9kRndRZ3hvRVFxMzI5RVNySlB2Q1FOdEg3WjNwZ2VTTDUtNlFxT0ZSZXdieGxCYWtNV00?oc=5",
+   "medio": "617 News",
+   "fecha": "2027-01-01T18:07:28+00:00",
+   "imagen": "https://617.news/wp-content/uploads/2027/01/617N-8ED821E7.jpg"
   },
   {
-   "titulo": "Las mejores fotos de los festejos de Año Nuevo en el mundo",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDZYXy1kcVlPVXZhc2ZIVDNSd3JScnlfcElHaVhHM0txaVJGVU5XbkRnSUJzYzlqZnMtRW9IY2cyQzNHMmJQZ0c3dVFLU2FkRkZjS1dpOHdQaGpkd1hnbzFza01DekdGTEp6S1YtYlRNLTh0NUhtOTJJTTVzX0FWSjdzcHRTTlN5VEZxdzI5VGNveG1xdnJDR2p0dS1aOXV4bGxMTmJ1aHRZeW1l?oc=5",
-   "medio": "Infobae",
-   "fecha": "2027-01-01T09:20:00+00:00",
-   "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png"
+   "titulo": "Quiz: ¿Qué pasó en el mundo del automovilismo en 2026?",
+   "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCcjB0UDlBZTNHOWctd0Q4d1lwXzZWNXR6anI0ZHlLSmJ3LUhNVVgxZU5oNEZxZkJ6NG9nY2cxMENBcU1yZDNUdk5GY0lBNGloaUhIMm9WVkpHLXFLSjlmeWEyb0JYbmF0ZlJ1WDZLcThWM2JGejZYa085RWw?oc=5",
+   "medio": "Sopitas.com",
+   "fecha": "2027-01-01T17:59:00+00:00",
+   "imagen": "https://www.sopitas.com/wp-content/uploads/2026/12/QUIZZ-F1_destacada.webp"
   },
   {
-   "titulo": "¿De qué vive Cuba? Así funciona la economía de la isla en medio de la crisis",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRG9zc0xqUUo0YmJhRWtsVXpJbjg4RnpUNXo3Z25mN2tVd2o4eVJuazV1cVRrUGNrWnlNbjJMY2VtWUxBUHdhN0Z6RjcwMHYtaXAwQ3JLZnpfRm12cnRHZ0huZXNHRTczOXN0MnU5NXVjWHpkLS02RjVaaldBN1Qta2YyQzljeFNpWU1WSUhiSS1XZl9MdFB1RUF2OFRDUDJ6eEJ1dWZjaGxvOG0zWFZkTkh3NUlsZw?oc=5",
+   "titulo": "En su mensaje de Año Nuevo, el Papa insta a la paz y la salvación para un mundo dominado por la \"adoración del poder\"",
+   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSk5TRWkzd21WdzU2U1FwZWpScG5LVkpJaEJVVWswREVKeTNiNjJaaW80OWthUGhWOUJTQ1ZJbllJajVzZ1hObTBScXl1aWlKeTM5T3dfYmhDUnBzX28wdERpQTZMY1JaX29hMG1jR09RVnRUMEFOMkRhaDdEakRvZ3BFVU9nQmFpcXRFd0lzcnNEbEhEMmZYaUhXMUo3WFIwcWlBSng2SEc4Tk9yZmRuNTdBUEFia3ZoUThGVnpTVG9FTUhFTTBwd1EzMnFENW1ITVJ5VWdqOFRud25SRTN0VWI2Ri1TU09JVUUzdnZ4b1VxWFoxQ25r?oc=5",
    "medio": "Univision",
-   "fecha": "2027-01-01T09:10:39+00:00",
-   "imagen": "https://www.univision.com/api/image/og/us/noticias/mundo/de-que-vive-cuba-asi-funciona-la-economia-de-la-isla-en-medio-de-la-crisis"
+   "fecha": "2027-01-01T17:48:15+00:00",
+   "imagen": "https://www.univision.com/api/image/og/us/noticias/estados-unidos/en-su-mensaje-de-ano-nuevo-el-papa-insta-a-la-paz-y-la-salvacion-para-un-mundo-dominado-por-la-adoracion-del-poder"
   },
   {
-   "titulo": "Panorama Internacional: Las bombas de Donald Trump no solo golpean en Cuba",
-   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd1ZiSTdmSS16aC1qS0t0NC1WTFJDUlJoNzU3WE51eW5pT2NtTjNvOFU1YW1qTzhPRUtJVU1YdTg0cmVEQ3RZS0F2dmVZdkY3MnFqVnNJb2d6S2JqLWdBQUI3U2RrWDFhVnRDOXBxMXRtcVlzN05kcFZpZGtmUDFJLVlWRFpIcDl2X1JKQnpMdWhza2FsMlZLaGpQV0FmRE9jbDlqcWVCekY4dkE?oc=5",
-   "medio": "Clarín",
-   "fecha": "2027-01-01T09:00:05+00:00",
-   "imagen": "https://www.clarin.com/img/2026/12/28/Py0ckDO6N_2000x1500__1.jpg"
-  },
-  {
-   "titulo": "Un nuevo índice global reveló cuáles son las 10 ciudades más poderosas del mundo en 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdWR3VmZ4cEo4M0w0ck1ldU43LTJCMmE0TlZqMGpUOE9sYzJRQ1Q3Y2p4cDNHTy1pdUVLZWNIVi0xUEtCQjRsbWp5djFNXzFsU3pOQk1GX0VUMXVzZllJeHRuU0dIZGRGclA4Z3JrUi01V1ItRkxGc3c5YnZPSFo2YnZZM05OT0FBYmN3aGptU1I1Z2NLS09zRHFON21SNXNFNEV3WkN0RVdmcHpnX09zdm5TWU1wdkxucmtKbW1fSHJvczcwdUtpYms1WnlYSzdMazl5OdIB7wFBVV95cUxPNFFUZ3N3dXcwS2RVMWstemxzS01FUU56eTUtX0pWZGlWLTZLVFptYzZKRFF2VnFPamZlZGlSUW44cnk2R0ZFTkY2LVRUMXZJSFBSdXpuTHA3NU8wR2dKVkRpSlFRSVVZTHJkY01yTFlIUmQ3MTJWUHh3WFBiUE45NG8zR3NQRkc2YTQyS2hoS004blBrcHI3N2FTd29SRWVvMHdXYXA2OEQ1QllYai16TlpnbkJTdnVXd1JEN09oekhId09JdjFuNkJXN01uR0lSUE54R19MR1lEMEtTTVdMZmp3aW0zdHVUeHk1S1g3WQ?oc=5",
+   "titulo": "El continente olvidado que podría sostener a toda la humanidad",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdUdINDFkZ3k3aF9yNUd1aWY2RnlQWU11Y05VOXVQT3RNYUhEZlVGbERySE5ENlAwM1J1S2lkM2NJWVBReWVXeUszeTJPbE03aG15VmFBcm5RUzZkSnBtTXJ0aGxZaFZZUWNTZzVGbGR1ejBqeDR2R1dzVTRoTEZaRzlqWWJUbVM0d1doT2hGUFMyY0MtZ1lrRFczaEVPczFCSy1od2gyaW5Fc0hmUVlyNUtMQjLSAc8BQVVfeXFMTXhHUi1xM1MxZTR2UXNHWHdybGF0enROS3dzZVF3OGY4SDliUVBOT2FrZ0tGWEp2SXJ1Mi1USE9qVWxEdXFabUpGZHZPSmdBckI3TmRYOWlSRS1hNVBFU05BVDN3d21ibWF0T1RIby1Sa2VELXIxUUlWNTJGeXp6YXFqQ3pPN05QRllkaVV5VG4xVG50MGEyemt1T1VDV20tLU13UFd1NEtkZFVxV2RIYVJEYzBSVnk0ZDYxaTNmVk1iQWQ2RExoTHJ6ZnZhNEhZ?oc=5",
    "medio": "Infobae",
-   "fecha": "2027-01-01T09:00:00+00:00",
-   "imagen": "https://www.infobae.com/resizer/v2/NJMO4ZPCBZARXOTIUPXJ6SL5EM.JPG?auth=8f212b7d108292d3ea13f41786c6b83ea7b6f4f975da8447f7d2266e2bd99f18&smart=true&width=1024&height=512&quality=85"
+   "fecha": "2027-01-01T17:34:00+00:00",
+   "imagen": "https://www.infobae.com/resizer/v2/NCTM73O3K5G6PPMDPMX4RYPZJE.JPG?auth=4991482fe00918f849a8c10e5bf144a1ee8bec022ea2d836e00a3105fd7daea6&smart=true&width=1024&height=512&quality=85"
   },
   {
-   "titulo": "De Sídney a Nueva York: así ha celebrado el mundo la llegada del 2027",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNjFzN2s2N3lSNFBOQ0cyWkV0R09vcXBGQ2QzcThSYnA0M2d5aDU1eUI1ZWtWeWxUMzk1dVVfLXBIVENhTHdlRjhDMXZmdHQxLTlxUUkxRUwxcjhQN2FZMy1hc29fNVBFTnBnNVlqRnJoYTFYXzc3d2lZWmFqQzVJVGJOQmwzcDRHb0VLNWttTDBuX1lVblhmbS12LTFVTHFEY2R0VnlPd1c1RmZoQ0xOM2s5VnhtNGQyRi1zbdIBvAFBVV95cUxQSmN5a1dNeGxVLXJjeWQtclJZemRjTkpSWUhBeEVhWXl4SHdoWTBPNUI3UnV6a1NZYkhlejc2M3pUUS1vSGpLV2lpendBcVBsU2lWdG02QlB0VVZxZnZtLW1hVVdmbXFQVlZ6Z0VsMjg1UWRYSkVKMVZuUHFJMjN3d19HVWNwOTBPczYxMExHWG00TDg1N3lVaHNTdlhhWFFNSHlNQU1QUlhySFEtVExNQmVKSmZqT2hLUWVETw?oc=5",
-   "medio": "El Periódico",
-   "fecha": "2027-01-01T08:54:49+00:00",
+   "titulo": "Cuba y el anhelo de Trump de un mundo bajo esferas de poder",
+   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPazgxWkNRZWI1YkRadjBveDJaVnlVX3FPTTJITU45ZTFyazByaVByUFBpZERLcWhOZHppREgwSmJ4Y0lHTTdta283Tm5wcEl0QU5rNEpkbTN5eGhING1QSjE4WmZ1RGl1NjRpNUZ1dWJodjRHOVpxbVEyMWxXQjJSNdIBgAFBVV95cUxOd1VvVVFpbkIzZkxXRjV5bGNTZmhnOUUwSVRjVDlQekg2QmQ2TExVTkVpR2pBVzFkQk9WQXlXQU96LWxwM3RNZExWWURHTW1HaXpLWnRObUR6bWxqTkN1bjZnZmFmY0RPaFMzX1JzTDZWMU9pTjB6V2NmUmVfMTBNRw?oc=5",
+   "medio": "El Nuevo Herald",
+   "fecha": "2027-01-01T17:33:16+00:00",
    "imagen": null
   },
   {
-   "titulo": "Las espectaculares celebraciones en el mundo para celebrar la llegada de 2027",
-   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsX3dkM2EzTUdFQ2ZWUVhzSTVYOW55bWFkNURPZDZnMzByMW9ET1BaUnFjYlJHSTBCZUhiVVM5UGJmZ2U1SldPS1h2REZjNnNQZEY3TGVSRTlNTXh40gFiQVVfeXFMTjRaYkFRb0gtejFZRnY0S0o3R2VqZ0RNUkhVS2pLb191ZVZySEdXZmtsQVc4S3JDMWQ3TzlXSFkwaFJaZkZkTmF2ekNQYXNsZzlLLXF5Ul9pc0l1MllrWHUyQ0E?oc=5",
-   "medio": "BBC",
-   "fecha": "2027-01-01T08:42:44+00:00",
-   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/0241/live/8e3e6890-05b9-11f2-83aa-1be806eb3ef7.jpg"
+   "titulo": "América cumpliría su anhelo: tendría listo a su nuevo delantero internacional para 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRmNmcDFMVXVTbmFuYnNTYWNQLWRPd1FPdGFQbHFBeFZOVmVMeFdVTlUyTXBQSWtQS1d6WTNYVUw1QlpLbVhTNXZyaE5Dd1hJZW51elo2alVxREZIQ3IxcnFYLWd1WlJVQTdYVktmMDNpWGhyeHpHR2FXaVF3UWlTMHZCVzMtRUk1SGk3OHpkcDVEYnMteGRoS2dnWkY3a1RjaU52dUkzZDBYUVF2QUpkOENOOW43cEVENEtHMHhwVnZMU3ZlR0FuWkEwS3RkeklES3Q2RG9uTVjSAdgBQVVfeXFMUE5HcDYxS3Q2d2RBV3gzbDV3VTF1YVZ1OVlMNm1IcVgtOHBVclpJLVUwcHNDcHpSUFl3S0FTSHBqcGJkMElCSU1DYUdoYU9GdElXaTlEdnI3Q1FPYmdKS2hzaDh1S1pZRkM2QTBxcWluc1l3Qms0SmhhWWZCeXNxLWYwakdLZnJYNlM5QnFyRmJtY3gzTHNvM3JDMmlyU0c0WndOOVFJei1teGVvN2hRYm43YUhac3BNSmFDME80NVUwazRzOVB4WEhCYm5DMFBpOEhWajEtcktt?oc=5",
+   "medio": "Deportes RCN",
+   "fecha": "2027-01-01T17:27:46+00:00",
+   "imagen": "https://i.deportesrcn.com/media/news-images/2027/01/01/171246/americadecalitendrialistosunuevodelantero-1200x675.jpg?w=1280"
+  },
+  {
+   "titulo": "El día que Monarcas Morelia fue considerado el mejor equipo del mundo",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU1RKN2tqSF9PNzAtQlJaLWdyZW9ZM0Nfc0c1T29wWDFaR1hTOEhtclJINmNpM25WTGFxTE40Y3QyTjJlQmpXM1dYQlZJVEVyR2dwSElHQzBXRmlmLVI2anZUTThORklNMlZvX3NobmVyMzhibGZJdE52YjI0TWNIVnBrRE10OFFvdUpQVmxDSmdjOGkzU2NzX0IybXU0Mjk4YV9fNmdMZzFWMXp4eUVVOXNjaGtmVFpYaGJPVERB0gHYAUFVX3lxTE9rYVNrODNGYXhrV1o4bkhZTUF3UDRVNHhQdTdJZWJKZGpCcEZ0Ylo5OGVTc0stRmthUFNoa0tkN3dBZG9UU2taNkZvaER3T2tOcDk5WlJWdVVxUTRMRURvQ1lrUGhJVjl3SVZqbENQanF6eG9tUlVHZElqX0RsQkdBdzRIdVpQMjlrZE44ZkZWdUJUcG90VmNac2sxMFB5cDAwZHVrLVNHVFE5b3pkY0JCM2JHZXJHUHI0bV9kZnhPOWtaNktXd1c1UkhaclFiYmxIVFl3M0hELQ?oc=5",
+   "medio": "Infobae",
+   "fecha": "2027-01-01T17:27:00+00:00",
+   "imagen": "https://www.infobae.com/resizer/v2/BGD6HFDBPH3ABY7ZMBKUFJU7QE.jpg?auth=5d4b5634972e026b2652527937d44fda8abf057ff87c97cca69d777e57f0e9bf&smart=true&width=1024&height=512&quality=85"
+  },
+  {
+   "titulo": "El Papa León XIV pide paz en un mundo dominado por el \"culto al poder\"",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOVNTZFd2S3BzMFprV1RGMDRDWnB4M0xUb2NtT0NHVE9FR1F0VXA3VWZOREdXb2VZVnVkUE5hcTZraW9JVXZESGh2UktRbUppZG9JbkpsQklUaU1KNkJWd0NsYjhxcU1QemotYVl1Y0NaZER2TUVmX0VFTlkyT211eXVQdkhoWEVlN0VHTXhna25MUGFha0N0Mi02Q1VkNnNuVXMzQnlSTVhhWkRHUjV5amRLOTJ1WjY4MnBLc3JHTERsSVU?oc=5",
+   "medio": "Euronews.com",
+   "fecha": "2027-01-01T17:13:17+00:00",
+   "imagen": "https://images.euronews.com/articles/stories/10/05/49/58/1200x675_cmsv2_7a2b0e5d-3054-54ea-bbb6-0446029e7f8d-10054958.jpg"
+  },
+  {
+   "titulo": "De Berlín a Nueva York: los espectaculares festejos alrededor del mundo",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaHY1b1ZvRlVtaU45R0RuWW9OUkRGUFNabm5MUnM4QVVKVVNRTXZDNFRlZlJlblhzclE4OHcxakRvS2FRN2ozUWdqc0JRYVV2QVhDSHItWFZlMVN2NW9PRFNVN1VpY1BlMTNrSjNKWWtFblVzVHBoNjRWX05iZ3J4VXUxcUdFMURaVVJRYVlDdUdldE54V2hOR3JNdXN1aFdTZDg0OC14NmJhQXltNEpnUjRqS19Oa05DR21ueQ?oc=5",
+   "medio": "La Nación",
+   "fecha": "2027-01-01T17:10:00+00:00",
+   "imagen": "https://www.lanacion.com.ar/resizer/v2/los-fuegos-artificiales-iluminan-el-cielo-para-GMHVIDQSCVD4LGJGPF5OTUJZBA.JPG?auth=1305d80027b88b320386bd39f56b26bcb2b7fa101e348f9e5c7fa7159e1e2a54&width=1200&height=675&quality=85&smart=true"
+  },
+  {
+   "titulo": "Informe: el antisemitismo creció casi un 25% en el mundo en 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdTdwQWpUOUdKTnp1MGZ1NWI1Vy1ENk0wSG1UNzR4cFNuNlhlN3pJdWxLSl9uMTgzcW5pSl9nUDlkQzZtZzctaXNnRjNtSDlYUGUtaTF1bGVWOFNyUDFWQmJKVm9PbnRUTURodWdkN0YzeFUwM3NSRDZ6ZTAxUGJGX192ZDhUU0t3TGUyLVNBV3pVTkhEaVlnaGwzX0NwSTJ1Yk5NMXlZQzlJbjdU?oc=5",
+   "medio": "JNS",
+   "fecha": "2027-01-01T17:03:03+00:00",
+   "imagen": "https://static.jns.org/dims4/default/2d5d579/2147483647/strip/true/crop/423x238+94+0/resize/1440x810!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-jns-prod.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0a%2F04%2Fbabe67624580af6b874283f29290%2Fhorn-vandalism-combined.png"
+  },
+  {
+   "titulo": "Aerolíneas y agencias prevén mayor flujo internacional entre enero y febrero de 2027 pese a alzas tarifarias moderadas",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcnhQQ3ZZTEFrLVB1QTdtQnRvUTdLTFRCVXd0VGl1OFNMY1RFUDdMeENEUVNBdE9BVWVCTTdfVzQ5NlZDa3JHVmVOQXhyUFk3ZkFXMm1USHRVUUpDVlJZNEZEOV9zaFBhc01CUW9tREdYdFVndHNkZ3RuTkVMY2poQVZkcV9vQzZLUU85VnhmVzZPZFFBdlhNXzFoc0NFM1NCUFJiZG5RSHIybzA1d0QxV1ZfQ2dSWXNZQmNXSk1XQVRwZG1WQlpQUGdnY0o5akFtZ2hzWEllWWM?oc=5",
+   "medio": "laconexion.cl",
+   "fecha": "2027-01-01T17:01:27+00:00",
+   "imagen": "https://laconexion.cl/wp-content/uploads/2027/01/images-2027-01-01T135918.760.jpg"
   },
   {
    "titulo": "Aday Mara saca su carácter y para a un MVP y al hombre de los 83 puntos: Antetokounmpo y Adebayo",
    "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNam81S1BfMEdUOE4tRXpEeE9LZFRCR3BzbmxNNFNvMk5pbURjNy1NRjdZUFB5S2tmOXBQenZaNmV3bzgzY2o1QnN5dzJLRS1TcjhnWWJ4azI5dnpxQnJUUXY1RE43c3RSalBZNEJDMndYUUpldWhBcnA4UWVuMGY3MHRDTHpUdi1sbkRfUnNsMkdUQjgyaTNLRDYxLWFXdndOU0V6RnlpTHIyaWE3WldtSVBDNGdsMlhSOERqakVoUmc4RUwxOWVHLVpkZHVKY0hDQlRv0gHgAUFVX3lxTE4wVS1lQU44cnQ3c1RrMWZ5X0VfbWo3NlhsWERwSnhCTDVuS2dVYXY2WndRbV9uOGItLXhacnFYcFRhYnU2S09wemdQUDlHNTBGb2dVN3FabEx2OGpKZkJRdlFISXk1RlMtajVDZzY3QW8yUl9WZUMteTVMMV9FVDZpejdPMzZ0clBMa040ejFrMHBSb3lXVjdPT2ZGeDlHd2k1QzF4V2VCQ295RTdyZ1laUV92TXgzS2JJS0Fscmd6bVN4REVjdk8td2NETEpMdXFSVXZ2ZXhDTVVKN3BwaEhx?oc=5",
    "medio": "Mundo Deportivo",
-   "fecha": "2027-01-01T08:42:40+00:00",
+   "fecha": "2027-01-01T16:47:10+00:00",
    "imagen": "https://imagenes2.mundodeportivo.com/files/image_1920_1080/uploads/2027/01/01/6b373daa7807e.jpeg"
   },
   {
-   "titulo": "Fuerza Internacional de Estabilización en Gaza: la contribución de Marruecos entre la seguridad y el humanitarismo",
-   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQd25Hdjd1N1VZOGc3N05kVDlQUWtsWHhQZUF5Ukd5cGdVX1E1cW14X21SVXg5bWtYZ3VzbkNjYU5FYVFXODU5NFZLZFdCa1VwREJnLWU1V2dEa2s0dDg1bWNVWHF6SkdJVC1rcW9yS0pWdGJhcm9rWlRzYUdsX2RvOUgyTXp2V3MxVzBEMmhXMUk1clY2Vk5ZUHBmd2pwczE5WWpIbU52d256Q2duRjA2eWpFMUxuaW9COGhaODdNdzBSaFJiY1RzRVR5UUc2NFZVS1RDYXRDbjlpTmRnSjhjNzkydmdYeGdUbTg0c19IRmhWM3RTUlJz?oc=5",
+   "titulo": "Tragedia en el fútbol: muere Arthur Sales a los 24 años, cuyo último partido fue ante el PSG",
+   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSHBhTFI3V0xEdDh4dnJSbjQwU0pQWEVILWRDRlhhQWMtcVNPb2ZfQW1ITVpvNVk2Mzc1YUI1ckZXVzN6OGxmQTQ4SlN4TXpNUFBBN2RzOWFGeFZub3NubUU5SjkzTkZwNVhnZnJCaXJldjU3QVlnUmJCek4zVldQMjhxSWtLZmZja3RFWWx6YnlhWXFvVFRsN1g4TlVhX2pxSURnbEROZ1pJaDNCNjhHTFFhWGtiWmNTTHZPbEtfV0RxZkpPYVpKdU5tcllEMTdiXzFiUlFHOTRNSEHSAegBQVVfeXFMT2hjNTgxZVJTa0htYXl0eTNsNWthQ3V1cVZzOVMtMTNXV0V0TVBubmxzTGdhVzEzM0swa0RCU0xOQ1MtZXlzbDVCcy1XOGROam1yT1k4djFObDZzQ3lRLXV0UEdyMkFyWjFFUEtkX2QzZWhySVZIRWJybF95eVRTMjdWOFVCMVppRHppNlFOSVdsWm1QLXFVbzhZek8xQXNxbkVQZWhVM2czNzFyS0FkOU9sU01JaGc2Rnl4cm5XeXBqQ0RPRmt6WmJxaGZ2T19vVVNaNUhucHlMamt6U3lGNHVfMmVYUERaZw?oc=5",
+   "medio": "Mundo Deportivo",
+   "fecha": "2027-01-01T16:29:06+00:00",
+   "imagen": "https://imagenes2.mundodeportivo.com/files/article_main_microformat/uploads/2027/01/01/6b37d3f54a326.jpeg"
+  },
+  {
+   "titulo": "Maduro despide en redes sociales 2026, \"un año de pruebas duras y dolorosas para nuestro pueblo\"",
+   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQlNkd0F6eDB1OHk1VUN2a3hSNkI5dFBzX1BtUk5CQ2g3aWFrdGJNbTkzOTFmQ2FPb1p1TzJKclFYV1M1UUdVaUVXX0pCU29IZW5NdDdTTFJRaEE3eG9wNHlpNjFZbWFHS0RtWEstTEN0aXdCa1JFWDFWWWQ3cThHNUc1QdIBgwFBVV95cUxOSlJ1bXRDSXJtd2RFUDgwMWgtVy1yMW91TFZ5THozNWY4ZFcxVDFGLU9uTVFBbTNFOXN1UHNOZnYydXVaUzg4TE9uVG05dFdiQ3lQeV9QcmFSVEZmVlMxVU1yRnNrN3pYYTRhTEt2SUtNQmRvRjJib1EwTUZkU0VNdG41WQ?oc=5",
+   "medio": "El Mundo",
+   "fecha": "2027-01-01T16:15:38+00:00",
+   "imagen": "https://e01-phantom-elmundo.uecdn.es/f5f70989e8bfc4b28677bf81c3eb02e6/crop/0x0/3072x2048/resize/1200/f/webp/assets/multimedia/imagenes/2027/01/01/17988279027515.jpg"
+  },
+  {
+   "titulo": "El papa León XIV alerta contra el \"culto al poder\" y reclama paz en su mensaje de Año Nuevo",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSGVfQXBKRWlTeVd4Q1RXREtHTS10ejJLSkl1RWdzSkhxNnBXbUJQRXVHaS0xUmFGMTd0ZmU3RG84UFR2YkpsWFdrSVp6cTRUbVdYUjBrU3NuVHdBMjVudXZXMVhGbnlRSExEUjFIUHAyeHgyaURtdVN2SG9yYlVMeW5WQkRJSmZsYnMw0gGLAUFVX3lxTFBHRmNpQU9QdUFuemM3UFlrWHNWZHNWbzBjdlgtZk1lTWhKUmsteHcxUU5wMUpZLUh4cklDOUUtTzhrM2pKblZQM3VPeEdNVVNVOHh6VThPR253Vl9sQVI1R3N1bmNYWmdDNkdMYmtzME9ZaThVaUN2V0F6c2xydm42bzcyTENkeWxyRW8?oc=5",
+   "medio": "El Mundo",
+   "fecha": "2027-01-01T15:48:24+00:00",
+   "imagen": "https://e01-phantom-elmundo.uecdn.es/2523a5baa188faf96f101f0104631d67/provider/dm/crop/150x0/1770x1080/resize/1200/f/webp/v/iIDbc1hDyg4TVvWVz/x1080"
+  },
+  {
+   "titulo": "Las espectaculares celebraciones en el mundo para celebrar la llegada de 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsX3dkM2EzTUdFQ2ZWUVhzSTVYOW55bWFkNURPZDZnMzByMW9ET1BaUnFjYlJHSTBCZUhiVVM5UGJmZ2U1SldPS1h2REZjNnNQZEY3TGVSRTlNTXh40gFiQVVfeXFMTjRaYkFRb0gtejFZRnY0S0o3R2VqZ0RNUkhVS2pLb191ZVZySEdXZmtsQVc4S3JDMWQ3TzlXSFkwaFJaZkZkTmF2ekNQYXNsZzlLLXF5Ul9pc0l1MllrWHUyQ0E?oc=5",
+   "medio": "BBC",
+   "fecha": "2027-01-01T15:38:30+00:00",
+   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/0241/live/8e3e6890-05b9-11f2-83aa-1be806eb3ef7.jpg"
+  },
+  {
+   "titulo": "\"Una escena oscura y violenta\": el cuadro de 1927 que presagió la caída de Alemania y el surgimiento del nazismo",
+   "enlace": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52Q29WSzFBV2V6YVVsWHZ3Ry1QZ2tsX2ZOcG1yaUpfcTdjUi1lQmtMTUNOQktEdXhTV1lwRjZWdm1fZExlcTJxclNHN3FKZUt1ZzVnSVpfSl9ZRmPSAWBBVV95cUxNSzlVQ1RtaElaQXEzRHhUR0RjcFpTeHFuQlgtVVJqbmR6eEJlNDJ2RDg4ZnpJR2RScUtmNUFaNFlfQm42aWtPWjctT0J1dGwyVzU5WGFHeFRrcVB0eEhxZ2Y?oc=5",
+   "medio": "BBC",
+   "fecha": "2027-01-01T15:35:34+00:00",
+   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/36c9/live/41f0c140-67fd-11f1-8094-9970ec1ebecd.jpg"
+  },
+  {
+   "titulo": "World Central Kitchen impulsa cocina comunitaria que gestionarán damnificados de Paraguay",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMnRySDJfWkJnb1JGd0w1d2lPVzNDYnNsR0d0ZjhQam1RNEs4SEFUY3NlMFNQSk54cTBCOWlkZ3NaTWR0YW4zN0FMLWJJWFV6MmpQbkpvSW9GTGk0U1hBc2diamp0cUlZVXk2QWR1anMzbTdNa1g4STAwaTgtX3hfMVI1MUFFMFllcXJWVm51VXFtdlRtb2c3X01SSnZxNGc5UEllbllnN0J0TUVmazhjRGJqMnJLdzVXRDB4VDZ3?oc=5",
+   "medio": "Mundo UR",
+   "fecha": "2027-01-01T15:24:38+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "El mundo recibe 2027 entre la esperanza y la incertidumbre",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ2NmS2pNVDNhaE5aX2VlMURFa3g2aTM1ZXg2SHhNeWpkMnBiWEs2SGM1TkttZFdBcjFZbllEUnNucFhDSTdEX2tvakdJTjB0eEJHdDZlelRuQVZDVW1yVzV2UkVQSFp2MExZNzk4Ul9ZUTNYZHNWeE1PMmhNeFU2ZmtfVUptNFZ2TEhxemhxYkpUZnB0NURwd2pmcw?oc=5",
+   "medio": "AlbertoNews",
+   "fecha": "2027-01-01T15:23:34+00:00",
+   "imagen": "https://albertonews.com/wp-content/uploads/2027/01/Ano-Nuevo-2027.jpg"
+  },
+  {
+   "titulo": "El patriarca Daniil: \"El mundo será mejor, si nosotros nos volvemos mejores\"",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNanFEdlVKT0w2OVlrZHNDMGt0V3FabTZ1anVXVTFEcDhSZkhCRnRxdXNxa1JlOVA4MjI3alVnRThfdmlZZXptSHF6cTZOS3JRbzJ5Zk5ZRktYeHZiclcxRUFMRFpEY01xUFl4WERlWE95OWdkVjI3LXdYaDUzR3pkNDBCVFdhTTJZWnNFMnJLOFZKMEJQSVhMbHpuWjBjR25aUnBxTWxwamNPZw?oc=5",
+   "medio": "БНР Новини",
+   "fecha": "2027-01-01T15:17:13+00:00",
+   "imagen": "https://bnrnews.bg/api/media/2e825377-0a8e-4518-916b-6fe7ac1752b8?Size=large"
+  },
+  {
+   "titulo": "El papa León XIV lamentó este jueves que el mundo se sienta atraído por lo que es poderoso, rico y eficiente y pidió dirigir la mirada hacia los que sufren, en la celebración Primeras Vísperas celebrada en la plaza de San Pedro y en la que se entona el canto",
+   "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hbWpIVzFaMFc1S3kwbTJmelFZV1d4NUlPRmFrQ2ZEaWhTeUZ5bmtsSEswTTE5UC1FOHlfZkZTZGQ1TXkyREJzbVVLbWU4WXc0Vnc?oc=5",
+   "medio": "Instagram",
+   "fecha": "2027-01-01T15:15:06+00:00",
+   "imagen": "https://scontent-ord5-1.cdninstagram.com/v/t39.30808-6/981332915_1196745089671082_8980266651717042217_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=TSI47Gg9OjwQ7kNvwEF48vK&_nc_oc=AdovXm259RybK4Lot1R0oLXkwNtPiBAcN2gjfSRorm7djt0IBvR609jJu_yq67lgdcM&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=2bxsOzcsfZPJcoc9Af56Jw&_nc_ss=7970f&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQa4FyhaTFWnOQXPDBEm4nq0nFuv0gXTdPKscauCKDVPRg&oe=6B3DBBCB"
+  },
+  {
+   "titulo": "Jugadora de América Femenil se codea con las mejores del mundo; este el dato demoledor",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOTAwbXNsbmQ5dFlzYmVBczAxcnlVMHJBLUcwb1JRVjl4QzEzMVd0ckdSMUdMcm1QRWtOMkpRYkoyVFFNY3VCU1RmUTlfM1A4LVhCaHpMQ1VNd3JRNmRrdW1YQk5NLVJWQjJaZmg2aHBONHMwZ2VLUGpSUndQbkRqblhqMWV3LTY4NVVTWkNQRGJJXzdKYnF2Q191WERKeGdZeHNsV1pwNi1OTFRMTmNjYXNDT1JGR2Z2NmFoMVBXYUHSAcABQVVfeXFMTlJIVnpvV2NlUG9yazdESzM2S0lSRnhzQUVEd1Q2SjEzMmF2d0l6ay0tbTVDTlZQNzI5U2FFcUE3NkdBR0tsS3U1b2ttczM2SG8taFdhb2hxLWthYjhzWmlFS3JwUmJSejczS2dtaUVHNThoRVRaU2NhaHZZVmVEeFN5VFk1VkE0ZDdpNEdIeDRTVVg1ZWxoZVhjenhqdkN6SUMzY01NQlB3UUZkY0NJMGZOd1AwenpDdmNvWDUxdm9P?oc=5",
+   "medio": "MARCA",
+   "fecha": "2027-01-01T15:09:05+00:00",
+   "imagen": "https://e00-xlk-ue-marca-mx.uecdn.es/files/article_main_microformat/uploads/2027/01/01/6b36f9d631525.jpeg"
+  },
+  {
+   "titulo": "Dos paraguayos entre los mejores Sub 23 del mundo",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV3FjZkFXTXhlbnhzQWJ1Yy1QdTZlMTB6Y0pkLTJ3UjVhd3p1XzR6RnBHd3ZDd2s1SXF4VkJmeHl0Y0o3U3hzNDl1VWFMU1FMc25sbEM3eUlkcnFwbUtoOVY5T3R0QU9ETzgtSGRuUG05WDVmUXhqQjFURWR4NHN5SnlvcFNXMTVjdzB3S1gwM0UxYTRmb1RHNUVYRQ?oc=5",
+   "medio": "VS Sports",
+   "fecha": "2027-01-01T15:00:15+00:00",
+   "imagen": "https://versuspy2.fra1.cdn.digitaloceanspaces.com/versus/wp-content/uploads/2026/08/22113954/ipswich-town-fc-v-brentford-fc-premier-league-1024x697.jpg"
+  },
+  {
+   "titulo": "Así celebró el mundo la llegada del 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDNPeVNrZmFxSXpKMHRIQzdBTi1kcmx3MVphZmh0a1VVTlAyaGVNZHRZb05VNUhfZjNMTnlqQ3NkTXVXeTZrNlBROEhzNVZjcWxiaDJJRmFzTEhvbkVkaXkxMGdzT3B2NVlIVU9oUGpmeVQ4d1FDQWV6VEtScXE4NllvbXRvNlRzYzJjWUZwbGE5NFg3X3lURQ?oc=5",
+   "medio": "France 24",
+   "fecha": "2027-01-01T14:35:38+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Por qué los científicos están cambiando nuestra forma de medir el tiempo (y qué implicaciones tiene para la vida cotidiana)",
+   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9objJCY08xLUF3blBwOVVlTTZBV1VUekFodkRhb0UxN0dldDJYak04QURNM2c3NG05bUVoRWh1MGNzQW5BaDQySTE0WXBPZU1weFVldmZxTjQ4bkJo0gFiQVVfeXFMUHpDS2JuVnRpV3k3MTJUbW5QY0ZVV0Ywa3NfRkpLSWV4WUNPWFpUS1lrZUFlZXI4QzZ0UmxSMDB6RXpLZG5VTWdMa2pHX05xNmlXSlE1clgtN3NCRktLUjZ1Ync?oc=5",
+   "medio": "BBC",
+   "fecha": "2027-01-01T14:32:09+00:00",
+   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/fe96/live/74d0a900-e8c1-11f1-ac76-db9e97f93d67.jpg"
+  },
+  {
+   "titulo": "Entre fuegos artificiales y espectáculos de drones gigantes: cómo el mundo da la bienvenida al año 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOEx6YXFoRjA0NEJ5MmRWWklvMGhOZTRFWHJHX1NnODYtUWR1YjZBX1R0NDZlMWhBeHhaUUlOWTYtNXV6RGJpbWF2Z1JkbnJpTVFaY0d1ZUhXRzlIZEJlcWxoVzlwUnoyQVhuaTJmTHRZQkUtQnB6QndTbklJZElwUmJhdndta0JuOGFoY2Q4SV9IZ25RbXpiRGU4TQ?oc=5",
+   "medio": "CNN en Español",
+   "fecha": "2027-01-01T14:19:39+00:00",
+   "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/sequence-01-00-00-05-10-still022.jpg?c=16x9&q=w_800,c_fill"
+  },
+  {
+   "titulo": "Agenda internacional: lo más destacado de la semana del 4 de enero al 10 de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdHlfTE42X0hHUmZMdFZXLW9heFhqSHFGR082WlhjbVhTS3NkbEJOUUp0dGlzcFRHMHM0S212TzI4X1RVR1ZVN0JCWEt0WGpHRWlYdy1XTWJDeklnS2xaMk9QSDNWczJNc0NZNTlPdXVZMGN2djBVWjBObmV1MkViVjVkbklTMHV3RGhQNW1FWnQ2OWdHbUtpX0luWHA2ZEFWM3N0cFA1MFA1NS1mTThlQXBBT0lYUTFQclpiUjA1c2lnRWdidHNRbzA5V2J2Z9IB6AFBVV95cUxQcTExYkVxTWZrTzVTUm1EemZhTkhLMGFNOVgteUxtcnExYXY4bmNxenBycDFlSUJnRF92dmdnbmZUM01GN2R3Ml8tNHlPNnNtb3lSbWwxSFJZaVo1TmNFZHlaN293Qkc5UGlEcDZwa3RWZHlNTTVpYlhaYk9SaDVKNTljalFsR2RKWmU5S1owSFdNQUU5X2hkVi1iVEExemk2UmRKR3g5SVdWY0ZlMldnN2V0SmRoZFlmMjRmVS1wa0MyY3E0RFVBSmtnZGxoancwSmNVdkdWeTFhaWFRYzU0eHg1UWUxRHdR?oc=5",
+   "medio": "Infobae",
+   "fecha": "2027-01-01T14:15:00+00:00",
+   "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png"
+  },
+  {
+   "titulo": "Scheckter carga contra Verstappen: «Intimida a todo el mundo»",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNjRSY05sQklweFphX2p5YUs0UFBqdFdpTUFjTjZ6bHprai1SVEdibzNBZGpFOURsX082eGVFTVBVOHlpQzk4b2hFUThaLWtEUGpNaXRJNlB6VzBPWmtoTVF0cnl3Z2tnTGQwR2NZZ3BUZk9jV1dNV0lsUk5Wb0RTXzJqQS1wWU55NFRmZmJaQ2F5QXp0?oc=5",
+   "medio": "Formula Live Pulse",
+   "fecha": "2027-01-01T14:00:01+00:00",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/f1-live-pulse-27147.firebasestorage.app/o/blog-images%2F1798801991947-IMG_1746.png?alt=media&token=f2a4fa27-90d4-4054-8f34-9c0b41b50b24"
+  },
+  {
+   "titulo": "¿Cuántos F-35 hay en el mundo? Cifras por país (2026)",
+   "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KUHdlbHB0cnIzZVg5WkluMk40VDRPeUM0eTRmaU5xWUhjRjQtWHh1dDIway1xQ1BfNlZKVUhKT01oSERrQ1UtZV8zaWdhbXFMSC1oR0p0LWFFZ2M3X0FLTHUyYUJkazZXVnlzTkJNM0RqZVo0OC1KT0dR?oc=5",
+   "medio": "Envanter Medya",
+   "fecha": "2027-01-01T14:00:00+00:00",
+   "imagen": "https://envantermedya.com/wp-content/uploads/2026/12/dunyada-kac-f-35-var-ulke-ulke.webp"
+  },
+  {
+   "titulo": "“De cara al mundo”: el análisis internacional en Onda Madrid",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ0c4MndJd0xIV1UxczhvVzYxU2ZUVi1wZDlLbEdjQVFoYUdsRS1ST29KTVVETkhja1VzaHBWeHRZanJDbGFpOS1QTHktcjZ2NEdDMUowdmNkYWx2X1YtanpTY2NvRS1jSkFVV2EzbUpzOTNKQXBzRG1MVWQ3ZjNhX1BpSUhfZk9wbjl4bEgtSUdRYkZjbnhqMjlYZEdBMDY5ZkRwNzk4aTQ?oc=5",
    "medio": "Atalayar",
-   "fecha": "2027-01-01T08:30:00+00:00",
-   "imagen": "https://www.atalayar.com/media/atalayar/images/2026/09/02/2026090214495438897.webp"
+   "fecha": "2027-01-01T14:00:00+00:00",
+   "imagen": "https://www.atalayar.com/media/atalayar/images/2024/08/09/2024080910172965891.jpg"
+  },
+  {
+   "titulo": "«Atacar a Cuba es atacar a todo el tercer mundo», dice un dirigente opositor de Pakistán",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY25xTlJQc3c4UlNWUDBET2FvZGZUMHZfblpxZUppYjctZHlqdFg5clVxZE1aaG95d09NVFRrZ00xTTQ0ZUtWYjRPdGpPanB6YURLcml4TXNRYW5LTUs2RXUwbFU4czdTbDNzc1lHQnAwTXkxc1A0ZVhsd25CTnFFeDlvS2V4enZXdl9nRzJGVi1yeEhZSDlPVFhuOXFUdjlXM01YOEtNSU1yTVRmbjI3dTFpa09laGFiaUdFU1N30gG-AUFVX3lxTE5jbnFOUlBzdzhSU1ZQMERPYW9kZlQwdl9uWnFlSmliNy1keWp0WDlyVXFkTVpob3l3T01UVGtnTTFNNDRlS1ZiNE90ak9qcHphREtyaXhNc1FhbktNSzZFdTBsVThzN1NsM3NzWUdCcDBNeTFzUDRlWGx3bkJOcUV4OW9LZXh6dld2X2dHMkZWLXJ4SFlIOU9UWG45cVR2OVczTVg4S01JTXJNVGZuMjd1MWlrT2VoYWJpR0VTU3c?oc=5",
+   "medio": "CiberCuba",
+   "fecha": "2027-01-01T13:57:59+00:00",
+   "imagen": "https://cdn0.celebritax.com/sites/default/files/styles/1200x675/public/1798808701-atacar-cuba-atacar-todo-tercer-mundo-dice-dirigente-opositor-pakistan.jpg"
+  },
+  {
+   "titulo": "Dani Vallejo arranca su 2027 enfrentando al número 1 del mundo",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeG1hcmR6NDFVeE80OC1UdEFMYWR6N2JvU1d6WEM4Xzdvc21MWXI0Ukx5cDRPbHU0akFBSVdtVzZZVjVMT2lQUGxCbEZwYWhWWml3UzFoMGx1OUZDbFNra29LZ1RUcUVMNXRJSG95R1IybFduWEJqVG1iTkxjNGtkZE5ZazFEYm0wZmJ5TXlzSS1QZlZwcFM1ekRqeTBTeTctNUJCTHdkeVlUS2h3?oc=5",
+   "medio": "VS Sports",
+   "fecha": "2027-01-01T13:47:15+00:00",
+   "imagen": "https://versuspy2.fra1.cdn.digitaloceanspaces.com/versus/wp-content/uploads/2027/01/01104605/FotoJet-2-1024x643.jpg"
+  },
+  {
+   "titulo": "Esto es lo que ocurrió hoy en el mundo cripto",
+   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Gd1BlTUtSSTdEd0djd0VCOHVuNjJBN0Q2VGpVb29NUjl5SWZ1XzBmb0tFdFdZb2Q5UEJaMTNBZE9kNTMteWlCWEdhdDMwWlVhUEUtc09BUVBycHpTa0l4LWd3Q0VZNTYxUWJ2eVJpdw?oc=5",
+   "medio": "TradingView",
+   "fecha": "2027-01-01T13:31:03+00:00",
+   "imagen": "https://s.tradingview.com/static/images/illustrations/news-story.jpg"
+  },
+  {
+   "titulo": "Cuba: Archivo Cuba pide a las democracias del mundo la libertad de la Isla",
+   "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMzYySFFncTdHbnRqXzJ2Zy1qZWhGSU5WNGFGUXJobFc1RGw5d0JpMDkxa0YzMlFWa0NUbDhsWnNBaE1lRlRrWENaNmFxN0REbUczZjhjaWhzbDhZU1UtUEw4bHh0dEdDeURZX0hzSjVuQmdaNWNjdnNkR25va2dfVHZjRHc3OWfSAYwBQVVfeXFMTVFxYnJvMzVJTUszaWk5eDdXenJxQTdpV2c4Rlk0N2dWd0xvYkczTzZkd3hFOEl4bXVXbVR1N0dTc0ZZRVIyNWR3aUNRVENDdmlOMnRtZFlzeWF4UGU5cGxqaHdZam9BeDctVTBwMU82XzMzZ2ZkbHB2azY0NkhnQjlmT2U3eTIwZjZ5S20?oc=5",
+   "medio": "14ymedio",
+   "fecha": "2027-01-01T13:28:25+00:00",
+   "imagen": "https://static.14ymedio.com/clip/113b4c3c-fb36-481e-b598-41c9fef29abb_facebook-aspect-ratio_default_0.jpg"
+  },
+  {
+   "titulo": "El mundo recibe el 2027 con espectaculares fuegos artificiales",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPejNPZm5Ea2NZSldBNkVBUlFmQzJrMWNqYkxxQVBPb1hRRlJ3V1k4X240ZnpQXzJQSlBqY0xaa3BySm5aU0VTZ3JtV3dxRFdfWFEwVWptWjhpN2ZTZ08xME5tV2pqb21qMnZFMW9tc1B1Q25BLUFPcXVtYlRGdmVlTGhKSGR1MEN3aXp4cXFxSEIwaVJjS2xjSjBBOHhKYTRRUTJLbWFTWkd4U2J60gHHAUFVX3lxTFBmOXVFOTZTdzl5WVlseTJTWEFnMWo3QUlzVDBSZmZBUmZsa0d6bnF2angwSEpjajluemkxMWE4YTFsal82Nm5wWklEY0dJaU9RN0NDT0Jqa3lPend4dHZmRFhYNVkxSmF1S2ZfaWNaaWxlYkxteXVPV2JNLXlReC12RUlDVVBoWnpxcVM2MGppQ0w5Z1RnWmtZbFN4MkZWYTBGb3FkTWdSVzZGX1hDR1JNYnZyaWg2b3VLeHJHVXdlTlZiRGRFZVE?oc=5",
+   "medio": "El Imparcial",
+   "fecha": "2027-01-01T13:19:04+00:00",
+   "imagen": "https://www.elimparcial.com/resizer/v2/CAEOYLV2WVAV7J3RXYI2H4Y3TA.JPG?auth=668e2a9c1a7c718637e7cb62825f1eacd12c1010652b80d84d887d04828c09b9&smart=true&width=1200&height=630&quality=70"
+  },
+  {
+   "titulo": "Así se celebró en el mundo el Fin de Año",
+   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOck9XSXlMdkxmVTZHQ0dkSmZnWno1ZUd0YTFRb0JpWE94aUtfX0szU3dIalNWZFZoWGs2UFhCT0JLc18tQzJUTVhvMlRkVGJ5aUVWZy1QMVlDYmVkRWI2X21DVnMxdTFqS1pEdG96djdmTm05WXl5SU5IUXpobVNybUxwNE1wbkplNVlaUHJ4V2dnbEU?oc=5",
+   "medio": "Diario AS",
+   "fecha": "2027-01-01T12:56:46+00:00",
+   "imagen": "https://img.asmedia.epimg.net/resizer/v2/WBCIO52IVVFQFCOFXVNUSIE34A.jpg?auth=ad1302cb99d63ff27cc84f77dbb8d84792381259911ec4fa1825badb4112f850&width=1472&height=828&focal=3523%2C3613"
+  },
+  {
+   "titulo": "Así celebró el mundo el Año Nuevo 2027: los videos de Sídney, Dubái, Londres, Río y Nueva York",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYzAtODFkLUx4Rm0wQ1lmN2ZEUDdMVXFueEpWRHZRRTVzazZqQ1lPdV90MHlHUFdyMlRrMlk2a3dmM0hIaHlUWmJRVDlXV1VFWkIyeVBPVldDLV9VQWlaVGwxanRnOEpfVFRXUWc3d2Q4RGlrSkhXNDFXM3J4dG9lNWpZeXlGUEVkUkhWOEhzRk91TS1lOEtNZDdjOGs?oc=5",
+   "medio": "Revista Mercado",
+   "fecha": "2027-01-01T12:43:23+00:00",
+   "imagen": "https://revistamercado.do/wp-content/uploads/2027/01/ano-nuevo-2027-sidney-fuegos-artificiales.jpg"
+  },
+  {
+   "titulo": "Cubanos cumplen 68 años de revolución tras el ataque de EE.UU.",
+   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oSFlnUm1MMXdDazhIaUg3NVVJTTRMMXV4UkFzMjRWT2ppNTZGZHJ2Uk1DVEVObGd3SnhGMDlsRHkwR3JSUUZBYnJuMnlKQ2xRTGd0QklhWnNfNENy0gFiQVVfeXFMTkZXaUZVcmFwLW1YTmtvTzhhNUJ6NC1XR0xfUkdyanBhZ3B5S25JclFtSVQxYzR1TVA1WXNPaE9uNkVFaXB5VnZROGwteHFtQ3ZvR3lPbVZwZG9Id21VelZ0OUE?oc=5",
+   "medio": "BBC",
+   "fecha": "2027-01-01T12:42:41+00:00",
+   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/09f2/live/29bd6e10-05b0-11f2-b03f-5522e3439497.jpg"
+  },
+  {
+   "titulo": "Ciudades más peligrosas del mundo en 2027: el ranking de Numbeo y en qué puesto está Santo Domingo",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUd4Rnhqcmt1VUlMOVlld0g2S1dpaEk4a1lobkQ1Ykx6SlgwbGY3MDI3RVJHUFNVRTdFSHh1TUhIeFNpSE1mMzAyemJROEhDVkE3UTdOaUdRRzBVU01NM2xnNFN1d3IzUF9kMHNsdDhrNXhIQzFNZWtpbHNvWnp3QWpsOHVYYWw1b2ZVWU9NWFUtRnhDNENpUmR1YnZEWExsRk9mR3ZvVDJDSTc3RnRzbElPUXgyUVBzWFE?oc=5",
+   "medio": "Revista Mercado",
+   "fecha": "2027-01-01T12:38:23+00:00",
+   "imagen": "https://revistamercado.do/wp-content/uploads/2027/01/ciudades-mas-peligrosas-mundo-2027-caracas-petare.jpg"
+  },
+  {
+   "titulo": "53 procesos de diálogo buscan restablecer la paz en el mundo",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY1FfWE9zVzN2cE5GSXBHWDlBTlZTdlNHQnBTQlUtYm53VUJpblNqUHgwWF9UWmFPczVXT3pnTlYySEdvSmJmY0lQcU83TkxXT3REYW5OMjE2M3ptSExUV2p2Z08yVVdHNVREdkpCN1c5UENyaXN3QzRNeHlsUWQ0dmlac21tdU1feGg4SFZjcWJ5WmE4NUhTQTFxLW1ldWVSRDR2ZHNDU3VPYVp3dEVOS3JPdW9WV2c?oc=5",
+   "medio": "Vatican News",
+   "fecha": "2027-01-01T12:38:15+00:00",
+   "imagen": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/monumento-da-paz-na-cidade-do-luenaaem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.1500.844.jpeg"
+  },
+  {
+   "titulo": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
+   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1ZTFsUmZnbW1DSzlNUWp5NnpYODYzSlF5eGkxM0ZLQVg0MmZsTHpMVHR6bGkxVC1MY2dlRkNhZlRTdlU0SWlyeW1jRHM1bXFLOURVdlM3ZUZYSkF00gFiQVVfeXFMTkV4emg5QWt6TlI0UTFzZzV1aDZwWDl2OWlIaWFyQWg2YXZ4Nml6NUpUNnNfMXo1S29kUDBWWGlpZ1VNN2MxbkpTVmFVY3lRQjByYloxRkJRUjd0WlBVOV9qMWc?oc=5",
+   "medio": "BBC",
+   "fecha": "2027-01-01T12:36:45+00:00",
+   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/8518/live/eb05f590-05c1-11f2-a0fd-d55129ceb920.jpg"
+  },
+  {
+   "titulo": "Mira los videos más vistos de 2026 en el canal de YouTube de BBC Mundo",
+   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXa0s4aUdqcHZRWEZqVHB0UGVTSXR5enF3Sk5lcmFQMUJlV1k0Yy1HMmFmNTNjVG5XTHhzRGo4T0tjcjc2RHJUN3RRcG9ZZFRSblBSdUo2VzFFTzFV0gFiQVVfeXFMUGZrandUN0wwM1AyWmFpVU1sN0dVaEVYT28zU3gtTHktdTBwMnRqaVhQS2lpX0dMV2REcFZYdGFmTjB6MkNyYUhOVTVlZEx0WUcyRlUtZUpXMTR1Vk1sNjRZdEE?oc=5",
+   "medio": "BBC",
+   "fecha": "2027-01-01T12:36:45+00:00",
+   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/598f/live/acb77860-0470-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "titulo": "Temas del día de EFE Internacional del viernes 1 de enero (12:00 GMT)",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdGE1NTdJcDVhUGdLNG9ZdVB1UENNS2oyVWdzM0oxTWduYzdBbWk4TzR1OEc1Z1BpeE5WNG5GcnFhOHFiLUJhSFl1WkNfZXQyRkI2ZDg3TnBLQWwtRFljNXZ3aXZMNXFlbFQ0X3Bhc0s4N0luZ2NiLTdueW5YdG9veXUyZ1hfcFJ1ZURZN1g1WEhqODFlOFM4ajhiamlKbTBUR3BsV2pQOG1kbXFkLUFNRjByVW9VcVNMdzdZ0gHWAUFVX3lxTE95UFp1bmhSM3pSV0R2MldvSGNlSlBBSmpUdGNoNzRSWERSd3YwQkFFaDZ0cnBSREhNWkNSalVJUm9VOVNyVVRLeEpRMGt4aFRlNFdfT2ttTWYwc2JudWJRQ0FwTmJhM1ZKeUtDdWNOZlhvS1Y2dHJNdzY2M080NlYzV1dOMEZyNVdkMHVLRnEzVzAwVlAwOExMYUVxOTF6aVVyQVRWX1E3ZU5jSjM1YlZ3OFhsUTlVRkRZWEZDSDlNcVV6STJIcFotNmdWRlFHM1gyNEhMbnc?oc=5",
+   "medio": "Infobae",
+   "fecha": "2027-01-01T12:17:00+00:00",
+   "imagen": "https://www.infobae.com/assets/images/logos/fallback-promo-image-1200x630.png"
+  },
+  {
+   "titulo": "El presidente Luis Abinader iniciará el 2027 con una agenda internacional que contempla tres viajes oficiales a Brasil, Ecuador y Panamá durante enero, como parte de sus compromisos diplomáticos y de participación en espacios de diálogo regional. Así lo",
+   "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sQjBPdjI0MUp2d2p5VUxPcXkxQVhKYURJT2FTSDZTN29fZHM0eGs0ZzhpbnZRWmVjeldXelpDd2o4X0hPQ2pJSThUaVJsU0RsRXc?oc=5",
+   "medio": "Instagram",
+   "fecha": "2027-01-01T12:01:47+00:00",
+   "imagen": "https://scontent-ord5-2.cdninstagram.com/v/t39.30808-6/991400380_1196604896351768_6210253914974446866_n.jpg?stp=c216.0.648.648a_dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=3yuMYY4IZ2oQ7kNvwFlMifO&_nc_oc=Adpru_eUMgREeb8xvFsSO3IJHDaiaTblcjTKYJjyLlHZFqwB1knacm6Ncuo-XkVR2t4&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=W0zxzUGNqIcHthPyWx4Wnw&_nc_ss=7970f&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYcoFWz38rHBjNkjLqS-9EHACytynztCj94TmvCh4TMzA&oe=6B3DD875"
+  },
+  {
+   "titulo": "Cómo la arquitectura moldea a Oslo como capital mundial de la paz",
+   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzRlJZU0ZkUHhDU3JLaEtfWDEwcjh4azFQZ2ZYMW9jRGxoM0J5Qkp5U2ZGNHhFT0lYSjJ0V051NTZLU3ZENnpMejdSVVI0aUE3NUxaOXotZk1TYmR20gFiQVVfeXFMT2t3T294TDJvZTZwUmUzeVlUYjFfTW94WjM1RWZUSk9HcFhhdnM0SExqZll3azlZb2ZpWjJRVnZhSXYxN25WVkpMVnRkMUlSY2I3a3RtOWVRVk9SU1NlZ1g3T0E?oc=5",
+   "medio": "BBC",
+   "fecha": "2027-01-01T11:47:05+00:00",
+   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/fac9/live/3a74a5e0-0473-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "titulo": "Celebraciones de Año Nuevo en todo el mundo",
+   "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYVJUM1ZBS3ZEa2NZTEVCcGpPSVF1bmN2UEVLNXFxVG1nc3JyZG1rOGFFa1EwejJSU0wwVHVaRlFUc2g5Ri15N2J2eFBwZFRabHBJV2lzbTJlRGRLYlh5ZWxGbkV3Y1NYNGppU3RhSFUyNDZiQ1FqaUpaS2wzNTBzcXdR?oc=5",
+   "medio": "Yahoo",
+   "fecha": "2027-01-01T11:25:16+00:00",
+   "imagen": "https://s.yimg.com/lo/mysterio/api/5c05524809c364fa529c3e83cdafb4fb5a8d503f19070a9d1d98fb53d3c80837/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fcnn_espanol_articles_421%2F4aea5a05905b137bc7b942fc16d718ed.jpg"
+  },
+  {
+   "titulo": "China amenaza con represalias por el veto de EEUU a sus coches: baterías, minerales y tierras raras",
+   "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NMmVUQmVPUzVBUElLMGMwZE9hakF2bFBoYzZiY2FpMFd2eHR2X2wxVUpYZnlHMk1fTWNMU25IbFdhVXh3S1MwX3ZEQlVKdTNxUFdFU1ljdThWWVBXandDT3hpYmVmZlplaDRXMFBrNFhfRUxjdzhZWU8tOS3SAXxBVV95cUxQS3NxcmYtdDh0QTJTOS0ySldEc2lPcEJKZ1JCeDhUNWVjcm00U2k2UEtUb3Y4NGcwX3ZXWXMwbTJub0NocFo2NTlfWjBhZ21ISEhvb1VfbXdUQURrVEZ3ei1mUmpLQnZQNWh4VGFVaW0zSmZEUkprdVdrZTlk?oc=5",
+   "medio": "El Mundo",
+   "fecha": "2027-01-01T11:24:29+00:00",
+   "imagen": "https://e01-phantom-elmundo.uecdn.es/0b6abf2c1c77ce1eb23a2155951d070a/resize/1200/f/webp/assets/multimedia/imagenes/2027/01/01/17988018965625.jpg"
+  },
+  {
+   "titulo": "Primera generación sin tabaco en el Reino Unido: prohibió la venta de cigarrillos a los nacidos desde 2009",
+   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVXlJTi1RYVdQWkIxaXE3ZTU4ZFJDaXVXeWtPZjdfT0FZWVVOb0pzcjJsWnA5Yy0tTElwQUFCXzJ5WTNvS2xDMlpUUW9JTERuRl9BSHludUpiZzJJVTdhVnVDbFF2cVZIY0pkcG8wYWpWamZKUG5zUV9MSHZwbm9kLXFBckplWG5aT2hRdGVIOFN6Rk0tcW14NXhiNDVRWGhrYXRXeGRrVVpDUGVSaG1vWm1tWk9NdVozV3ZLelpTTkQyQWJOejdwNS1fT1lNM0t6cXg4R1M4Q0x2RVRSYTdpam1XblJ4dFluYWUw0gGGAkFVX3lxTE9CVVQ1TU5kbFNRSE9SNDV6YWNHUGVrRzRxUXl0TG9oUWR5UVZXeVZqbWZJZ0hlWThtUWFwZlY4NGVnSWtYcmJPekxGM3NXNlNPcXlKcHdxdFpQSklMcDV6R0lrclJKdE1SMFdQQTBHcUVuNjhJWFAyMVFhWU5EaTNFTV9acC1lbUQ4aGF4NHFHMW5pY2RORUN1dVJaNFhUekI4TFlaaXBuMmthdDJybFpTSUI4TE5qeWJ4VlJfRnd1QTVYc2dQWkc1bnNaV0dkbWR2VnU3aVhRWndjazhHbHJVVjVqa2Y4bWNBRjFCU3lPbTE2dERtRzhUdG1pR2dtMktSLV9mcVE?oc=5",
+   "medio": "Infobae",
+   "fecha": "2027-01-01T11:12:00+00:00",
+   "imagen": "https://www.infobae.com/resizer/v2/QGAGICHMIRCG5GLGSXAAKDCRX4.jpg?auth=711d7ba802d64289d70df866592dbe4a3e4a332817849d6944bba5a8dd6af3a5&smart=true&width=1024&height=512&quality=85"
+  },
+  {
+   "titulo": "El papa pide en su mensaje de Año Nuevo paz y salvación en un mundo dominado por el “culto al poder”",
+   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQUJvbS1XU2VOU2R3bmg1UUlkNTVnWnJUY3Q4SXZnRVZrWDRsUnVORVFMWUNFM05vR1hGWUhPU2FFWTRqUVBWUHB1Y0RheENJUnVQYk5NT1lta0laY2lJV1hfOUhyWGRRQnpzS3FxRHNwUVNfa1FDMi1jRGloUU5wR0ljVF9YUHJxemF4b3RnYV9DUl9QNzNoTFV3NmN6WmNHMHpWM1BJMnRuckQ5dzBjLWxtWVcwVnFaQ1R2Q2x5bjU4OUxRekp6V0tsT0pDeWJ2bi11MzNB?oc=5",
+   "medio": "Chicago Tribune",
+   "fecha": "2027-01-01T10:32:44+00:00",
+   "imagen": "https://www.chicagotribune.com/wp-content/uploads/2027/01/VATICANO-A209O_NUEVO_86893.jpg?w=5107&#038;h=3405"
+  },
+  {
+   "titulo": "Fase previa del Torneo Internacional",
+   "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdU9kOV9OOUw3X3c1aldxeWhReUE2MTRORzBzUzRlMkhLT0tVTTdDWjMwejYtZmZiZ0Zrc2MzdFJieWVMOWFsdmN1SlhfOVZEcVp2S3BVSlEwX2pkU2N1YUVmbnpIRlEySllCdWgwZ0wyT3htZ2xoRm84YVFfa3R5WVJjMFdzM21iNlE1cTF2d2E?oc=5",
+   "medio": "Real Sociedad",
+   "fecha": "2027-01-01T10:31:09+00:00",
+   "imagen": "https://cdn.realsociedad.eus//Uploads/contenidos/thumbs/_0_dscf0600_338_.jpg?v=959164338"
+  },
+  {
+   "titulo": "Rybakina: \"Convertirme en número 1 del mundo era uno de mis grandes objetivos, pero para mí los Grand Slams siempre han sido muy especiales\"",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSEhkbUhocVloQjJpc3FjX2tQQ3dDT2drMFJvZTVUV1ByQ2JoSE1RNFFiQ0NwUEE1bkhaRElvZFNkOWRFdHBHSkk2TzhOdzFBY1RRcGxwcTUxZWtjaDIyRzVfcWNKTmE1VHlWWGJvdGlINWZXaGFpc2kyRzhKYXNDcmh4Mm94dC160gGWAUFVX3lxTE9CUEFXdWxQbXJEWldyUXk0LXZIcTFmTmNONVVaeUZneFZLS2xhcVRFb3l4dW14OGNsTy15d01Qb01ySnFSYWVyZ09YTDFTWDMwYlVyZU12Z0l3ZnNtbjloQmpjaTVZQVZOYy1jYzZiOVFuSFAwNTUtRnVpM1NTM20xZmRhZFZlb216MWVhaE51dE95RTlvZw?oc=5",
+   "medio": "Mundo Deportivo",
+   "fecha": "2027-01-01T10:02:26+00:00",
+   "imagen": "https://imagenes2.mundodeportivo.com/files/article_main_microformat/files/fp/uploads/2026/12/30/6b34c226890da.r_d.648-863-9002.jpeg"
+  },
+  {
+   "titulo": "Panorama Internacional: Las bombas de Donald Trump no solo golpean en Cuba",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd1ZiSTdmSS16aC1qS0t0NC1WTFJDUlJoNzU3WE51eW5pT2NtTjNvOFU1YW1qTzhPRUtJVU1YdTg0cmVEQ3RZS0F2dmVZdkY3MnFqVnNJb2d6S2JqLWdBQUI3U2RrWDFhVnRDOXBxMXRtcVlzN05kcFZpZGtmUDFJLVlWRFpIcDl2X1JKQnpMdWhza2FsMlZLaGpQV0FmRE9jbDlqcWVCekY4dkE?oc=5",
+   "medio": "Clarin.com",
+   "fecha": "2027-01-01T09:00:00+00:00",
+   "imagen": "https://www.clarin.com/img/2026/12/28/Py0ckDO6N_2000x1500__1.jpg"
+  },
+  {
+   "titulo": "Las muertes que marcaron el 2026 en el mundo del espectáculo, las finanzas y la política",
+   "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbmpvckIxM2RTMDh1cmdRX0V3WWdzajlIdUxsYlF4aExqODRvZlNTdk16ZWhCRGZHdFJ4WXBRMks3dGRwSlBSQmY4bUVHWTE0WldWQlVZVHl2UExJaUo0Z3FlOTV5NDc5RlA0NURJWkxPOFlFSmM5U012ckhpTnFDYklHOGZSZWlGSjRVd2p6V2JsRld4QVBacWhOekZ6VnJHWGJndU5uenQxRmg2X2h2M3dqaGlpRGhkaFczTmRCNUROdjI5VE5XMzJQVmNRdHF6djJWZFFLNjYxT0lmWVY4bkxleGcyMV9qZEVWSVZkdzdFOFRPeWNvQzlLZVlVTmhZS3JDaw?oc=5",
+   "medio": "Telemundo",
+   "fecha": "2027-01-01T08:52:00+00:00",
+   "imagen": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/telemundocms/MPX/image/NBCU_Telemundo/124/863/50601089695-1080pnbcstations.jpg"
   },
   {
    "titulo": "2026, el año que sacudió los cimientos de América Latina",
@@ -81,34 +389,6 @@
    "imagen": "https://e01-phantom-elmundo.uecdn.es/ebdd74b0b311ad6775ac4521e686a3b9/f/webp/assets/multimedia/imagenes/2026/12/26/17982855626451.jpg"
   },
   {
-   "titulo": "La Ópera en el Mundo ÓA 291",
-   "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE81QUhQVTJjV3RnYzNKVGdZdE9BWHl4YWdWWGtRbjMwMjZXbHNXSFgxZU1fcHlUbWFaT0VLZDBGQ1J4cjhOTWNTam5lNDl0SzZZeUZ5Z0d3RzVyaG1GTERpaC1pdGkzSDBOcG5UMGNpWUdtdw?oc=5",
-   "medio": "Ópera Actual",
-   "fecha": "2027-01-01T07:58:32+00:00",
-   "imagen": "https://www.operaactual.com/wp-content/uploads/2026/12/Venecia-Butterfly-Rigola-Michele-Crosera-operaactual.jpg"
-  },
-  {
-   "titulo": "Así recibieron el 2027 algunas ciudades del mundo: imágenes de las celebraciones de Año Nuevo",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRWRocDhKTjZZdVNuLUZlVnkzUm9vYzBPOTZRS3Y2T0JvbjBwYm1tQVJWT20wSENsZHU5YzNCSzBrbEZON25XaXdhMDRDNUVoeGxFZTk1dlA1VFZqaFRXbTJJTFdUcFRtNzFSNXZuenhJNGVZeEppSFNVcDd6TXJJRmlPVmNPTE0zaXBFaGFQZEMzTGFvMUJ4M3Z0dXptejMzU2hOMEdOQUZ5Y2l5SVYxNE41emk2NWNUeGNqY3hGN3FLR09hcnlGdVNob9IB0AFBVV95cUxOVW8ySG9uS1FKZUpFRUhOcXFvUEJJdmg1cFZ3QzZsVGhiMkVVUHlkQ0s2X2FueUxjZGRFZ1ROR1FUWVczS1ZOTDkyakZyNHFTNnA1SE1WTFlFa19OVnQtVjRncWcwNlp6RFBNbHNmck9vSGR0SEpORjF3czRvd19FbTVSSTZtc2ZodnVTRW1qdTllNVg1X3BzcVVXdTNaTWpqM3ZNN3ljT2RobTlzSjk0d016a1FXa2NUZnhuNDhOT05HU21RczB6QVhqNWwtQk9L?oc=5",
-   "medio": "El Tiempo",
-   "fecha": "2027-01-01T07:56:41+00:00",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b374db528f64.r_d.625-656-10000.jpeg"
-  },
-  {
-   "titulo": "Mira los videos más vistos de 2026 en el canal de YouTube de BBC Mundo",
-   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVDg4c08teEhRLWRKNVpIWEpTRUZFcW1YMmFDcy1UcWpyRWZYdzlQeXp3WWpLck1SM2lSZmlaYW1HZ19ONVdEMTY3Q1VjY0Z2SVZqc1dhcm1uNm9IRVhpTmRJYVp2Q284YkxOc0dmOFViRU1FdEg4MUhCeUk5VkJnLTRGcw?oc=5",
-   "medio": "Yahoo",
-   "fecha": "2027-01-01T07:31:00+00:00",
-   "imagen": "https://s.yimg.com/lo/mysterio/api/dbb1c4c05b503f4a6a569b4949bb155f707101ca4d3345eb486c1669006c0d6f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fbbc_news_mundo_254%2F901ad967574b311f5b0e5d12ff7b73e6.jpg"
-  },
-  {
-   "titulo": "El mundo da la bienvenida a 2027 con fuegos artificiales y esperanzas de paz",
-   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQODhDUXVBaEV3eTBKSHFqZXFqRHBFVlA0S1dIcURLaWdpNi1FQjV0YXZDRERYOUx1UGlvRUZXQlJKa0NQUlpHZHFpQW5MWXBCdVRxTmtyVl9CeEFkUWtVa2xBNE53d2FlWHFMU2luUXpoRzM0dUhtRXltTF8xZkI4bWpxcWszYndSUkU4TllCVU1aazA?oc=5",
-   "medio": "Yahoo",
-   "fecha": "2027-01-01T07:25:00+00:00",
-   "imagen": "https://s.yimg.com/lo/mysterio/api/2a38793e8564c6143900e9826a4f212384ac11ede78c533585c803e12e7bdf63/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Freuters.com%2Fdfffcf7b5fe2a580cc33f2051fe51884.jpg_up.jpg"
-  },
-  {
    "titulo": "Trump asegura que los Castro se irán de Cuba y Raúl reaparece en el Granma",
    "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaElVYTlSeXEtZ3ZXdWp0QVBjblg3VGNmdzIyemZKeHJ1RS1sNnJQYkxSbVRnNFZMSjlFNmE1VDVLdGdhYmd5ZmFzazdMMndPZG9GekxUS0hJVklGQzd3bGZMdENrNlpXN3hBd09OOFk5Sk16V1UyR1FUTFhMbTRLODZ6WdIBgwFBVV95cUxQM0paUEFpWWhMNm4xVnBmZVF6Mkd6SVNsRWt2cGNFMnRRUUduWXpUbGxza2tMRE82bkV5TnF5ZTlUMWwydGhJQmNjYlNtVjE5UGFWZUNnNzNrblBibW1LSFp2anZSdzdLSUN4VGVQSmlLUDhzNmhKYWxmUUxTQUkyX0VXQQ?oc=5",
    "medio": "El Mundo",
@@ -116,25 +396,18 @@
    "imagen": "https://e01-phantom-elmundo.uecdn.es/6725806811369dc7a37c71a76cd71953/resize/1200/f/webp/assets/multimedia/imagenes/2027/01/01/17987881594355.jpg"
   },
   {
-   "titulo": "«La memoria se divide para crear el mundo de los antepasados»: Un vistazo a las celebraciones Guede en Haití",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOVU2cUlKSk5RbDVRc3BPdHMyYUtxVG5YaFlFenNXZXRLbmhHWVNZT0psT1NCMC1SS3RqQzFZaTNRUDQ5WEVHV0pTdkNDZm50VjVmVUpxZnR1Y1JQSzZUUGdmaVBhSjB0M3luV0x1RXJ4N2pyNlRYZmpYMDV4YVBBQXg3bmw5WjQyWUJmRXhDNzhPMjRGSFFUb1V0dTF1S1Rfc0NHa1dIOHBsbWVlXzlBbTBrZDViVXdlMHJMaGtWTHdTekVPX292LWx2ZWRuUGRnb1hTU2w1Q09CMzlUY3c?oc=5",
-   "medio": "Global Voices en Español",
-   "fecha": "2027-01-01T06:04:56+00:00",
-   "imagen": "https://globalvoices.org/wp-content/uploads/2026/12/3-800x450.jpg"
+   "titulo": "Las mejores fotos de los festejos de Año Nuevo en el mundo",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMU1BV1VIT1dpUHpzS0Z4Wkl2eW1namlHb1ZlN0p1T0FOUmhNbTEtaWlnbTdvM1BnSWVUZm9fMG1yY1NieGs4WFVMYW9wR1JGaHRtbmljZk9kSkFLQ2tuMXpJVjUxRFlNaXc5TmtYNlF6YnR4V3BPUkNHRFFSOFlTTjRwaXhQV0t2TFA1bFJ6ZTlZZTRHWk1GN1FrN2ZOY3BlRGfSAbwBQVVfeXFMUFZreHpqbVpfTEpPa3B0WTVtdWsyOFV5WGhBOFZQa0x2eklmWjlZYlRjR0tfbXp5VVYtRnZYOW9XSUxZRU9NdXl5WlQxQ0lnaUhUSlBYQ3dYNU1CV2pwU1hxeXdCdjEzenpxSWdEUVJnaVZIT3VmNGY3WGtkc2xzR3FNbkNGa3d3VzNaYkhZc0ljUDJkUEdwTUlteG1Yek9EXzNEY0FTX01ZUnRjUjZLRFBPMXNFY045VFZTSS0?oc=5",
+   "medio": "Infobae",
+   "fecha": "2027-01-01T06:34:00+00:00",
+   "imagen": "https://www.infobae.com/resizer/v2/TIDTVD5K2BFR3HECHDBQFFWEOE.JPG?auth=5fd091bacb2b092e42dc3d549f8d8d74cf3d0b8bee16d63efd03d938adeac14a&smart=true&width=1024&height=512&quality=85"
   },
   {
-   "titulo": "¿Qué es ser el número 1 del mundo en un deporte?: Carlos Alcaraz, Maya Becerra y más contestan",
-   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMDlfVGsxTmVYNEJjOG9yTGlnY3NOSDNwNWh2aDF2WWh5eFVkV2liZUs1ajhES3poME5DNm01Y2xSX0VtNUVJTk1LVFFfMnJRTm9oYllSd2JDeEJYTmFJR3lFQ0xCUnBUSEhFQnZRYVlYSVFlZVlla3VaR1lGbUxtcXhoUQ?oc=5",
-   "medio": "Olympics",
+   "titulo": "«Tercero del mundo»: las calificaciones del presidente Tebboune",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU3hqN0JjVWM3V21YQUdYVVNfRWdsZFBzRDBQZi02cjA0U1dJQzh5VEdhcVZKRkViNnhhMDE1SDlJYjVnZ3JmOE9OTXczTGxCMEZHcWZKZmJZa0MwSE1RaTdaSkFaUC1qZjRhNE5UVG04U0x3TkpwalZiaExQQ2ktbVpzSXFYaEJyeWFISFNlUWstd2dwS3Q0QkVoUkRjdXhyNW93Y05OWW9zUzZZbHloa2d5cVpRMnRO?oc=5",
+   "medio": "Le360 - Le média des actualités du Maroc",
    "fecha": "2027-01-01T06:00:00+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Últimos acontecimientos: el mundo despide 2026 y recibe 2027",
-   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEhISkhpaTFYdGZzaG9wYTE5X29rekNwbFZMNWZLUEJFUG9PeWJWc3ROVVlGTUZHUk1VV0hVelJUT0RhckFNc1NxajlnR21wMi1neGVfUGtqQUhfRDJqYkR6RFlaN3g0RS1MS0pXX2VocnlDcEdiX2x4cUFEbUt2RDV0TzZGR2l2OTF3Q2p0X0drRUFwcW5pNkFkMmkxc2VKejY2MUFNZVRyVTh3dXpnVk5neTB6N0du?oc=5",
-   "medio": "France 24",
-   "fecha": "2027-01-01T05:18:11+00:00",
-   "imagen": null
+   "imagen": "https://es.le360.ma/resizer/v2/FXI6W7XN7NAKFFJUAUEFT7SHTQ.png?auth=c5f129d766acc6ceea189f5e7327bc9881e84a18f488dbd8cb3751c5631c788f&smart=true&width=1200&height=630"
   },
   {
    "titulo": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
@@ -144,284 +417,11 @@
    "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/9e6f/live/aa1fb540-051a-11f2-8c99-63d4bb1b0bbe.jpg"
   },
   {
-   "titulo": "Apocalipsis tóxico",
-   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5ajdFRmRrbFNyYUd2c1gzM2c5Sndja2tkOWNkVHdKaHVWVzdMUmtxbmR5WXg2elVaTW9NNnZ0SWxPaUxiUGI5ZUxXU3lZOGhUdlhhdXRUWkc0alpEMFN4WFRrblN0VFFEbkgyLUcxSQ?oc=5",
-   "medio": "Revista Mundo Diners",
-   "fecha": "2027-01-01T05:02:00+00:00",
-   "imagen": "https://revistamundodiners.com/wp-content/uploads/2026/12/apocalipsis-toxico.jpg"
-  },
-  {
-   "titulo": "2027, el año en que las urnas pueden redibujar Europa y el mundo",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOU1pU1g2QVlpVzlnbWswcGUwUEZNZ1ZTbFFfZlBMbWZFUVF5XzFqZUswOEEyVEh2WFpIZF9EZUNFMEtBTDBTUlRVMnJqUVFLUktRenJ4d2FKM3AxRjRzcjV3RTdLVDg5bEM2UG8yY0dTR3lIc2Vra25UNWF2MWFDTm5oTU56OHRYemRpdVRfTk9wXy1BVzFBTjM1Ry0ySFU?oc=5",
-   "medio": "Euronews.com",
-   "fecha": "2027-01-01T05:00:10+00:00",
-   "imagen": "https://images.euronews.com/articles/stories/10/04/97/77/1200x675_cmsv2_3660670b-0db8-5254-96f8-dbac3951c2a5-10049777.jpg"
-  },
-  {
-   "titulo": "El sonido del stradivarius que conquistó al mundo",
-   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUEM4bi1ZbFBjV2RHR3h6UGFwcGZTY2pDQ2hSR3JGS0JpUHh4cHVOaENxb1E3VTB6U19LMXFiX3pvY2M5QVBXMnpSUU8ySDM5R1VhMlBVVkR3UlpRX2NxU1BkSVdvX1R1ZXl6VXUtVnEwbUNYc08zTlBhVWlDMlgxblE2RmxjLWd3RWUwTm1ScG81akU?oc=5",
-   "medio": "Revista Mundo Diners",
-   "fecha": "2027-01-01T05:00:00+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Los muchos “peros” del Lucas Museum",
-   "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DMVdyRTg1WUNGeXd3UTJiVXJHdURMeHJiQ2c2T2RodzFOb3NOYmJEbVJxTnZnenpzSjRqSUZHc3FPMThmMFV5NnBqOHVSTk5tZS1PaVptQUtFbTNxR01zZlVvVEpjT2xJMDk4blBESUFLb0tNdl9GWGJUaXI?oc=5",
-   "medio": "Revista Mundo Diners",
-   "fecha": "2027-01-01T05:00:00+00:00",
-   "imagen": "https://revistamundodiners.com/wp-content/uploads/2026/12/museos-Lucas-art.jpg"
-  },
-  {
-   "titulo": "¿Cuánta IA hay en los libros más vendidos?",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPenVDRHltMXdTbFMzSUxRVGFuMnFBVjVHTi1yMmIzaFFuSGVmb2ZXNi11ekhJUVhDczRaeEFBTnNtUkRxZGhjZUxoZDdSRGVMczRDaExncHlrN3RFb1F3VnZ0aDFkYUdGNTF0ZHhPQ0dfVHk2MTMtNi11TFdXdlZ5Z3BpRXJZSWwyVHltLS04RzBYZVF0Uko5MQ?oc=5",
-   "medio": "Revista Mundo Diners",
-   "fecha": "2027-01-01T05:00:00+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "El poderoso tinte negro de Campeche",
-   "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQjdJTi1mMkdhRWxMM1paZWFlNWJPUG1fX1BpNDVGaEJUM2Y0NmRYUWNseGsyYWc2XzZLZ3YwWkw4RlNqU1RYOW9jR1BGcmVnLWZ3czEyVy1WN1IzbllRSXZYdHVSekplMFQzSS1iemxUOFhqSmY4VTVRbG9vNlBkMGtn?oc=5",
-   "medio": "Revista Mundo Diners",
-   "fecha": "2027-01-01T05:00:00+00:00",
-   "imagen": "https://revistamundodiners.com/wp-content/uploads/2026/12/campeche-flor.jpg"
-  },
-  {
-   "titulo": "El dilema creativo de las dinastías del cine",
-   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYkhCUzhTS25ZMjFmRnJEaTN1NU8xSkN2bE9HUXQ3RnN3NElGdC1rS0Jkci1mZFlVOE8zcXpSanBFem1MQ0g0TVN6LVo5dDJXNEw2NzRpS3BnanhGQUJROWJfMU1aLVFoYU9MQVBGcUNNdkZ5d1F5RFRpOVdHRjFfMU5lQQ?oc=5",
-   "medio": "Revista Mundo Diners",
-   "fecha": "2027-01-01T05:00:00+00:00",
-   "imagen": "https://revistamundodiners.com/wp-content/uploads/2026/12/dinastia-cine-coppola.jpg"
-  },
-  {
-   "titulo": "La mayor catástrofe demográfica de nuestra historia",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWDBYaF9vRGQ1T1Y5WE5LNWc5RUV5TUI5N01iOThfRXA1bE9KN0hGYVpuTmdpLXg0RzZvRml0YUs5Qi1Lelp6QzNiUktrTzcyS2VDTE5yV1oySzNGckJlUVREZVQxMkhBZTQ3Z0hNMFVCVm5mTlpJek5jRGxDWjZmQ0xGT3BVTVlQUE5SZENxWW1hLS02bndXaDdHcmY5M1E?oc=5",
-   "medio": "Revista Mundo Diners",
-   "fecha": "2027-01-01T05:00:00+00:00",
-   "imagen": "https://revistamundodiners.com/wp-content/uploads/2027/01/catastrofe.jpg"
-  },
-  {
-   "titulo": "El mapa cambió de color",
-   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVzVIZWdvZUt4cU1HYW9la01LanJGTG1JdEE1SWNhaE84ME1SWjdVYW91V21CY1d6VnRKeDhIRHVtUzF5MU5xb0FCWjc2ODhzbTNvWmVmcHl2cVZLTDhpYlFQSVFHSjAyZDdzdlNMSXN1UzFtalBfUzlHRm8tSEVlMFU1ZURBS2I4X2pGcDgxWQ?oc=5",
-   "medio": "Revista Mundo Diners",
-   "fecha": "2027-01-01T05:00:00+00:00",
-   "imagen": "https://revistamundodiners.com/wp-content/uploads/2026/12/mapa-europa-espana.jpg"
-  },
-  {
-   "titulo": "Belleza con “K”",
-   "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIbnY4NHM1V0NqVk1KNkc1Z0lsQVI5LVByMG9uSWRMb3pGOTNYNzV1V2gtam1CRTRaSzZNZUIyZ21oRWh4Y1RQSTBlcFpORXhlSzhZdjRWNUwyUGFEMzVkR0k2SjE4bWdfNlZvSnVFcEJJYUpXMEQtYk10MUMyQzQ?oc=5",
-   "medio": "Revista Mundo Diners",
-   "fecha": "2027-01-01T05:00:00+00:00",
-   "imagen": "https://revistamundodiners.com/wp-content/uploads/2026/12/belleza-coreana-k.jpg"
-  },
-  {
-   "titulo": "Alma Guillermoprieto le busca las costuras a la tierra prometida",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY2RBc291cE9UcGEzM182VXFBLTlPcUlWZV9qV1FqTWxnLXVHc0N3TGtZUDNITm0yQV9JSWc5M2k0cVpJMmQzQWZXbTU0bjl1cF81cTFMcWE5Ym1iRkhKMGVtS1J5Q0VidzJfVnNKTjhxNWhtcERhUmhpZWlwZUY4dUZWbW9PWEh1Z3dmZmx3N3BkdmtOYS1pRUxoWkVHM1pXRm93SUFJNGNZN1NpbXM4RjEzdWZ6S1dkUkE?oc=5",
-   "medio": "Revista Mundo Diners",
-   "fecha": "2027-01-01T05:00:00+00:00",
-   "imagen": "https://revistamundodiners.com/wp-content/uploads/2026/12/alma-guillermo-prieto.jpg"
-  },
-  {
-   "titulo": "Varios países del mundo dan la bienvenida a 2027 con fuegos artificiales y espectáculos de luces",
-   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNTRDQzVURzFDdFQyRTRyc3hkQ01WVE05Rmp3cWNwWkJUbmFnSWdsa25LRUlad19DWjhlX25hZHZYQnk0Mnhja0luN2FWeHB4dDgwTFFuNmtIaXNPN0c1eXVkQ0VhRFBzSnR4YjVGUVpuTXlVTVU4ZEo5ak1IZkZkSVpyQkMxMTlIQ3ljMklGSGF2TFZnazV0VHV3TXZzV2g2TkctV1VzMk82NEZHekNzVlp0eHJDYUFncHpJbXdnZEh6QzVxTWVPUjJ1Q1RobUx6ckc3YkVreXVVNjhD?oc=5",
-   "medio": "LatinUS",
-   "fecha": "2027-01-01T04:24:53+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "El papa León XIV llamó a mirar el mundo desde la perspectiva de las personas que sufren y a no ignorar las desigualdades entre ricos y pobres. \n\nDurante su homilía de fin de año, celebrada este jueves 31 de diciembre en la basílica de San Pedro, en el Vaticano, pidió que los pueblos avancen hacia un 2027 marcado por la justicia, la fraternidad y la paz.\n\nDespués de la ceremonia de vísperas, el pontífice visitó el nacimiento instalado en la plaza de San Pedro, donde simuló calentarse las manos en un brasero decorativo y posteriormente saludó a las personas que se reunieron afuera de la basílica para despedir el año.\n\n#PapaLeon #Vaticano #Internacional #SanPedro",
-   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWFVSa01TbERlbHQwejNwdnRSUVdPeU5EYU92dEtOTDk2dXZZaXFMODZpOEprc0ZUNkUwaGQ2cWZGRy1LWHY1TkVkR0VxMFNNZktyNjA2b0JTOHhGdHdpSWVmblVWSUJwN3MzYnh3TEJqQ2ZENWxOTHV0azdwRm0wdENPaTFtWXhvQjY2ak5QWC1hUklzX0N6cFJNVVlFY3ZEYnpoT245NkxTRm9FNXZXQXBab3EyaG1VTWdvNlBqdmtXMS1SZmZqQXgtcnhDNEVma1lHWF9IQTBMNnN2QTA4Q3VlMkRXRmZsRmc?oc=5",
-   "medio": "Facebook",
-   "fecha": "2027-01-01T04:20:12+00:00",
-   "imagen": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/985970382_1683845179894437_4095996733778188476_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=ixBDqAYoWiIQ7kNvwGxym9S&_nc_oc=AdrRXUPIDv4dsnOdW-MbjyqAtPf30hR-6OPzlUXUYZF5ym-K1RnrWMpqdqyJGe4NkVg&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=MrSQtIoFvARZvJPYTI2JrA&_nc_ss=7930f&oh=00_AQZsDOvkL5_7q3xYCOt6uTK5jQQb-ruBEBjpu1USc5jEwg&oe=6B3D4622"
-  },
-  {
-   "titulo": "El mundo se despide de un año difícil y da la bienvenida a 2027",
-   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWlA3ZHNGcXBlXzAycXcxRThKWjloSHE4dDhSRWhZQjY0VXhsQjVnc0NBYkFPa2pVWTZxcWlCc0hZdlFrbkNSWHloOUFNVk5US1dHN1J1YlBKYzc2ZVhXTk1TWEJKVTFTcEN5VFFFMzlNR2Z3OWI2MnZnb1ZiOVdXNUZZVHZsdHdVVHhKWVNqVzVXUjRCSkNGbnZGTWE0N29pVXc?oc=5",
-   "medio": "UnoTV",
-   "fecha": "2027-01-01T04:00:00+00:00",
-   "imagen": "https://cdn.amxinfra.com/unotv/images/2026/12/el-mundo-se-despide-de-un-ano-dificil-y-da-la-bienvenida-a-2027-214912.jpg"
-  },
-  {
-   "titulo": "El mundo recibe el 2027 entre la esperanza y la incertidumbre",
-   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWZEZW1LZTY3TWFVRFdGRU9VdW80YnBsNWhpMm1IQzVaaklWamIxTnVnb3BhbzBZTWQ4cEliYnJFbnVoSG5URlhBN0xZSFJnOURhaUxaRnE4elJraTV2WnVPM0NEbXpLWXd2NEhEVk1TYnhfZHBiZW5FOW9HRlBoV3VIMTNkZG5DNDFFbklSbnlQbVhWRW1CNTNn0gGaAUFVX3lxTFBvYzdRVENWRFRWdDhrTi1uNTIwRHR2cHRLTmZfYkhBWjFXckZiaGJramNvandiZnFMMnBPTVZOd2lrNE96VFNibVR1Nzh0cG1WdHBJaFpqWkVlMUtxZ2FTOTBqejNCYVZkYTdwLTZiRkJkeGx6bU9RUDJtMWx2ZGdLTDhTQmpDMThzMlFQRi1DbDI2ZUVHby1LSnc?oc=5",
-   "medio": "DW.com",
-   "fecha": "2027-01-01T03:45:14+00:00",
-   "imagen": "https://static.dw.com/image/80328855_6.jpg"
-  },
-  {
-   "titulo": "Más Ecuador en el mundo: Nuestra legión brilla con luz propia en Europa e impone respeto en América",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWUpQN2FzTGRROXlwemhUcXZ5YTBJakxyRGswUXQ2TmZIQ00zUFNJZXJZUER2RGpGeVpjdWFNZUdSdkF6Znc4bHk0dXN1N1F2WEFfbElwZHU1TnlHRkFoYzBPdU1qZ3poVWVpcjZBTU9xUHkwbWdqVEFOelhVQTZ3VFBDTVc3SE9Xa3g3YmxpTk1NaU4xUjNpNQ?oc=5",
-   "medio": "Yahoo",
-   "fecha": "2027-01-01T03:30:00+00:00",
-   "imagen": "https://s.yimg.com/lo/mysterio/api/612eaa24b1fb89b7a54b43dd6ba7a0613681fc8b8f589da818bc380bafb69bc3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Ffutbolecuador_316%2F36d4c96ce364c1e0ce6f5c3dd4d373b0.jpg"
-  },
-  {
-   "titulo": "La ONU inicia 2027 con una secretaria general interina por primera vez en 65 años y una crisis de liderazgo",
-   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNLVp3bTZkRG5FLWdnUDJYN3RJdlUwMEMxYkFFLTQwYmxRRmpmVG55bVIzV2MzbnZNeGVMcXhOZjFmZkgyUDlNb1duZmdVTm44dktsZEVKcTRqc0R0N0NGb19nVlZyWlhXOFdMTXJuZm1ueGxWQzJZOFpCcE5UMXo2WTJBTUxLUGdNYkFTSmVSaW4xbE1pdHRkemRHQkZEb19XUVYzUU5MRGl4UzlwR1BiTGJEWnRvT2k0dXlhTE1qVlIwZDZObFNGNm1mclV2YlF3NkRaeGZSc01MZHBTRGRFOEJZOVpYLWU4LUp0ZXN30gGIAkFVX3lxTFBySUd1Ukl6RUNGUTZhWXgtU3djeTlPdmNteUkySkEyMWx5TmtNelR0bTBkWDBNMWFjWF9pM1UtLVZndGtuMUJJOVEzMWExS0tfTGdrMS1DV3QyTkZuX0hPUlRWUjdnMXZUZGpMNFZuWC1RUlcyVFhTemM4MlhURXhTYTJqRld1V1poR3hJNDBQeXVleFRqak5OUHJJdV9ZbTFST0wxaW5GR290R1ctUmxPV0Q3eGlubVFfdnJ6MTFKTnZQUUFCU0ppNDRfejliWmpodDUzMU4yTWhsazFjVE0tWjNsOWhYWU5BS2VjdFg2VXVKU1cxVlNvYl9Tem4tbUhzSzNWNGx4NA?oc=5",
-   "medio": "Infobae",
-   "fecha": "2027-01-01T03:16:00+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Una Serie B con el título soñado de Atlético FC, el mundo de los filiales y el ascenso en mesa de 9 de Octubre",
-   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSXNXS3BhV1A3YXZLQzV4cVpsMEpTcVViY3RJbWhnVWNwdmp2YmU4T1ZCSjdzTzhCN0RPdFhaZmdrOElsaUNQdU1oOVJBUU50VDdNUVFBYTJ0X010TEZla2VzM0Vmb09TdmJHampMcG1Xa0E3UVh1NWVpWTd3cWVScVByZmJwejBlQi1SQkRiR2xSalUtMnlKYkM5M3VpcmE3a0c2OA?oc=5",
-   "medio": "Yahoo",
-   "fecha": "2027-01-01T03:10:00+00:00",
-   "imagen": "https://s.yimg.com/lo/mysterio/api/1d4c23b8275bcbcae1c55f06add667fce4143d317c8c64d80091d40f95bb1737/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Ffutbolecuador_316%2F7cf3c46e0c9c7e0fc3aed53afc3080c8.jpg_up.jpg"
-  },
-  {
-   "titulo": "BBC Mundo en Cuba: “Cómo encontré mi país luego del ataque de EE.UU.”",
-   "enlace": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01UUxHTXI3cnE2cllENzJNTXQxMFFweHlKY1FSdGoxbE8taXFWUzNtUF83OXBjeG5qOWFoQkhCRVo0d1dpbUNMYW0xQjl1OV9jSEpsUl9PRnrSAV5BVV95cUxNamY0RmNVY1lic0hUTVU1U29mY0VsTHgwTU1EM3RlUzZJRUR4TDdPZ3hONXY4eHN6dkwycWJia0I3ZzJvT3hOXzVnZW9Ub0liR25iN3k5eWlaQnBfUkd3?oc=5",
-   "medio": "BBC",
-   "fecha": "2027-01-01T02:58:38+00:00",
-   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/7ca0/live/362dab80-0572-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "titulo": "En imágenes: Millones de personas alrededor del mundo celebran el inicio del Año Nuevo",
-   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNM09KRjBLZ3JkQzhfcWtwbzA0VVgzbE12R1pHZVVWWFBjQW9BTFprLWpSc2NMaXkzOEx1Y2pyWmVOTEFBblBGdTlCZEo5Z2FiVFFfVE9iSGJZR3RMU3ROcnVwdC1ZZTRFNmc2UEtFT1ZsYm5POGxuUFhZVUJ1SDduNnR0RWFqdlM0RHdOeXRuTUZ1MzUtTjBLd1pDZEN2SV93VkxZQjdkZTV6ZlZPWVN1b3lhODN4bmUyNmF5eHU2b3JBM1VXVGxtZUVJU1d2NjBKTm9CWFZ2QmdjbjJDb1Jna0dOQQ?oc=5",
-   "medio": "Telemundo",
-   "fecha": "2027-01-01T02:22:00+00:00",
-   "imagen": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2027-01/AP27001023192080-dd50af.jpg"
-  },
-  {
-   "titulo": "¿Quiénes fueron los campeones del mundo del deporte en 2026?",
-   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYk03TjExRm1DWmZTSjlrWk16SWMtMWRCUHk1My1Xa082QUtUSnFIYlM5UDRZZ0hBeDNvUGpZTURkeFk0ZVBMTVNiMGRqOW5Ca0FsaXNJTjdLV0NGMDJtVjRsaC1TQ0dCT0hBWTZmUkdPTVQ0eFBfaW1aOE81OUNaMC1IaXloNmJYaUpsLW9Wc0M5QVllRFd6dmVTWVY?oc=5",
-   "medio": "TUDN",
-   "fecha": "2027-01-01T01:07:44+00:00",
-   "imagen": "https://www.tudn.com/api/image/og/us/mas-deportes/los-campeones-mas-entranables-del-mundo-del-deporte-en-el-2026"
-  },
-  {
-   "titulo": "Ya comenzó el 2027 en diversas partes del mundo: así lo vivieron",
-   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVUFjWGZaTGQyNmYwa3NtWjVCR3FGS1gtclFPd0xHWVNLZTd5U2lScVQ0aE5LMktkaHl5dmpBbUxDUDRNbS04bW84enczTnByaERhMDhWd0YtSFJhUV9Td0tqc0M5WFQ4aV9nZnk0WG5Ka0FNMG9OWjdSRXUxZnQ1aEc2OWt0a2pIRG1Wc190YkRvdVo4NXdrUDZiZ1ZuWXBN?oc=5",
-   "medio": "CNN en Español",
-   "fecha": "2027-01-01T00:22:19+00:00",
-   "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2312398335-jpg.jpeg?c=16x9&q=w_800,c_fill"
-  },
-  {
-   "titulo": "El Año Nuevo se celebra alrededor del mundo",
-   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ29RSkJSQ2NUMjhkQ29sZzZkSy1SVnVFcnNOdjV2SjF6YXlEbWF5RmNnejhEenJjYVFNX1NDRVBjV2JfMGM0bF9vSDlSSXRoUDZGS1F0OFdwb2VUWlpoR3Q2WlNVOWo4M2dKWGNFNHRTQnRLZS05a1BQR0Q5YVhhajBFQkpLSFg0ZU1v?oc=5",
-   "medio": "CNN en Español",
-   "fecha": "2026-12-31T23:25:00+00:00",
-   "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/diseno-sin-titulo-3-20261231182949952.png?c=16x9&q=w_800,c_fill"
-  },
-  {
-   "titulo": "José Carlos Cueto, corresponsal de BBC Mundo, llegó a Cuba después del ataque de EE.UU.",
-   "enlace": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RSVpWTC1WV2pfSElqazIyZnpnRFNHLWVtcnFNSEVURjFjNllYalBhUHdCcDgyMjBSX0I3RXI0c01NYXRTSjY1NmhiaGp4dDJpclBWTHdib0zSAV5BVV95cUxOSUVYbFgwUUhBa3Z2WThUTnY3Zy1yTS02RnFvRk1JZXpuMVVjZHZ6OFA0M0RBS25HVmFEMmwwWGFtTUthd0x1aUJkd2xzRXBXNlRaampCcHpxWDROdTVB?oc=5",
-   "medio": "BBC",
-   "fecha": "2026-12-31T23:18:38+00:00",
-   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/c1a0/live/0efa1360-0571-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "titulo": "Trump nombra a un embajador interino ante la ONU en plena tensión internacional por el ataque en Cuba",
-   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbncxQkJVek14N0JtQlBxMVhtbHNFMkVXMkJoZ25qMDJ1UjR3Nk1rbEtsQms4MU1BaUJ4MmtlTklRc2JkT2hVNDdrLUxOblFONTRlR29JeE1nZ2Q2cERzWmpDYjVHeE1UMERkeDhNTzFqZG5Zcl83djdWcnJVcm50LWk0eVhGRjYtdEVrd3NLZ1RycjZiUDdfYmZ3WU1XTEJOTWlzSGUwdDFEN1gyZktNYVp4dmxjQW55Z2stTWV3VjB2ZFNtZDBuZVRUMEpNc3hPUENHZ3lR0gHqAUFVX3lxTE10XzRVM1Zoa24zNEQ0SUFLWXlPNGg3M3hwcWhUVjFkWUFNUU1lRGlRQk9EWGtDck5pdTJxT3ZLYkVtSkRWU1BBREUzMGlESE0yVk0zUmJlZ3pWUkkxMl83Y0xfcndVb0dMM1cxYVd4NFk3WUpYeHNRSWUtWVdzbXlGQWpZbWt1OE5HVjAtbURjTVkzUWJhT1RsQjNSQ0s4dThOWWY5TXFTd3N5b2tucGExOGZSS0pES1NFa05xcG9raFpKV1RCT2stclhhMWFTVmxoNC11RldKWjg1MDkzVmJzbElTb1VWODhzUQ?oc=5",
-   "medio": "EL PAÍS",
-   "fecha": "2026-12-31T22:43:53+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Año Nuevo 2027: el mundo celebra entre fuegos artificiales y esperanzas de paz",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOblJVSURaQlMwWkU4YjJ5ak9ZZ293OEM5WlRGanEyYm8zR21vQktDaXdPeXdraFZTVkJOTnMzWldOZGlrM0JYa2tocVA3aTQtWFZfclVsUTllcnZDV2FaU2I2MW9GRUpEYTZYWEozb1RCSnZQcUNDd2ZuQURYRGlnSjZYbUlwbWc2NjhHMmhnYXphbk5TSFNBUUZBREpDS0FqYjZVWFp0MVN2R3JVWDZUSHIwbVJKazI0enhjejZn?oc=5",
-   "medio": "AgroLatam",
-   "fecha": "2026-12-31T22:15:57+00:00",
-   "imagen": "https://www.agrolatam.com/files/image/86/86556/6b36d1f53d580_600_315!.jpg?s=3fac1d880e689808b448d50a30b3cbeb&d=1798772436"
-  },
-  {
-   "titulo": "Ataques mortales, negociaciones estancadas y un régimen desafiante: por qué Trump contempla nuevas acciones militares en Irán",
-   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMnpQcXpBbHk3VlY2RS1yWVVBYWtGVXNJa0pSS0pPWHRvUnRKTkttNkY2V3NZTDA0Y2ozUmRZek4tMXAzNEYwOVJ4ekttY1VfYnZpV2R0SGl1NERpWWp0cWg5djJtOWhWZ3FsdTNKSVVlMkxEcVRoc19iLS1SYmplSEVjeWNySUJMS25Odw?oc=5",
-   "medio": "CNN en Español",
-   "fecha": "2026-12-31T22:13:00+00:00",
-   "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/trumpg20.jpg?c=16x9&q=w_800,c_fill"
-  },
-  {
-   "titulo": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042",
-   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RYXpBa21odGFqNk1WZXRLZmdWYkxvM0N2ZFBuaHJWNXUyUm13OGFaWlpVN1NYcVg4MldnajVFc1d4eE1GcWNRQllDTkFjeTJUbS1VdGFWR1VqU2lQ0gFiQVVfeXFMT2FTX1FNMGpzb0RiZ1hRN0drVTBjWGFDOFhZRi1tdHhhbjVOdWpZQnA4b1JCZFlQNWdzdXAxcVZSZU15RlZJVVcyRV8zTWJ2ZDBGMVh0dmh2YlJXb2I1SWhhdUE?oc=5",
-   "medio": "BBC",
-   "fecha": "2026-12-31T21:40:18+00:00",
-   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg"
-  },
-  {
-   "titulo": "Esto es lo que aprendí de las personas más saludables del mundo, y, probablemente, no es lo que piensas",
-   "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02ZGRQcUx3MjRMaFFHeW90dWlrQVJoV0dQS1U2cmJZekRBcXlXWDdqNXBtU2J5TjV6Um1kUVFKcDNYMkhaQzRMQ3NqeVluNnZqQmFpWmVmdHhLbjd0cUFWaTlqamRLSlRWMTExdWlPSFdNZXFQNTBfM3cwTTZwNDQ?oc=5",
-   "medio": "CNN en Español",
-   "fecha": "2026-12-31T21:39:00+00:00",
-   "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/remo.png?c=16x9&q=w_800,c_fill"
-  },
-  {
-   "titulo": "Año Nuevo 2027 en imágenes: así recibe el mundo el primer día del año",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbWxQZ2lDZHh2QjFYWlkzLVpCYXZndmttMVNHdnFSeEo4M09BT2hCVXdqaG9BSklkZmlzNnpqS05wcnZPT1kxRkJCSUFzTXh4R3FzR2ZxZjZuNW5HQ20tOVp6dnhFcnl5d0k3NWVLQXRoQmxkVVZWc2htWXZHM2JWRVNHaXVuN1paUFY0cVhCUUZ6SGo3eHk3ZHFZOVhOZVd6S3ZsMkM2dnp5UEtKM21iREthWkxpaWcwVnc?oc=5",
-   "medio": "Univision",
-   "fecha": "2026-12-31T21:14:00+00:00",
-   "imagen": "https://www.univision.com/api/image/og/us/noticias/trending/ano-nuevo-2027-en-imagenes-asi-recibe-el-mundo-el-primer-dia-del-ano-fotos"
-  },
-  {
-   "titulo": "Cien años de Benedicto XVI: conmemoraciones en el Vaticano, Baviera y el mundo",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSlE5aDNDZFllSkxKV0k3Qk1JSTFRTDZLdmN2aDEwNHh1NXBTb19POXV6MjBLNG5mSFZGUGlnNHBrWHBWa1VTd3lGbF9iVFJmU3lvNU9hbW5ITmlHYUVDZHZGTDNFRU1kU1F0VzhUYmxUcjdQcEhYS0VhTTM4LW04Y2F0U2xHS3Bnc0l3UTIwNmZGVm1wdmZXX0ZuOVdpYmozd3VOWF9yRnkyX3QxVEtXRzJfY0k?oc=5",
-   "medio": "Vatican News",
-   "fecha": "2026-12-31T18:50:46+00:00",
-   "imagen": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/febbraio/28/7.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.1500.844.jpeg"
-  },
-  {
-   "titulo": "Qué es el agua gris y cómo un pueblo la está usando para evitar los peores efectos de la sequía",
-   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jNjdZNkxITThTNjI5blFzdm5LcUt6VFJ3bXh1OHZPQlJ4RXFrdXhkSGxjLU5wbGl2MGdzVlhrRHhRdWpqamNXQS0xYzJ6OVZZd1lIejBCRjlDQjFN0gFiQVVfeXFMTmdDeDZzc3Vhc1ZaWjJVdjhQSUU1NXFyY3pwODZoUlJBOWxBSHRPMXdlRmFkZTcwcmx5M2thc3VZaEhYZWR5Q2VwZlR5WHI5VU9uQkZIWWlwNDNRYlQxOEljRVE?oc=5",
-   "medio": "BBC",
-   "fecha": "2026-12-31T18:22:47+00:00",
-   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/43c0/live/41de10d0-ef3a-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "titulo": "Cuba, trampolín a la Casa Blanca o Bahía de Cochinos para Marco Rubio",
-   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLVdrYjhuNWVRbXhKYXN4UGMzRmhuZE8tTXE4U0lxd002MTJNU2lPYkxSS0twR2U0SXlaeGZwXzB0N2JPOC1LRmJiem5qUFlyNVR2X1JPYlJKVzJTZ1FRM0k1MGVzVHQ3OTJoNXpaSHVCdExJUURVM0RseTZTUlN3QVdya9IBgwFBVV95cUxNTjZ1Szl1aUdUdzNfeHhTZkVpVU9TNmR2SW0tYUVPbXpwY0UxWTVsaHJGaVYzTmNoQ0pmRHI5alAzajlldXFVc2t2THBsUUVOXzB5RjU1cWJKZWk5QWxCQldkUnRCeGEzWmo0SF94RGR2N1FzbFd0dGRZcmYweVlydkN2bw?oc=5",
-   "medio": "El Mundo",
-   "fecha": "2026-12-31T18:20:11+00:00",
-   "imagen": "https://e01-phantom-elmundo.uecdn.es/9f51f49748384872bfd230cef19f49ef/crop/7x42/3017x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/31/17987101248372.jpg"
-  },
-  {
-   "titulo": "Trump bombardea lo menos valioso de Cuba",
-   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObVZHbDVfb3BxZFpiaVNIeU9wSFhiWVJ5VlpjbEU0LUJoRFJWU1FNc1ZyanlIWi1BWkRFTzlsN290Y2l6dGpyM01BQXhLd3QxSER5MHhFNi00S3ZQVmt4aTdnZFM5ZnR6UG1YaDBobGgtZUxHYXpmN1JNWVJLRUYyQ0hkRdIBgwFBVV95cUxOX2RoWkI0UVVuWk43V25xaUdfWWx5YXN1TVFFenc0ZnRIYmtkWmJpQm5scG9Rc0dPcnBDNEl4U1VVRllNZTZoV19naU52RVZfQV9MRXpjX2RnQk9DcldfZi1qVGIyZE5TQnlTWDNpaFM4ZjQzS3dRQzBlcGFuNW9iMkJXOA?oc=5",
-   "medio": "El Mundo",
-   "fecha": "2026-12-31T18:18:43+00:00",
-   "imagen": "https://e01-phantom-elmundo.uecdn.es/52000c08675faa66ed4a98560d93c178/crop/13x70/2981x2048/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/31/17987104346103.jpg"
-  },
-  {
-   "titulo": "Los turistas que protagonizaron los peores comportamientos de 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONXFXVEFJc2RDb00tamZKMTQ0MUFuZzNlU3Y4T2czWVJuSEV1RkhJdU56dmRXbzhyeE9sTjlMS1kxaGNwUFlsUHZjS19MUFpIczZobW9YQkNDeXVkZHl0SHhZLXdqdVU1TGpfSjlUWWJvd3B4S0Q1b0tlQ0FlTzMwUnZjdUJRS2FOVjN0a3BsbHZJMThH?oc=5",
-   "medio": "CNN en Español",
-   "fecha": "2026-12-31T17:32:00+00:00",
-   "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/diseno-sin-titulo-20261231165929610.png?c=16x9&q=w_800,c_fill"
-  },
-  {
-   "titulo": "El mundo da la bienvenida a 2027: de los colores de Sídney a la bola cristal en Nueva York",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSzNuc1Z6VHJQMHc0eTB1ajNkb25ZUGlBTjNLczlTanBQcXZabjZyNFBxZmlPVjN3ajRPWHNkeWtFblI2U3ZkcVdIeTdrbGYzcGZsLTlib1BrZHJjZG92b0lScnlwQXY3bWM2Y2FIWENxV3RRSW5MNEpzbHczeEVzWElwN0JWM0tHZU5hUjM0ekk1UFR6YVpmSw?oc=5",
-   "medio": "RTVE.es",
-   "fecha": "2026-12-31T16:51:21+00:00",
-   "imagen": "https://img.rtve.es/imagenes/ano-nuevo-2027-mundo-celebraciones-fotos/01798718547787.jpg"
-  },
-  {
-   "titulo": "Un ataque al aeropuerto internacional King Khalid de Riad deja 12 muertos y más de 300 heridos; la coalición liderada por Arabia Saudí responsabiliza a los hutíes",
-   "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85U0JsaGJnX2djX2ZvOWh4eG9BQmx0VklaZmxQcDQ5eVM2bmxucVRMMC1yZ1luWldwU2daeEtTREdrY1I1cGFEZl9jTjh5WGN2TXNFY3lqRVJTUnluX2hzSHR4Q1BMTzF4NEFWTkw3RVQyT0ZsZkZ3cnRERlZyQQ?oc=5",
-   "medio": "Avi-Go",
-   "fecha": "2026-12-31T16:41:38+00:00",
-   "imagen": null
-  },
-  {
-   "titulo": "Del Cartel de Sinaloa al Cartel Jalisco, ellos son los nuevos líderes del mundo criminal en México",
-   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWlSVzNydjNLdVpKM2JyU1kzR2J3UVZVVGhXUjdQRFRLM1RiejA0a2llN2kwVHMxbm9IQk1DY01UTEoyLS1zSkZRR0NuVFdYVDNibUEwOVpnNUpyd1Zncnk1U2tiTGl4Qlg1aEYzXzFIMFBRcWlZclNhYnpVTXQ5MmZIQmEyMEp5dlV6YndTaWZRdw?oc=5",
-   "medio": "CNN en Español",
-   "fecha": "2026-12-31T16:34:00+00:00",
-   "imagen": "https://media.cnn.com/api/v1/images/stellar/prod/photo-collage-png-9.png?c=16x9&q=w_800,c_fill"
-  },
-  {
-   "titulo": "El mundo sigue sin escuchar a los cubanos",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTFsS2dSNGJTRGdjbjVRd1dfYXlMOURyY1IzdGg0bjZGU3BhQ3dnMFBqbkdoREFOWXRvai11LU9xMENhc1VaNkdFdDM4MTRURnV1VWV4SmZraWpfLWdnQURFY1FSLWZuV0RQVmVfcGl4X2V4VndaMmxoTFRDakd3T1ZIYVNzem9DZlhkY1lkWGNLY3V0RHFBStIBswFBVV95cUxQYXJtT09Kajg2Y0VEc20tZDFKMENsUk1lb2ZnMkdieWJBbkhobUl5YkVOX1BNUnVJZXdoTm1MNGJXZnczd3Q5RU9TOW1Fbk9LMlRXU253bTdoNmlfclpXbldNS1pyTGowMExRaDgya1lvMlMtUkozZ1drZE5vd3FCVnMxTk53TFlEM0NRWVRldlhwX1JldU1zWWc4QW5NQUx5MFlfWE5nWnItVnptSEtEOTlSTQ?oc=5",
-   "medio": "Infobae",
-   "fecha": "2026-12-31T16:33:00+00:00",
-   "imagen": "https://www.infobae.com/resizer/v2/QJSSA3ES3BBBRJXLO4BM6C3WFA.jpg?auth=611a0129b8b675ea0c99f918eb5b93e79ba1ef7adeaf0a9c507a9e4de71e4927&smart=true&width=1024&height=512&quality=85"
-  },
-  {
-   "titulo": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
-   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zNDVqSlZTU01QUE10TmFWeHctWGZkM2FFblcyNFlJYmF3a0h6TG9XdVlZRW9ibmoxZUM2Nm1kMmh0bmtMazNmVGR6T3B1Tk1kV0FCa0tsUURCd1E50gFiQVVfeXFMT3Nxd3VuTkltaTZjUk9MVVktS3A0Q3czZTk3Vm10R0NPUHF4YVc4QkpFOU85NXUteng5WGNBc0p4U01zOFItYlFvMzRlLXI5MWhTUGN4amdhaTVkYnFVVUg1SkE?oc=5",
-   "medio": "BBC",
-   "fecha": "2026-12-31T16:27:46+00:00",
-   "imagen": "https://ichef.bbci.co.uk/news/1200/branded_mundo/0451/live/ce7efdc0-f7e0-11f1-a177-cdd300155b36.jpg"
+   "titulo": "La mentalidad competitiva que catapultó a Jordi Pesquer",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMDBGUktMRVh6SnJQb2FQOWVhUDI3QzY1cWRTN0xwZUwyUlcxOXcza3hkeVNWZkVISE9ucTFXaG1rOXY3RlVqdmJTcTNMdWdvWDMzRy1rNFpBWU9aNmRuR244d25ZeXAwMzRJMVNqcGpWVzJIU0VVRXl5RTFFZDZoSEc1d3dKTzhpeml5NW5KT3VDa1dZQndsYnZLMlQtMndDeXZLRmNRNC1aRHR6SE1obWZ1dnl3MThQZ21ZWFZZbS1qRGkxWXhKUkJXZHQtdDdIcGNhadIB4gFBVV95cUxOMnZpX3ZUTnF6N2dzN0NVRXpmeUpKX2tlNlpQM3BHQWo1V2N5TUFyZXlPTDVtZnVxMl9uRjdTTWtzTDI1cHNlblBQLVltSjNXbjRCcjZ1bjFHM2cxbW1rR0hiT3JYbl91dV9LS2ZONkh6WlJlS3d3cE8zLWU2MXZEa1JBZmJYNGM4T2tONFhsRjZvWUFSSjdsWHg3YlpaOUdzRjJnOW9yQ2I3c1lET0d2V0ZEdlRpZEtDZC00blhNcmhrWXJscHRkcUtZc0lCamVaZlRTNUU3YmpvX1RDc1F5MF9n?oc=5",
+   "medio": "Mundo Deportivo",
+   "fecha": "2027-01-01T04:30:00+00:00",
+   "imagen": "https://imagenes2.mundodeportivo.com/files/image_1920_1080/files/fp/uploads/2026/12/31/6b3621535af6a.r_d.1394-939-6987.jpeg"
   }
  ]
 }
