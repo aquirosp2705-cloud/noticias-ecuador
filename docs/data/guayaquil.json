@@ -1,14 +1,70 @@
 {
  "zona": "guayaquil",
  "nombre": "Guayaquil",
- "actualizado": "2027-01-01T18:36:27+00:00",
+ "actualizado": "2027-01-02T00:19:34+00:00",
  "noticias": [
+  {
+   "titulo": "Alerta por lluvias, tormenta eléctrica y crecida de un río en vía a la Costa, en Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXFJNTJHTFdBTHREYmZGUEZ4WnlfWDkzRUliNVJGX3lUSktheHA3U1VZRU4xbUJhVzZMd3UtVkV0Z2FHU3NMWmhLZl84TThmbU5UMzRXS2pLa0tEa01RbG4zZlp5ckFnYmZpM3JvVF9leWlPTmVnR0tvWUMtY19ocUcxTTNqMHRRaDdtZ0pmQmxMM3lCVUstOTd5X3REOVZFZzRsRXdFRdIBrAFBVV95cUxOT0EzYktsOHlZSHM1OHNsVW92RjlubU9hZnVubkxOd0NRcGJLNUYxUkd0NmZnYnlhY2NfM3VxQUozbDNjZmJ4OHNWRG9ETkw4WlNKVjg3R2pUVXMtbUxQWlN5ZUZVRzNjZV9PRTJPWHBZLWdKRUc0OFZpY19kTnBueGY3Zk5YR2NSbUNGWVFOb3FlWU9jNW5zcEVHblJaM3lYcUFsdXJvTndDMHk3?oc=5",
+   "medio": "Ecuavisa",
+   "fecha": "2027-01-01T23:52:02+00:00",
+   "imagen": null
+  },
+  {
+   "titulo": "Guayaquil amaneció con resaca de farra: restos de monigotes, basura y siestas en plena calle",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU29mNGRKLUtPRkVLWGdaMXJmNWpWaU96NmpWTEcwbE1RcUVoNnV4QUdrdVdBX2N5TVE5bWJfbjBKLUFyUVVZWmJENlFXMFg4SzR1Nnl4WEV4M2tFT2l1aWhvY210a0lBNjZWdV84b2pGa0h3aDYzNnBzYWhZUW14SjlzdHA1QWhxaEFmVkdJbG9JZmlhYWJWSURpSDVvU21vck5iUjlRcFdzdDU4bmfSAbMBQVVfeXFMTWFaX2RPLUxvNjdzczNyQUpXUFBORUZmblZJQVM1OThRTTBpLUdWQ283aHB5aWZOVWNET1ZpaHZoY3pWc3BUYjdzWVM0SWhiRFN5ZTZ6ZVZuOTVDWHczLUUtTGoxdldWSVR2X0tBcXRPUF9wX3BzN1V0MFYtVGZNR1Y0U1YwZWRGYnB3WkFTZDVMWV9aZUs1eEhiUzdhdG5UY055M2l0ZldydHI0UVZWazdZbW8?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2027-01-01T20:47:51+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2027/01/01/6b380f4a54a33.jpeg"
+  },
+  {
+   "titulo": "Corte IDH dispone que Jorge Glas permanezca en el Hospital Naval de Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbl9VUi1aXzhITjZnY0ZHVkJHQ0ZCclhoOUNUY1lpdUxsaGtrRkZTM2hrSmVGZHJ5eHhxYWFDWGFtWEJmbGR4SVZoam02Sy1iQ0dtM3dxQlZzeDdUbkNxWVV0X1JNMi13SDZlMWlrLXBPZHhEYWthVE5QOFZrbFJCUTR5YmlrZ3hVaW0yc3JGVThGRGNZb2NPTUNBc0VobHpKdHBnUEpVWlRZd1ZQaWpHLWZSV25lNzI0LXBNeF9xT2FocGp4ZkHSAcsBQVVfeXFMUGYxd181OG56WFAyWi1OdTc3YlZIUjdQUUloSDNyd2VNRUNHM0JpZEFXbUVRZzVEVk5tNWpOdV9kUEF6RjQ5SWFNdVMtQ1pRWnM4a2w0UXBfQ2FNWHBfemlJSzQzS1JzOXplTjdKQ1hqdGF0QXJnQzNhU09mUWtGTUltUUMwWTdBUHNVRllhcTRwcGd6RjJ2VzdYMm5vMHJIMlp6VVFOTXo3eUhuVTNlWE5oTjVDT2ItX2pMcjlBdTBBNm5fQnAyeTdIWXc?oc=5",
+   "medio": "Vistazo",
+   "fecha": "2027-01-01T20:17:39+00:00",
+   "imagen": "https://www.vistazo.com/binrepository/1147x600/274c0/600d600/none/12727/BSDC/jorge-glas-enfermedad-ecuador_2797983_20270101151409.jpg"
+  },
+  {
+   "titulo": "Terminales terrestres de Guayaquil operarán con horario especial por toque de queda",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTkxyVWctQkVHZTNnekdwQ3pkSFAxVTFnUEVndW04TUhWbXlmTmthbS1QV1ZPR29oS19yNVgxa2VjR1htTzFVQ2pSbWNOcU15Y1NIUDVjMWNfYmltQ3k2RkpsNTVVQzYyaXA5U1FyMWtIOUF2dXlIc0FUdXpQODZwOWFDRC1EMTNfaGVhamxqR1V3ZlZ3S0xZSldSd0hOLXZUV0FWU1kyZlROZF9lNVFTTms2SEhYQnVuMmtN?oc=5",
+   "medio": "Teleamazonas",
+   "fecha": "2027-01-01T19:47:33+00:00",
+   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2027/01/01/6b3802a7adaed.jpeg"
+  },
+  {
+   "titulo": "¿Cuándo llega Mauricio Larriera a Guayaquil? Fecha y hora del arribo del DT amarillo",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeFJrTnU3bVNIYVY4MWNfUVBwUm1ja1I3NXVXcmRNNEtmR0FXSGtqS0Z0MFRoOXFwYlJXM2FKbnZNOWNjUWxQd3JyLTZ1ZkVkbURXQnFPM1FpaXVpYlJLbnpCV1hrUmk5MS1OLUZzenpQMnNXdXVld2tHQjJyR3lhOWl1R3duTmVGZWR3TmJySVc0aDJ3VkFxR01ORzFJMkF4c1MtZnl5dmh6dTRvd2g2U1BQONIBuAFBVV95cUxOT1o5UFQzXzRVcjloVVBIT2R3UFllRWJkTjQ3M3FEWHFvTXdqdUZnRFlDVjR3UWtRYWRXRmQ3OUxCSTF2S1dFWEZnNDV6V2hLLV9tb2ZNa1pCYUxIa0RqcW1Ua0dxNzZ2WEFTdkxqUmpYR3BuSWxrSWtVNHNWTk1EQXFiZ2dvdXNaN2kya1hfeGdzcTg1NWdkQ1NhMHFiREk1N09iXzhCRGs2SFBlUGI4dkJZYzBhWS1l?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2027-01-01T19:42:24+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/29/6b34536e8d21c.jpeg"
+  },
+  {
+   "titulo": "Estos son los horarios de las terminales terrestres de Guayaquil durante el nuevo toque de queda",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVm1SS3BldVA4OW5iX3Z3ZlIwaEpKQnRnWjZLeDJCWnpKeHI5YzBhTjFLR3ZkUFAwZ1hmNzRuYndkeGhwOHhLc0tLb1NXN2kybzhURl9GcVdGVGdyYVNTOTZWc3E4QVJtU3N0aGtSUjQ3Yk0tYlpUUmtvWFd4UWVxMWhPdGYxczVvQl9vNHJ6SjJzX1VYLTlzLTlmYkNJa3NkamhXcHFzX3B1MU9ZTEdaZjEwbnBqVHVWZjFsVG5seGY1YmRhbk16SUttWUlhdDM5ZGpZOUpRbEVpX2hDQS0zSjNVZ9IB9wFBVV95cUxQTHRnX3hRVDlRc2tSZHNndng5LVdvRjFlRC1xOWZSU0hiYTE2MTg5RW13emo4OURFTHI3bVR4VEpSUDR6bDJxZVlqV0JVUnZHdjB2Z3VXWXAtdDRKZWZscmxPcTdxY2t2ZW9uYnBwZUNtdGVJclJXUUlxbm5ZZG9GVGJhdHAtSk84MDFuM2ZobXFxeHJhOWh3WFk4aXFoaVJtc0ZTLXliSS1sbzd6ZmNPU1pfb0tpcGVOTDdQTjEwSUlEc3hTNHpYeWxweklTcDhVT1Q2MWdaS0ZUOFpMMFRvaXMteXVpS3JRSEhUcDQ1am12bGlwRFVF?oc=5",
+   "medio": "El Universo",
+   "fecha": "2027-01-01T18:51:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/G4DBMSSB4BFP5NR2RNX3O3MO3Q.jpg?auth=fb195d4ef3f2a9361b43c9a6577f93d876df06d67923e4d5c50063cc9dc68210&width=893&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Playas recibe a los primeros turistas del 2027 con cielo despejado y buen clima",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNmNFejRfT0kzbFRtN3ZWZlV0Ql9FRnl3VGlBbFJRN2d5S1hselNzRVRoMjZibVRHeVpXbHpIZ1VuaVFpOE9LenJiN05tVTZueDNaZUZ1SV9PSG54RERkTUN0LWxITUE0R3NWNHpPUHk2Z3lQX0Qxd0F6MmxOQzZPUlU1UTZXNGIxYVNFNTFkQV9JTHZ0VTRtT0o1M09kU0h3dC1jRTlxT3RIaU5QaUNMejZJYUZJcXJFclFQZ1hORndNUThZbnlYaGhjTmXSAeABQVVfeXFMT0pPRnRLVXgxVXdyQXk2dlUwNXM5LTN0S3g2bUppdlI4RE9LVnNVNXEzaUxWRjNHdGlrVEY2MUV0aEl2VEtzS1k1Y0lqNl9VQXNqOWFYTTJkV05VeGtSZk1LMUdxN1ZnX1pUdnhzRnRPODI1TWpMRkFaeFN3WWdYU3RFb0tXT2xrU2d5VDBZXzE4Y0lqeFNJNnN5WUwxY1J1MXVIQ2ZuM3dZaUZiZzYwR1RrTFR0SFhieEJVSzJHc1hxQmtqSHQxeHVxNW9tVkJVakd0czVJWmRXbHhxQzhQTTM?oc=5",
+   "medio": "El Universo",
+   "fecha": "2027-01-01T18:31:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/QJGIGOG64RGHBDM5WQY4L2L4CE.jpg?auth=2780f4b8dbb62a5990f8f7fed19dfbc42c79376c8a5816e230545a8bb7d20851&width=893&height=670&quality=75&smart=true"
+  },
   {
    "titulo": "Controles de alcoholemia en Guayaquil dejan 12 aprehendidos este 1 de enero",
    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaVBISW50bllqZ3Q3Z0c5SHNfMFdvZnFwQ295cU9SdnE2SUFrMHA1UzVjSFotZXN0cnpkRUJDdnQwLTZmaVJiVWNSRTNXajZ1Y3d1LUlVTWRCelB5ZDFPN2tiRHlkQzMwYjZrNjFsaWVQN0hTRXltVlh4a1JYQTZORVYtM2dLUG1VOHl5ZGRPOE1PS0VRTFVMNGdWOGhPVzZ6NmJiYmNaU3UyeWhBMVczQmpfcVRNaEVHc0JsUg?oc=5",
    "medio": "Teleamazonas",
    "fecha": "2027-01-01T17:49:22+00:00",
    "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2027/01/01/6b37e71e6e15f.jpeg"
+  },
+  {
+   "titulo": "Pronóstico del clima en Guayaquil hoy, 1 de enero: siga en vivo cómo avanza para la tarde y noche",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVTE3bjZBMDBURlk2UW1FRUU1Rmx2em9JMmROUnhWc1VIMGlzeEJNZ3dVVW1SZGhtdVhCOF9wVkxLcUZuZlRKVnZxb0dzdWdZc3RoRkpRMjhCcVhqRm1BZ1lfQjBmUkF0OUVKdzgxQi11VGM0UG5aMEV1eG5kNm95YVNrekpYSTBfMWNnX1FKbkJuQ3RHQjZ0eGU5Ukd6akVjT290T2lTdTBjT1ItUWw2T29ZaWRfb1pHZXlNdExnamx3V1BjVTlBMWl1VzQzYnh6REdLOERWbVFCcEVwWVFZWTl30gH2AUFVX3lxTE45a29oMS1GSHprMkVaakdVbjBvcWtRYkMwUWs5ejhKeGtESko3Y0paQzh4My1xOV9ycVRzZUNhV0lrZW1oSWFhcHVRYXBCUllUTFFHcEpuQUtNRlZkMFlBTUR0QnFodUdwOWNOdklkS2lKcldQb1BROXliZHY4ME9fNW9MUzlmbGN0S1ZkUTZRdTBONWVaTjRydjhGQ0g4bXFHREFGSFhPWDhCSXE3OUptdWZUTlN2YklqV01KdUNKa2psS1YzaDVrVEI1Nm1WQmhjaDR3SnZBWU1Wd0hPZzZfV1M3NjkyVmp3TnQ5Mm91blBlM3F6Zw?oc=5",
+   "medio": "El Universo",
+   "fecha": "2027-01-01T17:48:32+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/IHEPXKM67NHUHHQGMAYXLWE2I4.jpg?auth=8bd1734b9aaf4d0968c99ad19973d1a6f8e0b12479e098075e5b095e81530cf7&width=893&height=670&quality=75&smart=true"
   },
   {
    "titulo": "Entre lágrimas, maletas y nuevas aventuras: así comenzó el 2027 en el aeropuerto de Guayaquil",
@@ -46,6 +102,13 @@
    "imagen": "https://www.eluniverso.com/resizer/v2/JJLOZQULWFF5ZAFFG5SBFIM5XE.jpg?auth=8623b89f6ccc3c173ce3fd4d74f682ee7cb4c923fe3447206ac9ac3cf75547f2&width=916&height=670&quality=75&smart=true"
   },
   {
+   "titulo": "Con buses de otras rutas, la troncal 3 de la Metrovía empezó a operar este 1 de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVERtcDAtb21NUHlCS2NYcUFabmxnOGVZbE02cEhZb1lmTDhUS1cxMy1QVk1DY1JhNWZ2Q2Z1Mi1XYmRGQ2p3OW0xeUgxYzlFTHcxYngyZHBnNFVURHNBdUpTM251b0ZqbzgyMEJEeVprSF9BTjJ6aE5zX2JfZ0Rxc3Z1dGJTM1JQLTFrNWR1em1OTllzMnNqWEFqV1JRM19YQ2VuZlhDNjJZSjRWaFY5SFpPREpCdzh5M1A5ZE8tdUZkZURkUkc5Z1FrUDhjZ0RjZC1Z0gHnAUFVX3lxTE9DOHBINHN1dDU1bjBfeU1WYUdtcU9GT3NwTHhvUEV5T29nZ3dKck1YeDVYQ1BQNHVzS0YxTWZ0VkRPNU9aLTNkWmdwVlhDQWRSMHcwcDRpMlplUTdFOG1yZUZlcW1QY0JqRjc5cEMxLWhOdERDeS1WdldtNUtneWl6emZoXzZKV2FKUmV2NVNGTDR3RldNMVNsUzZPZzBUZ0NhRkVUcXFhcVE3RGQxdHVxMlJxUEcyYy13RFMwTzh4ekY4TWlfc243cXpaRVBrS3JLM2RDc3FGS09OMlRoS0FkdjhINlVmWQ?oc=5",
+   "medio": "El Universo",
+   "fecha": "2027-01-01T14:53:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/NGEKBBRFXNBFVJAOYYYXBUC52E.jpeg?auth=224df3c7126dc644f9c628952086db0ef6cfa8d1ffe4bc79a34d447034605082&width=893&height=670&quality=75&smart=true"
+  },
+  {
    "titulo": "Asciende a 114 el número de fallecidos por el fenómeno de El Niño en Ecuador",
    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNWhTS1ZpSlRnRVFycHk2TW1IejNaWDQ0bTBDeGd1Qm1HNTc2NGFDam8wb2ZCdGNqR2Q3MkhSS0pwUGhaZUwzR250NXBtUC1VM29BcVN6N2Eyek9SQlhaZnh2ZVFTaGxJMHJuVGVoTGR4OXpCZDltYkN2U1J0aGZuYVRSenFTcHdINExfLVJ1YkRNV0NHR0FpSFN0NUlwak05U3ZBLXJmeUl4VkxvMzRxSll5R0FKWDTSAb8BQVVfeXFMTmJDSDVhT2JCTGVZLWlVcmc2V2tURVJfaF9kZzJYcXZKWlIxbUMzVG9uekhKVFFtRFN3Unk1bWNwWUFqWGNpU1puT192dncxSkFqOTl0RzVwcUlrR1dyX2lycE9pMC1lY3d0TU44c3c2YXBrd1FESTFVYjVLY0hDbVJzRFhSSmpYeDdPeDZsTHhSTEhvY3piOS11QzlCLXZWeFJYQS1ERTZodTROdVg4VnZfMkpKVTBINEczLWVYQ3M?oc=5",
    "medio": "Noticias SIN",
@@ -60,11 +123,11 @@
    "imagen": "https://www.eluniverso.com/resizer/v2/CNC2SVAWLBAWVOCLJJKTV7ZHEY.jpeg?auth=fc1d856a8eff04532bc49eacabffb098a3a7d51ad743ff95a6987a93440733eb&width=1190&height=670&quality=75&smart=true"
   },
   {
-   "titulo": "Pronóstico del clima en Guayaquil hoy, 1 de enero: siga en vivo cómo avanza para la tarde y noche",
-   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVTE3bjZBMDBURlk2UW1FRUU1Rmx2em9JMmROUnhWc1VIMGlzeEJNZ3dVVW1SZGhtdVhCOF9wVkxLcUZuZlRKVnZxb0dzdWdZc3RoRkpRMjhCcVhqRm1BZ1lfQjBmUkF0OUVKdzgxQi11VGM0UG5aMEV1eG5kNm95YVNrekpYSTBfMWNnX1FKbkJuQ3RHQjZ0eGU5Ukd6akVjT290T2lTdTBjT1ItUWw2T29ZaWRfb1pHZXlNdExnamx3V1BjVTlBMWl1VzQzYnh6REdLOERWbVFCcEVwWVFZWTl30gH2AUFVX3lxTE45a29oMS1GSHprMkVaakdVbjBvcWtRYkMwUWs5ejhKeGtESko3Y0paQzh4My1xOV9ycVRzZUNhV0lrZW1oSWFhcHVRYXBCUllUTFFHcEpuQUtNRlZkMFlBTUR0QnFodUdwOWNOdklkS2lKcldQb1BROXliZHY4ME9fNW9MUzlmbGN0S1ZkUTZRdTBONWVaTjRydjhGQ0g4bXFHREFGSFhPWDhCSXE3OUptdWZUTlN2YklqV01KdUNKa2psS1YzaDVrVEI1Nm1WQmhjaDR3SnZBWU1Wd0hPZzZfV1M3NjkyVmp3TnQ5Mm91blBlM3F6Zw?oc=5",
+   "titulo": "Entre piernas de chancho, abrazos y reencuentros familiares, así recibieron los guayaquileños el 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTWhfWE16V3hwbnp0MjN5aDIwdUJUaEtNZFVweHoxV3lNVEVWSXU4em9OSHVQdFU3RW5JSEhkb3lEb1FZLWd6MWhvenEtWU0xdkNNX1pzaHNqVWhUSC12ZjdnWEp4SE9BU1FvTEcwT2d2UmZzdzZaRE1fdVkwZDk0MkFaZkJaR2lsWUdHSTRIbWRZM3V5alpLN0I3VTdzbDZQY0RNdVI5dFFpNk5KNUZXVDFsRmJtMXN4c1JLcTdDZU90UzhycDg3VXRXM1JwV3FESC1HTVB4b2dUMTVEUzlIa1Y1cmV1dTjSAfsBQVVfeXFMTno3amZ2a1VBYUxibWZPaDJMQlFWRFFxd2tNdW42WE12MHYtQnQwTGJoaGwxTXU3Qks4ODlqQVZVTXNIazdESnJZVndLWHhBQTdxNEd4RjlpNDQwaWZGdVotZzdicnhCVUJxWE9zSDJUM3MwaWF4Y1QtWVJtVFA3Z3E0eENKNkN1cG5aY2tWNHo1dnRYQjJPem9wOUJSVHhDU0g1WU5mbFVBRENGdjN4cG5jLUc5NFNKMll2NC1ZVXZWZ0p3WGRGSWs3VEpFeW9XRmJiMkpEQ0ZpZWZlRGFpVmxxNHZ2ZnZDWjdKUVFQM2Vzejh0Y202T0NwZ2M?oc=5",
    "medio": "El Universo",
-   "fecha": "2027-01-01T13:18:45+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/IHEPXKM67NHUHHQGMAYXLWE2I4.jpg?auth=8bd1734b9aaf4d0968c99ad19973d1a6f8e0b12479e098075e5b095e81530cf7&width=893&height=670&quality=75&smart=true"
+   "fecha": "2027-01-01T12:25:00+00:00",
+   "imagen": "https://www.eluniverso.com/resizer/v2/PJJENQJMORANFAJOZJYATWMSVA.jpg?auth=ff075ad0623cdae0a35fbf2e126eef02a497b05c27e836a0e97e8a429177ba9a&width=1005&height=670&quality=75&smart=true"
   },
   {
    "titulo": "El Guayaquil que sus habitantes sueñan para el 2027: una ciudad más ordenada, limpia y con mayores espacios recreativos y familiares",
@@ -72,13 +135,6 @@
    "medio": "El Universo",
    "fecha": "2027-01-01T11:00:00+00:00",
    "imagen": "https://www.eluniverso.com/resizer/v2/XFKR5YVDXZELXI3CPFF5FM72LE.jpg?auth=ea6b1c032bc134591e569b32b24e661e5b9c95709a60a27d6d352d13c2488279&width=1005&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "Caso Las Malvinas: dos años después, ¿quiénes estuvieron detrás de la muerte de los cuatro niños de Guayaquil?",
-   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUXNGYTBuV1g5STZGOWlLbktlamJFUjZveFZKTzUwdEtiTlZuYzhzMlJVYkg5bkFiNXRCeWFEQW1Icl9CM2NxaHdBNW9NY2xoemk5Ymw4cW96M3d3akRyVWR0NFJPSk9rZFdkUUhsOXMxM2pnUllpV096ZW9HSWV3a3hjZHVNblFkeVpLdWFodk5hcEhxM0pUY29QRjVvZUh4RzlBTWdTRFpKQzhmVm9BclR4Tzl6U1NrSHFNVzJhVnZlZFpqbkliV0daSTB3RWF5MmVleWhSWlRHRTBtZzZlajd3?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2027-01-01T01:00:00+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D16170F55554945741F13191852424775161F-2000x1125.jpg"
   },
   {
    "titulo": "Informe desde Guayaquil: Ecuador declara emergencia en Manabí por inundaciones",
@@ -116,34 +172,6 @@
    "imagen": "https://www.vistazo.com/binrepository/1184x575/292c0/600d575/none/12727/EPFE/ha5auppxsaayd7j_2797808_20261231171203.jpg"
   },
   {
-   "titulo": "Estéfani Espín trae a Marian Rojas Estapé a Quito y Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNnN3SWhpY2JBMGY4UkhNS3FBNWVHVE5MZnQweWRSc1RDYnZWQWlxbDM0S3hZendLMTBGemozaDVBVmtHNFpTZWtLcmQzT2JHT21iYWhVazBDYnFhbVM5YTJ2R0NRNGtKeWxNNlFkWXIyeDVYNVRSUU9heUpmaEhHS2xrMUZYbGltYklzWW9QeGlLaEh0WlBLOTNmVTF5VHk4NjVPeUs3eU1iUU9wWFpGcU8tNFBzS043WXR4eGprVWh4bTN5c2cybVIzS0tNRFVkQ3J6ZERfUGdnVFoxMkE?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-31T20:35:00+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/GWCLWL6N3NEVNDU4VFCDMYBYSA.png?smart=true&auth=320f6b3f0c8495dc184c089c9be57e8c95c9b78547a14ae5d3d36f9f6a5f7a34&width=1200&height=630"
-  },
-  {
-   "titulo": "Los diez ecuatorianos más importantes de 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjRUSDd0d1ZvSWV0YklVVUU2NTVFd1BXR3pHU3VjbzEyMHc1d21JV1AxS2JQLURXaHdtRTQ0a2plb2Rua1JkbEZnRFBzcGlFVHZGRmRLS1JXVVNFbGdWc1JlR0RGaHNab09WcWN4U1NyeUQ4c2t6MGdCZ1p5ZUNiaTRQYWU3UmVucXczeFZ3VnNPeDA?oc=5",
-   "medio": "La República EC",
-   "fecha": "2026-12-31T20:26:08+00:00",
-   "imagen": "https://www.larepublica.ec/wp-content/uploads/2026/12/hombres-2026.jpeg"
-  },
-  {
-   "titulo": "¿Dónde se pueden quemar monigotes en Guayaquil? Así puede diferenciar el asfalto del hormigón y evitar sanciones",
-   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUnJwMWNCX1hrdC1icmFzbHI3NU1FNzVuWW5qbXRGdWJLMjhSTHE3LWVQSmlFb2VzeG9aOVY2N0NyQzVsQkQ0Q3prVmpIVmdFT1J4bEFWT1BZd3VyY19Jc1pEZm95SnlCcmF6U1VnUks2UTk1dlMtNmhjUk9KWmp3aDJNZXRUWlRZTEtLeWJXVHA3bnBDRld0X1NHdV8zMGkxRTJHd0x5X2xaOVlSV0R3WXNuZXhBdnlDVFRDMHFRbzk3V19jOEFqZTd2SEdORWV4VGdual94akZIYTR5Z3JFd2JqRUs0WU50Qi1NdEVkSW82RzhjR3c?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-31T20:07:21+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/2CBP5SUVUJEMFEARLFIHJBW3LQ.jpg?smart=true&auth=d588f6ce2c81949a9db7e2bf5a48d417a206f9872fda44bb7014f9fad39271ea&width=1200&height=630"
-  },
-  {
-   "titulo": "Cien bomberos controlaron incendio en una bodega de llantas en el Suburbio de Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGszdjhhTlJpdkpjaDNtOGZyVzk1b0RnSUFDNUZMTGZxWHpycDg0U3ZYdnFOVkZHTFNzeVFEbTJMbE9pSmU4QkdoZFZabjIxLUdKRDdib1F0Nko5eXluaVVaLS1rOTJtUkxiR2JYTEdGZ0ZjMXdkakRPZlIxbGs0bEwzNU04UVlQSmxxTDMwRVNzOF83RXdKaEdVRWPSAaIBQVVfeXFMTUZDc0pnbTVwaE1QVWltR0llZGo5Yk5NMFVHYzQ4dS1FbGs3dTh4YmQ3b1VqWnZJYkdOQXRXVXRGaWlQU2JRdHB6ZURwOUlqYlhyMzVUNXk2X0o0UDFxT3JWa2JPdVZ5dl8wSlRfOWZRU1Qtc29KNVU0MEtRT2lIbElTRDZMSXY1U1A2RUJ1ZzZOOFNzYzN1UHVfbU5jRlphWjh3?oc=5",
-   "medio": "Ecuavisa",
-   "fecha": "2026-12-31T19:52:46+00:00",
-   "imagen": null
-  },
-  {
    "titulo": "Truenos, lluvia y ráfagas de viento en La Aurora durante la tarde de fin de año",
    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRHIyVzJNR3REMFhIanRCSlBHQWN3VE16Zmc4R3N4LUstMTB2Q09COXREMVJ6cG9TTXRINFI1emt4UmhONml2UzhoVzBwQk96d1dDNzhZcWVocnR5bWt6d0p5NUYwVkI4WGlXalEwVFozS2lNajZ0YW0ydTJoa2FkZGVCdDJmLXpMeWRydzM2WXd0MGJLUVJDVjRmYXlNSjFlSkJkdi1PM01oaWFBTUtMdzRRLTF3MFF1QlNVN1pUa3RIREZoSzlMMWNlQdIB3wFBVV95cUxOekE0clBVRWZYQW5jQ3dHRWRZdmtNSE5vOFdnVDNqS1g3a1ViTWxoQUowYll1VnVxRVRDbEJQWVdrN1dfUjZuQlNDXzlUam9XN3dCc1liOTFmeEVuU2l3SkFkbFZwRjZsVTl5MW5SaGlJYkxycHI4d3Y2N2lHdlBMbjZBeFVrVEl0bEJBSm1wVHdHM2RMZFBvYVBHV0JCQnRzWjdnVXJ1NXFzWDhObER6WnF4NjVidE9LSjY1SnZkdzRFa2poalBkU2xNdkI0SVVBdUNLSW5Bb0RHeVE0Vy1F?oc=5",
    "medio": "El Universo",
@@ -158,20 +186,6 @@
    "imagen": "https://media.elcomercio.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-2.26.38-PM.jpeg"
   },
   {
-   "titulo": "Bomberos combaten incendio en una casa que almacenaba llantas en el centro de Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzVZczNkUHhQV2h2ODFneG5Ua043RFR1bXZOcGxURWpFX0dkOWdNSktieTRJTkZuSGtrWGdiM0dPTXBkVGVXX0xYcGlEdENQMjdOLVdlSU5ySE1uTW5CaVNfVFJZV21QSmVmaTVFWHdOOUk4bTlEbzNmYmwyaHktaG9CNGRSY0FwSDM0X21VUVN4ZXdac0pJbUF2VWV2WUdWUUtFX0haVV9YMHBkX0ZEaHhIQy13ODNDTHfSAb8BQVVfeXFMTUgwMExJdkYwRENoVEhPemY0Z1ZLMHMwZE9uMDR5U1ZiaG96V1dLTk5BN0xjN1R5bFU1UEwtalpJQnFBWjFqYWFoMG9JRUN1TVcwamZuSDY2eDRhc1VKaHh4dF9tZi1vQ2EwYXVrS2I3UmthYnVnV1hRQlkyS3JhcU9JOGtISTQxeTB6bnBJRDJOVFFob1BaQzNSeVVfNG1xcmM3Y01qNUJPQ181cVg5VkMxS1U0VkRlTzlPOWRFVzA?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-31T18:41:04+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36a030a140b.r_d.660-679-9375.jpeg"
-  },
-  {
-   "titulo": "Familias recorren la calle 6 de Marzo en busca de los monigotes para despedir este 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMnk3bWxXQ1JZMlFmZjhibEdMNnJQVnJWb3BkSXhZcXNNUTJ6cjdvN1FBU0pVQXF4eUZ2WGZGWlBtVVlKdjFEdk1OM0FDWXJXN3FPU0tUX3VjeXl0d3FzRzNSZDZxM2NIbG8zelNLbl83RjVMZXNCak5KQlhERzZ3MVdHQlR1Rld5NmJOYnJXUHRLb1czT1dtNUsxc1hvanAwTHQ0M3ZyMDN3SG82T3NZOFVxcGN5clVqZkQzSXJ3NEx5Mk1kRzVPVFB5UUM2VllmeTZUTXFuWdIB6wFBVV95cUxOT1A0LU9tRDZtb1ZjY0JGSXZLMnAxdlo3ZzhwNzBzRUpNanRSekhSVmZnZUhGMW5RTTBUVnB0Ni0xU2V3ZXhiWEtKTU5yUjJSTmFZcVBOSE5CYW9WWjNkalZMV001TVMtT2E0TEJ4SUxkazJfVk1tQ0RScGt4ZjNZUTRjdGJ2ZkpMSmtrbjNPckNOSVFOSFF2Uzh0bEhmclQ3OEdIRDEyNHM5aV9JTmFDUjI5aFRLRzB3X1ZNemRpcVB0M1psYm5TRUc1cjZXTmpRcFRreG02b3Yyc29aNURCaTRVeHRfUFp6UEJv?oc=5",
-   "medio": "El Universo",
-   "fecha": "2026-12-31T18:37:00+00:00",
-   "imagen": "https://www.eluniverso.com/resizer/v2/GS645JOEUVG3HNUPGUMJAUZTGY.jpeg?auth=7cb5c0cac34311435b59a6ee73035857af2485792f1efd71ca03fa699ae7079f&width=893&height=670&quality=75&smart=true"
-  },
-  {
    "titulo": "Incendio en bodega de llantas activa alarma 3 en Guayaquil",
    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGhERXJNUkJ2S2g1MER6M2IxbW9jd1R6WFh0c3BhTzdZWFZlaExKNkppX01YOE4wM29GY1lpRUFRa3JtLVlTbHlVUTB5M2MyQmpwZjZZMUhWM2dCeE5vdXFuMVFheTR0UjdkaHVMUDNXcndidkdkc2tzeEhPXzdTMzJZYTNRb1dSdDEtb2NXMWRoU0NSYkE?oc=5",
    "medio": "El Comercio",
@@ -184,13 +198,6 @@
    "medio": "Diario Extra",
    "fecha": "2026-12-31T18:13:17+00:00",
    "imagen": "https://imagenes.extra.ec/files/og_thumbnail/files/fp/uploads/2026/12/31/6b369a7707cd0.r_d.613-1046-10000.jpeg"
-  },
-  {
-   "titulo": "Incendio de alarma 3 en Guayaquil moviliza a los Bomberos en vísperas de Año Nuevo",
-   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXdYQjM3OTZkNmgxM0N1Y0dNQkc5NXlqcFpoNXlDMUppcVhBQ3Z3bFpFakdYNFFoMF9lSm5VN0JfYXlKeTRJcGF6X0lnOVFtZmhHSWFsUEVmbDlFRFpIeTNLOXh3MFpMcjQ1VEpac3Jodk1TLVRkdGVRaVBrNkR6YzJXM25GTzM5OVZ3d2FjeTZaczFKUUHSAZsBQVVfeXFMTnRlRlNwRnNKSVhGQ1ZBUFZMV3hNQTZoRG5fV3BGZ2ZJcjlZZFp0ZWI5RkI2TjR5bk5OeE03WXZKWDJCWk1Hd0FIWVR0MENnYkJtS3NVcWVxV0h1XzdoeENjVXlmV0EzVnkzWnBPQzY0WXVOY1RNMmplWkozc3NpdmNrNGd0Yy1hdXYzOHNFVGJsa2pwQnM2enlzUjQ?oc=5",
-   "medio": "Vistazo",
-   "fecha": "2026-12-31T18:00:00+00:00",
-   "imagen": "https://www.vistazo.com/binrepository/1079x600/240c0/600d600/none/12727/TULN/incendio_2797703_20261231131645.jpg"
   },
   {
    "titulo": "Bebé murió por choque en Guayaquil: el fuerte impacto contra un tráiler que causó la tragedia",
@@ -235,13 +242,6 @@
    "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/31/6b36877b0514d.png"
   },
   {
-   "titulo": "Operativo de Fin de Año en Guayaquil: 1 464 agentes municipales y 34 000 cámaras vigilarán el cierre de 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWGUwUkwtUzYxdklDbVFrOF9jYWp4YUVpbzgzZ051LTlYRl82UEJTVzVMZjdESTJQQW1NTDBNY2VDV21rb2lONURRQjBOYXBWR29NUDctN19XYmNCWXZVN2FOUGdWWk93TGp3ZGs4bGtMWkNPVS01TDBDVEtuNnhhNHN6U3Z6d0ZyM2taT1V1Y2FZcXpaNzV2S3FRMjV1UWJlZ0xac050SU5sYUo2V1AyZzdEa0ZjcVZ0bkhMeEtwU19JYWZMY2V5dDhSOWFUeEs0WDkxcklpdkllcGR5VXFmT2xRaXpwUkZVWmhtSFI2OXAxZw?oc=5",
-   "medio": "Metro Ecuador",
-   "fecha": "2026-12-31T16:47:35+00:00",
-   "imagen": "https://www.metroecuador.com.ec/resizer/v2/YB3NLA3MIRC4FD7JCC5BLN5CSE.jpg?smart=true&auth=74600fed433ff7243c66820695ef50f8cca5cd6c77db61ba5d5edbc827db68a1&width=1200&height=630"
-  },
-  {
    "titulo": "Universidad de Guayaquil activa clases en línea hasta el 25 de febrero de 2027 por El Niño",
    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWEVXeHFidjQ1dzVfWGgxemNaSXY4emFVNnAwbnJTSTBsb05lV2RHQWt6VkV4bzRzSTJtLXRJNkdnZHF4Zjh5akZMRU5DajNFSDlxTVVicU41U3BoNlR3VkRBSExBbGJwaXVaOVQ5dUs4akJWVkdjRmtQWnp5X1Q4SGhhTnhURGlVY1FKdEFoZ3hQZjFUdUlXcEYtRExCZw?oc=5",
    "medio": "El Diario Ecuador",
@@ -275,13 +275,6 @@
    "medio": "Diario Extra",
    "fecha": "2026-12-31T14:35:41+00:00",
    "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/11/09/6af1e7cc05786.png"
-  },
-  {
-   "titulo": "El chofer escapó: Un bebé murió tras choque de un auto contra un tráiler en Guayaquil",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORFJZc3VsWXdGV3JYclRXbTIyQnU3dXpqbVhwZGhDQ29oZjRORjBwSnJVZVBoaURwUkJqc3FFTGUwZkVNdXVRMktjdUpLWk1sbzdPTDJHTDlNSTVwbFpGaGlGUlJZUWV5eFlKMVN1U1U1VzhjS29sZk5vQklIZ1JzQ0JwY2dmY3RDRURVWi1ySXV3TjJZN0JBUDhzWDlOR2t5djhUUE84NWxrRTBUeUdVd2huQUtmNVRGVFk3RlhmWnVyVzBpRjZB?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2026-12-31T14:30:36+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D16170F54584947701F171E18524247741D1E-2000x1125.jpg"
   },
   {
    "titulo": "¿Dónde comer encebollado el 1 de enero en Guayaquil? Estas son algunas de las huecas más conocidas",
@@ -340,11 +333,11 @@
    "imagen": "https://www.eluniverso.com/resizer/v2/RLGJSJ2A75ANVJDNRPKSLFP4U4.JPG?auth=ee4af0b727250e30cab3ff1296defddd8bec8a05f78192598eaab8aa8ae6f096&width=1139&height=670&quality=75&smart=true"
   },
   {
-   "titulo": "Los 52 mercados municipales de Guayaquil modificarán sus horarios por el feriado de Año Nuevo",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaGxodUlDb2NockpfMkliaE9mblZBak1qLVkxQnJNRnRiVDAzRGhhLW1UU1VCT0Q0NGV2THZUdGlUOFY3YkVQeVdqeDdzcTA0eVdOeFZWVkVrNjhxVVFSVWRFZFprWnNIWXUxc0IyNzdUV05ZRGJuZ0NjNmczZmxqRTY0Ti0wRVY3d2F4RXp3Vk1MendqLW9qYVJNdjVpM1hTa05xYWNOVTcwdzRFc01IaG1tUVhPRzhmMGNLY2xZMk1RV0UxcFZFSDM3TVNkTzkwSS04?oc=5",
-   "medio": "El Diario Ecuador",
-   "fecha": "2026-12-31T01:37:08+00:00",
-   "imagen": "https://img.eldiario.ec/upload/2026/12/17161D524C42466D16160F56514947761F161818524247741216-2000x1125.jpg"
+   "titulo": "Bomberos suspenden atención en gasolineras de Guayaquil por fin de año",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZzVZcHZTZEx5T19BX2dqckd4Z092UUdWZkoweW05b3htVlVjMDhQMmVZSHg4YkNFejBDLW5qdTFGUnYyOUZoLWd3cjkydzNYbXFOd2JLNTZxMTRfSXkwVVNtLXlfSWMtM3c5dHVqWjlaNTVEanVOa18yUWk5YUZvcmF0X2ZPN1dvUXJCWXJYXzktcWJYOGVYWDVFR0hUM3dqaVNVZl9Ga2wxaWM?oc=5",
+   "medio": "Teleamazonas",
+   "fecha": "2026-12-31T02:40:12+00:00",
+   "imagen": "https://imagenes.teleamazonas.com/files/og_thumbnail/uploads/2026/12/30/6b35c05726fa4.jpeg"
   },
   {
    "titulo": "Pronóstico del clima en Ecuador para fin de año: doce provincias tendrán sectores con lluvias fuertes este jueves, 31 de diciembre",
@@ -366,20 +359,6 @@
    "medio": "El Universo",
    "fecha": "2026-12-31T01:10:00+00:00",
    "imagen": "https://www.eluniverso.com/resizer/v2/GFXFGE4BBVG2XFEY3QRKE4LFBU.jpg?auth=1f9c36c3008de6a2d5930f5083f2cd640903dbc2e00ecc7cba6caf38396f9e6d&width=1005&height=670&quality=75&smart=true"
-  },
-  {
-   "titulo": "La 6 de Marzo se llenó de 'viudas' en Guayaquil, pero esta vez había una razón especial",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeXEwZi1LbldXYndFRkNKNm1UZko4VE9NQTRuZnphdVhCZXlnVnZ6QktOeE9jR1puMW45RUVxUzNWV2RNdjgweGZSWWRyaVBJcUVsVFRVeTJaYXUzNTdWU01MYWM2WlpoMmFYQzdhZzRUXzFYdmRxZTZISDhVN1ZDc19zSFRzLWpjT0pfbnZaaE9LT3d3VW9DM2FVWl9ONmM2Vmx5Y2Qwc1Q1MXVMNUswN3llamF6d3QtQWJuNtIBwgFBVV95cUxNaWNMSjVza1hlcEM5S1JmYkY3ZGNRcU50MTlFSGREZnd1MFpRZEpGTDQ2NUoyOXRGVDl5SWc2VUo4N0ZQUHVRbXQyejBzYkU4eWliZmh2ZkNUMGphNTJTemJldkFMUVFHeHZiU3VNMV9TM1BCWVQ4THJRUXBLUVFJVFNESlJfU2ZkRk92aTg0blVSUU9CNUg3R2dkcTJjejA3NzMzeEZGeXp1X1lpZ1RNZk1lTl9Xemt5ajR4Q1Jjek9vZw?oc=5",
-   "medio": "Diario Extra",
-   "fecha": "2026-12-30T23:56:31+00:00",
-   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/30/6b3599a45b1f7.jpeg"
-  },
-  {
-   "titulo": "Gasolineras de Guayaquil suspenderán el servicio durante ocho horas por fin de año",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeS1hMG85T2VIcmY3N2c0VWRmckFTTHJUbkxjN2RyZmZMUGN4QjZHbDZzeU1lUmJwZ1ZLUFd5WTZkYzJqT2s2ZkUwQmUzc0RycHI0Z25id01FTmxoajd5aTN4NEoyQ0JnREdxdEVSRFdmR0taMUdHWlFwT2JoZlo5M2hiLVYxZ3ZmSFFTZ0x3bEpPdV8wdllzWlVQRmQ4TC1KaTZPT2lJcWNYanFoNmNmSVg0NmwwLTNDOGfSAb8BQVVfeXFMT09ZWlFha1o4MEhRWWFvR3E5UDlHTUNrU3lDdzFsbTZfZWdiN3Q0dXJKbC1IeEZCMjZjcWRDN1FEb1dzRGJFSmtKZXg0dUZ4R2piUGc4anFvckdhcGFwNnYxNFBtaEdtUl9JNUNqU1JJZ1piT0dDT2lzX2tWS04zbllPTnFURUZ6dTM4TDRORHBrSk5yXzE0VXc0WVpvM0Z3YnN5Y0s0c1lUNGNFTXRIcTBWQlZvdDE2eU45ZjJwZ28?oc=5",
-   "medio": "Vistazo",
-   "fecha": "2026-12-30T22:07:00+00:00",
-   "imagen": "https://www.vistazo.com/binrepository/947x531/0c-69/600d600/none/12727/CTOK/gasolineras-suspension-fin-de-ano_2797213_20261230164426.jpg"
   },
   {
    "titulo": "Metrovía será gratuita por Año Nuevo en Guayaquil",
@@ -422,6 +401,27 @@
    "medio": "El Universo",
    "fecha": "2026-12-30T20:13:00+00:00",
    "imagen": "https://www.eluniverso.com/resizer/v2/5552SMYGXFGFNPRU22SIPFBYFA.jpg?auth=757c6fbdd1000177f5f0e0d804531f0227ac8f39f9b935a8c88c2b3a188b2244&width=1005&height=670&quality=75&smart=true"
+  },
+  {
+   "titulo": "Municipio de Guayaquil descarta ataque informático y filtración de datos personales",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVWdzd0oyaFBDR3RIdHNVVUtxZjdIWjBOSFI2Z2UtRXVqUFEzWkpZc2dFTkNMT2RhS0hUZkFFR2ZCNTRQRzRoUElfb00zMGFQRlVmdW4yZmRJUmdZTmFKUFBNUDR5b2k2aWQxRjlqX2k0Y3RrNXdlaTRDUUVGYnpYSDkyWDR0cGYtNGhOY01CakR3N1VMN1pZZFFtdnVoNHVBVkpKb2Y5YkdWS1lXdmhiUXFkbVY5UWpoSWVjbTUtOEozMGlj0gHKAUFVX3lxTFBGamtUelRFRXBBb0xIeFAyajNiUzNndFRKOS1PcWR1NmNNaGlaRGlNMGtZQU1MSVVKT0l6ZDNxbzBlSjRiRTE4U1E5eVEtamstQnRlckg3Xy1MVGpMUTFVYk1SRzYzeUJtUlVfVVcwUG1Qc2J5Y2RVUmY4U3BGZmJsMjRGT3ZqMFpOMUFnTjU3SkJmTzRJLVFQSlpzYWZ3ejVUdGljZVozVHhIeVdRUlQ2NVNfQXE5U3YxbHR2c2EzQ0w3TTNTX1FnTHc?oc=5",
+   "medio": "Diario Extra",
+   "fecha": "2026-12-30T18:48:52+00:00",
+   "imagen": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/12/30/6b35505f95a4b.jpeg"
+  },
+  {
+   "titulo": "Fin de año - Ruta de los Monigotes Gigantes - Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPallFbDBUZzRvd1JadU0xa0ZRaTlPRGdIYlZqNFByZW5BbmdZdzI0cGJ0VnhtdTkxek5MTk9FUmRERm9fN3NYRTNFdWcxZ29YVzJZazRRR2o5Y3ByaEtsV29rT0tZZ3E2Q3prenpVbm9qVHNfRzRTdEJTQjROZnZlYmNYV3NPaXd3aWdKSWU2OFZBRm5jWkxNSndnNlowSXlP?oc=5",
+   "medio": "Revista Mundo Diners",
+   "fecha": "2026-12-30T18:15:53+00:00",
+   "imagen": "https://revistamundodiners.com/wp-content/uploads/2026/12/Monigotes-0.jpeg"
+  },
+  {
+   "titulo": "Carrera 'Corre con tacos Deuna' - Quito y Guayaquil",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYjVDdjd2WnVhdm45VVI2NEwyWmN2RUx3YW85RnJmclVWdGN0R2ZZR29nZ0FST2N6cVk5WmxFNVk2NUxmMnBac0V2RDFWc1NJdWJ2dkYtbWZMWXk3YlNvdVFncmRZSnpaZ0x3Z1lyb1RPbDg3Ty05TmU5Wks0MFFnZUhCSHVSZkh5Y1ZRejktRjhRV3NnYlBYOF85OA?oc=5",
+   "medio": "Revista Mundo Diners",
+   "fecha": "2026-12-30T17:02:22+00:00",
+   "imagen": "https://revistamundodiners.com/wp-content/uploads/2026/12/Carrera-Deuna-0.webp"
   }
  ]
 }
